@@ -454,6 +454,83 @@ def voice_only(scn, s):
     return int(scn) >= 7 and s["dialogue"] and all(parse_owner(o)[0] in VOICE_KINDS for _, o, _ in s["dialogue"])
 
 
+# EMOTION ARC (from Scene 12): how each feeling grows second by second. Each phase = (VOICE while speaking, FACE & HANDS & BODY).
+EMOTION_ARC = {
+ "ANGRY": {"START": ("", "jaw tight and working, eyes fixed hard on the other person, breathing slow and heavy through the nose, one hand resting still"),
+           "BUILD": ("starts low and tight, holding the anger back", "leaning forward a little, brows pulling down, one hand lifting off the armrest or from the side"),
+           "PEAK": ("bursts out loud and hard on these words, bitten off through the teeth", "the veins on the neck and temples standing out, nostrils flaring, eyes blazing, a finger pointing or a fist tightening, chest rising"),
+           "AFTER": ("", "chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard")},
+ "COLD": {"START": ("", "very still face, a slow blink, hands folded or resting still"),
+          "BUILD": ("quiet, slow and flat", "the chin rising slightly, a thin smile starting at the corner of the mouth"),
+          "PEAK": ("each word placed slowly like a blade, no warmth", "eyes narrowing, leaning in slightly, the thin smile never reaching the eyes"),
+          "AFTER": ("", "a small cold smile, hands folding calmly, looking down at the other person")},
+ "SAD": {"START": ("", "eyes lowering, a slow, heavy breath in, shoulders sinking"),
+         "BUILD": ("quiet and soft, a catch in the throat", "eyes filling with tears, brows pulling up in the middle, one hand moving to the chest"),
+         "PEAK": ("the voice cracks and breaks on these words", "lips trembling, chin quivering, a tear falling down the cheek"),
+         "AFTER": ("", "looking down, wiping the tear away with the back of the hand, a shaky breath out")},
+ "CRYING": {"START": ("", "lips pressed together, tears welling up, a shaky breath"),
+            "BUILD": ("wet and shaking, broken between small sobs", "tears running down, the face starting to crumple"),
+            "PEAK": ("breaking into a sob on these words", "the face crumpling, shoulders shaking, a hand covering the mouth"),
+            "AFTER": ("", "the hand wiping both cheeks, a long shaky breath, eyes red and swollen")},
+ "SHOCKED": {"START": ("", "the body freezing, eyes widening"),
+             "BUILD": ("almost a whisper, slow and disbelieving", "the mouth falling slightly open, the colour leaving the face"),
+             "PEAK": ("the words come out in disbelief, the breath catching", "a hand rising slowly to the mouth or chest, the breath stopping"),
+             "AFTER": ("", "a slow breath out, still staring, the hand slowly coming down")},
+ "AFRAID": {"START": ("", "a quick glance away, swallowing hard, hands fidgeting"),
+            "BUILD": ("quick, quiet and unsteady", "eyes darting, lips pressed tight, shoulders rising"),
+            "PEAK": ("the voice shaking on these words", "eyes wide, a small step back, a trembling hand pressing to the chest"),
+            "AFTER": ("", "quick shallow breaths, glancing over the shoulder")},
+ "DESPERATE": {"START": ("", "leaning in, hands open, eyes searching the other person's face"),
+               "BUILD": ("urgent, rising at the end of each phrase", "brows pulled up, eyes wet, the breath fast"),
+               "PEAK": ("breaking and begging on these words", "a hand reaching out toward the other person, eyes wide and wet"),
+               "AFTER": ("", "hands dropping slowly, waiting, eyes still searching")},
+ "HAPPY": {"START": ("", "a smile beginning in the eyes, shoulders relaxing"),
+           "BUILD": ("bright, warm and quick", "the smile spreading, hands opening, leaning toward the other person"),
+           "PEAK": ("a laugh bursting through these words", "a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm"),
+           "AFTER": ("", "still smiling, shaking the head happily, a happy breath out")},
+ "TENDER": {"START": ("", "soft eyes, the face relaxed and open"),
+            "BUILD": ("soft, low and slow", "leaning in a little, a small warm smile"),
+            "PEAK": ("almost a whisper on these words, full of care", "a slow, gentle touch of the hand, eyes shining"),
+            "AFTER": ("", "a small warm smile, holding the look, a gentle breath out")},
+ "DETERMINED": {"START": ("", "one slow deep breath in, the chin lifting, the back straightening"),
+                "BUILD": ("steady, low and clear", "steady eyes that do not blink away, hands still"),
+                "PEAK": ("firm and final on these words", "the jaw set, one small firm nod, eyes not moving from the other person"),
+                "AFTER": ("", "staying upright and still, holding the look")},
+ "CURIOUS": {"START": ("", "the head tilting slightly, eyes narrowing in thought"),
+             "BUILD": ("slower, thinking while speaking", "brows lifting, a hand rising to the chin"),
+             "PEAK": ("lifting with the question", "leaning forward, the hand coming down from the chin, eyes fixed on the other person"),
+             "AFTER": ("", "waiting for the answer, the head still tilted")},
+ "CALM": {"START": ("", "relaxed face, natural breathing, eyes on the other person"),
+          "BUILD": ("natural and clear", "small natural nods, hands moving gently with the words"),
+          "PEAK": ("clear and sure on these words", "one open hand gesture, eyes steady"),
+          "AFTER": ("", "the hand settling, natural breathing, still looking at the other person")},
+}
+
+def arc_name(s, k):
+    found, _ = emotions_of(s, k)
+    return found[0][0] if found else "CALM"
+
+def arc_cell(s, k, phase, speaking):
+    nm = arc_name(s, k)
+    voice, body = EMOTION_ARC[nm][phase]
+    label = {"START": "starting", "BUILD": "building", "PEAK": "at its strongest", "AFTER": "after"}[phase]
+    txt = f"{name(k).upper()} ({nm.lower()}, {label}): "
+    if speaking and voice:
+        txt += f"voice {voice}; "
+    elif not speaking:
+        txt += "mouth closed, "
+    if s.get("split") or (len(s["who"]) == 1 and PHONE_RE.search(s["frame"])):   # alone on a call: the phone stays at the ear
+        for x, y in (("a slow, gentle touch of the hand", "the free hand pressing gently to the chest"),
+                     ("reaching out to touch the other person's arm", "the free hand gripping the phone tighter"),
+                     ("a hand clapping or touching the other person's arm", "the free hand flying up in joy"),
+                     ("a finger pointing or a fist tightening", "the free hand tightening into a fist"),
+                     ("a hand reaching out toward the other person", "the free hand gripping the phone tighter"),
+                     ("one hand lifting off the armrest or from the side", "the free hand lifting"),
+                     ("a hand covering the mouth", "the free hand covering the mouth")):
+            body = body.replace(x, y)
+        body += ", the phone staying at the ear"
+    return txt + body
+
 def _ts(x):
     return f"{x // 60}:{x % 60:02d}"
 
@@ -489,11 +566,20 @@ def second_by_second(scn, s, _sec):
     acts = [(_sec(t.split("-")[0]), _sec(t.split("-")[1]), a) for t, a in s["timeline"]]
     end = max([b for _, b, _ in acts] + [b for _, b, _, _ in say] + [s.get("dur", 10)])
     cuts = sorted({0, end} | {a for a, _, _ in acts} | {b for _, b, _ in acts} | {a for a, _, _, _ in say} | {b for _, b, _, _ in say})
-    rows = ["4. SECOND-BY-SECOND SCRIPT (this is exactly what happens and what is said, second by second, in this order. Follow every row. Nothing happens and nothing is said that is not in a row):"]
+    rows = ["4. SECOND-BY-SECOND SCRIPT (this is exactly what happens, what is said, and what every face, hand and voice does, second by second, in this order. "
+            "Follow every row exactly. Nothing is said, no expression, no gesture and no movement happens that is not written in a row):"]
     last_word = max([b for _, b, _, _ in say] or [-1])
+    first_word = min([a for a, _, _, _ in say] or [999])
+    spans = [(a, b) for a, b in zip(cuts, cuts[1:]) if b > a]
+    talk_rows = [i for i, (a, b) in enumerate(spans) if any(x <= a and y >= b for x, y, _, _ in say)]
+    def peak_row(k):                                         # the strongest moment of this person's words
+        mine = [i for i in talk_rows if any(x <= spans[i][0] and y >= spans[i][1] and kk == k for x, y, _, kk in say)]
+        if not mine: return None
+        loud = [i for i in mine if any(x <= spans[i][0] and y >= spans[i][1] and kk == k and re.search(r"[!?]|[A-Z]{3,}", t.split(":", 1)[1]) for x, y, t, kk in say)]
+        return (loud or mine)[-1]
+    peaks = {k: peak_row(k) for k in who}
     prev_doing = None
-    for a, b in zip(cuts, cuts[1:]):
-        if b <= a: continue
+    for i, (a, b) in enumerate(spans):
         words = [txt for x, y, txt, _ in say if x <= a and y >= b]
         spk = [k for x, y, _, k in say if x <= a and y >= b and k]
         doing = [txt for x, y, txt in acts if x <= a and y >= b]
@@ -503,13 +589,25 @@ def second_by_second(scn, s, _sec):
         if doing:
             cell.append(("ACTION (still going): " if doing == prev_doing else "ACTION: ") + " ".join(doing))
         prev_doing = doing
-        if words and spk and int(scn) >= 12:
-            listeners = [w for w in who if w not in spk]
-            if listeners:
-                cell.append("LISTENING: " + ", ".join(name(w) for w in listeners) + " - mouth closed, reacting to the words")
         if not words:
             cell.append("SILENCE: nobody speaks, every mouth closed" + (" (the dialogue is over)" if s["dialogue"] and a >= last_word else ""))
+        faces = []
+        for k in who:
+            if not s["dialogue"]:
+                phase = "START" if i == 0 else ("PEAK" if s["id"].endswith("r") and i == len(spans) - 1 else ("AFTER" if i == len(spans) - 1 and len(spans) > 2 else "BUILD"))
+            elif a < first_word:
+                phase = "START"
+            elif a >= last_word:
+                phase = "AFTER"
+            elif k in spk:
+                phase = "PEAK" if peaks.get(k) == i else "BUILD"
+            else:                                            # listening: the reaction peaks at the speaker's strongest words
+                phase = "PEAK" if any(peaks.get(x) == i for x in spk) else "BUILD"
+            faces.append(arc_cell(s, k, phase, k in spk))
+        if faces:
+            cell.append("FACE, HANDS & VOICE: " + "; ".join(faces))
         rows.append(f"   {_ts(a)}-{_ts(b)} | " + " | ".join(cell))
+    rows.append("   OUTSIDE THESE ROWS NOTHING HAPPENS: no extra words, no extra gestures, no extra expressions, no extra movements, no extra people, no extra sounds.")
     return rows
 
 def video(scn, s):
@@ -520,7 +618,7 @@ def video(scn, s):
         refs = " ".join(f"IMAGE {i+2} is the face of {name(k).upper()} ({ident(scn, k)}): {name(k)}'s face MUST be exactly the face in image {i+2} in every frame, the same person, not a lookalike, especially when the camera shows the face." for i, k in enumerate(s["ref"]))
         L.append(f"0. REFERENCE IMAGES: IMAGE 1 is the first frame of the video. {refs}")
     if int(scn) >= 12:
-        L.append("ORDER TO GROK (read every line before you start): you are filming ONE shot of a real Nigerian feature film with real actors. Generate ONLY what is written below, exactly as it is written: the exact dialogue and nothing more, every mandatory action, the staging, the eye contact, the accents, the emotions and the sounds. Anything that is not written here must NOT appear: no extra people, no extra words, no music, no on-screen text except the exact words given, no extra objects, no extra actions, no extra camera moves. Do not leave anything out, do not add anything, do not change anything, do not improvise. ZERO MISTAKES: this clip must be perfect. Before you finish, check every row of section 4 second by second: the right person says the right words at the right second, every action happens at its second, faces stay the same people, and nothing else appears.")
+        L.append("ORDER TO GROK (read every line before you start): you are filming ONE shot of a real Nigerian feature film with real actors. Generate ONLY what is written below, exactly as it is written: the exact dialogue and nothing more, every mandatory action, the staging, the eye contact, the accents, the emotions and the sounds. Anything that is not written here must NOT appear: no extra people, no extra words, no music, no on-screen text except the exact words given, no extra objects, no extra actions, no extra camera moves. Do not leave anything out, do not add anything, do not change anything, do not improvise. Do NOT invent any word, face, gesture, movement or sound that is not written in this prompt. ZERO MISTAKES: this clip must be perfect. Before you finish, check every row of section 4 second by second: the right person says the right words at the right second, every action happens at its second, faces stay the same people, and nothing else appears.")
     elif int(scn) >= 7:
         L.append("ORDER TO GROK: generate this video ONLY with every item below in it: the exact dialogue and nothing more, every mandatory action clearly shown, everyone in their staging positions, the eye contact and the emotions. Do not leave anything out, do not add anything, do not change anything.")
     L.append(f"1. SCENE: {s['scene']}")
@@ -571,7 +669,7 @@ def video(scn, s):
         if talkers:
             L.append("2M. ACCENT LOCK (each character has their OWN accent, different from everyone else in the film): " + " ".join(f"{accent_lock(k)} Voice: {C[k][2].split(':', 1)[-1].strip()}." for k in talkers)
                      + " Every voice is genuinely Nigerian: never an American, British or neutral accent, never the same accent as another character. Each character keeps exactly this same voice and accent in every clip of the film.")
-        L.append("2N. EMOTION LOCK (the feeling must be seen and heard; a real human being, not an AI): " + " ".join(emotion_lock(s, k, k in talkers) for k in who)
+        L.append("2N. EMOTION LOCK (the feeling must be seen and heard; a real human being, not an AI; section 4 says exactly WHEN each face, hand and voice change happens): " + " ".join(emotion_lock(s, k, k in talkers) for k in who)
                  + " Every word is spoken WITH the feeling, never flat. The feeling shows before the words, during the words and after the words.")
         prev = s.get("_prev")
         if s.get("_speaker") and prev and prev.get("_speaker") and prev["_speaker"] != s["_speaker"] and prev.get("dialogue"):
