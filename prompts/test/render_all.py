@@ -347,7 +347,7 @@ EMOTION_LOCK = [
   "the voice goes quiet, slow and flat, each word placed carefully like a blade, no warmth at all",
   "a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised",
   "very little movement, hands folded or still, looking down at the other person"),
- ("SAD", ("sad", "hurt", "pain", "lonely", "broken", "heartbr", "devastat", "grie", "mourn", "alone", "ashamed"),
+ ("SAD", ("sad", "chin trembl", "lips trembl", "lip trembl", "voice break", "hurt", "pain", "lonely", "broken", "heartbr", "devastat", "grie", "mourn", "alone", "ashamed"),
   "the voice is low and soft, it cracks and catches on the important words, small pauses to swallow",
   "eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle",
   "shoulders sinking, head lowering, hands holding each other or the chest, slow heavy breathing"),
@@ -359,7 +359,7 @@ EMOTION_LOCK = [
   "the voice drops to almost a whisper or stops, words come out slowly, disbelieving",
   "eyes wide open, the mouth falling slightly open, the colour leaving the face",
   "the whole body going still, the breath stopping, a hand rising slowly to the mouth or chest"),
- ("AFRAID", ("fear", "afraid", "nervous", "terrif", "panic", "scared", "trembl", "frighten", "worr", "anxious", "troubled", "uneasy", "tense", "alert"),
+ ("AFRAID", ("fear", "afraid", "nervous", "terrif", "panic", "scared", "trembling hands", "hands tremble", "frighten", "worr", "anxious", "troubled", "uneasy", "tense", "alert"),
   "the voice is quick, quiet and unsteady, words rushing, swallowing between them",
   "eyes darting, brows raised and pulled together, lips pressed tight",
   "quick shallow breathing, trembling hands, glancing over the shoulder, stepping back"),
@@ -393,8 +393,21 @@ def emotions_of(s, k):
     feel = own_feeling(s, k)
     mine = " ".join(l for _, o, l in s["dialogue"] if parse_owner(o)[1] == k).lower()
     shot = " ".join([s["scene"], s["frame"]] + [a for _, a in s["timeline"]]).lower()
-    found = _match(feel.lower()) if feel else []
-    src = feel.lower() if found else shot                  # the character's own feeling wins; the shot text is only a fallback
+    # 1) what this shot's own action rows say about THIS person ("He says it coldly") wins
+    def short(x):
+        return name(x).split()[-1].lower() if x in ("ronke", "audu", "hassan", "okoro", "jide", "lekan", "grace") else name(x).split()[0].lower()
+    mine_acts = []
+    for _, a in s["timeline"]:
+        for cl in re.split(r"[;]", a.lower()):
+            pr = re.match(r"\s*(he|his|she|her)\b", cl)
+            if re.search(r"\b" + re.escape(short(k)) + r"\b", cl) or (pr and (pr.group(1) in ("she", "her")) == (k in FEM) and (len([w for w in s["who"] if (w in FEM) == (k in FEM)]) == 1 or k == s.get("_speaker"))):
+                mine_acts.append(cl)
+    tl = " ".join(mine_acts)
+    found = _match(tl) if tl else []
+    src = tl
+    if not found:
+        found = _match(feel.lower()) if feel else []
+        src = feel.lower() if found else shot                  # the character's own feeling wins; the shot text is only a fallback
     if not found:
         found = _match(shot)
     if any(w in mine for w in SAD_WORDS) and not any(e[0] in ("SAD", "CRYING") for e in found[:2]):
@@ -516,7 +529,7 @@ def arc_cell(s, k, phase, speaking):
     label = {"START": "starting", "BUILD": "building", "PEAK": "at its strongest", "AFTER": "after"}[phase]
     txt = f"{name(k).upper()} ({nm.lower()}, {label}): "
     if speaking and voice:
-        txt += f"voice {voice}; "
+        txt += f"VOICE: {voice}; "
     elif not speaking:
         txt += "mouth closed, "
     if s.get("split") or (len(s["who"]) == 1 and PHONE_RE.search(s["frame"])):   # alone on a call: the phone stays at the ear
@@ -555,7 +568,7 @@ def second_by_second(scn, s, _sec):
         a, b = [_sec(x) for x in t.split("-")]
         kind, k, look = parse_owner(o)
         if kind == "on":
-            nm = name(k).upper(); verb = "SAYS"
+            nm = f"{name(k).upper()} ({ident(scn, k)})"; verb = "IS THE ONLY ONE TALKING and SAYS"
         elif kind == "x":
             nm = k.upper(); verb = "SAYS"
         else:
@@ -568,6 +581,10 @@ def second_by_second(scn, s, _sec):
     cuts = sorted({0, end} | {a for a, _, _ in acts} | {b for _, b, _ in acts} | {a for a, _, _, _ in say} | {b for _, b, _, _ in say})
     rows = ["4. SECOND-BY-SECOND SCRIPT (this is exactly what happens, what is said, and what every face, hand and voice does, second by second, in this order. "
             "Follow every row exactly. Nothing is said, no expression, no gesture and no movement happens that is not written in a row):"]
+    if who:
+        rows.append("   WHO IS WHO IN THIS FRAME (look at the clothes and the face to know who is who): " + "; ".join(f"{name(k).upper()} = {ident(scn, k)}" for k in who) + ".")
+    if s["dialogue"]:
+        rows.append("   TALKING RULE: only ONE person talks at a time. When a row says someone is talking, ONLY that person's lips move. Everyone else in the frame keeps their mouth completely shut, lips together, until that person stops talking. When nobody is talking, every mouth is shut.")
     last_word = max([b for _, b, _, _ in say] or [-1])
     first_word = min([a for a, _, _, _ in say] or [999])
     spans = [(a, b) for a, b in zip(cuts, cuts[1:]) if b > a]
@@ -589,7 +606,13 @@ def second_by_second(scn, s, _sec):
         if doing:
             cell.append(("ACTION (still going): " if doing == prev_doing else "ACTION: ") + " ".join(doing))
         prev_doing = doing
-        if not words:
+        if words:
+            quiet = [k for k in who if k not in spk]
+            if quiet:
+                talker = " and ".join(name(k) for k in spk) if spk else "the voice"
+                cell.append("MOUTHS SHUT: " + "; ".join(f"{name(k).upper()} ({ident(scn, k)})" for k in quiet)
+                            + f" keep{'s' if len(quiet) == 1 else ''} {'his' if len(quiet) == 1 and quiet[0] not in FEM else 'her' if len(quiet) == 1 else 'their'} mouth shut, lips together, listening, until {talker} stops talking")
+        else:
             cell.append("SILENCE: nobody speaks, every mouth closed" + (" (the dialogue is over)" if s["dialogue"] and a >= last_word else ""))
         faces = []
         for k in who:
@@ -607,7 +630,7 @@ def second_by_second(scn, s, _sec):
         if faces:
             cell.append("FACE, HANDS & VOICE: " + "; ".join(faces))
         rows.append(f"   {_ts(a)}-{_ts(b)} | " + " | ".join(cell))
-    rows.append("   OUTSIDE THESE ROWS NOTHING HAPPENS: no extra words, no extra gestures, no extra expressions, no extra movements, no extra people, no extra sounds.")
+    rows.append("   OUTSIDE THESE ROWS NOTHING HAPPENS: no extra words, no extra gestures, no extra expressions, no extra movements, no extra people, no extra sounds. You must NOT do anything outside these rows.")
     return rows
 
 def video(scn, s):
