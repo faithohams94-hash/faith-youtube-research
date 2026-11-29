@@ -87,20 +87,35 @@ def add_reactions(shots, scn):
     """From Scene 12: after a strong line that the listener does not answer on screen, add a 5-second reaction shot."""
     cands = []
     for i, s in enumerate(shots):
-        if int(scn) < 12 or s.get("split"): continue
+        if int(scn) < 12: continue
+        split = bool(s.get("split"))
         S, P = s.get("_speaker"), s.get("_partner")
-        if not (S and P and P in C) or PHONE_RE.search(s["frame"]): continue
+        if split:
+            others = [w for w in s["who"] if w != S]
+            P = others[0] if others else None
+        if not (S and P and P in C) or (PHONE_RE.search(s["frame"]) and not split): continue
         present = P in s["who"] or re.search(r"\b" + re.escape(name(P).split()[-1].lower()) + r"\b", (s.get("_block") or "").lower())
         if not present: continue                                                # only someone who is really in the room
         line = " ".join(l for _, o, l in s["dialogue"] if parse_owner(o)[0] == "on")
         if len(line.split()) < 8: continue
         nxt = shots[i + 1] if i + 1 < len(shots) else None
-        if nxt and (nxt.get("_speaker") == P or (P in nxt["who"] and not nxt["dialogue"])): continue
+        if not split and nxt and (nxt.get("_speaker") == P or (P in nxt["who"] and not nxt["dialogue"])): continue
+        if split and nxt and not nxt["dialogue"]: continue                      # the call is ending: the after-call shot shows the reaction
         if nxt and nxt["start"].lower().startswith("last frame"): continue     # never break a chained take
         if nxt and nxt.get("_speaker") == S: continue                           # same person keeps talking: react after they finish
         tells = [t for keys, t in ACT_RULES if any(k in (s["scene"] + " " + " ".join(a for _, a in s["timeline"])).lower() for k in keys)]
         tell = tells[0].split(":", 1)[1].strip() if tells else "a visible change in the eyes, a breath, a small movement of the head"
         short = line if len(line) < 90 else line[:87].rsplit(" ", 1)[0] + "…"
+        if split:
+            cands.append((len(line.split()) + 100, i, {"id": s["id"] + "r", "title": f"On the call: {name(P)} reacts", "who": [P], "dur": 5, "start": "New image",
+                    "frame": f"Full-frame close-up of {name(P)} alone in {pro(P)} own place on the other end of the phone call (exactly the same place, light and clothes as {pro(P)} half of the split screen), the phone pressed to {pro(P)} ear, face clearly visible in three-quarter view, reacting to what {name(S)} just said.",
+                    "scene": f"On the phone, {name(P)} reacts to {name(S)}'s words: \"{line if len(line) < 90 else line[:87].rsplit(' ', 1)[0] + '…'}\"",
+                    "focus": f"{name(P)}'s face reacting, full frame, phone at {pro(P)} ear.",
+                    "block": f"Only {name(P)} is in the frame, alone in {pro(P)} own place, holding the phone to {pro(P)} ear. No split screen in this shot.",
+                    "dialogue": [], "camera": "Static close-up, a very slow push-in.",
+                    "timeline": [("0:00-0:02", f"{name(P)} listens, the phone at {pro(P)} ear, taking in the words."),
+                                 ("0:02-0:05", f"{name(P)}'s face and body react: {tell}.")]}))
+            continue
         cands.append((len(line.split()), i, {"id": s["id"] + "r", "title": f"Reaction: {name(P)}", "who": [P], "dur": 5, "start": "New image",
                     "frame": f"Close-up of {name(P)} reacting to what {name(S)} just said, face clearly visible in three-quarter view, eyes on {name(S)} just out of frame, in exactly the same place, posture and clothes as in the previous shot.",
                     "scene": f"{name(P)} reacts to {name(S)}'s words: \"{short}\"",
@@ -170,12 +185,12 @@ def plan_coverage(shots):
             chained = s["start"].lower().startswith("last frame")
             if chained and pair == prev_pair and prev_cov: cov = prev_cov          # same frame continues: keep the framing
             elif pair != prev_pair: cov = "WIDE"                                 # a conversation opens wide
-            elif words >= 14: cov = "CLOSE"                                      # a longer opinion: close on the speaker
-            elif prev_cov == "CLOSE" and S != prev_spk: cov = "WIDE"             # after someone's speech, back to wide
+            elif words >= 14: cov = "PUSH" if int(s.get("_scn", "0")) >= 12 else "CLOSE"   # a longer opinion: in to the face (12+: two-shot, push in, back out)
+            elif prev_cov in ("CLOSE", "PUSH") and S != prev_spk: cov = "WIDE"             # after someone's speech, back to wide
             elif prev_cov == "OTS": cov = "WIDE"
             else: cov = "OTS"
             s["_cover"] = cov
-            if cov in ("WIDE", "OTS") and P not in s["who"]:
+            if cov in ("WIDE", "OTS", "PUSH") and P not in s["who"]:
                 s["who"] = list(s["who"]) + [P]
             prev_pair, prev_cov, prev_spk = pair, cov, S
         elif not s["who"]:
@@ -184,6 +199,8 @@ def plan_coverage(shots):
 def cover_frame(s):
     S, P, cov = s["_speaker"], s["_partner"], s["_cover"]
     nS, nP = name(S), name(P)
+    if cov == "PUSH":
+        return (f"TWO-SHOT (the camera will later move in to {nS}'s face): {nS} and {nP} both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; {nS} is about to speak, the feeling already on {pro(S)} face.")
     if cov == "WIDE":
         return (f"WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. "
                 f"{nS} and {nP} are both fully visible, faces clearly seen in three-quarter profile, looking at each other; {nS} is speaking to {nP}.")
@@ -231,7 +248,7 @@ ACT_RULES = [
   "fear lives in the body: quick shallow breathing, eyes darting, swallowing hard, trembling hands"),
  (("joy", "laugh", "happy", "grin", "celebrat", "proud", "delight", "overjoy"),
   "joy lives in the body: eyes crinkling, a smile that reaches the eyes, shoulders lifting, light open gestures"),
- (("tender", "gentle", "loving", "bless", "hug", "comfort", "warm"),
+ (("tender", "gentle", "patient", "loving", "bless", "hug", "comfort", "warm"),
   "tenderness lives in the body: soft eyes, a slow careful touch, leaning in, a gentle breath"),
  (("firm", "determin", "steady", "resolv", "dignity", "brave", "commanding", "calm"),
   "determination lives in the body: chin lifted, steady eyes that do not blink away, one slow deep breath, a still, upright posture"),
@@ -297,6 +314,140 @@ def face_box(scn, s, k):
     return (f"{name(k).upper()} ({mood}): {role}; " + ("; ".join(tells) if tells else "small, real changes in the eyes and mouth")
             + "; the head turns and tilts naturally toward the person they are with.")
 
+
+# ---------------------------------------------------------------------------------------------
+# DIRECTOR'S LOCKS (from Scene 12): one ACCENT LOCK per character and one EMOTION LOCK per feeling.
+# ---------------------------------------------------------------------------------------------
+ACCENT_LOCK = {
+ "ireti": "IRETI: a young Yoruba woman from Mushin, Lagos. Warm, clear Nigerian English with a Yoruba rhythm: every syllable given its own even beat, soft rolled r, vowels pure and open. Respectful 'sir' and 'ma'. Bright and musical when happy, low and quiet when hurt.",
+ "chief": "CHIEF ADENUGA: an elderly Yoruba Lagos chief. Deep, slow, heavy Yoruba-Nigerian English, slightly hoarse with age, rolling r, long weighed pauses between phrases, the voice of a man used to being obeyed.",
+ "femi": "FEMI: an educated young Lagos man. Crisp, quicker Nigerian English with Nigerian vowels and rhythm, a light Yoruba lilt that gets stronger when he is emotional. Never American, never British.",
+ "gabriel": "GABRIEL: an Igbo man from the east, living in Lagos. Quick, lively Igbo-Nigerian English, clipped consonants, the voice rising and falling in Igbo tones, warm and friendly.",
+ "funmi": "MAMA FUNMI: a Yoruba Lagos mother, weak from illness. Soft, breathy, sing-song Yoruba-Nigerian English, tender and slow, the voice of a praying mother.",
+ "dayo": "DAYO: a teenage Lagos boy. Fast, excited Lagos Nigerian English with a Pidgin flavour, high energy, his voice cracking when emotional.",
+ "ronke": "AUNTY RONKE: a strict Yoruba housekeeper. Crisp, formal Yoruba-Nigerian English, every word sharp and controlled, cold and polite on top, sharp underneath.",
+ "audu": "MALLAM AUDU: an elderly Hausa gateman from the north. Slow, gentle Hausa-Nigerian English, soft consonants and a calm northern rhythm, simple words, a warm smile in the voice.",
+ "hassan": "DR. HASSAN: a northern Hausa doctor. Calm, measured, formal Nigerian English with a soft northern rhythm, every word clear and careful.",
+ "lekan": "LEKAN: a rich Yoruba businessman. Deep, smooth, honeyed Yoruba-Nigerian English, slow and oily, false warmth on every word.",
+ "segun": "SEGUN: a busy Yoruba executive in Abuja. Polished, quick, formal Yoruba-Nigerian English, the voice of a man always in a hurry.",
+ "kunle": "KUNLE: a Yoruba banker in Port Harcourt. Gruff, blunt Yoruba-Nigerian English, short sentences.",
+ "lola": "LOLA: a Nigerian woman who has lived in London for years. Clearly Nigerian English, softened at the edges by London, gentle and emotional.",
+ "ajala": "COMMANDER AJALA: an old Yoruba juju music star. A big, joyful showman's Yoruba-Nigerian voice, laughing between words.",
+}
+def accent_lock(k):
+    return ACCENT_LOCK.get(k) or f"{name(k).upper()}: {ACCENT.get(k, 'a natural Nigerian accent')}."
+
+EMOTION_LOCK = [
+ # (name, keywords, VOICE, FACE, BODY)
+ ("ANGRY", ("angry", "anger", "fury", "furious", "rage", "roar", "shout", "glare", "snap", "storm", "bitter", "out!", "fired", "hard", "sharp"),
+  "the voice rises and hardens, words are bitten off and pushed out through the teeth, breath short and loud between phrases",
+  "jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down",
+  "chest heaving, shoulders rising, fists tightening or a finger pointing, leaning forward"),
+ ("COLD", ("cold", "smug", "superior", "contempt", "satisfied", "victorious", "cruel", "fake", "oily", "watchful", "dismiss", "secretive"),
+  "the voice goes quiet, slow and flat, each word placed carefully like a blade, no warmth at all",
+  "a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised",
+  "very little movement, hands folded or still, looking down at the other person"),
+ ("SAD", ("sad", "hurt", "pain", "lonely", "broken", "heartbr", "devastat", "grie", "mourn", "alone", "ashamed"),
+  "the voice is low and soft, it cracks and catches on the important words, small pauses to swallow",
+  "eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle",
+  "shoulders sinking, head lowering, hands holding each other or the chest, slow heavy breathing"),
+ ("CRYING", ("cry", "crying", "tears", "sob", "weep"),
+  "the words come out broken between sobs, the voice wet and shaking, breath catching",
+  "tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling",
+  "shoulders shaking, a hand wiping the tears away or covering the mouth"),
+ ("SHOCKED", ("shock", "stunned", "freez", "frozen", "horror", "gasp", "pale", "speechless", "white", "stammer"),
+  "the voice drops to almost a whisper or stops, words come out slowly, disbelieving",
+  "eyes wide open, the mouth falling slightly open, the colour leaving the face",
+  "the whole body going still, the breath stopping, a hand rising slowly to the mouth or chest"),
+ ("AFRAID", ("fear", "afraid", "nervous", "terrif", "panic", "scared", "trembl", "frighten", "worr", "anxious", "troubled", "uneasy", "tense", "alert"),
+  "the voice is quick, quiet and unsteady, words rushing, swallowing between them",
+  "eyes darting, brows raised and pulled together, lips pressed tight",
+  "quick shallow breathing, trembling hands, glancing over the shoulder, stepping back"),
+ ("DESPERATE", ("desperate", "plead", "begging", "please"),
+  "the voice is urgent and breaking, rising at the end of each phrase, almost begging",
+  "eyes wide and wet, searching the other person's face, brows pulled up",
+  "leaning in, hands open or reaching out, the breath fast"),
+ ("HAPPY", ("joy", "laugh", "happy", "grin", "celebrat", "proud", "delight", "overjoy", "smil", "bright", "excited", "playful", "cheer"),
+  "the voice is bright, warm and quick, a laugh bubbling under the words",
+  "eyes crinkling, a full smile that reaches the eyes, cheeks lifted",
+  "shoulders lifting, light open gestures, the body leaning toward the other person"),
+ ("TENDER", ("tender", "gentle", "loving", "bless", "hug", "comfort", "warm", "soft", "kind", "moved", "touched", "peaceful", "grateful", "sincere"),
+  "the voice is soft, low and slow, every word given with care, almost a whisper at the end",
+  "soft eyes, a small warm smile, the face relaxed and open",
+  "leaning in, a slow careful touch, a gentle breath out"),
+ ("DETERMINED", ("firm", "determin", "steady", "resolv", "dignity", "brave", "commanding", "calm", "decisive", "serious", "upright", "dignified", "confident"),
+  "the voice is steady, low and clear, no rush, each word final",
+  "steady eyes that do not blink away, the jaw set, the chin lifted",
+  "a still, upright posture, one slow deep breath before speaking"),
+ ("CURIOUS", ("curious", "intrigued", "puzzled", "thoughtful", "suspicious", "confused", "surprised", "hopeful"),
+  "the voice lifts with the question, slower, thinking while speaking",
+  "eyebrows lifting slightly, the head tilting, the eyes narrowing in thought",
+  "leaning slightly forward, still hands, a small step closer"),
+]
+
+SAD_WORDS = ("dying", "died", "dead", "death", "collapsed", "nobody comes", "nobody came", "alone", "forgive", "sorry", "lost")
+def _match(src):
+    return [e for e in EMOTION_LOCK if any(re.search(r"\b" + re.escape(x), src) for x in e[1])]
+
+def emotions_of(s, k):
+    feel = own_feeling(s, k)
+    mine = " ".join(l for _, o, l in s["dialogue"] if parse_owner(o)[1] == k).lower()
+    shot = " ".join([s["scene"], s["frame"]] + [a for _, a in s["timeline"]]).lower()
+    found = _match(feel.lower()) if feel else []
+    src = feel.lower() if found else shot                  # the character's own feeling wins; the shot text is only a fallback
+    if not found:
+        found = _match(shot)
+    if any(w in mine for w in SAD_WORDS) and not any(e[0] in ("SAD", "CRYING") for e in found[:2]):
+        found.insert(min(1, len(found)), next(e for e in EMOTION_LOCK if e[0] == "SAD"))
+    if re.search(r"with joy|for joy|laugh|celebrat|overjoy", src):         # 'shouts with joy' is joy, not anger
+        found = [e for e in found if e[0] not in ("ANGRY", "COLD", "AFRAID")] or [next(e for e in EMOTION_LOCK if e[0] == "HAPPY")]
+        found = [next(e for e in EMOTION_LOCK if e[0] == "HAPPY")] + [e for e in found if e[0] != "HAPPY"]
+    neg = {"ANGRY", "COLD", "SAD", "CRYING", "SHOCKED", "AFRAID", "DESPERATE"}
+    if any(e[0] in neg for e in found) and not re.search(r"smil|laugh|grin|joy", src):
+        found = [e for e in found if e[0] not in ("HAPPY", "TENDER")]
+    return found[:2], feel
+
+def emotion_lock(s, k, speaking):
+    found, feel = emotions_of(s, k)
+    if not found:
+        return f"{name(k).upper()}: real, truthful feeling for this exact moment: small, living changes in the eyes, mouth and breathing."
+    parts = []
+    for nm, _, voice, face, body in found:
+        parts.append(f"{nm}: " + (f"VOICE: {voice}. " if speaking else "") + f"FACE: {face}. BODY: {body}.")
+    return f"{name(k).upper()} ({'feeling ' + feel if feel else 'this moment'}, {'while speaking' if speaking else 'while listening, mouth closed'}): " + " ".join(parts)
+
+def delivery(s, k):
+    found, _ = emotions_of(s, k)
+    return f" Delivery: {found[0][0].lower()}, {found[0][2]}." if found else ""
+
+SOUND_FX = [
+ (r"(open|clos|shut|slam|push)\w*[^.;]{0,25}\bdoors?\b|\bdoors?\b[^.;]{0,20}(open|clos|shut|swing|slam)", "the door handle turning and the door swinging and closing with a real wooden sound"),
+ (r"\bknock", "real knocks on wood"),
+ (r"\b(walk|walks|walking|steps|tiptoe|strides|hurr)", "real footsteps matching every step on the floor surface (marble, tiles, concrete or grass)"),
+ (r"\b(run|runs|running|rushing)", "fast running footsteps and hard breathing"),
+ (r"\b(splash|into the water|into the toilet|into the bowl|fountain|throws? .* water|lagoon)", "a real splash of water at the exact moment the object or water hits"),
+ (r"\bflush", "a real toilet flush"),
+ (r"\b(push|pushes|shove)", "the real thud and shuffle of a body being pushed"),
+ (r"\b(tray|bowl|cup|cups|tea|plate|glass|spoon)", "real clinks of cups, plates and spoons"),
+ (r"\b(falls? (to|on|onto|off|into)|drops? (the|a|his|her|onto|to the|into)|dropped|hits the floor|rolls on the floor|lands on)", "a real thud as it hits the floor"),
+ (r"\b(phone rings|ringing|buzz)", "the phone really ringing or buzzing"),
+ (r"\brain\b", "real rain"),
+ (r"\b(thunder|lightning)", "real thunder"),
+ (r"\b(applaud|clap|applause)", "real clapping"),
+ (r"\bwheelchair\b", "wheelchair wheels rolling softly"),
+ (r"\bcane\b", "the cane tapping on the floor"),
+ (r"\b(car|cars|suv|van)\b", "a real car engine and car doors"),
+ (r"\b(paper|papers|envelope|file|forms|report)\b", "paper rustling"),
+]
+
+def action_sounds(s):
+    txt = " ".join([s["frame"], s["scene"]] + [a for _, a in s["timeline"]]).lower()
+    out = []
+    for pat, snd in SOUND_FX:
+        if re.search(pat, txt) and snd not in out:
+            out.append(snd)
+    return out[:5]
+
 VOICE_KINDS = ("phone", "screen", "tv", "pa", "off", "memory")
 
 def voice_only(scn, s):
@@ -309,7 +460,9 @@ def video(scn, s):
     if s.get("ref"):
         refs = " ".join(f"IMAGE {i+2} is the face of {name(k).upper()} ({ident(scn, k)}): {name(k)}'s face MUST be exactly the face in image {i+2} in every frame, the same person, not a lookalike, especially when the camera shows the face." for i, k in enumerate(s["ref"]))
         L.append(f"0. REFERENCE IMAGES: IMAGE 1 is the first frame of the video. {refs}")
-    if int(scn) >= 7:
+    if int(scn) >= 12:
+        L.append("ORDER TO GROK (read every line before you start): you are filming ONE shot of a real Nigerian feature film with real actors. Generate ONLY what is written below, exactly as it is written: the exact dialogue and nothing more, every mandatory action, the staging, the eye contact, the accents, the emotions and the sounds. Anything that is not written here must NOT appear: no extra people, no extra words, no music, no on-screen text except the exact words given, no extra objects, no extra actions, no extra camera moves. Do not leave anything out, do not add anything, do not change anything, do not improvise.")
+    elif int(scn) >= 7:
         L.append("ORDER TO GROK: generate this video ONLY with every item below in it: the exact dialogue and nothing more, every mandatory action clearly shown, everyone in their staging positions, the eye contact and the emotions. Do not leave anything out, do not add anything, do not change anything.")
     L.append(f"1. SCENE: {s['scene']}")
     focus = s.get("focus")
@@ -321,6 +474,8 @@ def video(scn, s):
         focus = f"Both {name(s['_speaker'])} and {name(s['_partner'])} in a wide two-shot; {name(s['_speaker'])} is the one speaking."
     elif s.get("_cover") == "CLOSE":
         focus = f"{name(s['_speaker'])}'s face in a medium close-up while {she(s['_speaker'])} speaks."
+    elif s.get("_cover") == "PUSH":
+        focus = f"Starts on both {name(s['_speaker'])} and {name(s['_partner'])} in a two-shot; while {name(s['_speaker'])} pours out {pro(s['_speaker'])} feelings, the camera moves in to {name(s['_speaker'])}'s face; when {she(s['_speaker'])} finishes, it moves back out to show both of them."
     elif s.get("_cover") == "OTS":
         focus = f"{name(s['_speaker'])}'s face, seen over {name(s['_partner'])}'s shoulder."
     L.append(f"2. STAR & FOCUS: {focus}")
@@ -355,14 +510,19 @@ def video(scn, s):
         talkers = [parse_owner(o)[1] for _, o, _ in s["dialogue"] if parse_owner(o)[0] == "on" and parse_owner(o)[1] in C]
         talkers = list(dict.fromkeys(talkers))
         if talkers:
-            L.append("2M. VOICE & ACCENT BOX: " + " ".join(f"{name(k).upper()} speaks with {ACCENT[k]}; voice: {C[k][2].split(':', 1)[-1].strip()}." for k in talkers)
-                     + " Every voice is genuinely Nigerian. Never an American, British or any other foreign accent. Each character keeps exactly this same voice in every clip.")
-        L.append("2N. FACIAL EXPRESSION BOX: " + " ".join(face_box(scn, s, k) for k in who))
+            L.append("2M. ACCENT LOCK (each character has their OWN accent, different from everyone else in the film): " + " ".join(f"{accent_lock(k)} Voice: {C[k][2].split(':', 1)[-1].strip()}." for k in talkers)
+                     + " Every voice is genuinely Nigerian: never an American, British or neutral accent, never the same accent as another character. Each character keeps exactly this same voice and accent in every clip of the film.")
+        L.append("2N. EMOTION LOCK (the feeling must be seen and heard; a real human being, not an AI): " + " ".join(emotion_lock(s, k, k in talkers) for k in who)
+                 + " Every word is spoken WITH the feeling, never flat. The feeling shows before the words, during the words and after the words.")
+        prev = s.get("_prev")
+        if s.get("_speaker") and prev and prev.get("_speaker") and prev["_speaker"] != s["_speaker"] and prev.get("dialogue"):
+            L.append(f"2P. REACT FIRST, THEN SPEAK: in the first second, before saying a word, {name(s['_speaker']).upper()} visibly takes in what {name(prev['_speaker'])} just said: the eyes change, a breath in, a small movement of the head. Only then does {she(s['_speaker'])} answer.")
         L.append("2O. BEHAVIOUR BOX (small natural actions; use one or two that fit this moment, done smoothly and finished naturally, never all of them): "
                  + " ".join(f"{name(k).upper()}: {GESTURES[k]}." for k in who if k in GESTURES)
                  + " Whatever a hand does, it finishes it: a hand that goes into a pocket comes back out or stays there calmly, a hand on the head comes down smoothly.")
     if s.get("split") and len(who) >= 2:
-        L.append(f"2I. SPLIT SCREEN PHONE CALL: the frame is split down the middle into two halves, two different places at the same moment. LEFT half = {name(who[0]).upper()} ({ident(scn, who[0])}). RIGHT half = {name(who[1]).upper()} ({ident(scn, who[1])}). Each person stays in their own half, in their own place, holding their phone. Each person speaks ONLY their own line in their own half; while one talks, the other listens with mouth closed. The two halves never swap, merge or move.")
+        L.append(f"2I. SPLIT SCREEN PHONE CALL: the frame is split down the middle into two halves, two different places at the same moment. LEFT half = {name(who[0]).upper()} ({ident(scn, who[0])}). RIGHT half = {name(who[1]).upper()} ({ident(scn, who[1])}). Each person stays in their own half, in their own place, holding their phone. Each person speaks ONLY their own line in their own half; while one talks, the other listens with mouth closed. The two halves never swap, merge or move."
+              + (f" PHONE SOUND: {name(who[0]).upper()}'s voice is natural and close. {name(who[1]).upper()}'s voice is heard as it comes out of {name(who[0])}'s phone: slightly thin and compressed, like a real phone line, with a faint hiss." if int(scn) >= 12 else ""))
     if s["dialogue"]:
         d = ["3. DIALOGUE (exact words, word for word, nothing added, nothing changed, nothing left out):"]
         voiced, speakers_on, voices_off = set(), set(), set()
@@ -370,7 +530,7 @@ def video(scn, s):
             kind, k, look = parse_owner(o)
             if kind == "on":
                 if int(scn) >= 6:
-                    d.append(f'   {t} - {name(k).upper()} ({ident(scn, k)}) says EXACTLY these words and NOTHING else: "{line}" Then {she(k)} stops talking.')
+                    d.append(f'   {t} - {name(k).upper()} ({ident(scn, k)}) says EXACTLY these words and NOTHING else: "{line}" Then {she(k)} stops talking.' + (delivery(s, k) if int(scn) >= 12 else ""))
                 else:
                     d.append(f'   {t} - {name(k).upper()} ({ident(scn, k)}) says: "{line}"')
                 if k not in voiced:
@@ -443,6 +603,10 @@ def video(scn, s):
     cam = s['camera']
     if s.get("_cover") == "WIDE": cam = "Static wide two-shot showing both people, with a very slow, gentle push-in."
     elif s.get("_cover") == "CLOSE": cam = "Static medium close-up on the speaker, with a very slow push-in."
+    elif s.get("_cover") == "PUSH":
+        S_, P_ = name(s['_speaker']), name(s['_partner'])
+        cam = (f"Two-shot to close-up and back: it opens as a two-shot of {S_} and {P_}. As {S_} starts to speak, the camera slowly and smoothly moves in until {S_}'s face fills the frame in a close-up "
+               f"for the heart of the line. After {S_}'s last word, the camera slowly and smoothly moves back out to the two-shot, so we see {P_}'s reaction. One continuous, gentle move, like a dolly on rails.")
     elif s.get("_cover") == "OTS": cam = "Static over-the-shoulder shot."
     L.append(f"5. CAMERA: {cam} Smooth and steady, no shake, no sudden zoom.")
     L.append(f"6. MOOD & LIGHTING: {s.get('mood') or MOODS[scn]}")
@@ -453,14 +617,20 @@ def video(scn, s):
     else:
         L.append("8. LIP-SYNC & BODY: no lip movement from anyone in the room. Powerful, truthful acting through the eyes, face, breathing and body only.")
     snd = s.get("sound") or build.AMBIENCE.get(scn, "quiet room tone")
-    L.append(f"9. SOUND: {'the dialogue above, clean and clear, over ' if s['dialogue'] else 'no voices, only '}{snd}. No music, no extra sounds.")
+    if int(scn) >= 12:
+        snd = snd.strip().rstrip(".")
+        snd = snd[0].lower() + snd[1:] if snd[:2] != snd[:2].upper() else snd
+    fx = action_sounds(s) if int(scn) >= 12 else []
+    L.append(f"9. SOUND: {'the dialogue above, clean and clear, over ' if s['dialogue'] else 'no voices, only '}{snd}."
+             + (" Real sounds for the actions, exactly in sync with what we see: " + "; ".join(fx) + "." if fx else "") + (" No music, no other sounds." if int(scn) >= 12 else " No music, no extra sounds."))
     L.append(f"10. DURATION: exactly {s.get('dur', 10)} seconds, one continuous shot, no cuts, no transitions. Start from the uploaded image. Highest quality.")
     if int(scn) >= 7:
         call = any(parse_owner(o)[0] in ("phone", "screen", "tv", "pa", "off", "memory") for _, o, _ in s["dialogue"])
         eyes_chk = "eyes are where section 2B says, never the camera" if call else "eyes are on the other person, never the camera"
         voice_chk = ("the voice comes only from where section 3 says and every mouth in the room stays closed while it plays" if call
                      else "each line comes only from the character named for it, and nobody else speaks")
-        L.append(f"FINAL CHECK BEFORE GENERATING: the words spoken are exactly the dialogue above and nothing else; {voice_chk}; every mandatory action is clearly visible; nobody changes position, side or posture unless the timestamps say so; {eyes_chk}; faces stay the same people; the light and mood stay exactly as in the image.")
+        extra = ("; every accent is the character's own Nigerian accent; every feeling is clearly seen in the face and body and heard in the voice; the clip keeps moving to the very end with no freeze; nothing appears that this prompt does not ask for" if int(scn) >= 12 else "")
+        L.append(f"FINAL CHECK BEFORE GENERATING: the words spoken are exactly the dialogue above and nothing else; {voice_chk}; every mandatory action is clearly visible; nobody changes position, side or posture unless the timestamps say so; {eyes_chk}; faces stay the same people; the light and mood stay exactly as in the image{extra}.")
     return "\n".join(L)
 
 def video_listen(scn, s):
@@ -597,7 +767,7 @@ def image(scn, s):
     ey = eyeline(scn, s)
     frame = s["frame"]
     if s.get("_cover"):
-        frame = cover_frame(s) + f" MOMENT DETAILS (use these details, but the framing above decides the camera): {frame}"
+        frame = cover_frame(s) + f" MOMENT DETAILS (use these details, but the framing above decides the camera): {FRAMING_RE.sub('', frame) if int(scn) >= 12 else frame}"
     P = s.get("_partner")
     look_at = f"eyes on {name(P)}" if P else "eyes on the other person or the action"
     frame = re.sub(r"facing the camera(?: at three-quarters)?", f"face turned three-quarters toward the camera, {look_at}, never looking into the lens", frame)
@@ -608,6 +778,16 @@ def image(scn, s):
         eyes += f"\nSTAGING (keep exactly; this wins over anything above if different): {s['_block']} The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame."
     if s.get("_state"):
         eyes += f"\nCARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): {s['_state']}"
+    if int(scn) >= 12 and who:
+        fx = []
+        for k in who:
+            found, feel = emotions_of(s, k)
+            if found:
+                fx.append(f"{name(k)} ({feel or found[0][0].lower()}): {found[0][3]}")
+        if fx:
+            eyes += "\nFACES (real human expression in this exact frame): " + "; ".join(fx) + "."
+    if int(scn) >= 12 and not who:
+        eyes += "\nSCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus."
     if s.get("split"):
         frame = ("SPLIT SCREEN for a phone call: the 16:9 frame is divided down the middle by a thin, clean vertical line into two halves, two different places at the same moment, each half lit by its own real light. " + frame)
     return (f"{head}\nCreate one image, highest resolution, sharp and clear.\nFRAME: {frame}{face}{cont}{eyes}\nSETTING (identical in every shot of this scene): {sc['set']}"
@@ -656,15 +836,17 @@ for f in sorted((HERE / "directed").glob("*.txt")):
         MOODS[scn] = v["mood"]; ALL[scn] = v["shots"]
 
 # Entrances and exits (scene 12+): each "@after X" block is a full shot inserted straight after shot X.
-for _chunk in re.split(r"(?m)^@after ", (HERE / "entrances.txt").read_text())[1:]:
-    _anchor, _body = _chunk.split("\n", 1)
+for _chunk in re.split(r"(?m)^@(?=after |before )", (HERE / "entrances.txt").read_text())[1:]:
+    _head, _body = _chunk.split("\n", 1)
+    _mode, _anchor = _head.split(None, 1)
     _anchor = _anchor.strip(); _scn = _anchor.split(".")[0]
     _new = parse_dsl(f"## {_scn}\n" + _body)[_scn]["shots"][0]
-    _new["block"] = ("ENTRANCE / EXIT SHOT: the character is seen walking in or walking out completely, smoothly, at a normal human pace, exactly as the timestamps say. "
-                     + _new.get("block", ""))
+    if _new["who"] and not _new.get("focus"):
+        _new["block"] = ("ENTRANCE / EXIT SHOT: the character is seen walking in or walking out completely, smoothly, at a normal human pace, exactly as the timestamps say. "
+                         + _new.get("block", ""))
     _ids = [x["id"] for x in ALL[_scn]]
     assert _anchor in _ids, ("entrance anchor not found", _anchor)
-    ALL[_scn].insert(_ids.index(_anchor) + 1, _new)
+    ALL[_scn].insert(_ids.index(_anchor) + (1 if _mode == "after" else 0), _new)
 
 def check(scn, s):
     keys = set(C)
@@ -679,7 +861,7 @@ def check(scn, s):
 # Scenes 12-14: images were already generated, so their image prompts stay exactly as they were (frozen_images/).
 # Only the video prompts of 12-14 get the newer corrections. From scene 15 on, both are updated.
 FROZEN = {}
-for _n in ("12", "13", "14"):
+for _n in ():                                   # unlocked again: from Scene 12 the images change too
     _txt = (HERE / "frozen_images" / f"Scene_{_n}.txt").read_text()
     FROZEN[_n] = dict(re.findall(r"\nSHOT (\S+) \|.*?\[IMAGE PROMPT[^\]]*\]\n(.*?)\n\n\[VIDEO PROMPT", _txt, re.S))
 

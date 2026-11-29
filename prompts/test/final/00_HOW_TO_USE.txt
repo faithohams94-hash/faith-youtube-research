@@ -9,8 +9,26 @@ HOW TO USE THESE PROMPTS (A Poor Girl Helped a Billionaire CEO Grandpa Walk Agai
 4. One speaker per clip. The DIALOGUE part names who speaks (by face and clothes) and who must stay silent.
    Phone, TV and video-call voices are marked "VOICE FROM THE PHONE / TV / SCREEN": the person on screen
    keeps their mouth shut and the voice sounds like a real phone line.
-5. "Start: Last frame of X" = use the last frame of clip X as this clip's start image (no new image needed),
+5. (Scenes 1-11 only) "Start: Last frame of X" = use the last frame of clip X as this clip's start image (no new image needed),
    so the two clips join with no break.
 6. If a clip goes wrong: regenerate once with the same prompt. For a phone clip that still moves the
    listener's mouth, use the BACKUP note under that clip.
 7. Edit in CapCut: put clips in shot order, trim each to its best moment, add titles and music.
+
+FROM SCENE 12 ONWARD (director's pass)
+8. Shot names tell you what kind of shot it is:
+   "s" or "0s" (e.g. 13.11s, 21.0s) = SCENERY shot that shows the place before the action (outside the hospital,
+       the ward at night, the staff quarters). No main character in focus. Make the image and the clip like any other.
+   "x" or "w" (e.g. 12.15x, 21.0w) = ENTRANCE / EXIT shot: someone walks in or walks out and closes the door,
+       or waits before going in. Put it exactly where its number is.
+   "r" = REACTION shot (5 seconds): the listener's face reacting before the conversation goes on.
+       "On the call: X reacts" = the person on the phone in their own place, full frame, no split screen.
+   Phone-screen shots (e.g. 12.17x "No missed calls", 18.10x "LEKAN B.", 25.7x "LEKAN B") show the exact
+       name or words on the phone. Check the spelling in the image before you animate it.
+9. Every video prompt now has an ACCENT LOCK (each character's own Nigerian accent) and an EMOTION LOCK
+   (how the voice, face and body show anger, sadness, fear, joy...). Don't delete them.
+10. Long lines use a TWO-SHOT TO CLOSE-UP move: the image is a two-shot, and Grok moves in to the speaker's
+    face and back out to both people. Make the image as a two-shot, exactly as the image prompt says.
+11. Clips must keep moving to the very end. Never use a frozen last frame as a start image.
+12. Split-screen calls: if the far voice still sounds too clean, in CapCut select that part of the audio and use
+    Audio > Voice effects > Telephone.

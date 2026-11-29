@@ -1,38 +1,109 @@
-# Entrances and exits added from Scene 12. "@after X" puts the shot straight after shot X.
+# DIRECTOR'S INSERTS from Scene 12: scenery (establishing) shots, entrances, exits and phone-screen details.
+# "@after X" puts the shot straight after shot X; "@before X" puts it straight before shot X.
+# B: = staging for this shot, P: = carried-over look and props for this shot, N: = sound.
+
+@after 12.1
+# 12.1x | Ireti arrives at the gate | who: ireti, audu
+F: Daytime at the huge black iron gates: Ireti walking in through the small side gate on the LEFT, her small faded nylon bag in her hand, looking up at the white mansion; Mallam Audu at the gatehouse on the RIGHT, standing up from his stool.
+S: Ireti arrives at the mansion for the first time, small in front of the huge house.
+T: 0:00-0:04 | Ireti steps in through the side gate and stops, looking up at the mansion.
+T: 0:04-0:07 | Mallam Audu stands up from his stool and gives her a small, kind nod.
+T: 0:07-0:10 | Ireti grips her bag tighter and walks toward the gatehouse.
+C: Static wide, then a slow gentle pan following Ireti.
+N: Birds, palm leaves in the wind, the side gate creaking shut behind her.
+B: Ireti walks in from the LEFT; Mallam Audu stands at the gatehouse on the RIGHT. Ireti nervous but hopeful; Audu warm.
+P: Ireti carries her small faded nylon bag in her hand.
 
 @after 12.15
-# 12.15x | Ireti leaves the room | who: chief | start: NO NEW IMAGE - use the image you already made for shot 12.15
-F: Chief in his wheelchair in profile, facing the tall mirror in his dark bedroom; behind him, the thin blade of light from the open doorway.
-S: Dismissed, Ireti quietly leaves Chief's room; we only see it on his face and in the light.
-T: 0:00-0:04 | Chief stares into the mirror, jaw tight, completely still.
-T: 0:04-0:07 | Soft footsteps walk away behind him; a shadow passes across the blade of light on the wall.
-T: 0:07-0:10 | The door closes softly; the blade of light disappears and the room goes dark; Chief closes his eyes.
+# 12.15x | Ireti leaves the room | who: ireti, chief
+F: Chief's dark bedroom: Ireti at the doorway on the LEFT, turning to leave, her small nylon bag in her hand; Chief in his wheelchair on the RIGHT, his back to her, facing the mirror.
+S: Dismissed, Ireti quietly leaves Chief's room.
+T: 0:00-0:03 | Ireti looks at Chief's back for a moment.
+T: 0:03-0:07 | She turns and walks out through the doorway, smoothly, without a word.
+T: 0:07-0:10 | She closes the door softly behind her; the room is dark again.
 C: Static.
-N: Soft footsteps on the floor, then a door closing softly. No voices, no music.
-B: Chief alone in his wheelchair facing the mirror; Ireti is out of frame behind him, near the door. Chief cold and alone.
-P: Chief sits in his wheelchair with a wool blanket over his knees.
+N: Soft footsteps, then the door closing softly.
+B: Ireti stands at the doorway on the LEFT, then walks out; Chief stays seated in his wheelchair on the RIGHT, his back to her, facing the mirror. Ireti hurt but dignified; Chief cold and lonely.
+P: Ireti holds her small faded nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
+
+@after 12.17
+# 12.17x | The phone screen: no missed calls | who: chief
+F: Extreme close-up of Chief's old phone in his wrinkled hand in the dark bedroom, the screen lit and clearly reading "No missed calls".
+S: Nobody has called him. Nobody ever calls.
+X: The phone screen clearly showing the words "No missed calls".
+T: 0:00-0:04 | Chief's thumb slowly swipes the screen; the words "No missed calls" stay clear on the screen.
+T: 0:04-0:07 | His hand stays still for a moment.
+T: 0:07-0:10 | He slowly turns the phone face down on the side table.
+C: Static extreme close-up on the phone screen.
+N: A soft tap of the phone being laid face down on the wood. Silence.
+B: Only Chief's hand and the phone are in frame. Chief lonely and hurt.
+P: Chief holds his old phone.
+
+@after 13.1
+# 13.1x | Ireti brings the tray in | who: ireti, chief
+F: Chief's dim bedroom: the door opening as Ireti walks in from the LEFT carrying the breakfast tray with pepper soup, bread and tea; Chief in his wheelchair on the RIGHT.
+S: Ireti walks into Chief's room with his breakfast.
+T: 0:00-0:03 | Ireti pushes the door open with her shoulder, the tray steady in both hands.
+T: 0:03-0:07 | She walks in carefully toward Chief, the soup not spilling.
+T: 0:07-0:10 | She reaches the small table in front of him.
+C: Static, then a gentle pan following her in.
+N: The door opening, cups rattling softly on the tray, footsteps.
+B: Ireti walks in through the door on the LEFT toward Chief; Chief sits in his wheelchair on the RIGHT, the small table in front of him. Ireti bright and hopeful; Chief cold.
+P: Ireti's light-blue scrubs are clean; she carries the breakfast tray with pepper soup, bread and tea in both hands.
 
 @after 13.11
-# 13.11x | Ireti leaves with the tray | who: ireti, chief | start: NO NEW IMAGE - use the image you already made for shot 13.11
-F: Chief's bedroom: Ireti kneeling at Chief's feet, her scrubs top still stained with pepper soup; Chief in his wheelchair watching her.
+# 13.11x | Ireti leaves with the tray | who: ireti, chief
+F: Chief's bedroom: Ireti, her scrubs top still stained with pepper soup, picking up the tray from the small table on the LEFT; Chief in his wheelchair on the RIGHT watching her.
 S: Ireti finishes and quietly leaves the room.
-T: 0:00-0:03 | Ireti finishes the massage, stands up slowly and picks up the tray with the empty bowl from the small table.
+T: 0:00-0:03 | Ireti stands up slowly and picks up the tray with the empty bowl.
 T: 0:03-0:07 | She walks to the door; Chief's eyes follow her.
 T: 0:07-0:10 | She steps out and closes the door gently behind her; Chief keeps looking at the closed door.
 C: Static.
-B: Ireti starts kneeling at Chief's feet, then stands and walks out through the door; Chief stays seated in his wheelchair, watching her go. Ireti humble and steady; Chief hard but shaken.
+N: Footsteps, the bowl clinking on the tray, the door closing gently.
+B: Ireti stands up from Chief's feet on the LEFT, picks up the tray and walks out through the door; Chief stays seated in his wheelchair on the RIGHT, watching her go. Ireti humble and steady; Chief hard but shaken.
 P: Ireti's scrubs top still has the big pepper-soup stain across the front; she carries the tray with the empty bowl.
 
+@after 13.11x
+# 13.11s | Night at the staff quarters | who:
+F: Behind the mansion at night: a small row of plain staff quarters, one window lit by a single bare bulb, a plastic bucket by the door, moths around the light.
+S: Establishing the lonely staff quarters where Ireti sleeps.
+T: 0:00-0:05 | Moths circle the bare bulb over the door; the night is still.
+T: 0:05-0:10 | The camera drifts slowly toward the one lit window.
+C: Slow push-in toward the lit window.
+N: Crickets, a distant generator humming, water dripping into a bucket.
+
 @after 14.19
-# 14.19x | Back into the house | who: ireti, chief | start: NO NEW IMAGE - use the image you already made for shot 14.10
-F: In the rain: Ireti holding the small umbrella over Chief in his wheelchair, her own back soaked, both faces visible.
-S: Ireti takes Chief back inside out of the rain.
-T: 0:00-0:05 | Ireti moves behind the wheelchair and pushes it toward the house, still holding the umbrella over Chief.
-T: 0:05-0:08 | She pushes him up the ramp to the open door.
-T: 0:08-0:10 | They go in through the door, and it closes behind them.
+# 14.19x | Back into the house | who: ireti, chief, femi
+F: The garden in the rain: Ireti, soaked, pushing Chief's wheelchair back up the ramp toward the house, still holding the umbrella over him; Femi walking beside them on the RIGHT, his jacket over his head.
+S: They go back inside out of the rain.
+T: 0:00-0:05 | Ireti pushes the wheelchair up the ramp, keeping the umbrella over Chief.
+T: 0:05-0:08 | Femi hurries ahead and holds the door open.
+T: 0:08-0:10 | They go in through the door; Femi follows and closes it behind them.
 C: Static wide.
-B: Ireti walks behind the wheelchair, pushing it; Chief sits in it under the umbrella. Femi has already gone inside and is not in the shot. Ireti tired but warm; Chief quiet.
-P: Ireti is soaked; Chief is dry under the umbrella Ireti holds over him.
+N: Heavy rain on the umbrella and the ramp, wheels on wet concrete, the door shutting.
+B: Ireti walks behind the wheelchair, pushing it; Chief sits in it under the umbrella; Femi walks on the RIGHT beside them and holds the door. Ireti tired but warm; Chief quiet and touched; Femi surprised.
+P: Ireti is soaked; Chief is dry under the umbrella Ireti holds over him; Femi's charcoal suit jacket is held over his head and his shoulders and trousers are wet with rain.
+
+@after 14.19x
+# 14.19s | The mansion after the rain | who:
+F: The white mansion at dusk after the rain: the wet driveway shining, water dripping from the palm leaves, warm lamps coming on in the windows one by one.
+S: Establishing the evening after the rain.
+T: 0:00-0:05 | Drops fall from the palm leaves onto the wet driveway.
+T: 0:05-0:10 | One by one, the lamps come on in the windows.
+C: Slow, smooth crane down from the palm trees to the house.
+N: Dripping water, frogs, a soft evening breeze.
+
+@after 15.11
+# 15.11x | Ireti leaves the study | who: ireti, chief
+F: The dark study lit by flashes of lightning: Ireti walking to the door on the LEFT; Chief at the desk in his wheelchair on the RIGHT, turned away from her.
+S: Sent away again, Ireti quietly leaves the study.
+T: 0:00-0:04 | Ireti looks back at Chief once from the doorway.
+T: 0:04-0:08 | She walks out barefoot, smoothly and quietly.
+T: 0:08-0:10 | She pulls the door closed softly; lightning flashes on Chief's still face.
+C: Static.
+N: Rain on the windows, a low roll of thunder, the door clicking shut.
+B: Ireti walks out through the door on the LEFT; Chief stays seated at the desk on the RIGHT, turned away. Ireti curious and hurt; Chief troubled.
+P: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
 
 @after 16.1
 # 16.1x | Ireti joins Mallam Audu | who: ireti, audu
@@ -118,3 +189,201 @@ T: 0:07-0:10 | Ireti sits down in the chair across the desk; Femi goes to stand 
 C: Static wide.
 B: Femi opens the door on the LEFT and Ireti walks in; Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk; Femi stands by the window. Ireti nervous but upright; Segun curious; Femi encouraging.
 P: Ireti wears her one good navy dress; Segun's watch is on his wrist.
+
+@after 16.9
+# 16.9x | Up to Chief's door | who: ireti
+F: The upstairs corridor at dusk: Ireti walking up to Chief's bedroom door, knocking softly and opening it, golden dusk light falling out through the doorway onto her face.
+S: Ireti goes up to see Chief after hearing his story.
+T: 0:00-0:04 | Ireti walks along the corridor to the bedroom door.
+T: 0:04-0:06 | She knocks twice, softly.
+T: 0:06-0:10 | She opens the door slowly; golden light falls on her face as she looks in.
+C: Smooth tracking behind her, then she turns in three-quarter view at the door.
+N: Soft footsteps, two gentle knocks, the door handle turning.
+B: Ireti alone in the corridor, walking to the door. Ireti gentle and determined.
+P: Ireti wears her light-blue scrubs; her hands are empty.
+
+@after 18.9
+# 18.9x | Ireti walks past Ronke | who: ireti, ronke
+F: The dark kitchen: Ireti walking past Ronke toward the doorway on the LEFT, Ronke on the RIGHT in her nightgown turning her head to watch her go.
+S: Ireti leaves the kitchen calmly while Ronke watches her.
+T: 0:00-0:03 | Ireti gives Ronke a small polite nod.
+T: 0:03-0:07 | She walks past her and out through the doorway, calm on the outside.
+T: 0:07-0:10 | Ronke stares after her, then turns slowly toward the open medicine cabinet.
+C: Static.
+N: Bare footsteps on tiles, the fridge humming.
+B: Ireti walks out through the doorway on the LEFT; Ronke stays on the RIGHT by the cabinet. Ireti calm but nervous inside; Ronke suspicious and cold.
+P: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind Ronke.
+
+@after 18.10
+# 18.10x | The phone screen: "LEKAN B." | who: ronke
+F: Close-up of Ronke's phone in her hand in the dim pantry, the screen lit, her thumb pressing the contact "LEKAN B." and the call starting.
+S: Ronke calls the man she secretly works for.
+X: The phone screen clearly showing the name "LEKAN B.".
+T: 0:00-0:04 | Ronke's thumb scrolls and stops on the name "LEKAN B.".
+T: 0:04-0:07 | She presses call; the screen shows it calling.
+T: 0:07-0:10 | She lifts the phone toward her ear.
+C: Static close-up on the phone screen.
+N: A soft tap on the screen, then a faint ringing tone.
+B: Only Ronke's hand and the phone are in frame, in the dim pantry. Ronke cold and secretive.
+P: Ronke holds her phone; the medicine cabinet is locked again.
+
+@after 19.1
+# 19.1x | Dr. Hassan arrives | who: femi, hassan
+F: The grand hall in daylight: Femi leading Dr. Hassan in through the tall front doors toward the curved marble staircase, two technicians in blue behind them carrying a lightbox.
+S: Femi brings Dr. Hassan into the house for the new scans.
+T: 0:00-0:04 | Femi pushes open the front door and steps aside for Dr. Hassan.
+T: 0:04-0:08 | They walk across the hall to the staircase, the technicians following.
+T: 0:08-0:10 | They start up the stairs.
+C: Static wide.
+N: The heavy front door, footsteps echoing on marble.
+B: Femi walks in front on the LEFT; Dr. Hassan beside him on the RIGHT. Femi hopeful; Dr. Hassan calm and professional.
+P: Femi carries his suit jacket over his arm, his light grey shirt sleeves rolled up; Dr. Hassan carries his medical bag.
+
+@after 19.17
+# 19.17x | Everyone walks out | who: femi, hassan, ireti, chief
+F: Chief's bedroom: Femi, Dr. Hassan and Ireti walking out through the door on the LEFT; Chief alone at the mirror on the RIGHT, his back to them.
+S: Thrown out, everyone leaves Chief alone.
+T: 0:00-0:04 | Femi walks out first, his head down, shaking with anger.
+T: 0:04-0:07 | Dr. Hassan follows with his bag; Ireti goes last and looks back at Chief.
+T: 0:07-0:10 | Ireti closes the door; Chief stays alone at the mirror.
+C: Static wide.
+N: Footsteps, then the door closing.
+B: Femi, Dr. Hassan and Ireti walk out through the door on the LEFT; Chief stays seated at the mirror on the RIGHT, his back to them. Femi hurt and angry; Ireti worried; Chief hard and alone.
+P: Femi's sleeves are rolled up; the blue tablet is still hidden in Ireti's scrubs pocket.
+
+@after 20.1
+# 20.1x | Tea in the dark | who: ireti, chief
+F: Chief's dark bedroom at night, lit by one lamp: the door opening on the LEFT as Ireti walks in quietly with a cup of tea; Chief in his wheelchair on the RIGHT by the window, looking out at the moonlit lagoon.
+S: Ireti comes to sit with Chief in the dark.
+T: 0:00-0:03 | Ireti opens the door quietly and steps in.
+T: 0:03-0:08 | She walks slowly across the dark room with the cup of tea.
+T: 0:08-0:10 | She stops beside his wheelchair; Chief does not turn.
+C: Static.
+N: The door opening softly, a teaspoon touching the cup, crickets outside.
+B: Ireti walks in from the LEFT toward Chief; Chief sits in his wheelchair on the RIGHT, facing the window. Ireti gentle; Chief sad and closed.
+P: Ireti holds a cup of tea.
+
+@before 21.1
+# 21.0s | The hospital at sunrise | who:
+F: A modern private hospital in Lagos at sunrise: the glass entrance, an ambulance parked at the bay, a security man by the door, nurses in uniform walking in for the morning shift.
+S: Establishing the hospital on the morning of the surgery.
+T: 0:00-0:05 | An ambulance stands at the bay with its lights off; nurses walk in through the glass doors.
+T: 0:05-0:10 | The security man opens the door for a nurse; the sun rises behind the building.
+C: Slow, smooth push-in toward the entrance.
+N: Morning birds, distant Lagos traffic, the glass doors sliding.
+
+@before 21.1
+# 21.0w | Waiting outside the theatre | who: ireti
+F: The hospital corridor at sunrise: Ireti sitting on a row of plastic chairs outside the operating theatre, her hands clasped tight; other families waiting further down the corridor; a nurse walking past with a file.
+S: Ireti waits through the long surgery.
+T: 0:00-0:04 | Ireti stares at the theatre door, her knee bouncing.
+T: 0:04-0:07 | A nurse walks past; Ireti looks up hopefully, then down again.
+T: 0:07-0:10 | She presses her clasped hands to her lips, praying silently.
+C: Static.
+N: Hospital corridor sounds: soft footsteps, a distant monitor beeping.
+B: Ireti sits on the plastic chairs on the LEFT; the theatre door is on the RIGHT. Ireti exhausted and anxious.
+P: Ireti's hair is messy and there are dark circles under her eyes.
+
+@after 21.1
+# 21.1x | The surgeon nods | who: ireti
+F: The hospital corridor: the theatre doors opening, a surgeon in green scrubs and cap stepping out toward Ireti, who rises from the plastic chairs on the LEFT.
+S: The surgery is over, and it went well.
+T: 0:00-0:03 | The doors open and the surgeon steps out, pulling down his mask.
+T: 0:03-0:06 | He gives Ireti a tired, kind nod; she breathes out, both hands flying to her mouth.
+T: 0:06-0:10 | A nurse waves her in, and Ireti walks quickly through the doors.
+C: Static.
+N: The theatre doors swinging, quick footsteps.
+B: Ireti on the LEFT standing up; the surgeon comes from the door on the RIGHT. Ireti relieved and overjoyed.
+P: Ireti's hair is messy and there are dark circles under her eyes.
+
+@after 23.6
+# 23.6x | The young people arrive | who: audu
+F: The mansion gate on a sunny morning: young Nigerians streaming in through the open gate with notebooks and bags (tailors, programmers, food sellers); Mallam Audu at the gate waving them in with his cap.
+S: Two hundred young people come for Chief's free mentoring.
+T: 0:00-0:05 | Young people walk in through the gate, talking and smiling.
+T: 0:05-0:10 | Mallam Audu waves them up the driveway with his cap, laughing.
+C: Static wide.
+N: Many footsteps, cheerful chatter, birds.
+B: Mallam Audu stands at the gate on the RIGHT; the young people walk in from the LEFT. Audu joyful.
+P: Mallam Audu holds his cap.
+
+@after 25.7
+# 25.7x | The phone screen: "LEKAN B" | who: femi
+F: Close-up of Femi's phone buzzing in his hand in the bright grand hall, the screen clearly showing an incoming call from "LEKAN B".
+S: Lekan is calling at the worst moment.
+X: The phone screen clearly showing the name "LEKAN B".
+T: 0:00-0:05 | The phone buzzes in Femi's hand, the name "LEKAN B" clear on the screen.
+T: 0:05-0:10 | Femi's thumb hovers over the screen, his hand tense.
+C: Static close-up on the phone screen.
+N: The phone buzzing in his hand.
+B: Only Femi's hand and the phone are in frame. Femi stressed.
+P: Femi holds his phone.
+
+@after 25.17
+# 25.17x | Out through the front door | who: ireti
+F: The tall front doors of the mansion from outside in hard daylight: Ireti walking out with her faded nylon bag, the heavy door swinging shut behind her.
+S: Ireti leaves the mansion, thrown out.
+T: 0:00-0:04 | Ireti walks out through the doorway, tears on her face.
+T: 0:04-0:07 | The heavy door swings shut behind her with a deep thud.
+T: 0:07-0:10 | She stops at the top of the steps, holding her bag, breathing hard.
+C: Static.
+N: The heavy door closing with a deep thud, birds outside.
+B: Ireti walks out of the door and stops at the top of the steps. Ireti heartbroken.
+P: Ireti holds her nylon bag; she wears her light-blue scrubs.
+
+@after 27.1
+# 27.1s | Inside the public ward | who:
+F: Inside the crowded old public hospital ward at night: rows of iron beds with thin mattresses, relatives sleeping on mats on the floor, a tired nurse writing at a small desk under a weak bulb, a slow ceiling fan turning, peeling green paint.
+S: Establishing the poor, crowded ward where Mama Funmi lies.
+T: 0:00-0:05 | The ceiling fan turns slowly; a relative shifts on a mat on the floor.
+T: 0:05-0:10 | The nurse at the desk looks up toward the door at the sound of cars outside.
+C: Slow, smooth dolly along the aisle between the beds.
+N: The ceiling fan creaking, a patient coughing softly, car doors outside.
+
+@after 29.1
+# 29.1x | Into the rehab room | who: ireti, chief
+F: The rehab room at night: Ireti switching on the lights and pushing Chief in his wheelchair in through the door toward the parallel bars, rain on the dark windows.
+S: Ireti brings Chief in for the big night.
+T: 0:00-0:03 | Ireti switches on the lights; they flicker on one by one.
+T: 0:03-0:08 | She pushes Chief in through the door toward the parallel bars.
+T: 0:08-0:10 | She stops the wheelchair at the end of the bars; Chief looks at them, jaw set.
+C: Static wide.
+N: The light switches clicking, rain on the windows, wheelchair wheels on the floor.
+B: Ireti walks behind the wheelchair, pushing it; Chief sits in it. Ireti determined; Chief nervous but determined.
+P: Chief wears a white vest and grey track trousers.
+
+@after 30.1
+# 30.1x | The board takes its seats | who: lekan, femi
+F: Inside the boardroom: board members in suits taking their seats around the long table; Lekan walking in confidently in his black agbada to the head of the table, holding a remote; Femi already seated at the far end on the RIGHT, tense.
+S: The AGM is about to begin, and Lekan thinks he has already won.
+T: 0:00-0:04 | Board members sit down, quietly talking.
+T: 0:04-0:08 | Lekan walks in and strides to the head of the table, smiling.
+T: 0:08-0:10 | Femi watches him from the far end, his jaw tight.
+C: Static wide down the length of the table.
+N: Chairs moving, low murmuring, footsteps on marble.
+B: Lekan walks to the head of the table on the LEFT; Femi sits at the far end on the RIGHT. Lekan smug and confident; Femi tense and angry.
+P: Lekan holds the remote and three proxy forms; Femi sits.
+
+@after 31.12
+# 31.12x | Into the dining room | who: chief, ireti, segun
+F: The dining room doors swinging open as the whole family walks in to the long candle-lit table: Chief with his cane in front, Ireti beside him, Segun behind them pulling out chairs, children running ahead.
+S: The family walks in to eat together for the first time in years.
+T: 0:00-0:04 | The doors open and Chief walks in slowly with his cane.
+T: 0:04-0:08 | The family follows, laughing; children run ahead to the table.
+T: 0:08-0:10 | Segun pulls out a chair for his father.
+C: Static wide.
+N: Doors opening, happy chatter, chairs moving.
+B: Chief walks in front in the middle; Ireti beside him on the LEFT; Segun on the RIGHT. Chief overjoyed; Ireti happy; Segun emotional.
+P: Chief walks with his cane.
+
+@after 32.11
+# 32.11x | Out to the fountain | who: ireti, chief
+F: The mansion garden at sunset: Ireti and Chief walking slowly together toward the flowing fountain, Chief with his cane, Ireti carrying two cups of tea.
+S: Ireti and Chief walk out to the fountain at sunset.
+T: 0:00-0:05 | They walk slowly across the lawn toward the fountain, side by side.
+T: 0:05-0:08 | They sit down on the fountain edge together.
+T: 0:08-0:10 | Ireti hands Chief one of the cups of tea.
+C: Smooth tracking alongside them, then static.
+N: The fountain flowing, evening birds.
+B: Ireti on the LEFT; Chief on the RIGHT. Both peaceful and happy.
+P: Ireti carries two cups of tea, then hands one to Chief; Chief walks with his cane.
