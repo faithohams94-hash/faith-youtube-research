@@ -32,3 +32,9 @@ FROM SCENE 12 ONWARD (director's pass)
 11. Clips must keep moving to the very end. Never use a frozen last frame as a start image.
 12. Split-screen calls: if the far voice still sounds too clean, in CapCut select that part of the audio and use
     Audio > Voice effects > Telephone.
+13. CHANGE OF REACTION (IMAGE PROMPT 2): when a face changes in the middle of a clip (eyes turning red and filling
+    with tears, a face falling in shock, a laugh breaking out), the shot has a second image prompt. Make it straight
+    after image 1 in the same ChatGPT chat: it edits image 1 and changes ONLY that person's face.
+    Make the normal clip from image 1 first. If Grok shows the change well, keep it. If not, cut the clip at the
+    change second and add PART B (made from image 2) straight after it in CapCut.
+    In the next shot, that person's eyes stay red and wet.

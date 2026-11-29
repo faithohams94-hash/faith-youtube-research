@@ -942,8 +942,13 @@ def image(scn, s):
         fx = []
         for k in who:
             found, feel = emotions_of(s, k)
-            if found:
+            ch = s.get("_change")
+            if ch and ch["who"] == k:
+                fx.append(f"{name(k)} at the very start of the moment, BEFORE {she(k)} changes (the change comes later, in image 2): " + EMOTION_ARC[arc_name(s, k)]["START"][1])
+            elif found:
                 fx.append(f"{name(k)} ({feel or found[0][0].lower()}): {found[0][3]}")
+            if s.get("_red_eyes") == k:
+                fx.append(f"{name(k)}'s eyes are still red and wet, with tear tracks on the cheeks, from crying a moment ago")
         if fx:
             eyes += "\nFACES (real human expression in this exact frame): " + "; ".join(fx) + "."
     if int(scn) >= 12 and not who:
@@ -1025,6 +1030,84 @@ for _n in ():                                   # unlocked again: from Scene 12 
     _txt = (HERE / "frozen_images" / f"Scene_{_n}.txt").read_text()
     FROZEN[_n] = dict(re.findall(r"\nSHOT (\S+) \|.*?\[IMAGE PROMPT[^\]]*\]\n(.*?)\n\n\[VIDEO PROMPT", _txt, re.S))
 
+# CHANGE OF REACTION (from Scene 12): when a face changes during a clip (calm -> crying with red eyes, quiet -> roaring with
+# neck veins, still -> shocked), the shot gets a second image of the changed face and a short part-B clip from that second.
+CHANGE_KINDS = [
+ ("CRYING", r"\btears?\b|\bcr(y|ies|ying)\b|\bsob|eyes? (fill|well|wet|red|glisten|shin)|wet-eyed|eyes filling|voice (crack|break)|breaks down",
+  "eyes now red and wet, tears running down the cheeks, the lips trembling, the chin quivering, the face starting to crumple"),
+ ("ANGRY", r"\broar|explod|\bveins\b|\bslams?\b|snaps at|furious|shouts? (angrily|in anger|at (him|her))",
+  "the face now hard with anger: the veins on the neck and temples standing out, nostrils flared, jaw clenched, eyes blazing, brows pulled down, the mouth open mid-shout"),
+ ("SHOCKED", r"\bgasp|\bfreez|eyes widen|goes? pale|goes? white|face falls|jaw drops|hand (flies|flying|goes) to (her|his) mouth",
+  "the face now frozen in shock: eyes wide open, the mouth slightly open, the colour gone from the face, a hand at the mouth or chest"),
+ ("HAPPY", r"\blaugh|smile (breaks|spreads|returns)|breaks into a smile|beams|grins|overjoyed",
+  "the face now open with joy: a full smile that reaches the eyes, eyes crinkling and shining, cheeks lifted"),
+]
+
+def _secs(x):
+    m, sec = x.split(":"); return int(m) * 60 + int(sec)
+
+def find_change(scn, s):
+    if int(scn) < 12 or not s["who"] or s.get("split") or voice_only(scn, s) or s["id"].endswith("r") or s.get("dur", 10) <= 5:
+        return None
+    start_txt = (s["frame"] + " " + (s["timeline"][0][1] if s["timeline"] else "")).lower()
+    def short(k):
+        return name(k).split()[-1].lower() if k in ("ronke", "audu", "hassan", "okoro", "jide", "lekan", "grace") else name(k).split()[0].lower()
+    for t, a in s["timeline"]:
+        st = _secs(t.split("-")[0])
+        if st < 2: continue
+        for clause in re.split(r"[;:]", a):
+            cl = clause.lower()
+            for kind, pat, face in CHANGE_KINDS:
+                m = re.search(pat, cl)
+                if not m or re.search(pat, start_txt): continue
+                if re.search(r"\b(behind (her|him)|the crowd|the twins|the table|the family|the board|a young cook|people)\b", cl[:m.start()]): continue
+                before = cl[:m.start()]
+                named = [(before.rfind(short(k)), k) for k in s["who"] if re.search(r"\b" + re.escape(short(k)) + r"\b", before)]
+                if named:
+                    k = max(named)[1]
+                else:
+                    pr = re.findall(r"\b(he|his|him|she|her)\b", before)
+                    if not pr: continue
+                    fem = pr[-1] in ("she", "her")
+                    cand = [x for x in s["who"] if (x in FEM) == fem]
+                    if len(cand) != 1: continue
+                    k = cand[0]
+                if kind == "CRYING" and re.search(r"laugh|smil|joy", cl):
+                    face = "eyes red and wet with happy tears, tears shining on the cheeks, a smile breaking through the tears"
+                elif kind == "CRYING" and not re.search(r"\bcr(y|ies|ying)\b|\bsob|tears? (run|roll|fall|stream)|through (her|his) tears|collapses", cl):
+                    face = "the eyes turning red and glistening, tears gathering on the lower lids but not yet falling, the lips pressed together, the chin starting to tremble"
+                cp = st
+                for dt, _, _ in s["dialogue"]:                 # never cut inside a spoken line
+                    a0, b0 = [_secs(x) for x in dt.split("-")]
+                    if a0 < cp < b0: cp = a0
+                end = max([_secs(x.split("-")[1]) for x, _ in s["timeline"]] + [10])
+                if cp < 2 or end - cp < 3: return None
+                return {"at": cp, "who": k, "kind": kind, "face": face, "action": a, "end": end}
+    return None
+
+def change_image(scn, s, ch):
+    k = ch["who"]
+    return (f"(Make this straight after the image for shot {s['id']}, in the same ChatGPT chat.)\n"
+            f"Edit the image you just made for shot {s['id']}. Keep EVERYTHING exactly the same: the same people with the same faces, the same place, the same positions, "
+            f"the same clothes, props, light, colour and camera angle. Change ONLY {name(k).upper()}'s face and body to show this moment ({_ts(ch['at'])} in the clip: {ch['action']}): "
+            f"{ch['face']}. {name(k)} still looks at the same person or thing as before, never into the lens. Nothing else in the image changes. "
+            "Photorealistic film still, natural matte skin, muted cinematic grade, same as the first image.")
+
+def change_video(scn, s, ch):
+    """Part B: the same shot from the change second to the end, re-timed to start at 0:00, starting from the changed image."""
+    cp = ch["at"]
+    def shift(t):
+        a, b = [_secs(x) for x in t.split("-")]
+        a, b = max(a, cp) - cp, b - cp
+        return f"{_ts(a)}-{_ts(b)}" if b > a else None
+    tl = [(shift(t), a) for t, a in s["timeline"] if _secs(t.split("-")[1]) > cp]
+    dl = [(shift(t), o, l) for t, o, l in s["dialogue"] if _secs(t.split("-")[0]) >= cp]
+    b = dict(s, id=s["id"] + "-B", timeline=[x for x in tl if x[0]], dialogue=[x for x in dl if x[0]], dur=ch["end"] - cp,
+             scene=s["scene"] + f" (PART B: from the moment {name(ch['who'])}'s face changes; the change has ALREADY happened in the first frame and continues.)")
+    b.pop("_change", None)
+    b["_prev"] = {"timeline": [("", f"part A of this same shot {s['id']}, at the exact second {name(ch['who'])}'s face changes ({ch['action']})")], "dialogue": [], "_speaker": None}
+    return video(scn, b)
+
 def main():
     out = HERE / "final"; out.mkdir(exist_ok=True)
     total = 0
@@ -1035,6 +1118,10 @@ def main():
             shots = plan_continuity([dict(x, who=list(x["who"])) for x in add_reactions(shots, scn)], scn)
         for _id, _t in STATE.get(scn, []):
             assert any(x["id"] == _id for x in shots), ("state id not found", scn, _id)
+        for i, s in enumerate(shots):
+            s["_change"] = find_change(scn, s)
+            if s["_change"] and s["_change"]["kind"] == "CRYING" and i + 1 < len(shots) and s["_change"]["who"] in shots[i + 1]["who"]:
+                shots[i + 1]["_red_eyes"] = s["_change"]["who"]      # the next shot still shows the red, wet eyes
         ups = []
         for s in shots:
             check(scn, s)
@@ -1059,9 +1146,15 @@ def main():
                        f"\n[IMAGE - NO NEW IMAGE FOR THIS SHOT]\n{s['start']}. Upload that frame/image to Grok as the start image.\n")
             else:
                 img = f"\n[IMAGE PROMPT - ChatGPT or Google Flow]\n{policy_safe(scn, image(scn, s))}\n"
+            ch = s.get("_change")
             txt.append(f"\n{'='*70}\nSHOT {s['id']} | {s['title']} | Start: {s['start']}\n{'='*70}\n"
                        + img
                        + f"\n[VIDEO PROMPT - Grok]\n{video(scn, s)}\n")
+            if ch:
+                txt.append(f"\n[IMAGE PROMPT 2 - THE CHANGE OF REACTION at {_ts(ch['at'])}: {name(ch['who']).upper()} becomes {ch['kind'].lower()}]\n{policy_safe(scn, change_image(scn, s, ch))}\n"
+                           f"\nHOW TO USE IMAGE 2: first make the clip above from image 1. If the change at {_ts(ch['at'])} shows clearly ({ch['face'].split(':')[0].split(',')[0]}), keep it and skip part B. "
+                           f"If it does not, keep the clip above only up to {_ts(ch['at'])}, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.\n"
+                           f"\n[VIDEO PROMPT - Grok - PART B, from image 2 ({ch['end'] - ch['at']} seconds)]\n{change_video(scn, s, ch)}\n")
             if voice_only(scn, s):
                 txt.append("\n" + capcut_voice(scn, s) + "\n")
             elif any(parse_owner(o)[0] in ("phone", "screen", "tv") for _, o, _ in s["dialogue"]):
