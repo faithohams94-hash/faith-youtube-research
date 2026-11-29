@@ -453,6 +453,65 @@ VOICE_KINDS = ("phone", "screen", "tv", "pa", "off", "memory")
 def voice_only(scn, s):
     return int(scn) >= 7 and s["dialogue"] and all(parse_owner(o)[0] in VOICE_KINDS for _, o, _ in s["dialogue"])
 
+
+def _ts(x):
+    return f"{x // 60}:{x % 60:02d}"
+
+def split_line(line, a, b):
+    """Spread a line's sentences over its seconds by word count, so each sentence has its own exact time."""
+    parts = [p for p in re.split(r"(?<=[.?!…])\s+", line.strip()) if p]
+    span = b - a
+    if len(parts) < 2 or span < len(parts):
+        return [(a, b, line)]
+    words = [max(1, len(p.split())) for p in parts]
+    out, t, tot = [], a, sum(words)
+    for i, p in enumerate(parts):
+        e = b if i == len(parts) - 1 else max(t + 1, min(b - (len(parts) - 1 - i), round(a + span * sum(words[:i + 1]) / tot)))
+        out.append((t, e, p)); t = e
+    return out
+
+def second_by_second(scn, s, _sec):
+    """Section 4 from Scene 12: one ordered script of every second, with the actions AND the exact words said in them."""
+    who = s["who"]
+    say = []                                                   # (start, end, text)
+    for t, o, line in s["dialogue"]:
+        a, b = [_sec(x) for x in t.split("-")]
+        kind, k, look = parse_owner(o)
+        if kind == "on":
+            nm = name(k).upper(); verb = "SAYS"
+        elif kind == "x":
+            nm = k.upper(); verb = "SAYS"
+        else:
+            nm = (name(k).upper() if k in C else k.upper()); verb = {"phone": "(voice from the phone) SAYS", "screen": "(voice from the screen) SAYS", "tv": "(voice from the TV) SAYS",
+                                                                      "pa": "(voice from the speakers) SAYS", "off": "(voice from off-screen) SAYS", "memory": "(remembered voice) SAYS"}[kind]
+        for x, y, part in split_line(line, a, b):
+            say.append((x, y, f'{nm} {verb}: "{part}"', k if kind == "on" else None))
+    acts = [(_sec(t.split("-")[0]), _sec(t.split("-")[1]), a) for t, a in s["timeline"]]
+    end = max([b for _, b, _ in acts] + [b for _, b, _, _ in say] + [s.get("dur", 10)])
+    cuts = sorted({0, end} | {a for a, _, _ in acts} | {b for _, b, _ in acts} | {a for a, _, _, _ in say} | {b for _, b, _, _ in say})
+    rows = ["4. SECOND-BY-SECOND SCRIPT (this is exactly what happens and what is said, second by second, in this order. Follow every row. Nothing happens and nothing is said that is not in a row):"]
+    last_word = max([b for _, b, _, _ in say] or [-1])
+    prev_doing = None
+    for a, b in zip(cuts, cuts[1:]):
+        if b <= a: continue
+        words = [txt for x, y, txt, _ in say if x <= a and y >= b]
+        spk = [k for x, y, _, k in say if x <= a and y >= b and k]
+        doing = [txt for x, y, txt in acts if x <= a and y >= b]
+        cell = []
+        if words:
+            cell.append(" ".join(words))
+        if doing:
+            cell.append(("ACTION (still going): " if doing == prev_doing else "ACTION: ") + " ".join(doing))
+        prev_doing = doing
+        if words and spk and int(scn) >= 12:
+            listeners = [w for w in who if w not in spk]
+            if listeners:
+                cell.append("LISTENING: " + ", ".join(name(w) for w in listeners) + " - mouth closed, reacting to the words")
+        if not words:
+            cell.append("SILENCE: nobody speaks, every mouth closed" + (" (the dialogue is over)" if s["dialogue"] and a >= last_word else ""))
+        rows.append(f"   {_ts(a)}-{_ts(b)} | " + " | ".join(cell))
+    return rows
+
 def video(scn, s):
     if voice_only(scn, s):
         return video_listen(scn, s)
@@ -461,7 +520,7 @@ def video(scn, s):
         refs = " ".join(f"IMAGE {i+2} is the face of {name(k).upper()} ({ident(scn, k)}): {name(k)}'s face MUST be exactly the face in image {i+2} in every frame, the same person, not a lookalike, especially when the camera shows the face." for i, k in enumerate(s["ref"]))
         L.append(f"0. REFERENCE IMAGES: IMAGE 1 is the first frame of the video. {refs}")
     if int(scn) >= 12:
-        L.append("ORDER TO GROK (read every line before you start): you are filming ONE shot of a real Nigerian feature film with real actors. Generate ONLY what is written below, exactly as it is written: the exact dialogue and nothing more, every mandatory action, the staging, the eye contact, the accents, the emotions and the sounds. Anything that is not written here must NOT appear: no extra people, no extra words, no music, no on-screen text except the exact words given, no extra objects, no extra actions, no extra camera moves. Do not leave anything out, do not add anything, do not change anything, do not improvise.")
+        L.append("ORDER TO GROK (read every line before you start): you are filming ONE shot of a real Nigerian feature film with real actors. Generate ONLY what is written below, exactly as it is written: the exact dialogue and nothing more, every mandatory action, the staging, the eye contact, the accents, the emotions and the sounds. Anything that is not written here must NOT appear: no extra people, no extra words, no music, no on-screen text except the exact words given, no extra objects, no extra actions, no extra camera moves. Do not leave anything out, do not add anything, do not change anything, do not improvise. ZERO MISTAKES: this clip must be perfect. Before you finish, check every row of section 4 second by second: the right person says the right words at the right second, every action happens at its second, faces stay the same people, and nothing else appears.")
     elif int(scn) >= 7:
         L.append("ORDER TO GROK: generate this video ONLY with every item below in it: the exact dialogue and nothing more, every mandatory action clearly shown, everyone in their staging positions, the eye contact and the emotions. Do not leave anything out, do not add anything, do not change anything.")
     L.append(f"1. SCENE: {s['scene']}")
@@ -581,11 +640,14 @@ def video(scn, s):
         L += d
     else:
         L.append("3. DIALOGUE: NONE. Nobody speaks. Every mouth stays closed. No voices at all.")
-    L.append("4. TIMESTAMPS:")
     def _sec(x): 
         m, sec = x.split(":"); return int(m) * 60 + int(sec)
+    if int(scn) >= 12:
+        L += second_by_second(scn, s, _sec)
+    else:
+        L.append("4. TIMESTAMPS:")
     last_line = max([_sec(t.split("-")[1]) for t, _, _ in s["dialogue"]] or [-1])
-    for t, a in s["timeline"]:
+    for t, a in (s["timeline"] if int(scn) < 12 else []):
         silent = int(scn) >= 6 and s["dialogue"] and _sec(t.split("-")[0]) >= last_line
         L.append(f"   {t} - {a}" + (" (in complete silence, no words)" if silent else ""))
     if who:
@@ -629,7 +691,7 @@ def video(scn, s):
         eyes_chk = "eyes are where section 2B says, never the camera" if call else "eyes are on the other person, never the camera"
         voice_chk = ("the voice comes only from where section 3 says and every mouth in the room stays closed while it plays" if call
                      else "each line comes only from the character named for it, and nobody else speaks")
-        extra = ("; every accent is the character's own Nigerian accent; every feeling is clearly seen in the face and body and heard in the voice; the clip keeps moving to the very end with no freeze; nothing appears that this prompt does not ask for" if int(scn) >= 12 else "")
+        extra = ("; every accent is the character's own Nigerian accent; every feeling is clearly seen in the face and body and heard in the voice; the clip keeps moving to the very end with no freeze; nothing appears that this prompt does not ask for; every row of the second-by-second script happened exactly at its time. No mistakes" if int(scn) >= 12 else "")
         L.append(f"FINAL CHECK BEFORE GENERATING: the words spoken are exactly the dialogue above and nothing else; {voice_chk}; every mandatory action is clearly visible; nobody changes position, side or posture unless the timestamps say so; {eyes_chk}; faces stay the same people; the light and mood stay exactly as in the image{extra}.")
     return "\n".join(L)
 
