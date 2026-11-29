@@ -386,10 +386,26 @@ EMOTION_LOCK = [
 ]
 
 SAD_WORDS = ("dying", "died", "dead", "death", "collapsed", "nobody comes", "nobody came", "alone", "forgive", "sorry", "lost")
+FACES = {}
+for _l in (HERE / "faces.txt").read_text().splitlines():
+    if _l.strip() and not _l.startswith("#"):
+        _i, _k, _e = [x.strip() for x in _l.split("|", 2)]
+        FACES[(_i, _k)] = _e
+
 def _match(src):
     return [e for e in EMOTION_LOCK if any(re.search(r"\b" + re.escape(x), src) for x in e[1])]
 
 def emotions_of(s, k):
+    hand = FACES.get((s["id"].replace("-B", ""), k))
+    if hand:                                                # hand-checked face (Scenes 15-24) always wins
+        found = _match(hand.lower())
+        if re.search(r"false|forced|thin smile", hand):
+            found = [e for e in EMOTION_LOCK if e[0] == "COLD"] + [e for e in found if e[0] not in ("COLD", "HAPPY")]
+        elif re.search(r"laugh|smil", hand) and not re.search(r"hidden|trying not", hand):
+            found = [e for e in EMOTION_LOCK if e[0] == "HAPPY"] + [e for e in found if e[0] != "HAPPY"]
+        elif re.search(r"\basleep\b", hand):
+            found = [e for e in EMOTION_LOCK if e[0] == "AFRAID"] if "frighten" in hand else found
+        return found[:2], hand
     feel = own_feeling(s, k)
     mine = " ".join(l for _, o, l in s["dialogue"] if parse_owner(o)[1] == k).lower()
     shot = " ".join([s["scene"], s["frame"]] + [a for _, a in s["timeline"]]).lower()
@@ -585,7 +601,8 @@ SETTLE = {"chief": "his hands settle back on the armrests", "chief_cane": "both 
           "audu": "his hands settle back on his cap", "segun": "his hands settle on the desk", "kunle": "his hands settle on the desk", "lola": "her hands settle in her lap"}
 
 def _short(k):
-    return name(k).split()[-1].lower() if k in ("ronke", "audu", "hassan", "okoro", "jide", "lekan", "grace") else name(k).split()[0].lower()
+    parts = [w for w in name(k).split() if w.lower().rstrip(".") not in ("dr", "aunty", "mallam", "mama", "commander", "uncle", "mr", "mrs")]
+    return (parts[0] if parts else name(k).split()[-1]).lower()
 
 def hands_busy_all_shot(scn, s, k):
     """True when the frame or the carried-over props already put something in this person's hands for the whole clip."""
@@ -1258,6 +1275,116 @@ def change_video(scn, s, ch):
     b["_prev"] = {"timeline": [("", f"part A of this same shot {s['id']}, at the exact second {name(ch['who'])}'s face changes ({ch['action']})")], "dialogue": [], "_speaker": None}
     return video(scn, b)
 
+# GOOGLE FLOW image prompts (Scenes 15-24): short, calm, neutral wording that Flow accepts.
+FLOW_FACE = {
+ "ANGRY": "stern and angry, jaw tight, eyes hard", "COLD": "cold and distant, a very still face, eyes narrowed",
+ "SAD": "sad, eyes glistening, brows drawn together", "CRYING": "crying softly, tears on the cheeks, eyes red",
+ "SHOCKED": "shocked, eyes wide, lips slightly parted", "AFRAID": "worried and uneasy, brows drawn together, lips pressed tight",
+ "DESPERATE": "pleading, eyes searching the other person's face", "HAPPY": "smiling warmly, eyes bright",
+ "TENDER": "gentle and warm, soft eyes", "DETERMINED": "calm and determined, steady eyes, chin lifted",
+ "CURIOUS": "curious, head slightly tilted", "CALM": "calm and natural",
+}
+FLOW_WORDS = [(r"\bnightmare\b", "bad dream"), (r"\bterrified\b", "frightened"), (r"\bterror\b", "fear"), (r"\b\d+-year-old\s*", ""),
+              (r"\bhospital gown\b", "light hospital gown"), (r"\bwhite vest\b", "white sleeveless sports top"),
+              (r",?\s*the veins on the neck and temples standing out", ""), (r"\bveins?\b[^,;.]*", "")]
+
+def _flow_clean(t):
+    t = LENS_RE.sub("", t)
+    t = re.sub(r",?\s*facing the camera(?: at three-quarters)?", "", t)
+    t = re.sub(r"face turned three-quarters toward the camera, [^,]*, never looking into the lens", "face in three-quarter view", t)
+    for a, b in FLOW_SOFTEN + FLOW_WORDS:
+        t = re.sub(a, b, t, flags=re.I)
+    return re.sub(r"\s{2,}", " ", t).strip()
+
+def _flow_face(s, k):
+    if (s["id"], k) in FACES:
+        return FACES[(s["id"], k)]
+    mine = " ".join(cl for cl in re.split(r"[;:.]", s["frame"].lower()) if re.search(r"\b" + re.escape(_short(k)) + r"\b", cl))
+    if re.search(r"\b(asleep|sleeping)\b", mine):
+        return "asleep, eyes closed, a troubled frown" + (", restless" if re.search(r"twist|toss|dream", mine) else "")
+    for word, face in (("grave", "grave and serious, steady eyes"), ("uneasy", "uneasy, brows drawn together"), ("gentle", "gentle and warm, soft eyes"),
+                       ("cold", "cold and distant, a very still face"), ("stunned", "stunned, eyes wide"), ("smiling", "smiling"), ("laughing", "laughing"),
+                       ("crying", "crying softly, tears on the cheeks"), ("worried", "worried, brows drawn together"), ("rushing", "worried, brows drawn together"), ("grave", "grave and serious"), ("furious", "stern and angry, jaw tight")):
+        if re.search(r"\b" + word + r"\b", mine):
+            return face
+    found, feel = emotions_of(s, k)
+    acts = " ".join(a for _, a in s["timeline"]).lower()
+    if re.search(r"half[- ]smil", acts) and k == s.get("_speaker"):
+        return "a small half-smile, " + (FLOW_FACE[found[0][0]].split(",")[0] if found and found[0][0] not in ("HAPPY",) else "a little surprised")
+    if s.get("_change") and s["_change"]["who"] == k:
+        return "at the start of the moment, the feeling just beginning: " + FLOW_FACE.get(arc_name(s, k), "calm and natural").split(",")[0]
+    return FLOW_FACE.get(found[0][0], "calm and natural") if found else "calm and natural"
+
+def _flow_state(s, k):
+    st = s.get("_state") or ""
+    out = []
+    for cl in re.split(r"[;]", st):
+        if re.search(r"\b" + re.escape(_short(k)) + r"\b", cl.lower()):
+            out.append(cl.strip().rstrip("."))
+    return "; ".join(out)
+
+def image_flow2(scn, s):
+    sc = SCENES[scn]; who = list(s["who"])
+    # people named in the staging with a place in the frame are in the picture too (softer focus)
+    extra = []
+    if s.get("_block") and s.get("_cover") in ("WIDE", "PUSH"):
+        for k in C:
+            if k not in who and re.search(r"\b" + re.escape(_short(k)) + r"\b[^.;]{0,60}\b(LEFT|RIGHT|CENTRE|beside|behind)\b", s["_block"]):
+                extra.append(k)
+    people = who + extra
+    L = ["A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field."]
+    if people:
+        L.append(f"Use my uploaded character images for the {'person' if len(people) == 1 else 'people'} in this shot ({', '.join(name(k) for k in people)}) and keep their faces, hairstyles and builds the same as in those images."
+                 + (" The framed photo uses my uploaded photo of the father." if s.get("photo") else ""))
+    L.append(f"SETTING: {_flow_clean(sc['set'])}")
+    if s.get("split"):
+        L.append("FORMAT: a split-screen image for a phone call: the frame is divided down the middle by a thin clean vertical line into two halves, two different places at the same moment, each with its own natural light.")
+    if s.get("_cover"):
+        S, P, cov = s["_speaker"], s["_partner"], s["_cover"]
+        framing = {"WIDE": f"A wide two-shot showing {name(S)} and {name(P)} in their places, both faces clearly visible in three-quarter view, looking at each other; {name(S)} is speaking.",
+                   "PUSH": f"A two-shot of {name(S)} and {name(P)}, both faces clearly visible in three-quarter view, looking at each other; {name(S)} is about to speak.",
+                   "CLOSE": f"A medium close-up of {name(S)} speaking, face clearly visible in three-quarter view, looking at {name(P)} just out of frame.",
+                   "OTS": f"An over-the-shoulder shot: the back of {name(P)}'s head and shoulder soft in the foreground; {name(S)} in sharp focus facing {name(P)}, face in three-quarter view."}[cov]
+        L.append(f"FRAMING: {framing} Moment: {_flow_clean(FRAMING_RE.sub('', s['frame']))}")
+    else:
+        L.append(f"FRAMING: {_flow_clean(s['frame'])}")
+    if s.get("_block"):
+        blk = re.sub(r"^ENTRANCE / EXIT SHOT:[^.]*\.\s*", "", s["_block"])
+        blk = re.split(r"(?<=\.)\s+(?=[A-Z][a-z]+ [a-z]+(?: and| but|,|;|$))", blk)[0] if re.search(r"\.\s+[A-Z][a-z]+ [a-z]+[^.]*;", blk) else blk
+        L.append(f"POSITIONS: {_flow_clean(blk)}")
+    if people:
+        rows = []
+        for k in people:
+            d = re.sub(r"\s*\(voice only\)", "", flow_look(k, scn).split(": ", 1)[1])
+            st = _flow_state(s, k)
+            dw = set(re.findall(r"[a-z]+", d.lower()))
+            st = "; ".join(c for c in st.split("; ") if c and len(set(re.findall(r"[a-z]{4,}", c.lower())) - dw) > 2 and not re.search(r"\bwears?\b", c.lower()))
+            st = st[:1].upper() + st[1:]
+            face = _flow_face(s, k)
+            if s.get("_red_eyes") == k:
+                face += ", eyes still red and wet from crying a moment ago"
+            role = " (in the background, softer focus)" if k in extra else ""
+            rows.append(f"- {name(k).upper()}{role}: {d}." + (f" {_flow_clean(st)}." if st else "") + f" Expression: {face}.")
+        L.append("PEOPLE:\n" + "\n".join(rows))
+        L.append("Nobody looks into the camera; people look at each other or at what they are doing.")
+    else:
+        L.append("A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.")
+    L.append("LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere"
+             + (" except the exact words written in this prompt." if re.search(r'"[^"]+"', s["frame"]) else "."))
+    out = "\n".join(L)
+    for a, b in FLOW_SOFTEN + FLOW_WORDS:
+        out = re.sub(a, b, out, flags=re.I)
+    return out
+
+def change_image_flow(scn, s, ch):
+    k = ch["who"]
+    face = {"CRYING": "eyes now red and glistening with tears", "ANGRY": "now stern and angry, jaw tight", "SHOCKED": "now shocked, eyes wide, lips parted",
+            "HAPPY": "now smiling warmly"}[ch["kind"]]
+    if "happy tears" in ch["face"]: face = "eyes red and wet with happy tears, smiling through them"
+    elif "not yet falling" in ch["face"]: face = "eyes turning red and glistening, tears gathering but not falling"
+    return (f"The same image as shot {s['id']}, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), "
+            f"except {name(k)}'s expression: {face}. {name(k)} still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.")
+
 def main():
     out = HERE / "final"; out.mkdir(exist_ok=True)
     total = 0
@@ -1294,6 +1421,10 @@ def main():
                 img = (f"\n[IMAGE PROMPT - LOCKED: same as before, do NOT make a new image if you already have it]\n{frozen[s['id']]}\n"
                        if s["id"] in frozen else
                        f"\n[IMAGE - NO NEW IMAGE FOR THIS SHOT]\n{s['start']}. Upload that frame/image to Grok as the start image.\n")
+            elif 15 <= int(scn) <= 24:
+                if int(scn) >= 12 and s["who"] and s.get("timeline"):
+                    image(scn, s)                                  # sets the hand/busy flags used below
+                img = f"\n[IMAGE PROMPT - Google Flow (also works in ChatGPT)]\n{image_flow2(scn, s)}\n"
             else:
                 img = f"\n[IMAGE PROMPT - ChatGPT or Google Flow]\n{policy_safe(scn, image(scn, s))}\n"
             ch = s.get("_change")
@@ -1301,7 +1432,7 @@ def main():
                        + img
                        + f"\n[VIDEO PROMPT - Grok]\n{video(scn, s)}\n")
             if ch:
-                txt.append(f"\n[IMAGE PROMPT 2 - THE CHANGE OF REACTION at {_ts(ch['at'])}: {name(ch['who']).upper()} becomes {ch['kind'].lower()}]\n{policy_safe(scn, change_image(scn, s, ch))}\n"
+                txt.append(f"\n[IMAGE PROMPT 2 - THE CHANGE OF REACTION at {_ts(ch['at'])}: {name(ch['who']).upper()} becomes {ch['kind'].lower()}]\n{change_image_flow(scn, s, ch) if 15 <= int(scn) <= 24 else policy_safe(scn, change_image(scn, s, ch))}\n"
                            f"\nHOW TO USE IMAGE 2: first make the clip above from image 1. If the change at {_ts(ch['at'])} shows clearly ({ch['face'].split(':')[0].split(',')[0]}), keep it and skip part B. "
                            f"If it does not, keep the clip above only up to {_ts(ch['at'])}, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.\n"
                            f"\n[VIDEO PROMPT - Grok - PART B, from image 2 ({ch['end'] - ch['at']} seconds)]\n{change_video(scn, s, ch)}\n")

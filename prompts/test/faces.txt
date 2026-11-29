@@ -1,0 +1,270 @@
+# Hand-checked faces, Scenes 15-24 (shot | character | expression). Used for the image prompt AND the video emotion box.
+15.2 | chief | asleep, eyes squeezed shut, frightened in a bad dream, breathing hard
+15.2b | ireti | frightened and worried, running to help
+15.3 | chief | asleep, eyes shut, frightened in a bad dream, restless
+15.3 | ireti | worried, leaning over him, gentle
+15.4 | chief | frightened and lost, eyes wide, still half in the bad dream
+15.4 | ireti | worried but gentle, calm for him
+15.5 | ireti | gentle and soft, calm
+15.5 | chief | frightened, slowly calming down
+15.6 | ireti | curious, stepping closer
+15.7 | chief | angry, sharp eyes
+15.7 | ireti | surprised, stopping still
+15.8 | ireti | curious and gentle
+15.9 | chief | moved, eyes glistening, sad
+15.9 | ireti | curious, listening closely
+15.10 | ireti | a soft smile, gentle
+15.11 | chief | cold and distant, turning away
+15.11 | ireti | hurt but gentle
+15.11x | ireti | hurt and thoughtful
+15.11x | chief | troubled, staring at the window
+15.12 | ireti | thoughtful, a small frown, curious
+15.13 | chief | sad, eyes glistening
+16.1x | ireti | gentle, a small tired smile
+16.1x | audu | smiling warmly
+16.2 | ireti | curious and quiet
+16.2 | audu | a gentle smile
+16.3 | audu | smiling at a happy memory
+16.3 | ireti | curious, listening closely
+16.4 | audu | sad, the smile fading
+16.4 | ireti | sad, listening
+16.5 | ireti | curious, listening softly
+16.5 | audu | sad
+16.6 | audu | sad, shaking his head gently
+16.6 | ireti | sad, listening
+16.7 | audu | sad and quiet
+16.7 | ireti | sad, eyes glistening
+16.8 | ireti | sad, eyes glistening, gentle
+16.8 | audu | gentle and kind
+16.9 | audu | gentle and wise
+16.9 | ireti | thoughtful, sad
+16.9x | ireti | gentle and determined
+16.10 | chief | sad and lonely, very still
+16.11 | chief | sad and lonely, not turning
+16.12 | ireti | gentle and warm
+16.13 | ireti | gentle and calm
+16.13 | chief | sad, quiet, softening
+16.14 | chief | sad, quiet
+16.14 | ireti | gentle
+17.2 | ireti | smiling, playful
+17.2 | chief | a small hidden smile, caught out
+17.3 | chief | stubborn, trying not to smile
+17.3 | ireti | smiling, playful
+17.4 | ireti | laughing, playful
+17.5 | chief | a tiny laugh escaping, gruff
+17.5 | ireti | laughing
+17.6 | chief | gentle, a small smile at a happy memory
+17.6 | ireti | gentle, listening
+17.7 | ireti | hopeful, a small smile
+17.8 | chief | cold and bitter
+17.8 | ireti | surprised, then steady
+17.9 | ireti | calm and determined, steady eyes
+17.10 | chief | cold, then ashamed, looking away
+17.10 | ireti | hurt, hiding it
+17.11 | ireti | hurt, hiding it behind a small smile
+17.13 | ireti | smiling, determined
+17.13 | chief | grumpy, uneasy
+17.14 | ireti | smiling, playful
+17.15 | ajala | delighted, surprised, shading his eyes
+17.16 | ajala | joyful, laughing
+17.16b | chief | moved, eyes glistening, overwhelmed
+17.16b | ireti | smiling warmly
+17.17 | ireti | laughing, joyful
+17.17 | chief | moved, a smile starting
+17.18 | chief | smiling widely, eyes wet with happy tears
+17.18x | ireti | smiling, happy and tired
+17.18x | chief | smiling, happy
+17.19 | chief | moved, quiet
+17.19 | ireti | calm, a little shy
+17.20 | ireti | calm, a little shy
+17.21 | chief | curious, studying her
+17.21 | ireti | calm
+17.22 | ireti | a small smile, gentle
+17.23 | chief | moved, gentle
+17.23 | ireti | gentle
+17.24 | ireti | smiling, playful
+17.25 | chief | gentle and soft
+17.25 | ireti | gentle
+17.26 | ireti | a soft smile, gentle
+17.27 | chief | moved, gentle
+17.27 | ireti | gentle, moved
+17.28 | chief | moved, gentle
+17.28 | ireti | gentle, moved
+18.1x | ireti | nervous and careful
+18.2 | ireti | worried, a small frown
+18.3 | ireti | nervous and careful
+18.4 | ireti | nervous and focused
+18.5 | ronke | cold and suspicious
+18.5 | ireti | startled and nervous
+18.6 | ireti | calm on the outside, nervous underneath
+18.6 | ronke | cold and suspicious
+18.7 | ronke | cold and suspicious
+18.7 | ireti | nervous
+18.8 | ireti | polite, nervous, eyes lowered
+18.8 | ronke | cold
+18.9 | ronke | cold, a thin smile
+18.9 | ireti | nervous
+18.9x | ireti | calm on the outside, nervous underneath
+18.9x | ronke | cold and suspicious
+18.10 | ronke | cold, then worried
+18.10x | ronke | cold and secretive
+18.11 | ronke | worried and secretive
+18.12 | ronke | cold
+19.1x | femi | hopeful
+19.1x | hassan | calm and serious
+19.2 | hassan | calm and hopeful
+19.2 | femi | hopeful
+19.2 | ireti | hopeful
+19.2 | chief | cold and distant, arms folded
+19.3 | hassan | calm and hopeful
+19.3 | femi | hopeful, hardly breathing
+19.4 | hassan | hopeful but careful
+19.4 | femi | hopeful
+19.5 | femi | stunned and hopeful, hardly breathing
+19.6 | hassan | gentle, a small smile
+19.6 | chief | cold and distant
+19.6r | chief | cold, a flicker of fear in his eyes
+19.7 | femi | laughing, joyful
+19.7 | hassan | smiling
+19.7 | ireti | happy, eyes glistening
+19.8 | chief | cold, a face like stone
+19.9 | femi | stunned, the smile fading
+19.9 | hassan | stunned
+19.9 | ireti | stunned
+19.10 | femi | confused and hurt
+19.11 | chief | cold and determined
+19.11 | femi | confused and hurt
+19.12 | femi | pleading
+19.13 | chief | cold and bitter
+19.13 | femi | hurt, pleading
+19.14 | chief | cold and sad, quiet
+19.14 | femi | hurt, pleading
+19.15 | chief | cold and sad
+19.15 | femi | pleading
+19.16 | femi | pleading, desperate
+19.17 | chief | angry, roaring
+19.17 | femi | hurt and shocked
+19.17x | femi | angry and hurt, head down
+19.17x | hassan | sad and serious
+19.17x | ireti | worried
+19.17x | chief | sad and alone
+19.18 | femi | angry and hurt
+19.19 | ireti | worried and serious
+19.19 | hassan | surprised, serious
+19.20 | hassan | grave and serious
+19.20 | ireti | worried and serious
+19.21 | ireti | worried and serious
+19.21 | hassan | grave and serious
+19.21x | hassan | calm and serious
+19.21x | ireti | worried
+20.1x | ireti | gentle
+20.1x | chief | sad and closed
+20.2 | ireti | gentle
+20.2 | chief | cold and sad
+20.3 | ireti | gentle and soft
+20.4 | chief | sad, remembering
+20.4 | ireti | gentle, listening
+20.5 | chief | sad, his voice breaking
+20.5 | ireti | sad, listening
+20.6 | chief | sad and bitter, eyes glistening
+20.6 | ireti | sad, listening
+20.7 | chief | sad and broken
+20.7 | ireti | sad, gentle
+20.8 | ireti | thoughtful, then determined
+20.9 | ireti | sad but steady
+20.10 | ireti | sad, a tear falling
+20.11 | ireti | a small brave smile through tears
+20.11 | chief | moved, listening
+20.12 | chief | stunned and moved, eyes glistening
+20.13 | chief | moved, sad
+20.13 | ireti | gentle
+20.14 | ireti | gentle and warm
+20.14 | chief | moved, eyes glistening
+20.15 | chief | sad, eyes filling
+20.16 | chief | determined
+20.16 | ireti | surprised
+20.17 | ireti | calm and determined
+20.18 | ireti | gentle and determined, a slight smile
+20.19 | chief | moved, gentle
+20.19 | ireti | surprised, hopeful
+20.20 | ireti | laughing through tears
+20.21 | chief | a small warm smile
+20.21 | ireti | smiling through tears
+20.22 | ireti | gentle and peaceful
+20.22 | chief | gentle and moved
+20.23 | ronke | cold and secretive
+21.0w | ireti | worried and tired
+21.1x | ireti | worried, then relieved
+21.2 | chief | tired, a small smile
+21.2 | ireti | tired and happy
+21.3 | ireti | smiling, tired and happy
+21.4 | chief | laughing weakly
+21.5 | femi | stunned and moved
+22.2 | chief | straining, sweating, determined
+22.2 | ireti | happy, cheering
+22.3 | chief | straining, grumpy but joking
+22.3 | ireti | smiling
+22.4 | ireti | laughing
+22.5 | ireti | surprised and curious
+22.5 | chief | uneasy
+22.6 | chief | gruff, sad
+22.6 | ireti | gentle
+22.7 | ireti | smiling, playful
+22.7 | chief | surprised, a small smile starting
+22.8 | ireti | laughing
+22.8 | chief | grumpy, startled
+22.9 | ireti | smiling warmly
+22.9 | chief | grumpy, softening
+22.10 | chief | grumpy, softening, a small smile
+22.10 | ireti | smiling warmly
+22.11 | ireti | curious, smiling
+22.12 | chief | a small smile
+22.12 | ireti | smiling warmly
+22.12r | ireti | moved, smiling
+22.13 | chief | calm and peaceful, focused
+22.14 | ireti | laughing
+22.14 | audu | laughing
+22.14 | chief | laughing
+22.15 | ronke | cold
+23.1 | chief | grumpy, then sad
+23.1 | ireti | curious
+23.2 | ireti | thoughtful, a small smile
+23.3 | ireti | smiling
+23.4 | audu | excited, out of breath
+23.4 | chief | surprised
+23.4 | ireti | smiling
+23.5 | chief | stunned
+23.5 | ireti | smiling
+23.6 | ireti | an innocent smile
+23.6x | audu | laughing, joyful
+23.8 | chief | nervous, then determined
+23.8 | ireti | smiling, proud
+23.9 | ireti | moved, smiling, eyes glistening
+23.10 | chief | thoughtful, serious
+23.11 | chief | sad and honest
+23.12 | chief | moved, eyes glistening
+23.13 | lekan | shocked, then a forced smile
+23.14 | lekan | a false smile
+23.14 | chief | smiling
+23.15 | chief | smiling
+23.15 | lekan | a false smile, cold eyes
+23.16 | lekan | a false smile, cold eyes
+23.16 | ronke | cold
+23.16x | lekan | cold and angry
+24.2 | ireti | calm, then curious
+24.2b | ireti | shocked, very still
+24.2b | hassan | grave and serious
+24.3 | ireti | shocked
+24.3 | hassan | grave and serious
+24.3r | ireti | shocked
+24.4 | ireti | stunned
+24.4 | hassan | grave and serious
+24.5 | ireti | shocked and pale, then determined
+24.5 | hassan | grave and serious, urgent
+24.5b | ireti | shocked
+24.5b | hassan | worried
+24.6 | ireti | shocked, then determined
+24.7 | ireti | determined, worried
+24.8 | ireti | out of breath, worried
+24.8 | femi | cold and hurt
+24.8 | ronke | cold and satisfied

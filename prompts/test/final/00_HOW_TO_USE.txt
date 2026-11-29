@@ -46,3 +46,6 @@ FROM SCENE 12 ONWARD (director's pass)
     - BEHAVIOUR (behaviour box): what the hands do at that second (hand on the chin, into the pocket and back out,
       rubbing the beard...). Every gesture that starts is finished smoothly.
     Shots with no words in the script stay silent. Paste the whole prompt and don't delete any rows.
+15. SCENES 15-24: every image prompt is written for GOOGLE FLOW (short, calm wording, no strict copy rules).
+    In Flow, add the character images listed at the top of the scene as ingredients, then paste the prompt.
+    The same prompts also work in ChatGPT. Every face in these scenes was checked by hand against the script.
