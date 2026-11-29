@@ -526,6 +526,8 @@ def arc_name(s, k):
 def arc_cell(s, k, phase, speaking):
     nm = arc_name(s, k)
     voice, body = EMOTION_ARC[nm][phase]
+    if phase != "PEAK":
+        body = ", ".join(p for p in body.split(", ") if not re.search(r"\bhands?\b|finger|fist|\barm\b", p)) or "the feeling held in the face"
     label = {"START": "starting", "BUILD": "building", "PEAK": "at its strongest", "AFTER": "after"}[phase]
     txt = f"{name(k).upper()} ({nm.lower()}, {label}): "
     if speaking and voice:
@@ -543,6 +545,116 @@ def arc_cell(s, k, phase, speaking):
             body = body.replace(x, y)
         body += ", the phone staying at the ear"
     return txt + body
+
+# BEHAVIOUR CHAINS (from Scene 12): what each person's hands do, second by second. Each chain = START, BUILD, AFTER
+# (at the strongest moment the hands follow the emotion). Every gesture that starts is finished smoothly.
+BEHAVIOUR = {
+ "chief":   {"listen": ("his fingers drumming slowly on the armrest", "the fingers stop and his hand grips the armrest", "the grip loosens and the hand rests on his knee"),
+             "speak":  ("his hand rubbing his white beard slowly", "the hand comes down from the beard and lifts a little with his words", "the hand rests back on the armrest")},
+ "chief_cane": {"listen": ("both hands resting on top of his ivory cane", "his fingers tightening around the cane handle", "the fingers relax on the cane"),
+             "speak":  ("both hands resting on top of his ivory cane", "one hand lifts off the cane and moves with his words", "the hand returns to the top of the cane")},
+ "ireti":   {"listen": ("her hands folded in front of her", "one hand tucks a loose braid behind her ear, then comes back down", "her hands fold together again"),
+             "speak":  ("her hands clasped at her waist", "one hand opens gently, palm up, as she speaks", "the hand returns and her hands clasp again")},
+ "femi":    {"listen": ("his right hand resting on his chin, thinking", "the hand comes down from his chin and slides smoothly into his trouser pocket", "the hand comes back out of the pocket and rests at his side"),
+             "speak":  ("he pushes his glasses up with one finger", "the hand comes down and moves with his words, palm open", "the hand settles back at his side")},
+ "gabriel": {"listen": ("his arms folded", "one hand comes up and adjusts his glasses", "his arms unfold and his hands rest at his sides"),
+             "speak":  ("his forearms forward, hands together", "his palms open as he explains", "his hands come back together")},
+ "funmi":   {"listen": ("her hands clasped together", "one hand presses softly to her chest", "the hand comes back down and the hands clasp again"),
+             "speak":  ("her hands clasped together", "one hand moves gently with her words", "the hands clasp again")},
+ "dayo":    {"listen": ("his fingers fiddling with his bag strap", "he scratches the back of his head", "his hands drop to his sides"),
+             "speak":  ("his hands at his sides", "his hands wave as he talks", "his hands drop back to his sides")},
+ "ronke":   {"listen": ("her hands folded neatly at her waist", "she smooths the front of her dress", "her hands fold again at her waist"),
+             "speak":  ("her hands folded at her waist", "one finger lifts slightly to make her point", "the finger comes down and her hands fold again")},
+ "audu":    {"listen": ("his cap held in both hands", "one hand strokes his grey beard slowly", "the hand returns to the cap"),
+             "speak":  ("his cap held in both hands", "one hand lifts gently from the cap as he speaks", "the hand returns to the cap")},
+ "hassan":  {"listen": ("his hands clasped calmly in front of him", "one hand touches the stethoscope around his neck", "his hands clasp again"),
+             "speak":  ("his hands clasped calmly", "one hand moves slowly to explain", "the hand comes down and clasps the other")},
+ "lekan":   {"listen": ("he adjusts his gold watch", "one hand smooths the front of his agbada", "his hands rest at his sides"),
+             "speak":  ("his hands at his sides", "his hands spread wide as he talks", "his hands come together in front of him")},
+ "segun":   {"listen": ("one hand rubbing his forehead", "the hand comes down and rests on the desk", "the hand stays flat on the desk"),
+             "speak":  ("he adjusts his tie", "one hand moves with his words", "the hand rests on the desk")},
+ "kunle":   {"listen": ("his arms folded", "he pushes his glasses up his nose", "his arms fold again"),
+             "speak":  ("tapping a pen on the desk", "the pen points as he talks", "he puts the pen down")},
+ "lola":    {"listen": ("her arms wrapped around herself", "her fingers touch her earring", "her fingers press to her lips, then come down"),
+             "speak":  ("her hands in her lap", "one hand rises to her chest as she speaks", "the hand comes back down to her lap")},
+}
+HOLD_RE = re.compile(r"\b(holds?|holding|held|carr(?:y|ies|ying)|grips?|gripping|clutch\w*|in (?:his|her) hands?|in both hands|over (?:his|her) head)\b", re.I)
+DO_RE = re.compile(r"\b(holds?|holding|carr(?:y|ies|ying)|push(?:es|ing)?|pull(?:s|ing)?|grips?|gripping|picks? up|massag\w*|paints?|painting|writes?|writing|hugs?|hugging|claps?|clapping|lifts?|lifting|presses|pressing|wheels?|wheeling|opens?|closes?|knocks?|switch\w*|pours?|sets? (?:it |the \w+ )?down|puts? (?:it |the \w+ )?down|hands (?:him|her|it|over)|takes (?!a breath|in)|catches|strokes?|stroking|wipes?|wiping|shows?|showing|taps?|tapping|raises?|reaches)\b", re.I)
+
+SETTLE = {"chief": "his hands settle back on the armrests", "chief_cane": "both hands settle back on top of the cane", "funmi": "her hands settle back together",
+          "audu": "his hands settle back on his cap", "segun": "his hands settle on the desk", "kunle": "his hands settle on the desk", "lola": "her hands settle in her lap"}
+
+def _short(k):
+    return name(k).split()[-1].lower() if k in ("ronke", "audu", "hassan", "okoro", "jide", "lekan", "grace") else name(k).split()[0].lower()
+
+def hands_busy_all_shot(scn, s, k):
+    """True when the frame or the carried-over props already put something in this person's hands for the whole clip."""
+    phone = s.get("split") or PHONE_RE.search(s["frame"])
+    for cl in re.split(r"[;.]", (s["frame"] + ". " + (s.get("_state") or "")).lower()):
+        m = re.search(r"\b" + re.escape(_short(k)) + r"\b", cl)
+        if not m: continue
+        rest = cl[m.end():]
+        nxt = min([rest.find(" " + _short(x)) for x in s["who"] if x != k and rest.find(" " + _short(x)) >= 0] or [len(rest)])
+        part = rest[:nxt]                                    # only the words about THIS person
+        h = HOLD_RE.search(part)
+        if h and not (phone and re.search(r"phone", part[h.start():h.start() + 40]) and not re.search(r"\band\b", part[h.start():h.start() + 60])):
+            return True
+    return False
+
+def behaviour_cell(scn, s, k, phase, speaking, row_acts, prev):
+    key = "chief_cane" if (k == "chief" and int(scn) >= 30) else k
+    chain = BEHAVIOUR.get(key)
+    if not chain:
+        return None, prev
+    prev = prev or {"last": None, "built": False, "peak": False, "holding": False}
+    phone = s.get("split") or (PHONE_RE.search(s["frame"]) and len(s["who"]) == 1)
+    mine = " ".join(a for a in row_acts if re.search(r"\b" + re.escape(_short(k)) + r"\b", a.lower()) or (k == s.get("_speaker") and re.match(r"\s*(he|she)\b", a.lower())) or len(s["who"]) == 1)
+    if len(s["who"]) > 1:                                   # in a group, only the clauses about this person count
+        mine = " ".join(cl for a in row_acts for cl in re.split(r"[;]", a) if re.search(r"\b" + re.escape(_short(k)) + r"\b", cl.lower())
+                        or (k == s.get("_speaker") and re.match(r"\s*(he|she)\b", cl.lower())))
+    busy_now = bool(mine and DO_RE.search(mine) and not (phone and re.search(r"\b(holds?|holding)\b[^.;]{0,20}phone", mine.lower()) and not re.search(r"(push|pick|wipe|press|reach|lift|clap)", mine.lower())))
+    if mine and re.search(r"(put|set|lay|lays|puts|sets|hands? (it|him|her)|gives|drops)\b[^.;]{0,30}\b(down|over|on|to)\b|\bdrops\b", mine.lower()):
+        prev["holding"] = False
+    elif mine and re.search(r"\b(picks? up|carr|holds?|holding|takes (?!a breath|in)|lifts?|grabs?)\b", mine.lower()):
+        prev["holding"] = True
+    if mine and re.search(r"\b(hands?|fingers?|fist|arms?|palm)\b", mine.lower()) and not busy_now:
+        return f"{name(k).upper()}: the hands do exactly what the ACTION in this row says, nothing more", prev
+    if s.get("_busy", {}).get(k) or busy_now or prev["holding"]:
+        return f"{name(k).upper()}: hands busy with what they are holding or doing (see ACTION), no extra gesture", prev
+    if phase == "PEAK":
+        prev["peak"] = True
+        return f"{name(k).upper()}: hands follow the emotion at its strongest (see FACE & VOICE)", prev
+    talks = any(parse_owner(o)[1] == k and parse_owner(o)[0] == "on" for _, o, _ in s["dialogue"])
+    st, bd, af = chain["speak" if talks else "listen"]
+    if phone:                                               # one hand is on the phone: only the free hand gestures
+        pr = pro(k)
+        st = f"the free hand resting at {pr} side"
+        bd = bd if bd.startswith("one hand") else (f"the free hand moving gently with {pr} words" if talks else f"the free hand pressing softly to {pr} chest")
+        af = f"the free hand settles back at {pr} side"
+    if phase == "START":
+        step = st
+    elif phase == "BUILD":
+        if prev["last"] != st and not prev["built"]:          # the start gesture was never shown: begin cleanly instead
+            bd = re.sub(r"^the hand comes down from [^,]*? and ", f"{pro(k)} right hand ", bd)
+            bd = re.sub(r"^the fingers stop and ", "", bd)
+            bd = re.sub(r"^the hand comes down and ", "one hand ", bd)
+        step = bd if not prev["peak"] else (af if phone else SETTLE.get(key, "the hands settle naturally and stay still"))
+        prev["built"] = True
+    else:   # AFTER: only finish a gesture that really started
+        step = af if (phone or (prev["built"] and not prev["peak"])) else SETTLE.get(key, "the hands settle naturally and stay still")
+    if prev["last"] != step:
+        txt = step
+    else:                                                   # carried on: describe the hand as it now is, not the move again
+        if re.search(r"then comes back down|\b(tucks|scratches|pushes his glasses|adjusts|smooths|touches|presses softly)\b", step):
+            txt = f"the hand now resting quietly, no new gesture"   # a one-off gesture is done once, never repeated
+        else:
+            CONT = [("trouser pocket", f"{pro(k)} hand stays calmly in {pro(k)} trouser pocket"), ("lifts a little with", "the hand keeps moving gently with his words"),
+                    ("grips the armrest", f"{pro(k)} hand keeps gripping the armrest"), ("settle", "the hands stay settled and still"),
+                    ("opens gently", f"the open hand keeps moving gently with {pro(k)} words"), ("tightening around the cane", "the fingers stay tight around the cane"),
+                    ("spread wide", "the hands stay open as he talks"), ("palms open", "the palms stay open as he explains"), ("waves", "the hands keep moving as he talks")]
+            txt = next((c for key_, c in CONT if key_ in step), "still: " + step)
+    prev["last"] = step
+    return f"{name(k).upper()}: {txt}" + (", the other hand holding the phone at the ear" if phone else "") + ", done smoothly", prev
 
 def _ts(x):
     return f"{x // 60}:{x % 60:02d}"
@@ -596,6 +708,8 @@ def second_by_second(scn, s, _sec):
         return (loud or mine)[-1]
     peaks = {k: peak_row(k) for k in who}
     prev_doing = None
+    prev_beh = {}
+    s["_busy"] = {k: hands_busy_all_shot(scn, s, k) for k in who}
     for i, (a, b) in enumerate(spans):
         words = [txt for x, y, txt, _ in say if x <= a and y >= b]
         spk = [k for x, y, _, k in say if x <= a and y >= b and k]
@@ -614,7 +728,7 @@ def second_by_second(scn, s, _sec):
                             + f" keep{'s' if len(quiet) == 1 else ''} {'his' if len(quiet) == 1 and quiet[0] not in FEM else 'her' if len(quiet) == 1 else 'their'} mouth shut, lips together, listening, until {talker} stops talking")
         else:
             cell.append("SILENCE: nobody speaks, every mouth closed" + (" (the dialogue is over)" if s["dialogue"] and a >= last_word else ""))
-        faces = []
+        faces, behs = [], []
         for k in who:
             if not s["dialogue"]:
                 phase = "START" if i == 0 else ("PEAK" if s["id"].endswith("r") and i == len(spans) - 1 else ("AFTER" if i == len(spans) - 1 and len(spans) > 2 else "BUILD"))
@@ -627,8 +741,12 @@ def second_by_second(scn, s, _sec):
             else:                                            # listening: the reaction peaks at the speaker's strongest words
                 phase = "PEAK" if any(peaks.get(x) == i for x in spk) else "BUILD"
             faces.append(arc_cell(s, k, phase, k in spk))
+            bc, prev_beh[k] = behaviour_cell(scn, s, k, phase, k in spk, doing, prev_beh.get(k))
+            if bc: behs.append(bc)
         if faces:
-            cell.append("FACE, HANDS & VOICE: " + "; ".join(faces))
+            cell.append("FACE & VOICE (emotion box): " + "; ".join(faces))
+        if behs:
+            cell.append("BEHAVIOUR (hands, behaviour box): " + "; ".join(behs))
         rows.append(f"   {_ts(a)}-{_ts(b)} | " + " | ".join(cell))
     rows.append("   OUTSIDE THESE ROWS NOTHING HAPPENS: no extra words, no extra gestures, no extra expressions, no extra movements, no extra people, no extra sounds. You must NOT do anything outside these rows.")
     return rows
@@ -641,7 +759,7 @@ def video(scn, s):
         refs = " ".join(f"IMAGE {i+2} is the face of {name(k).upper()} ({ident(scn, k)}): {name(k)}'s face MUST be exactly the face in image {i+2} in every frame, the same person, not a lookalike, especially when the camera shows the face." for i, k in enumerate(s["ref"]))
         L.append(f"0. REFERENCE IMAGES: IMAGE 1 is the first frame of the video. {refs}")
     if int(scn) >= 12:
-        L.append("ORDER TO GROK (read every line before you start): you are filming ONE shot of a real Nigerian feature film with real actors. Generate ONLY what is written below, exactly as it is written: the exact dialogue and nothing more, every mandatory action, the staging, the eye contact, the accents, the emotions and the sounds. Anything that is not written here must NOT appear: no extra people, no extra words, no music, no on-screen text except the exact words given, no extra objects, no extra actions, no extra camera moves. Do not leave anything out, do not add anything, do not change anything, do not improvise. Do NOT invent any word, face, gesture, movement or sound that is not written in this prompt. ZERO MISTAKES: this clip must be perfect. Before you finish, check every row of section 4 second by second: the right person says the right words at the right second, every action happens at its second, faces stay the same people, and nothing else appears.")
+        L.append("ORDER TO GROK (read every line before you start): you are filming ONE shot of a real Nigerian feature film with real actors. Generate ONLY what is written below, exactly as it is written: the exact dialogue and nothing more, every mandatory action, the staging, the eye contact, the accents, the emotions and the sounds. Anything that is not written here must NOT appear: no extra people, no extra words, no music, no on-screen text except the exact words given, no extra objects, no extra actions, no extra camera moves. Do not leave anything out, do not add anything, do not change anything, do not improvise. Do NOT invent any word, face, gesture, movement or sound that is not written in this prompt: the faces come ONLY from the emotion box rows, the hands come ONLY from the behaviour box rows. ZERO MISTAKES: this clip must be perfect. Before you finish, check every row of section 4 second by second: the right person says the right words at the right second, every action happens at its second, faces stay the same people, and nothing else appears.")
     elif int(scn) >= 7:
         L.append("ORDER TO GROK: generate this video ONLY with every item below in it: the exact dialogue and nothing more, every mandatory action clearly shown, everyone in their staging positions, the eye contact and the emotions. Do not leave anything out, do not add anything, do not change anything.")
     L.append(f"1. SCENE: {s['scene']}")
@@ -697,9 +815,7 @@ def video(scn, s):
         prev = s.get("_prev")
         if s.get("_speaker") and prev and prev.get("_speaker") and prev["_speaker"] != s["_speaker"] and prev.get("dialogue"):
             L.append(f"2P. REACT FIRST, THEN SPEAK: in the first second, before saying a word, {name(s['_speaker']).upper()} visibly takes in what {name(prev['_speaker'])} just said: the eyes change, a breath in, a small movement of the head. Only then does {she(s['_speaker'])} answer.")
-        L.append("2O. BEHAVIOUR BOX (small natural actions; use one or two that fit this moment, done smoothly and finished naturally, never all of them): "
-                 + " ".join(f"{name(k).upper()}: {GESTURES[k]}." for k in who if k in GESTURES)
-                 + " Whatever a hand does, it finishes it: a hand that goes into a pocket comes back out or stays there calmly, a hand on the head comes down smoothly.")
+        L.append("2O. BEHAVIOUR BOX: what every person's hands do is written second by second in the BEHAVIOUR rows of section 4. Do ONLY those gestures, at exactly those seconds, smoothly, and always finish them: a hand that goes into a pocket comes back out or stays there calmly, a hand on the chin comes down smoothly. No other gestures.")
     if s.get("split") and len(who) >= 2:
         L.append(f"2I. SPLIT SCREEN PHONE CALL: the frame is split down the middle into two halves, two different places at the same moment. LEFT half = {name(who[0]).upper()} ({ident(scn, who[0])}). RIGHT half = {name(who[1]).upper()} ({ident(scn, who[1])}). Each person stays in their own half, in their own place, holding their phone. Each person speaks ONLY their own line in their own half; while one talks, the other listens with mouth closed. The two halves never swap, merge or move."
               + (f" PHONE SOUND: {name(who[0]).upper()}'s voice is natural and close. {name(who[1]).upper()}'s voice is heard as it comes out of {name(who[0])}'s phone: slightly thin and compressed, like a real phone line, with a faint hiss." if int(scn) >= 12 else ""))
@@ -974,6 +1090,17 @@ def image(scn, s):
                 fx.append(f"{name(k)}'s eyes are still red and wet, with tear tracks on the cheeks, from crying a moment ago")
         if fx:
             eyes += "\nFACES (real human expression in this exact frame): " + "; ".join(fx) + "."
+    if int(scn) >= 12 and who and s.get("timeline"):
+        s["_busy"] = {k: hands_busy_all_shot(scn, s, k) for k in who}
+        first = [a for t, a in s["timeline"] if t.split("-")[0].strip() in ("0:00",)]
+        phase0 = "START" if not s["dialogue"] or min(int(t.split("-")[0].split(":")[1]) for t, _, _ in s["dialogue"]) > 0 else "BUILD"
+        hands = []
+        for k in who:
+            bc, _ = behaviour_cell(scn, s, k, phase0, False, first, None)
+            if bc and "busy" not in bc and "ACTION" not in bc and "emotion" not in bc:
+                hands.append(bc.replace(", done smoothly", "").replace(f"{name(k).upper()}: ", f"{name(k)}: "))
+        if hands:
+            eyes += "\nHANDS IN THIS FIRST FRAME: " + "; ".join(hands) + "."
     if int(scn) >= 12 and not who:
         eyes += "\nSCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus."
     if s.get("split"):

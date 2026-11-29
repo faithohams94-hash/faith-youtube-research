@@ -38,3 +38,11 @@ FROM SCENE 12 ONWARD (director's pass)
     Make the normal clip from image 1 first. If Grok shows the change well, keep it. If not, cut the clip at the
     change second and add PART B (made from image 2) straight after it in CapCut.
     In the next shot, that person's eyes stay red and wet.
+14. SECTION 4 of every video prompt is the full second-by-second script. Each row has:
+    - the words (only where the script has words), with the speaker named by face and clothes,
+    - MOUTHS SHUT: who stays quiet until the speaker stops,
+    - ACTION: what happens,
+    - FACE & VOICE (emotion box): how the face and voice change, from starting to strongest to after,
+    - BEHAVIOUR (behaviour box): what the hands do at that second (hand on the chin, into the pocket and back out,
+      rubbing the beard...). Every gesture that starts is finished smoothly.
+    Shots with no words in the script stay silent. Paste the whole prompt and don't delete any rows.
