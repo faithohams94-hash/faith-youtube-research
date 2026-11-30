@@ -1,0 +1,30 @@
+20-MINUTE TEST (do this BEFORE making the whole film)
+=====================================================================
+Goal: find out what Grok really does with these prompts, using a few short shots, before spending
+credits on all of Scenes 12-32.
+
+TEST SCENE: Scene 16, at the gatehouse (two people on a bench, tea, sunset; calm, so mistakes are easy to see).
+Open Scene_16.txt and use these shots:
+
+STEP 1 - IMAGES (5 minutes)
+  Make the images for 16.2, 16.3 and 16.8 in Flow or ChatGPT.
+  Check: same faces, same clothes, ONE cap on Mallam Audu's head, exactly TWO cups of tea, Ireti on the LEFT.
+
+STEP 2 - ONE LINE, THREE TAKES (5 minutes)
+  Generate 16.8 ("He's lonely.") in Grok three times with the same prompt.
+  Write down for each take: Was it Ireti who spoke? Did Mallam Audu keep his mouth shut?
+  Was the accent Nigerian? Did her eyes fill with tears? Did the clip keep moving to the end?
+
+STEP 3 - THE SPEAKER AND THE LISTENER (5 minutes)
+  Generate 16.3 (Mallam Audu remembers). Check: did the camera move in to his face and back out?
+  Did Ireti react while listening?
+
+STEP 4 - CUT IT TOGETHER (5 minutes)
+  In CapCut: 16.2, then 16.3, then 16.8. Trim each one, add one sunset room tone (birds, soft radio) under all three.
+  Watch it. Does it feel like one scene?
+
+WHAT TO SEND ME AFTERWARDS
+  - Which takes were best, and what went wrong (wrong speaker, wrong accent, face changed, frozen ending,
+    extra objects, hands glitching, too slow or too fast).
+  - A screenshot of any problem.
+  I will then adjust the prompts for the whole film based on what Grok actually did for you.

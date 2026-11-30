@@ -1,0 +1,41 @@
+CREDIT PLAN AND POST-PRODUCTION CHECKLIST (CapCut)
+=====================================================================
+
+PART 1 - SPEND CREDITS WISELY
+1. Make ALL the images for a scene first (ChatGPT / Flow). Check every one before animating:
+   right faces, right clothes, right hands, right side of the frame, right props (one cap, two cups of tea...).
+   Fixing an image is cheap. Fixing a video is expensive.
+2. Sort the shots of the scene into three groups:
+   A = KEY MOMENTS (big emotion, the main line of the scene, a reveal): up to 3 tries each.
+   B = NORMAL DIALOGUE: 1-2 tries.
+   C = EASY SHOTS (scenery "s" shots, walking in/out "x" shots, phone screens, silent shots): 1 try.
+       Many C shots can even be the still image with a slow zoom in CapCut (zero video credits).
+3. Test a new prompt at the lowest quality / shortest length first. Only make the final version once it works.
+4. Don't throw away a clip for one bad second: keep the good 3-6 seconds and cut around the glitch.
+5. Watch each finished clip once before making the next one. If Grok keeps making the same mistake,
+   change the prompt, don't just retry.
+
+PART 2 - POST-PRODUCTION CHECKLIST (do it in this order)
+[ ] 1. Put the clips in shot order on the timeline (shot numbers in the scene file).
+[ ] 2. Trim: cut the first and last half-second of most clips (AI clips start and end weakly).
+[ ] 3. Remove any clip with a morphing face, extra fingers, a sliding mouth or the wrong person talking.
+       Cover the gap with a reaction shot or a scenery shot.
+[ ] 4. Cut on movement: end one clip during a movement and start the next as it finishes.
+[ ] 5. Dialogue: start the next speaker's voice a few frames BEFORE the picture changes (J-cut),
+       or let a voice carry over the next picture (L-cut). This makes it feel like one real scene.
+[ ] 6. Colour: one grade for the whole film, the same muted, natural, slightly desaturated look.
+       First match clips that look different (brighter / warmer), then put one adjustment layer over everything.
+       Do NOT use teal-and-orange or shiny filters: keep the film's muted look.
+[ ] 7. Film grain: light, the same on every clip (about 15-25%). A soft vignette is fine.
+[ ] 8. Frame: keep 16:9 (the whole film is made in 16:9).
+[ ] 9. Room tone: one steady background sound under each whole scene (rain, crickets, generator, hospital hum),
+       running under every cut so the scene doesn't jump.
+[ ] 10. Sound effects on every shot: footsteps, doors, cups, rain, phone buzz, breath. (The prompts already ask Grok
+        for them; add or strengthen any that are missing.)
+[ ] 11. Phone calls: if the far voice is too clean, Audio > Voice effects > Telephone.
+[ ] 12. Voices: if a character's voice changes between clips, keep the best take of that voice and use it for the
+        whole scene (or record/generate the line once and sync it).
+[ ] 13. Music: under the voices, never louder than them. Let it rise at the emotional turns.
+[ ] 14. Crossfade of 2-4 frames only where two clips don't match perfectly.
+[ ] 15. Watch the whole scene once with sound and once without sound. Fix anything that jumps.
+[ ] 16. Export at the highest quality.

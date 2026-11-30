@@ -1,0 +1,52 @@
+EXPRESSION PICTURES (make these ONCE, before Scene 12)
+=====================================================================
+Why: Grok and Flow copy a face much better when they can SEE that person already feeling the emotion.
+Make one picture per expression for each main character. Save them in a folder per character
+(e.g. "Ireti - angry.png"). When a shot needs a strong emotion, add the matching expression picture
+as an extra reference next to the character sheet.
+
+HOW
+1. Open ONE new chat in ChatGPT (or one Flow project) for each character.
+2. Upload that character's approved image / character sheet.
+3. Paste the SETUP line, then each EXPRESSION line one by one.
+4. Re-upload the character image every 8-10 pictures (the face slowly drifts).
+
+SETUP LINE (paste first, change the description to the character):
+A photorealistic portrait photo for a Nigerian drama film, shoulders and face, three-quarter view, plain soft
+grey background, soft natural light from the left, slightly muted film colour, gentle film grain, natural skin
+texture with no glossy or airbrushed look. Use my uploaded character image and keep the face, hairstyle and
+build the same. The person looks slightly off-camera, never into the lens. No text or watermark.
+
+EXPRESSION LINES (one picture each; paste after the setup line):
+1. NEUTRAL: a calm, natural, relaxed face, mouth closed.
+2. HURT: hurt and quiet, brows drawn together in the middle, eyes glistening, lips pressed together.
+3. ANGRY: angry, jaw tight, eyes hard and narrowed, brows pulled down, nostrils slightly flared.
+4. SHOCKED: shocked, eyes wide open, lips slightly parted, the face very still.
+5. HOLDING BACK TEARS: eyes red and glistening, tears gathering but not falling, chin starting to tremble.
+6. CRYING: crying softly, tears on the cheeks, eyes red.
+7. HAPPY: smiling warmly, eyes bright and crinkling, a real smile.
+8. COLD: cold and distant, a very still face, a thin smile that does not reach the eyes.
+9. WORRIED: worried and uneasy, brows drawn together, lips pressed tight.
+10. DETERMINED: calm and determined, steady eyes, chin slightly lifted.
+11. TALKING (mid-sentence): speaking, mouth open mid-word, the same calm face, so Grok sees how the mouth moves.
+
+WHO NEEDS WHICH (to save credits, make only these)
+- IRETI: all 11
+- CHIEF ADENUGA: all 11
+- FEMI: 1, 2, 3, 4, 7, 9, 10, 11
+- MAMA FUNMI: 1, 2, 5, 6, 7, 11
+- AUNTY RONKE: 1, 3, 4, 8, 9, 11
+- MALLAM AUDU: 1, 2, 7, 10, 11
+- DR. HASSAN: 1, 4, 9, 10, 11
+- LEKAN: 1, 3, 4, 8, 11
+- DAYO, GABRIEL, SEGUN, KUNLE, LOLA: 1, 2, 7, 11
+
+CHARACTER DESCRIPTIONS (paste into the setup line, keep the outfit of the scene you need)
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, in a light-blue scrubs top.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, in a grey kaftan.
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, in a white shirt.
+- MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, in a faded green wrapper and blouse.
+- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, in a dark dress with a white collar.
+- MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, in a light brown kaftan.
+- DR. HASSAN: a middle-aged doctor with short greying hair and a salt-and-pepper beard, in a white coat.
+- LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, in a dark agbada.

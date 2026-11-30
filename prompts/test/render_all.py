@@ -689,14 +689,23 @@ def split_line(line, a, b):
         out.append((t, e, p)); t = e
     return out
 
-def second_by_second(scn, s, _sec):
+def short_tag(scn, k):
+    """A few words that tell who is who: the name and the main clothing."""
+    idt = ident(scn, k)
+    wear = idt.split(", wearing ")[1] if ", wearing " in idt else idt
+    wear = re.split(r" with | and |,", wear)[0].strip()
+    return f"{name(k)} (in {wear})"
+
+def second_by_second(scn, s, _sec, compact=False):
     """Section 4 from Scene 12: one ordered script of every second, with the actions AND the exact words said in them."""
     who = s["who"]
     say = []                                                   # (start, end, text)
     for t, o, line in s["dialogue"]:
         a, b = [_sec(x) for x in t.split("-")]
         kind, k, look = parse_owner(o)
-        if kind == "on":
+        if kind == "on" and compact:
+            nm = short_tag(scn, k); verb = "says"
+        elif kind == "on":
             nm = f"{name(k).upper()} ({ident(scn, k)})"; verb = "IS THE ONLY ONE TALKING and SAYS"
         elif kind == "x":
             nm = k.upper(); verb = "SAYS"
@@ -708,11 +717,14 @@ def second_by_second(scn, s, _sec):
     acts = [(_sec(t.split("-")[0]), _sec(t.split("-")[1]), a) for t, a in s["timeline"]]
     end = max([b for _, b, _ in acts] + [b for _, b, _, _ in say] + [s.get("dur", 10)])
     cuts = sorted({0, end} | {a for a, _, _ in acts} | {b for _, b, _ in acts} | {a for a, _, _, _ in say} | {b for _, b, _, _ in say})
-    rows = ["4. SECOND-BY-SECOND SCRIPT (this is exactly what happens, what is said, and what every face, hand and voice does, second by second, in this order. "
+    if compact:
+        rows = []
+    else:
+      rows = ["4. SECOND-BY-SECOND SCRIPT (this is exactly what happens, what is said, and what every face, hand and voice does, second by second, in this order. "
             "Follow every row exactly. Nothing is said, no expression, no gesture and no movement happens that is not written in a row):"]
-    if who:
+    if who and not compact:
         rows.append("   WHO IS WHO IN THIS FRAME (look at the clothes and the face to know who is who): " + "; ".join(f"{name(k).upper()} = {ident(scn, k)}" for k in who) + ".")
-    if s["dialogue"]:
+    if s["dialogue"] and not compact:
         rows.append("   TALKING RULE: only ONE person talks at a time. When a row says someone is talking, ONLY that person's lips move. Everyone else in the frame keeps their mouth completely shut, lips together, until that person stops talking. When nobody is talking, every mouth is shut.")
     last_word = max([b for _, b, _, _ in say] or [-1])
     first_word = min([a for a, _, _, _ in say] or [999])
@@ -732,6 +744,37 @@ def second_by_second(scn, s, _sec):
         spk = [k for x, y, _, k in say if x <= a and y >= b and k]
         doing = [txt for x, y, txt in acts if x <= a and y >= b]
         cell = []
+        if compact:
+            bits = []
+            if doing and doing != prev_doing:
+                bits.append(" ".join(doing).rstrip("."))
+            if words:
+                bits.append(" ".join(words))
+            quiet = [k for k in who if k not in spk] if words else []
+            if quiet:
+                bits.append(", ".join(name(k) for k in quiet) + " silent, mouth shut")
+            if not words:
+                bits.append("no one speaks")
+            for k in who:
+                if not s["dialogue"]:
+                    ph = "START" if i == 0 else ("PEAK" if s["id"].endswith("r") and i == len(spans) - 1 else ("AFTER" if i == len(spans) - 1 and len(spans) > 2 else "BUILD"))
+                elif a < first_word: ph = "START"
+                elif a >= last_word: ph = "AFTER"
+                elif k in spk: ph = "PEAK" if peaks.get(k) == i else "BUILD"
+                else: ph = "PEAK" if any(peaks.get(x) == i for x in spk) else "BUILD"
+                v, body = EMOTION_ARC[arc_name(s, k)][ph]
+                if ph != "PEAK":
+                    body = ", ".join(x for x in body.split(", ") if not re.search(r"\bhands?\b|finger|fist|\barm\b", x)) or "the feeling held in the face"
+                body = ", ".join(body.split(", ")[:2])
+                face = f"{name(k)}: " + (f"voice: {v.split(',')[0]}; " if k in spk and v else "") + body
+                bc, prev_beh[k] = behaviour_cell(scn, s, k, ph, k in spk, doing, prev_beh.get(k))
+                if bc and not re.search(r"busy|follow the emotion|exactly what the ACTION", bc):
+                    face += "; " + bc.split(": ", 1)[1].replace(", done smoothly", "")
+                bits.append(face)
+            prev_doing = doing
+            bits = [b_[0].upper() + b_[1:] for b_ in bits if b_]
+            rows.append(f"{_ts(a)}-{_ts(b)}: " + " ".join(b_ if re.search(r'[.!?…"]$', b_) else b_ + "." for b_ in bits))
+            continue
         if words:
             cell.append(" ".join(words))
         if doing:
@@ -765,10 +808,54 @@ def second_by_second(scn, s, _sec):
         if behs:
             cell.append("BEHAVIOUR (hands, behaviour box): " + "; ".join(behs))
         rows.append(f"   {_ts(a)}-{_ts(b)} | " + " | ".join(cell))
-    rows.append("   OUTSIDE THESE ROWS NOTHING HAPPENS: no extra words, no extra gestures, no extra expressions, no extra movements, no extra people, no extra sounds. You must NOT do anything outside these rows.")
+    if not compact: rows.append("   OUTSIDE THESE ROWS NOTHING HAPPENS: no extra words, no extra gestures, no extra expressions, no extra movements, no extra people, no extra sounds. You must NOT do anything outside these rows.")
     return rows
 
+def video_short(scn, s):
+    """Scenes 12-32: a SHORT Grok prompt with the action first (Grok follows the start of a prompt best)."""
+    who = s["who"]
+    def _sec(x):
+        m, sec = x.split(":"); return int(m) * 60 + int(sec)
+    dur = s.get("dur", 10)
+    L = ["DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear."]
+    if s.get("ref"):
+        L.append("REFERENCES: image 1 is the first frame. " + " ".join(f"Image {i+2} is {name(k)}'s face: keep it exactly." for i, k in enumerate(s["ref"])))
+    L.append("ACTION, SECOND BY SECOND:")
+    L += second_by_second(scn, s, _sec, compact=True)
+    if who:
+        L.append("WHO IS WHO: " + "; ".join(f"{name(k)} = {ident(scn, k)}" for k in who) + ".")
+    if s["dialogue"]:
+        talk = "TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added."
+        if any(parse_owner(o)[0] in ("phone", "screen") for _, o, _ in s["dialogue"]):
+            talk += " A phone or screen voice sounds thin and compressed, like a real phone line; the person listening in the room keeps their mouth shut."
+        L.append(talk)
+    if s.get("split") and len(who) >= 2:
+        L.append(f"SPLIT SCREEN: LEFT half = {name(who[0])}, RIGHT half = {name(who[1])}, two different places, each holding a phone. Each speaks only in their own half. The halves never swap or merge. {name(who[1])}'s voice sounds like it comes through a phone.")
+    if s.get("_block"):
+        blk = re.sub(r"^ENTRANCE / EXIT SHOT:[^.]*\.\s*", "", s["_block"])
+        L.append(f"POSITIONS: {blk} Nobody swaps sides; nobody looks into the camera.")
+    if s.get("_state"):
+        L.append(f"KEEP FROM EARLIER CLIPS: {s['_state']}")
+    talkers = list(dict.fromkeys(parse_owner(o)[1] for _, o, _ in s["dialogue"] if parse_owner(o)[0] == "on" and parse_owner(o)[1] in C))
+    if talkers:
+        L.append("VOICES: " + " ".join(f"{name(k)} speaks with {ACCENT.get(k, 'a natural Nigerian accent')}." for k in talkers) + " Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.")
+    cam = s["camera"]
+    if s.get("_cover") == "WIDE": cam = "Static wide two-shot, a very slow gentle push-in."
+    elif s.get("_cover") == "CLOSE": cam = "Static medium close-up on the speaker."
+    elif s.get("_cover") == "OTS": cam = "Static over-the-shoulder shot."
+    elif s.get("_cover") == "PUSH": cam = f"Starts as a two-shot; slowly moves in to {name(s['_speaker'])}'s face while {she(s['_speaker'])} speaks, then slowly back out to the two-shot after the last word."
+    L.append(f"CAMERA: {cam} Smooth and steady.")
+    snd = (s.get("sound") or build.AMBIENCE.get(scn, "quiet room tone")).strip().rstrip(".")
+    fx = action_sounds(s)
+    L.append(f"SOUND: {'the spoken words, clear, over ' if s['dialogue'] else 'no speech; '}{snd[0].lower() + snd[1:]}" + (f"; {'; '.join(fx)}" if fx else "") + ". No music.")
+    L.append(f"MOOD & LIGHT: {s.get('mood') or MOODS[scn]}")
+    L.append("LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.")
+    L.append(f"END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly {dur} seconds.")
+    return "\n".join(L)
+
 def video(scn, s):
+    if int(scn) >= 12 and not voice_only(scn, s):
+        return video_short(scn, s)
     if voice_only(scn, s):
         return video_listen(scn, s)
     who = s["who"]; L = []

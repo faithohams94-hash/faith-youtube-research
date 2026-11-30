@@ -49,3 +49,10 @@ FROM SCENE 12 ONWARD (director's pass)
 15. SCENES 15-24: every image prompt is written for GOOGLE FLOW (short, calm wording, no strict copy rules).
     In Flow, add the character images listed at the top of the scene as ingredients, then paste the prompt.
     The same prompts also work in ChatGPT. Every face in these scenes was checked by hand against the script.
+16. NEW SHORT GROK PROMPTS (Scenes 12-32): the video prompts are now about a third as long, with the ACTION FIRST
+    (Grok follows the start of a prompt best). Each one: the order, then ACTION SECOND BY SECOND (what happens,
+    the exact words, who keeps their mouth shut, the face and voice, the hands), then who is who, talking rule,
+    positions, what to keep from earlier clips, voices, camera, sound, mood, look and the ending.
+    This replaces the long numbered sections described in points 9, 14 and the earlier boxes for Scenes 12-32.
+17. Read these too: 01_EXPRESSION_PICTURES.txt (make once), 02_CREDITS_AND_POST_PRODUCTION.txt,
+    03_20_MINUTE_TEST.txt (do this first, on Scene 16).
