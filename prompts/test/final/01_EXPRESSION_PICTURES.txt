@@ -1,12 +1,12 @@
 EXPRESSION PICTURES (make these ONCE, before Scene 12)
 =====================================================================
-Why: Grok and Flow copy a face much better when they can SEE that person already feeling the emotion.
+Why: ChatGPT and Grok copy a face much better when they can SEE that person already feeling the emotion.
 Make one picture per expression for each main character. Save them in a folder per character
 (e.g. "Ireti - angry.png"). When a shot needs a strong emotion, add the matching expression picture
 as an extra reference next to the character sheet.
 
 HOW
-1. Open ONE new chat in ChatGPT (or one Flow project) for each character.
+1. Open ONE new chat in ChatGPT for each character.
 2. Upload that character's approved image / character sheet.
 3. Paste the SETUP line, then each EXPRESSION line one by one.
 4. Re-upload the character image every 8-10 pictures (the face slowly drifts).

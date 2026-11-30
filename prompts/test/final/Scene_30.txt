@@ -6,13 +6,12 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 30.1 | Reporters at the tower | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: The gold glass tower in morning sun, reporters with cameras gathering outside the lobby doors.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
+FRAMING: The gold glass tower in morning sun, reporters with cameras gathering outside the lobby doors.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -29,19 +28,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.1x | The board takes its seats | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Inside the boardroom: board members in suits taking their seats around the long table; Lekan walking in confidently in his black agbada to the head of the table, holding a remote; Femi already seated at the far end on the RIGHT, tense.
-CONTINUITY: this frame comes straight after: The camera tilts up the glass tower to the 40th floor. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): ENTRANCE / EXIT SHOT: the character is seen walking in or walking out completely, smoothly, at a normal human pace, exactly as the timestamps say. Lekan walks to the head of the table on the LEFT; Femi sits at the far end on the RIGHT. Lekan smug and confident; Femi tense and angry. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan holds the remote and three proxy forms; Femi sits.
-FACES (real human expression in this exact frame): MR. LEKAN (smug and confident): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; FEMI (tense and angry): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images for the people in this shot (MR. LEKAN, FEMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
+FRAMING: Inside the boardroom: board members in suits taking their seats around the long table; Lekan walking in confidently in his black agbada to the head of the table, holding a remote; Femi already seated at the far end on the RIGHT, tense.
+POSITIONS: Lekan walks to the head of the table on the LEFT; Femi sits at the far end on the RIGHT.
+PEOPLE:
+- MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms. Lekan holds the remote and three proxy forms. Expression: smiling warmly, eyes bright.
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit. Expression: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -62,19 +59,19 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.2 | "Permanently incapacitated." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. MR. LEKAN and FEMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; MR. LEKAN is speaking to FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): The boardroom: Lekan standing at the head of the long table with a remote, face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens; a screen behind him showing Chief slumped in his wheelchair; Femi tense at the far end. The face of MR. LEKAN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Femi watches him from the far end, his jaw tight. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN looks directly into FEMI's eyes while speaking. FEMI looks back at MR. LEKAN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan holds the remote and three proxy forms; Femi sits.
-FACES (real human expression in this exact frame): MR. LEKAN (smug and confident): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; FEMI (angry and trapped): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (MR. LEKAN, FEMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
+FRAMING: A wide two-shot showing MR. LEKAN and FEMI in their places, both faces clearly visible in three-quarter view, looking at each other; MR. LEKAN is speaking. Moment: The boardroom: Lekan standing at the head of the long table with a remote; a screen behind him showing Chief slumped in his wheelchair; Femi tense at the far end.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
+PEOPLE:
+- MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms. Lekan holds the remote and three proxy forms. Expression: cold and distant, a very still face, eyes narrowed.
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit. Expression: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -98,19 +95,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.3 | "Not the man we knew." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to MR. LEKAN's face): MR. LEKAN and FEMI both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; MR. LEKAN is about to speak, the feeling already on his face. MOMENT DETAILS (use these details, but the framing above decides the camera): Lekan face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens, sad smile. The face of MR. LEKAN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He pauses for effect. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN looks directly into FEMI's eyes while speaking. FEMI looks back at MR. LEKAN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan holds the remote and three proxy forms; Femi sits.
-FACES (real human expression in this exact frame): MR. LEKAN (smug and confident): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; FEMI (angry and trapped): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.2]
+(Upload the image you made for shot 30.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of MR. LEKAN and FEMI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - MR. LEKAN: cold and distant, a very still face, eyes narrowed. Lekan holds the remote and three proxy forms.
+  - FEMI: stern and angry, jaw tight, eyes hard. Femi sits.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -136,19 +129,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.4 | "That doctor never examined him!" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, MR. LEKAN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. FEMI and MR. LEKAN are both fully visible, faces clearly seen in three-quarter profile, looking at each other; FEMI is speaking to MR. LEKAN. MOMENT DETAILS (use these details, but the framing above decides the camera): Femi standing up angrily at the end of the table, face turned three-quarters toward the camera, eyes on MR. LEKAN, never looking into the lens. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He sighs. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into MR. LEKAN's eyes while speaking. MR. LEKAN looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan holds the remote and three proxy forms; Femi sits.
-FACES (real human expression in this exact frame): FEMI (angry and trapped): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down; MR. LEKAN (smug and confident): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised.
-HANDS IN THIS FIRST FRAME: FEMI: he pushes his glasses up with one finger.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit. MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.2]
+(Upload the image you made for shot 30.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, FEMI and MR. LEKAN both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - FEMI: stern and angry, jaw tight, eyes hard. Femi sits.
+  - MR. LEKAN: cold and distant, a very still face, eyes narrowed. Lekan holds the remote and three proxy forms.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -171,19 +160,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.5 | "Sit down, Femi." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to MR. LEKAN's face): MR. LEKAN and FEMI both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; MR. LEKAN is about to speak, the feeling already on his face. MOMENT DETAILS (use these details, but the framing above decides the camera): Lekan holding up three forms, face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens, calm and sure. The face of MR. LEKAN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He glares down the table. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN looks directly into FEMI's eyes while speaking. FEMI looks back at MR. LEKAN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan holds the remote and three proxy forms; Femi sits.
-FACES (real human expression in this exact frame): MR. LEKAN (smug and confident): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; FEMI (angry and trapped): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.2]
+(Upload the image you made for shot 30.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of MR. LEKAN and FEMI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - MR. LEKAN: smiling warmly, eyes bright. Lekan holds the remote and three proxy forms.
+  - FEMI: stern and angry, jaw tight, eyes hard. Femi sits.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -207,19 +192,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.6 | The motion | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to MR. LEKAN's face): MR. LEKAN and FEMI both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; MR. LEKAN is about to speak, the feeling already on his face. MOMENT DETAILS (use these details, but the framing above decides the camera): Lekan face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens, confident. The face of MR. LEKAN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He smiles. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN looks directly into FEMI's eyes while speaking. FEMI looks back at MR. LEKAN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan holds the remote and three proxy forms; Femi sits.
-FACES (real human expression in this exact frame): MR. LEKAN (smug and confident): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; FEMI (angry and trapped): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.2]
+(Upload the image you made for shot 30.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of MR. LEKAN and FEMI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - MR. LEKAN: cold and distant, a very still face, eyes narrowed. Lekan holds the remote and three proxy forms.
+  - FEMI: stern and angry, jaw tight, eyes hard. Femi sits.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -243,18 +224,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.7 | "He'll never walk again." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to MR. LEKAN's face): MR. LEKAN and FEMI both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; MR. LEKAN is about to speak, the feeling already on his face. MOMENT DETAILS (use these details, but the framing above decides the camera): Lekan face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens; board members beginning to raise their hands; Femi gripping the table at the edge of the frame. The face of MR. LEKAN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Murmurs around the table. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN looks directly into FEMI's eyes while speaking. FEMI looks back at MR. LEKAN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan holds the remote and three proxy forms; Femi sits.
-FACES (real human expression in this exact frame): MR. LEKAN (smug and confident): soft eyes, a small warm smile, the face relaxed and open; FEMI (angry and trapped): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.2]
+(Upload the image you made for shot 30.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of MR. LEKAN and FEMI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - MR. LEKAN: gentle and warm, soft eyes. Lekan holds the remote and three proxy forms.
+  - FEMI: stern and angry, jaw tight, eyes hard. Femi sits.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -280,18 +258,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.7r | Reaction: FEMI | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of FEMI reacting to what MR. LEKAN just said, face clearly visible in three-quarter view, eyes on MR. LEKAN just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: Hands begin to rise. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan holds the remote and three proxy forms; Femi sits.
-FACES (real human expression in this exact frame): FEMI (angry and trapped): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.2]
+(Upload the image you made for shot 30.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of FEMI reacting to what MR. LEKAN just said, face clearly visible in three-quarter view, eyes on MR. LEKAN just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: stern and angry, jaw tight, eyes hard. Femi sits.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -311,15 +286,13 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.8 | TAP. | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up on the closed wooden double doors at the end of the boardroom, the polished marble floor in front.
-STAGING (keep exactly; this wins over anything above if different): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan holds the remote and three proxy forms; Femi sits.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
+FRAMING: Close-up on the closed wooden double doors at the end of the boardroom, the polished marble floor in front.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -339,18 +312,22 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.9 | The doors open | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI, GABRIEL, DR. HASSAN BELLO, AUNTY RONKE. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: The double doors open: Chief standing in a cream agbada with his ivory cane, his arm through Ireti's, face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens; behind them Gabriel, Dr. Hassan, two police officers and Aunty Ronke escorted by two police officers.
-CONTINUITY: this frame comes straight after: The sound of an ivory cane tip on marble. TAP. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them. Stunned silence. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her; GABRIEL: his arms folded; DR. HASSAN BELLO: his hands clasped calmly in front of him; AUNTY RONKE: her hands folded neatly at her waist.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada, leaning on his ivory-handled cane, standing. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a simple neat navy dress. GABRIEL: Nigerian man, light brown skin, short curly hair with a fade, full thick black beard, clear aviator-shaped glasses, big friendly smile; wearing a sharp navy suit with a crisp white shirt and no tie, holding papers. DR. HASSAN BELLO: Nigerian man, dark skin, short greying hair, neat salt-and-pepper beard, calm serious eyes; wearing a dark suit with a white shirt. AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black dress, escorted by police, with two police officers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (CHIEF ADENUGA, IRETI, GABRIEL, DR. HASSAN BELLO, AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
+FRAMING: The double doors open: Chief standing in a cream agbada with his ivory cane, his arm through Ireti's; behind them Gabriel, Dr. Hassan, two police officers and Aunty Ronke escorted by two police officers.
+POSITIONS: The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them. Stunned silence.
+PEOPLE:
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing. Expression: calm and natural.
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress. Expression: calm and natural.
+- GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers. Expression: calm and natural.
+- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt. Expression: calm and natural.
+- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers. Ronke is escorted between two police officers. Expression: calm and natural.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -371,18 +348,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.10 | He walks alone | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Wide shot down the length of the boardroom: Chief walking alone with his cane toward the camera, board members turning their heads.
-CONTINUITY: this frame comes straight after: He gently takes his arm out of Ireti's; she nods. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT. Chief powerful and calm; the board amazed; Lekan terrified. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (powerful and calm): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada, leaning on his ivory-handled cane, standing.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Wide shot down the length of the boardroom: Chief walking alone with his cane toward the camera, board members turning their heads..
+- POSITIONS: Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together. Chief holds his ivory cane.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -402,18 +377,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.11 | After-action: Lekan's face drains | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Lekan at the head of the table, his hand still half-raised, his face draining, eyes fixed on Chief approaching (out of frame).
-CONTINUITY: this frame comes straight after: Every head turns with him. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT. Chief powerful and calm; the board amazed; Lekan terrified. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-FACES (real human expression in this exact frame): MR. LEKAN (terrified): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Lekan at the head of the table, his hand still half-raised, his face draining, eyes fixed on Chief approaching (out of frame)..
+- POSITIONS: Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT.
+- PEOPLE IN THE IMAGE: only MR. LEKAN.
+- EXPRESSIONS AND HANDS:
+  - MR. LEKAN: stern and angry, jaw tight, eyes hard. Lekan holds the proxy forms.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -433,17 +406,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.12 | Femi is speechless | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Femi rising slowly from his chair, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, eyes filling. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: His smile disappears; he swallows hard. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT. Chief powerful and calm; the board amazed; Lekan terrified. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Femi rising slowly from his chair, eyes filling..
+- POSITIONS: Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT.
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -467,18 +439,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.13 | "About my legs?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MR. LEKAN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and MR. LEKAN are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to MR. LEKAN. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief stopping beside Lekan at the head of the table, both hands resting on his cane, face turned three-quarters toward the camera, eyes on MR. LEKAN, never looking into the lens. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: A tear falls. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MR. LEKAN's eyes while speaking. MR. LEKAN looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (commanding): steady eyes that do not blink away, the jaw set, the chin lifted; MR. LEKAN (cornered and desperate): eyes wide and wet, searching the other person's face, brows pulled up.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada, leaning on his ivory-handled cane, standing. MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and MR. LEKAN both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, MR. LEKAN.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: calm and determined, steady eyes, chin lifted. Chief holds his ivory cane.
+  - MR. LEKAN: pleading, eyes searching the other person's face. Lekan holds the proxy forms.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -503,18 +474,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.14 | "This is a miracle!" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Lekan face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, white, stammering. The face of MR. LEKAN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-FACES (real human expression in this exact frame): MR. LEKAN (cornered and desperate): eyes wide open, the mouth falling slightly open, the colour leaving the face.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Lekan, white, stammering..
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only MR. LEKAN.
+- EXPRESSIONS AND HANDS:
+  - MR. LEKAN: shocked, eyes wide, lips slightly parted. Lekan holds the proxy forms.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -539,18 +508,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.15 | "Putting me to sleep." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MR. LEKAN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over MR. LEKAN's shoulder onto CHIEF ADENUGA's face. The back of MR. LEKAN's head and shoulder are soft in the foreground on MR. LEKAN's own side of the frame; CHIEF ADENUGA is in sharp focus, eyes on MR. LEKAN. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on MR. LEKAN, never looking into the lens, cold. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He is cut off. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MR. LEKAN's eyes while speaking. MR. LEKAN looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (commanding): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; MR. LEKAN (cornered and desperate): eyes wide and wet, searching the other person's face, brows pulled up.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada, leaning on his ivory-handled cane, standing. MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind MR. LEKAN's shoulder: the back of MR. LEKAN's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing MR. LEKAN, face in three-quarter view.
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, MR. LEKAN.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: cold and distant, a very still face. Chief holds his ivory cane.
+  - MR. LEKAN: pleading, eyes searching the other person's face. Lekan holds the proxy forms.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -575,18 +543,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.15r | Reaction: MR. LEKAN | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of MR. LEKAN reacting to what CHIEF ADENUGA just said, face clearly visible in three-quarter view, eyes on CHIEF ADENUGA just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: He nods to Gabriel. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-FACES (real human expression in this exact frame): MR. LEKAN (cornered and desperate): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of MR. LEKAN reacting to what CHIEF ADENUGA just said, face clearly visible in three-quarter view, eyes on CHIEF ADENUGA just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only MR. LEKAN.
+- EXPRESSIONS AND HANDS:
+  - MR. LEKAN: smiling warmly, eyes bright. Lekan holds the proxy forms.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -606,17 +572,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.16 | The proxy revocations | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: GABRIEL. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Gabriel laying papers on the table, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens. The face of GABRIEL is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: MR. LEKAN's face and body react: a very still face, narrowed eyes, a small tight smile that never reaches the eyes, the chin slightly raised. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: GABRIEL looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: GABRIEL: Nigerian man, light brown skin, short curly hair with a fade, full thick black beard, clear aviator-shaped glasses, big friendly smile; wearing a sharp navy suit with a crisp white shirt and no tie, holding papers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Gabriel laying papers on the table..
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only GABRIEL.
+- EXPRESSIONS AND HANDS:
+  - GABRIEL: calm and natural. Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -640,18 +605,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.17 | The recording | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: DR. HASSAN BELLO. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close shot of a phone playing a recording on the boardroom table; Dr. Hassan beside it, his face visible; board members staring.
-CONTINUITY: this frame comes straight after: He holds up his phone and presses play. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone in the frame keeps their eyes on the phone or screen they are listening to, or looks down in thought. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-HANDS IN THIS FIRST FRAME: DR. HASSAN BELLO: his hands clasped calmly in front of him.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: DR. HASSAN BELLO: Nigerian man, dark skin, short greying hair, neat salt-and-pepper beard, calm serious eyes; wearing a dark suit with a white shirt.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close shot of a phone playing a recording on the boardroom table; Dr. Hassan beside it, his face visible; board members staring..
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only DR. HASSAN BELLO.
+- EXPRESSIONS AND HANDS:
+  - DR. HASSAN BELLO: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 THIS CLIP IS SILENT. NOBODY TALKS. NO VOICES AT ALL. Only the background sounds below. Do not make anyone speak.
@@ -681,19 +644,17 @@ VOICE TO ADD IN CAPCUT at 0:01-0:07: AUNTY RONKE: "It was Mr. Lekan! He said kee
 SHOT 30.18 | "The police have a copy." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: DR. HASSAN BELLO, GABRIEL. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. DR. HASSAN BELLO and GABRIEL are both fully visible, faces clearly seen in three-quarter profile, looking at each other; DR. HASSAN BELLO is speaking to GABRIEL. MOMENT DETAILS (use these details, but the framing above decides the camera): Dr. Hassan face turned three-quarters toward the camera, eyes on GABRIEL, never looking into the lens, calm. The face of DR. HASSAN BELLO is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: The board members stare. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: DR. HASSAN BELLO looks directly into GABRIEL's eyes while speaking. GABRIEL looks back at DR. HASSAN BELLO. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-FACES (real human expression in this exact frame): DR. HASSAN BELLO (determined): steady eyes that do not blink away, the jaw set, the chin lifted; GABRIEL (determined): steady eyes that do not blink away, the jaw set, the chin lifted.
-HANDS IN THIS FIRST FRAME: DR. HASSAN BELLO: his hands clasped calmly.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: DR. HASSAN BELLO: Nigerian man, dark skin, short greying hair, neat salt-and-pepper beard, calm serious eyes; wearing a dark suit with a white shirt. GABRIEL: Nigerian man, light brown skin, short curly hair with a fade, full thick black beard, clear aviator-shaped glasses, big friendly smile; wearing a sharp navy suit with a crisp white shirt and no tie, holding papers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, DR. HASSAN BELLO and GABRIEL both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only DR. HASSAN BELLO, GABRIEL.
+- EXPRESSIONS AND HANDS:
+  - DR. HASSAN BELLO: calm and determined, steady eyes, chin lifted.
+  - GABRIEL: calm and determined, steady eyes, chin lifted. Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -717,18 +678,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.18r | Reaction: GABRIEL | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: GABRIEL. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of GABRIEL reacting to what DR. HASSAN BELLO just said, face clearly visible in three-quarter view, eyes on DR. HASSAN BELLO just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: Lekan looks around for an ally; no one meets his eyes. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: GABRIEL's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-FACES (real human expression in this exact frame): GABRIEL (determined): steady eyes that do not blink away, the jaw set, the chin lifted.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: GABRIEL: Nigerian man, light brown skin, short curly hair with a fade, full thick black beard, clear aviator-shaped glasses, big friendly smile; wearing a sharp navy suit with a crisp white shirt and no tie, holding papers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of GABRIEL reacting to what DR. HASSAN BELLO just said, face clearly visible in three-quarter view, eyes on DR. HASSAN BELLO just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only GABRIEL.
+- EXPRESSIONS AND HANDS:
+  - GABRIEL: calm and determined, steady eyes, chin lifted. Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -748,19 +707,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.19 | "Twenty years!" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Lekan face turned three-quarters toward the camera, eyes on DR. HASSAN BELLO, never looking into the lens, desperate. The face of MR. LEKAN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: GABRIEL's face and body react: chin lifted, steady eyes that do not blink away, one slow deep breath, a still, upright posture. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN looks directly into DR. HASSAN BELLO's eyes while speaking (DR. HASSAN BELLO is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-FACES (real human expression in this exact frame): MR. LEKAN (cornered and desperate): eyes wide and wet, searching the other person's face, brows pulled up.
-HANDS IN THIS FIRST FRAME: MR. LEKAN: his hands at his sides.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Lekan, desperate..
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only MR. LEKAN.
+- EXPRESSIONS AND HANDS:
+  - MR. LEKAN: pleading, eyes searching the other person's face.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -784,19 +740,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.20 | "A waitress picked me up." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MR. LEKAN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and MR. LEKAN are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to MR. LEKAN. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on MR. LEKAN, never looking into the lens, steady. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MR. LEKAN's eyes while speaking. MR. LEKAN looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (commanding): steady eyes that do not blink away, the jaw set, the chin lifted; MR. LEKAN (cornered and desperate): eyes wide and wet, searching the other person's face, brows pulled up.
-HANDS IN THIS FIRST FRAME: MR. LEKAN: he adjusts his gold watch.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada, leaning on his ivory-handled cane, standing. MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and MR. LEKAN both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, MR. LEKAN.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: calm and determined, steady eyes, chin lifted. Chief holds his cane.
+  - MR. LEKAN: pleading, eyes searching the other person's face.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -821,18 +775,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.21 | Led away | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MR. LEKAN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Two police officers leading Lekan out past the tall windows, his face visible in profile.
-CONTINUITY: this frame comes straight after: He turns away. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MR. LEKAN's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Two police officers lead Lekan out toward the doors on the LEFT. Lekan defeated. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan's hands are empty, his arms held by the police officers.
-FACES (real human expression in this exact frame): MR. LEKAN (defeated): steady eyes that do not blink away, the jaw set, the chin lifted.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: MR. LEKAN: heavy-set Nigerian man, dark skin, round face, receding short hair, thin moustache, gold-rimmed rectangular glasses, gold watch, gold ring; wearing a black agbada with silver embroidery, holding a remote and three forms.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Two police officers leading Lekan out past the tall windows, his face visible in profile..
+- POSITIONS: Two police officers lead Lekan out toward the doors on the LEFT. Lekan defeated.
+- PEOPLE IN THE IMAGE: only MR. LEKAN.
+- EXPRESSIONS AND HANDS:
+  - MR. LEKAN: calm and determined, steady eyes, chin lifted. Lekan's hands are empty, his arms held by the police officers.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -852,19 +804,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.22 | "All in favour?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Chief at the head of the table facing the board and the camera. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Down below through the window, camera flashes from the reporters. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MR. LEKAN's eyes while speaking (MR. LEKAN is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan's hands are empty, his arms held by the police officers.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: both hands resting on top of his ivory cane.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada, leaning on his ivory-handled cane, standing.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Chief at the head of the table facing the board and the camera..
+- POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: smiling warmly, eyes bright.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -890,15 +839,13 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.23 | Applause | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: The board members standing and applauding around the long table.
-STAGING (keep exactly; this wins over anything above if different): Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan's hands are empty, his arms held by the police officers.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
+FRAMING: The board members standing and applauding around the long table.
+POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -916,19 +863,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.24 | "You WALKED." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. FEMI and CHIEF ADENUGA are both fully visible, faces clearly seen in three-quarter profile, looking at each other; FEMI is speaking to CHIEF ADENUGA. MOMENT DETAILS (use these details, but the framing above decides the camera): Femi hugging his grandfather hard like a little boy, Femi's face visible over Chief's shoulder, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Board members stand one by one and applaud. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into CHIEF ADENUGA's eyes while speaking. CHIEF ADENUGA looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan's hands are empty, his arms held by the police officers.
-FACES (real human expression in this exact frame): FEMI (angry): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down; CHIEF ADENUGA (angry): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: both hands resting on top of his ivory cane.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a navy three-piece suit. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada, leaning on his ivory-handled cane, standing.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, FEMI and CHIEF ADENUGA both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears.
+- PEOPLE IN THE IMAGE: only FEMI, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - FEMI: stern and angry, jaw tight, eyes hard.
+  - CHIEF ADENUGA: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -952,19 +897,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 30.25 | "She walked me." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief looking over Femi's shoulder toward Ireti standing by the door, Chief face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Chief pats his back. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Lekan's hands are empty, his arms held by the police officers.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (tender): soft eyes, a small warm smile, the face relaxed and open; IRETI at the very start of the moment, BEFORE she changes (the change comes later, in image 2): lips pressed together, tears welling up, a shaky breath.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: both hands resting on top of his ivory cane; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada, leaning on his ivory-handled cane, standing. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a simple neat navy dress.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 30.9]
+(Upload the image you made for shot 30.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: gentle and warm, soft eyes.
+  - IRETI: at the start of the moment, the feeling just beginning: crying softly.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -985,8 +928,7 @@ LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, m
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: IRETI becomes crying]
-(Make this straight after the image for shot 30.25, in the same ChatGPT chat.)
-Edit the image you just made for shot 30.25. Keep EVERYTHING exactly the same: the same people with the same faces, the same place, the same positions, the same clothes, props, light, colour and camera angle. Change ONLY IRETI's face and body to show this moment (0:05 in the clip: Ireti smiles through tears by the door. Slow fade.): eyes red and wet with happy tears, tears shining on the cheeks, a smile breaking through the tears. IRETI still looks at the same person or thing as before, never into the lens. Nothing else in the image changes. Photorealistic film still, natural matte skin, muted cinematic grade, same as the first image.
+The same image as shot 30.25, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except IRETI's expression: eyes red and wet with happy tears, smiling through them. IRETI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (eyes red and wet with happy tears), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 

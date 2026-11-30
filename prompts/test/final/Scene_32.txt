@@ -6,13 +6,12 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 32.1 | The new house | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: A beautiful new white bungalow with a red-tiled roof and a garden in Lekki, a ribbon tied across the gate, bright sun.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
+FRAMING: A beautiful new white bungalow with a red-tiled roof and a garden in Lekki, a ribbon tied across the gate, bright sun.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -29,19 +28,20 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.2 | "Your new house." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MAMA FUNMI, DAYO. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and MAMA FUNMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to MAMA FUNMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Mama Funmi stepping out of the car, healthy and glowing; Dayo beside her; Chief at the gate face turned three-quarters toward the camera, eyes on MAMA FUNMI, never looking into the lens, holding out a set of keys. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: A black car pulls up and stops. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MAMA FUNMI's eyes while speaking. MAMA FUNMI looks back at CHIEF ADENUGA. DAYO looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds a set of house keys out to Mama Funmi.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (tender): soft eyes, a small warm smile, the face relaxed and open; MAMA FUNMI (tender): soft eyes, a small warm smile, the face relaxed and open; DAYO (tender): soft eyes, a small warm smile, the face relaxed and open.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together; DAYO: his fingers fiddling with his bag strap.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane. MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a cream lace iro and buba, healthy and glowing. DAYO: slim Nigerian teenage boy, dark skin, low haircut, bright cheeky smile; wearing a brand-new university T-shirt.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (CHIEF ADENUGA, MAMA FUNMI, DAYO) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
+FRAMING: A wide two-shot showing CHIEF ADENUGA and MAMA FUNMI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Mama Funmi stepping out of the car, healthy and glowing; Dayo beside her; Chief at the gate, holding out a set of keys.
+POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful.
+PEOPLE:
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane. Chief holds a set of house keys out to Mama Funmi. Expression: gentle and warm, soft eyes.
+- MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing. Chief holds a set of house keys out to Mama Funmi. Expression: gentle and warm, soft eyes.
+- DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt. Expression: gentle and warm, soft eyes.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -65,19 +65,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.3 | "It's too much…" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Mama Funmi face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, crying and shaking her head. The face of MAMA FUNMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Mama Funmi stares, hand over her heart. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MAMA FUNMI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds a set of house keys out to Mama Funmi.
-FACES (real human expression in this exact frame): MAMA FUNMI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a cream lace iro and buba, healthy and glowing.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.2]
+(Upload the image you made for shot 32.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Mama Funmi, crying and shaking her head..
+- PEOPLE IN THE IMAGE: only MAMA FUNMI.
+- EXPRESSIONS AND HANDS:
+  - MAMA FUNMI: crying softly, tears on the cheeks. Chief holds a set of house keys out to Mama Funmi.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -100,19 +96,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.4 | "It's a debt." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over MAMA FUNMI's shoulder onto CHIEF ADENUGA's face. The back of MAMA FUNMI's head and shoulder are soft in the foreground on MAMA FUNMI's own side of the frame; CHIEF ADENUGA is in sharp focus, eyes on MAMA FUNMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on MAMA FUNMI, never looking into the lens, gentle. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She covers her mouth. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MAMA FUNMI's eyes while speaking. MAMA FUNMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds a set of house keys out to Mama Funmi.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; MAMA FUNMI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane. MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a cream lace iro and buba, healthy and glowing.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.2]
+(Upload the image you made for shot 32.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind MAMA FUNMI's shoulder: the back of MAMA FUNMI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing MAMA FUNMI, face in three-quarter view.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, MAMA FUNMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: gentle and warm, soft eyes. Chief holds a set of house keys out to Mama Funmi.
+  - MAMA FUNMI: smiling warmly, eyes bright.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -136,19 +129,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.5 | "Paid in full." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close shot of Chief writing in a small old notebook in big letters, his face visible.
-CONTINUITY: this frame comes straight after: He takes out a small old notebook. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief holds a small old notebook and a pen.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; MAMA FUNMI at the very start of the moment, BEFORE she changes (the change comes later, in image 2): a smile beginning in the eyes, shoulders relaxing.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane. MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a cream lace iro and buba, healthy and glowing.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.2]
+(Upload the image you made for shot 32.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close shot of Chief writing in a small old notebook in big letters, his face visible..
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, MAMA FUNMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: smiling warmly, eyes bright. Chief holds a small old notebook and a pen.
+  - MAMA FUNMI: at the start of the moment, the feeling just beginning: smiling warmly.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -165,8 +155,7 @@ LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, m
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:06: MAMA FUNMI becomes crying]
-(Make this straight after the image for shot 32.5, in the same ChatGPT chat.)
-Edit the image you just made for shot 32.5. Keep EVERYTHING exactly the same: the same people with the same faces, the same place, the same positions, the same clothes, props, light, colour and camera angle. Change ONLY MAMA FUNMI's face and body to show this moment (0:06 in the clip: He shows it to her; Mama Funmi laughs through tears and hugs him.): eyes red and wet with happy tears, tears shining on the cheeks, a smile breaking through the tears. MAMA FUNMI still looks at the same person or thing as before, never into the lens. Nothing else in the image changes. Photorealistic film still, natural matte skin, muted cinematic grade, same as the first image.
+The same image as shot 32.5, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except MAMA FUNMI's expression: eyes red and wet with happy tears, smiling through them. MAMA FUNMI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:06 shows clearly (eyes red and wet with happy tears), keep it and skip part B. If it does not, keep the clip above only up to 0:06, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
@@ -187,18 +176,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.6 | "Full scholarship!" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: DAYO. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Dayo holding up an admission letter, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, overjoyed. The face of DAYO is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He shows it to her; Mama Funmi laughs through tears and hugs him. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: DAYO looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Dayo holds his admission letter.
-FACES (real human expression in this exact frame): DAYO (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: DAYO: slim Nigerian teenage boy, dark skin, low haircut, bright cheeky smile; wearing a brand-new university T-shirt.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.2]
+(Upload the image you made for shot 32.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Dayo holding up an admission letter, overjoyed..
+- PEOPLE IN THE IMAGE: only DAYO.
+- EXPRESSIONS AND HANDS:
+  - DAYO: smiling warmly, eyes bright. Dayo holds his admission letter.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -223,19 +209,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.7 | "The what foundation?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, DAYO. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. IRETI and DAYO are both fully visible, faces clearly seen in three-quarter profile, looking at each other; IRETI is speaking to DAYO. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti turning to Chief, face turned three-quarters toward the camera, eyes on DAYO, never looking into the lens, surprised. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He jumps. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into DAYO's eyes while speaking. DAYO looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Dayo holds his admission letter.
-FACES (real human expression in this exact frame): IRETI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; DAYO (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset. DAYO: slim Nigerian teenage boy, dark skin, low haircut, bright cheeky smile; wearing a brand-new university T-shirt.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.2]
+(Upload the image you made for shot 32.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and DAYO both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only IRETI, DAYO.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling warmly, eyes bright.
+  - DAYO: smiling warmly, eyes bright. Dayo holds his admission letter.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -258,18 +241,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.8 | "Ask Femi." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and FEMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens, innocent; Femi leaning on the car behind him holding up both hands. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She narrows her eyes, smiling. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into FEMI's eyes while speaking. FEMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Dayo holds his admission letter.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: both hands resting on top of his ivory cane.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a white linen shirt with the sleeves rolled up and dark trousers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.2]
+(Upload the image you made for shot 32.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and FEMI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: calm and natural.
+  - FEMI: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -293,19 +274,20 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.9 | Nursing school | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Ireti in a crisp white nursing-school uniform walking through a university gate with books, face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens; Chief and Femi waving from a car.
-CONTINUITY: this frame comes straight after: Behind him, Femi holds up both hands: not me. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): University gate: Ireti walks through the gate; Chief and Femi in the car on the RIGHT waving. Proud, happy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Dayo holds his admission letter.
-FACES (real human expression in this exact frame): IRETI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; CHIEF ADENUGA (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face; FEMI (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her; CHIEF ADENUGA: both hands resting on top of his ivory cane; FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a white linen shirt with the sleeves rolled up and dark trousers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, CHIEF ADENUGA, FEMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
+FRAMING: Ireti in a crisp white nursing-school uniform walking through a university gate with books; Chief and Femi waving from a car.
+POSITIONS: University gate: Ireti walks through the gate; Chief and Femi in the car on the RIGHT waving.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset. Expression: smiling warmly, eyes bright.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane. Expression: shocked, eyes wide, lips slightly parted.
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers. Expression: shocked, eyes wide, lips slightly parted.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -325,18 +307,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.10 | Tuesday, standing | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: The mansion garden full of three hundred young people; Chief standing at the microphone with no cane, face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens, the brown puppy at his feet.
-CONTINUITY: this frame comes straight after: She turns and waves at Chief and Femi. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): The mansion garden: Chief stands at the microphone in front of the crowd, the puppy at his feet. Strong, joyful. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Dayo holds his admission letter.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. The mansion garden full of young people on a Tuesday. The mansion garden at sunset with the fountain flowing.
+FRAMING: The mansion garden full of three hundred young people; Chief standing at the microphone with no cane, the brown puppy at his feet.
+POSITIONS: The mansion garden: Chief stands at the microphone in front of the crowd, the puppy at his feet. Strong, joyful.
+PEOPLE:
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane. Expression: smiling warmly, eyes bright.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -356,15 +338,13 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.11 | The painting called "IRETI" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: The grand hall: beside the portrait of the woman in the gold gele hangs a new painting of a young woman in light-blue scrubs opening a curtain, sunlight pouring in.
-STAGING (keep exactly; this wins over anything above if different): The mansion garden: Chief stands at the microphone in front of the crowd, the puppy at his feet. Strong, joyful. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Dayo holds his admission letter.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
+FRAMING: The grand hall: beside the portrait of the woman in the gold gele hangs a new painting of a young woman in light-blue scrubs opening a curtain, sunlight pouring in.
+POSITIONS: The mansion garden: Chief stands at the microphone in front of the crowd, the puppy at his feet. Strong, joyful.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -382,18 +362,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.11x | Out to the fountain | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: The mansion garden at sunset: Ireti and Chief walking slowly together toward the flowing fountain, Chief with his cane, Ireti carrying two cups of tea.
-CONTINUITY: this frame comes straight after: Slow push in on the new painting; sunlight moves gently across the frame. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): ENTRANCE / EXIT SHOT: the character is seen walking in or walking out completely, smoothly, at a normal human pace, exactly as the timestamps say. Ireti on the LEFT; Chief on the RIGHT. Both peaceful and happy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti carries two cups of tea, then hands one to Chief; Chief walks with his cane.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: both hands resting on top of his ivory cane.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
+FRAMING: The mansion garden at sunset: Ireti and Chief walking slowly together toward the flowing fountain, Chief with his cane, Ireti carrying two cups of tea.
+POSITIONS: Ireti on the LEFT; Chief on the RIGHT. Both peaceful and happy.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset. Ireti carries two cups of tea, then hands one to Chief. Expression: calm and natural.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane. Ireti carries two cups of tea, then hands one to Chief. Expression: calm and natural.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -414,18 +393,19 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.12 | "A stupid question?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. IRETI and CHIEF ADENUGA are both fully visible, faces clearly seen in three-quarter profile, looking at each other; IRETI is speaking to CHIEF ADENUGA. MOMENT DETAILS (use these details, but the framing above decides the camera): Sunset in the garden: Ireti and Chief sitting side by side on the edge of the flowing fountain, sharing tea, Ireti face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Ireti hands Chief one of the cups of tea. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking. CHIEF ADENUGA looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti and Chief each hold a cup of tea.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Months later, bright sunny day. The mansion garden at sunset with the fountain flowing.
+FRAMING: A wide two-shot showing IRETI and CHIEF ADENUGA in their places, both faces clearly visible in three-quarter view, looking at each other; IRETI is speaking. Moment: Sunset in the garden: Ireti and Chief sitting side by side on the edge of the flowing fountain, sharing tea, Ireti.
+POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset. Ireti and Chief each hold a cup of tea. Expression: calm and natural.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane. Ireti and Chief each hold a cup of tea. Expression: calm and natural.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -449,19 +429,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.13 | "You've earned one." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over IRETI's shoulder onto CHIEF ADENUGA's face. The back of IRETI's head and shoulder are soft in the foreground on IRETI's own side of the frame; CHIEF ADENUGA is in sharp focus, eyes on IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief in the sunset, face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, smiling. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti and Chief each hold a cup of tea.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; IRETI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.12]
+(Upload the image you made for shot 32.12, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind IRETI's shoulder: the back of IRETI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing IRETI, face in three-quarter view.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: smiling. Ireti and Chief each hold a cup of tea.
+  - IRETI: smiling warmly, eyes bright.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -484,17 +460,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.14 | "What did you learn?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti in the sunset, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He sips his tea. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti and Chief each hold a cup of tea.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.12]
+(Upload the image you made for shot 32.12, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti in the sunset..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and natural. Ireti and Chief each hold a cup of tea.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -518,19 +492,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.15 | "Hope is a person." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to CHIEF ADENUGA's face): CHIEF ADENUGA and IRETI both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is about to speak, the feeling already on his face. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief in the sunset light, turning to Ireti, face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti and Chief each hold a cup of tea.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; IRETI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.12]
+(Upload the image you made for shot 32.12, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: smiling warmly, eyes bright. Ireti and Chief each hold a cup of tea.
+  - IRETI: smiling warmly, eyes bright.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -557,18 +527,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.16 | Her head on his shoulder | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Two-shot on the fountain edge: Ireti leaning her head on Chief's shoulder, his arm around her, both faces visible.
-CONTINUITY: this frame comes straight after: He smiles. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti and Chief each hold a cup of tea.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a cream agbada with his ivory cane (standing), later without the cane.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 32.12]
+(Upload the image you made for shot 32.12, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Two-shot on the fountain edge: Ireti leaning her head on Chief's shoulder, his arm around her, both faces visible..
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and natural. Ireti and Chief each hold a cup of tea.
+  - CHIEF ADENUGA: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -588,15 +555,13 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 32.17 | Final crane shot | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: High wide view of the mansion garden at sunset: two small figures on the fountain edge, a puppy running circles on the lawn, every window of the mansion glowing gold, the lagoon and Lagos beyond.
-STAGING (keep exactly; this wins over anything above if different): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti and Chief each hold a cup of tea.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate. The mansion garden full of young people on a Tuesday. The grand hall with a new painting beside the portrait. The mansion garden at sunset with the fountain flowing.
+FRAMING: High wide view of the mansion garden at sunset: two small figures on the fountain edge, a puppy running circles on the lawn, every window of the mansion glowing gold, the lagoon and Lagos beyond.
+POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.

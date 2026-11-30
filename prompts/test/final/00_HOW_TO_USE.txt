@@ -56,3 +56,12 @@ FROM SCENE 12 ONWARD (director's pass)
     This replaces the long numbered sections described in points 9, 14 and the earlier boxes for Scenes 12-32.
 17. Read these too: 01_EXPRESSION_PICTURES.txt (make once), 02_CREDITS_AND_POST_PRODUCTION.txt,
     03_20_MINUTE_TEST.txt (do this first, on Scene 16).
+18. IMAGES ARE NOW CHATGPT ONLY, WITH THE MASTER-IMAGE METHOD (Scenes 12-32). This replaces point 15.
+    - "[IMAGE PROMPT - ChatGPT: MASTER]" = the first picture of a place (the bench, the bedroom, the car...).
+      Make it first and check it well: everything at that place will copy it.
+    - "[IMAGE PROMPT - ChatGPT: EDIT of master shot X]" = upload the image you made for shot X, then paste the prompt.
+      ChatGPT keeps the place, light, props and clothes and changes only the camera, faces and hands.
+    - "[IMAGE PROMPT - ChatGPT]" with no word after it = a picture on its own (scenery, walking in or out, a phone screen).
+    - One ChatGPT chat per scene. Upload the character sheets at the start and again every 10 pictures.
+    - If a master is a close-up and a later edit needs a wide shot, ChatGPT has to invent the rest of the room.
+      Check that it still matches; if not, make the wide shot first and use it as the master instead.

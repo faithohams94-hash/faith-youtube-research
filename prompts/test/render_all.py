@@ -1472,6 +1472,79 @@ def change_image_flow(scn, s, ch):
     return (f"The same image as shot {s['id']}, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), "
             f"except {name(k)}'s expression: {face}. {name(k)} still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.")
 
+# CHATGPT MASTER-IMAGE METHOD (Scenes 12-32): the first shot at each place is the MASTER (full prompt);
+# every later shot at the same place is an EDIT of that master, so the set, light and layout never change.
+def loc_key(s):
+    if not s["who"] or re.search(r"phone screen|screen:|extreme close-up of .*phone", (s["title"] + " " + s["frame"]).lower()):
+        return None                                         # scenery and phone-screen inserts stand alone
+    if s.get("split"):
+        return "split:" + ",".join(sorted(s["who"]))
+    blk = re.sub(r"^ENTRANCE / EXIT SHOT:[^.]*\.\s*", "", s.get("_block") or "")
+    if s["id"].endswith("x") or not blk:
+        return None                                         # walking in / out: its own picture
+    low = blk.lower()
+    if low.startswith("cut to") or low.startswith("only "):
+        return "alone:" + ",".join(sorted(s["who"]))       # a cut-away to someone in their own place
+    m = re.match(r"\s*([^:;.]{3,45}):", blk)
+    if not m:
+        return "INHERIT"                                    # same place, the staging just moved on
+    key = m.group(1).strip().lower()
+    key = re.sub(r"^(back in |the )", "", key); key = re.sub(r"\s+again$", "", key)
+    return key
+
+def _positions_only(blk):
+    blk = re.sub(r"^ENTRANCE / EXIT SHOT:[^.]*\.\s*", "", blk or "")
+    sents = re.split(r"(?<=\.)\s+", blk.strip())
+    keep = [x for x in sents if not (";" in x and not re.search(r"LEFT|RIGHT|CENTRE|stand|sit|kneel|behind|beside|door|bench|wheelchair|desk|bed", x)) and not re.fullmatch(r"[A-Z][^.;]*\b(tense|warm|happy|sad|scared|hurt|steady|joy|breathless)\b[^.;]*\.", x)]
+    return " ".join(keep)
+
+def _setting_for(scn, s):
+    st = SCENES[scn]["set"]
+    key = (s.get("_block") or "").split(":")[0].lower()
+    words = [w for w in re.findall(r"[a-z']{4,}", key) if w not in ("chief's", "night", "evening", "morning")]
+    sents = re.split(r"(?<=\.)\s+", st)
+    pick = [x for x in sents[1:] if any(w in x.lower() for w in words)]
+    return (sents[0] + " " + " ".join(pick)).strip() if pick else st
+
+def chatgpt_master(scn, s):
+    txt = image_flow2(scn, s)
+    txt = txt.replace("Use my uploaded character images", "Use my uploaded character images and character sheets", 1)
+    txt = re.sub(r"(?m)^SETTING: .*$", "SETTING: " + _flow_clean(_setting_for(scn, s)).replace("\\", ""), txt, count=1)
+    txt = re.sub(r"(?m)^POSITIONS: .*$", lambda m_: "POSITIONS: " + _flow_clean(_positions_only(s.get("_block"))), txt, count=1)
+    return ("MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.\n" + txt
+            + "\nKeep everyone's face, hair, clothes and body build exactly as in my uploaded character images.")
+
+def chatgpt_edit(scn, s, master):
+    who = s["who"]
+    if s.get("_cover"):
+        S, P, cov = s["_speaker"], s["_partner"], s["_cover"]
+        framing = {"WIDE": f"the same wide two-shot, {name(S)} and {name(P)} both fully visible, faces in three-quarter view, looking at each other",
+                   "PUSH": f"a two-shot of {name(S)} and {name(P)}, both faces in three-quarter view, looking at each other",
+                   "CLOSE": f"a closer camera on {name(S)}'s face and shoulders (medium close-up), face in three-quarter view, looking at {name(P)} just out of frame; the background stays the same, just softer",
+                   "OTS": f"the camera moved behind {name(P)}'s shoulder: the back of {name(P)}'s head and shoulder soft in the foreground, {name(S)} in sharp focus facing {name(P)}, face in three-quarter view"}[cov]
+    else:
+        framing = _flow_clean(s["frame"])
+    rows, used = [], set()
+    for k in who:
+        st = _flow_state(s, k)
+        st = "; ".join(c for c in st.split("; ") if c and c not in used and not re.search(r"\bwears?\b", c.lower()))
+        used.update(st.split("; "))
+        face = _flow_face(s, k)
+        if s.get("_red_eyes") == k:
+            face += ", eyes still red and wet from crying a moment ago"
+        rows.append(f"- {name(k)}: {face}." + (f" {st[:1].upper() + st[1:]}." if st else ""))
+    blk = _positions_only(s.get("_block"))
+    if blk == _positions_only(master.get("_block")):
+        blk = ""                                            # nobody has moved since the master
+    return (f"(Upload the image you made for shot {master['id']}, then paste this.)\n"
+            f"Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, "
+            f"the same background, the same props, the same light and colours, and the same side of the frame for each person.\n"
+            f"Change only:\n- CAMERA: {framing}.\n"
+            + (f"- POSITIONS: {_flow_clean(blk)}\n" if blk else "")
+            + (f"- PEOPLE IN THE IMAGE: only {', '.join(name(k) for k in who)}.\n" if set(who) != set(master['who']) else "")
+            + "- EXPRESSIONS AND HANDS:\n" + "\n".join("  " + r for r in rows) + "\n"
+            + "Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.")
+
 def main():
     out = HERE / "final"; out.mkdir(exist_ok=True)
     total = 0
@@ -1503,15 +1576,26 @@ def main():
             missing = [i for i in ids if i not in frozen and "NO NEW IMAGE" not in next(x for x in shots if x["id"] == i)["start"]]
             assert not missing, ("scene with locked images got a shot that needs a new image", scn, missing)
             print("   locked images; old shots no longer used:", [i for i in frozen if i not in ids])
+        masters, last_key = {}, None
         for s in shots:
             if frozen is not None:
                 img = (f"\n[IMAGE PROMPT - LOCKED: same as before, do NOT make a new image if you already have it]\n{frozen[s['id']]}\n"
                        if s["id"] in frozen else
                        f"\n[IMAGE - NO NEW IMAGE FOR THIS SHOT]\n{s['start']}. Upload that frame/image to Grok as the start image.\n")
-            elif 15 <= int(scn) <= 24:
-                if int(scn) >= 12 and s["who"] and s.get("timeline"):
+            elif int(scn) >= 12:
+                if s["who"] and s.get("timeline"):
                     image(scn, s)                                  # sets the hand/busy flags used below
-                img = f"\n[IMAGE PROMPT - Google Flow (also works in ChatGPT)]\n{image_flow2(scn, s)}\n"
+                key = loc_key(s)
+                if key == "INHERIT":
+                    key = last_key
+                if s["id"].endswith("r") and last_key:
+                    key = last_key                                 # a reaction shot happens where the line was said
+                if key and key in masters:
+                    img = f"\n[IMAGE PROMPT - ChatGPT: EDIT of master shot {masters[key]['id']}]\n{chatgpt_edit(scn, s, masters[key])}\n"
+                else:
+                    if key: masters[key] = s
+                    img = f"\n[IMAGE PROMPT - ChatGPT{': MASTER' if key else ''}]\n{chatgpt_master(scn, s) if key else image_flow2(scn, s)}\n"
+                last_key = key or last_key
             else:
                 img = f"\n[IMAGE PROMPT - ChatGPT or Google Flow]\n{policy_safe(scn, image(scn, s))}\n"
             ch = s.get("_change")
@@ -1519,7 +1603,7 @@ def main():
                        + img
                        + f"\n[VIDEO PROMPT - Grok]\n{video(scn, s)}\n")
             if ch:
-                txt.append(f"\n[IMAGE PROMPT 2 - THE CHANGE OF REACTION at {_ts(ch['at'])}: {name(ch['who']).upper()} becomes {ch['kind'].lower()}]\n{change_image_flow(scn, s, ch) if 15 <= int(scn) <= 24 else policy_safe(scn, change_image(scn, s, ch))}\n"
+                txt.append(f"\n[IMAGE PROMPT 2 - THE CHANGE OF REACTION at {_ts(ch['at'])}: {name(ch['who']).upper()} becomes {ch['kind'].lower()}]\n{change_image_flow(scn, s, ch) if int(scn) >= 12 else policy_safe(scn, change_image(scn, s, ch))}\n"
                            f"\nHOW TO USE IMAGE 2: first make the clip above from image 1. If the change at {_ts(ch['at'])} shows clearly ({ch['face'].split(':')[0].split(',')[0]}), keep it and skip part B. "
                            f"If it does not, keep the clip above only up to {_ts(ch['at'])}, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.\n"
                            f"\n[VIDEO PROMPT - Grok - PART B, from image 2 ({ch['end'] - ch['at']} seconds)]\n{change_video(scn, s, ch)}\n")

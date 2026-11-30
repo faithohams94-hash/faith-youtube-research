@@ -6,13 +6,12 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 28.1 | Abuja | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: Aerial view of Abuja in daylight: wide roads, Aso Rock in the distance, a sleek glass office tower.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
+FRAMING: Aerial view of Abuja in daylight: wide roads, Aso Rock in the distance, a sleek glass office tower.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -28,19 +27,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.1x | Ireti walks into Segun's office | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, FEMI, SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Segun's office in Abuja: Femi leading Ireti in through the door; Segun at his desk on the RIGHT, looking up; a chair waiting across the desk.
-CONTINUITY: this frame comes straight after: Slow drone glide toward the glass tower; traffic moves on wide roads. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): ENTRANCE / EXIT SHOT: the character is seen walking in or walking out completely, smoothly, at a normal human pace, exactly as the timestamps say. Femi opens the door on the LEFT and Ireti walks in; Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk; Femi stands by the window. Ireti nervous but upright; Segun curious; Femi encouraging. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): IRETI (nervous but upright): eyes darting, brows raised and pulled together, lips pressed tight; FEMI (encouraging): eyes darting, brows raised and pulled together, lips pressed tight; SEGUN (curious): eyebrows lifting slightly, the head tilting, the eyes narrowing in thought.
-HANDS IN THIS FIRST FRAME: SEGUN: one hand rubbing his forehead.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie. SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images for the people in this shot (IRETI, FEMI, SEGUN) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
+FRAMING: Segun's office in Abuja: Femi leading Ireti in through the door; Segun at his desk on the RIGHT, looking up; a chair waiting across the desk.
+POSITIONS: Femi opens the door on the LEFT and Ireti walks in; Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk; Femi stands by the window.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing her one good dress, a simple neat navy dress. Expression: worried and uneasy, brows drawn together, lips pressed tight.
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie. Expression: worried and uneasy, brows drawn together, lips pressed tight.
+- SEGUN: a middle-aged man with short hair and a full beard with some grey, wearing a charcoal suit and brown paisley tie. Segun's watch is on his wrist. Expression: curious, head slightly tilted.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -61,19 +59,20 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.2 | "Is he okay?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: SEGUN, IRETI, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Segun at his desk checking his watch, face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens; Ireti sitting across from him; Femi by the window; a wall screen showing Kunle and Lola. The face of SEGUN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Ireti sits down in the chair across the desk; Femi goes to stand by the window. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: SEGUN looks directly into IRETI's eyes while speaking. IRETI looks back at SEGUN. FEMI looks back at SEGUN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office: Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk on the LEFT; Femi stands by the window behind Ireti; the big wall screen with Kunle and Lola is on the wall behind Segun. Everyone seated stays seated. Segun busy and dismissive, then shaken; Ireti calm and firm; Femi tense. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): SEGUN (busy and dismissive, then shaken): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; IRETI (calm and firm): steady eyes that do not blink away, the jaw set, the chin lifted; FEMI (tense): eyes darting, brows raised and pulled together, lips pressed tight.
-HANDS IN THIS FIRST FRAME: SEGUN: he adjusts his tie; IRETI: her hands folded in front of her; FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (SEGUN, IRETI, FEMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond.
+FRAMING: Segun at his desk checking his watch; Ireti sitting across from him; Femi by the window; a wall screen showing Kunle and Lola.
+POSITIONS: Segun's office: Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk on the LEFT; Femi stands by the window behind Ireti; the big wall screen with Kunle and Lola is on the wall behind Segun. Everyone seated stays seated.
+PEOPLE:
+- SEGUN: a middle-aged man with short hair and a full beard with some grey, wearing a charcoal suit and brown paisley tie. Segun's watch is on his wrist. Expression: cold and distant, a very still face, eyes narrowed.
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing her one good dress, a simple neat navy dress. Expression: calm and determined, steady eyes, chin lifted.
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie. Expression: worried and uneasy, brows drawn together, lips pressed tight.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -98,19 +97,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.3 | "Not okay for ten years." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. IRETI and SEGUN are both fully visible, faces clearly seen in three-quarter profile, looking at each other; IRETI is speaking to SEGUN. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti face turned three-quarters toward the camera, eyes on SEGUN, never looking into the lens, calm and firm. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into SEGUN's eyes while speaking. SEGUN looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office: Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk on the LEFT; Femi stands by the window behind Ireti; the big wall screen with Kunle and Lola is on the wall behind Segun. Everyone seated stays seated. Segun busy and dismissive, then shaken; Ireti calm and firm; Femi tense. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): IRETI (calm and firm): steady eyes that do not blink away, the jaw set, the chin lifted; SEGUN (busy and dismissive, then shaken): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist; SEGUN: one hand rubbing his forehead.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress. SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and SEGUN both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only IRETI, SEGUN.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and determined, steady eyes, chin lifted.
+  - SEGUN: cold and distant, a very still face, eyes narrowed. Segun's watch is on his wrist.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -134,18 +130,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.3r | Reaction: SEGUN | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of SEGUN reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: She holds his gaze. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: SEGUN's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Segun's office: Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk on the LEFT; Femi stands by the window behind Ireti; the big wall screen with Kunle and Lola is on the wall behind Segun. Everyone seated stays seated. Segun busy and dismissive, then shaken; Ireti calm and firm; Femi tense. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): SEGUN (busy and dismissive, then shaken): steady eyes that do not blink away, the jaw set, the chin lifted.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of SEGUN reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only SEGUN.
+- EXPRESSIONS AND HANDS:
+  - SEGUN: calm and determined, steady eyes, chin lifted. Segun's watch is on his wrist.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -165,19 +158,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.4 | Kunle: "He's just old." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: KUNLE. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Kunle in his bank office in Port Harcourt, sitting at his desk in his dark pinstripe suit, talking to the laptop on his desk on a video call, face clearly visible. The face of KUNLE is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: SEGUN's face and body react: chin lifted, steady eyes that do not blink away, one slow deep breath, a still, upright posture. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: KUNLE looks directly into IRETI's eyes while speaking (IRETI is just off-camera, exactly where the previous shot placed her). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Cut to Kunle alone at his desk in his Port Harcourt bank office, on a video call with his laptop. Flat, dismissive. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): KUNLE (cold): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised.
-HANDS IN THIS FIRST FRAME: KUNLE: the free hand resting at his side, the other hand holding the phone at the ear.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: KUNLE: big Nigerian man, dark brown skin, clean bald head, dark rectangular glasses, neat goatee; wearing a dark pinstripe suit and blue tie (on screen).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the person in this shot (KUNLE) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond.
+FRAMING: Kunle in his bank office in Port Harcourt, sitting at his desk in his dark pinstripe suit, talking to the laptop on his desk on a video call, face clearly visible.
+POSITIONS: Cut to Kunle alone at his desk in his Port Harcourt bank office, on a video call with his laptop. Flat, dismissive.
+PEOPLE:
+- KUNLE: a big man with a clean bald head, dark rectangular glasses and a neat goatee, wearing a dark pinstripe suit and blue tie (on screen). Expression: cold and distant, a very still face, eyes narrowed.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -204,19 +196,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.5 | "He pushes you away first." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti face turned three-quarters toward the camera, eyes on KUNLE, never looking into the lens, firm and respectful. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He looks away from the screen. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into KUNLE's eyes while speaking (KUNLE is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window behind Ireti. Segun shaken; Ireti calm and firm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): IRETI (calm and firm): steady eyes that do not blink away, the jaw set, the chin lifted.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, firm and respectful..
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window behind Ireti.
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and determined, steady eyes, chin lifted.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -239,19 +228,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.6 | "Every Sunday for ten years" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti face turned three-quarters toward the camera, eyes on KUNLE, never looking into the lens, emotional. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Silence. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into KUNLE's eyes while speaking (KUNLE is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window behind Ireti. Segun shaken; Ireti calm and firm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): IRETI (calm and firm): steady eyes that do not blink away, the jaw set, the chin lifted.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, emotional..
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window behind Ireti.
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and determined, steady eyes, chin lifted.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -275,18 +261,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.7 | Lola: "Every Sunday?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: LOLA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Lola in her London living room, sitting on a sofa in her burgundy blazer, talking to a laptop on a video call, her hand going to her mouth, face clearly visible. The face of LOLA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She looks at each of them. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: LOLA looks directly into IRETI's eyes while speaking (IRETI is just off-camera, exactly where the previous shot placed her). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Cut to Lola alone on her sofa in her London living room, on a video call with her laptop. Shaken. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): LOLA at the very start of the moment, BEFORE she changes (the change comes later, in image 2): lips pressed together, tears welling up, a shaky breath.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: LOLA: full-figured Nigerian woman, brown skin, big voluminous dark wavy hair, polished makeup, gold drop earrings; wearing a burgundy blazer (on screen).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the person in this shot (LOLA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond.
+FRAMING: Lola in her London living room, sitting on a sofa in her burgundy blazer, talking to a laptop on a video call, her hand going to her mouth, face clearly visible.
+POSITIONS: Cut to Lola alone on her sofa in her London living room, on a video call with her laptop. Shaken.
+PEOPLE:
+- LOLA: a middle-aged woman with big, voluminous dark wavy hair and gold drop earrings, wearing a burgundy blazer (on screen). Expression: at the start of the moment, the feeling just beginning: crying softly.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -306,8 +292,7 @@ LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, m
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: LOLA becomes crying]
-(Make this straight after the image for shot 28.7, in the same ChatGPT chat.)
-Edit the image you just made for shot 28.7. Keep EVERYTHING exactly the same: the same people with the same faces, the same place, the same positions, the same clothes, props, light, colour and camera angle. Change ONLY LOLA's face and body to show this moment (0:05 in the clip: Her eyes fill with tears.): the eyes turning red and glistening, tears gathering on the lower lids but not yet falling, the lips pressed together, the chin starting to tremble. LOLA still looks at the same person or thing as before, never into the lens. Nothing else in the image changes. Photorealistic film still, natural matte skin, muted cinematic grade, same as the first image.
+The same image as shot 28.7, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except LOLA's expression: eyes turning red and glistening, tears gathering but not falling. LOLA still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (the eyes turning red and glistening), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
@@ -328,19 +313,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.8 | "Every Sunday, nobody comes." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti face turned three-quarters toward the camera, eyes on LOLA, never looking into the lens. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Her eyes fill with tears. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into LOLA's eyes while speaking (LOLA is just off-camera, exactly where the previous shot placed her). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Ireti emotional; Segun guilty. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): IRETI (emotional): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti..
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window.
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: sad, eyes glistening, brows drawn together.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -365,18 +347,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.9 | "One minute and twelve seconds." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to IRETI's face): IRETI and SEGUN both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; IRETI is about to speak, the feeling already on her face. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti face turned three-quarters toward the camera, eyes on SEGUN, never looking into the lens, looking at Segun. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She turns to Segun. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into SEGUN's eyes while speaking. SEGUN looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Ireti emotional; Segun guilty. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist; SEGUN: one hand rubbing his forehead.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress. SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of IRETI and SEGUN, both faces in three-quarter view, looking at each other.
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window.
+- PEOPLE IN THE IMAGE: only IRETI, SEGUN.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and natural.
+  - SEGUN: calm and natural. Segun's watch is on his wrist.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -401,19 +382,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.10 | After-action: Segun sits back | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Segun face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens, slowly sitting back in shock.
-CONTINUITY: this frame comes straight after: She holds his eyes. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: SEGUN's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Ireti emotional; Segun guilty. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): SEGUN at the very start of the moment, BEFORE he changes (the change comes later, in image 2): the body freezing, eyes widening.
-HANDS IN THIS FIRST FRAME: SEGUN: one hand rubbing his forehead.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Segun, slowly sitting back in shock..
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window.
+- PEOPLE IN THE IMAGE: only SEGUN.
+- EXPRESSIONS AND HANDS:
+  - SEGUN: at the start of the moment, the feeling just beginning: shocked. Segun's watch is on his wrist.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -430,8 +408,7 @@ LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, m
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: SEGUN becomes shocked]
-(Make this straight after the image for shot 28.10, in the same ChatGPT chat.)
-Edit the image you just made for shot 28.10. Keep EVERYTHING exactly the same: the same people with the same faces, the same place, the same positions, the same clothes, props, light, colour and camera angle. Change ONLY SEGUN's face and body to show this moment (0:05 in the clip: He looks at Femi; his face falls.): the face now frozen in shock: eyes wide open, the mouth slightly open, the colour gone from the face, a hand at the mouth or chest. SEGUN still looks at the same person or thing as before, never into the lens. Nothing else in the image changes. Photorealistic film still, natural matte skin, muted cinematic grade, same as the first image.
+The same image as shot 28.10, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except SEGUN's expression: now shocked, eyes wide, lips parted. SEGUN still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (the face now frozen in shock), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
@@ -452,18 +429,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.11 | "We thought he was just old." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: SEGUN, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. SEGUN and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; SEGUN is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Segun, hoarse. The face of SEGUN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He looks at Femi; his face falls. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: SEGUN looks directly into IRETI's eyes while speaking. IRETI looks back at SEGUN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Ireti emotional; Segun guilty. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-HANDS IN THIS FIRST FRAME: SEGUN: he adjusts his tie; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, SEGUN and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window.
+- PEOPLE IN THE IMAGE: only SEGUN, IRETI.
+- EXPRESSIONS AND HANDS:
+  - SEGUN: calm and natural. Segun's watch is on his wrist.
+  - IRETI: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -487,19 +463,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.12 | "He's waiting." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over SEGUN's shoulder onto IRETI's face. The back of SEGUN's head and shoulder are soft in the foreground on SEGUN's own side of the frame; IRETI is in sharp focus, eyes on SEGUN. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti face turned three-quarters toward the camera, eyes on SEGUN, never looking into the lens, soft. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He looks down. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into SEGUN's eyes while speaking. SEGUN looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Ireti emotional; Segun guilty. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): IRETI (emotional): soft eyes, a small warm smile, the face relaxed and open; SEGUN (guilty): soft eyes, a small warm smile, the face relaxed and open.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist; SEGUN: one hand rubbing his forehead.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress. SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind SEGUN's shoulder: the back of SEGUN's head and shoulder soft in the foreground, IRETI in sharp focus facing SEGUN, face in three-quarter view.
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window.
+- PEOPLE IN THE IMAGE: only IRETI, SEGUN.
+- EXPRESSIONS AND HANDS:
+  - IRETI: gentle and warm, soft eyes.
+  - SEGUN: gentle and warm, soft eyes. Segun's watch is on his wrist.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -523,18 +497,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.13 | "…Oh." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: SEGUN, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. SEGUN and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; SEGUN is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Segun face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, his voice cracking. The face of SEGUN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: SEGUN looks directly into IRETI's eyes while speaking. IRETI looks back at SEGUN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Ireti emotional; Segun guilty. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-HANDS IN THIS FIRST FRAME: SEGUN: he adjusts his tie; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, SEGUN and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window.
+- PEOPLE IN THE IMAGE: only SEGUN, IRETI.
+- EXPRESSIONS AND HANDS:
+  - SEGUN: calm and natural. Segun's watch is on his wrist.
+  - IRETI: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -557,19 +530,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.14 | The plot | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to IRETI's face): IRETI and SEGUN both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; IRETI is about to speak, the feeling already on her face. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti face turned three-quarters toward the camera, eyes on SEGUN, never looking into the lens, serious. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: His eyes fill. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into SEGUN's eyes while speaking. SEGUN looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Ireti emotional; Segun guilty. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): IRETI (emotional): steady eyes that do not blink away, the jaw set, the chin lifted; SEGUN (guilty): steady eyes that do not blink away, the jaw set, the chin lifted.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist; SEGUN: one hand rubbing his forehead.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress. SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of IRETI and SEGUN, both faces in three-quarter view, looking at each other.
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window.
+- PEOPLE IN THE IMAGE: only IRETI, SEGUN.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and determined, steady eyes, chin lifted.
+  - SEGUN: calm and determined, steady eyes, chin lifted. Segun's watch is on his wrist.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -594,17 +565,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.14r | Reaction: SEGUN | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of SEGUN reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: Silence. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: SEGUN's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Ireti emotional; Segun guilty. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of SEGUN reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window.
+- PEOPLE IN THE IMAGE: only SEGUN.
+- EXPRESSIONS AND HANDS:
+  - SEGUN: calm and natural. Segun's watch is on his wrist.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -624,19 +594,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.15 | Kunle: "Proxy forms" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: KUNLE. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Kunle in his bank office, sitting up sharply at his desk, talking to his laptop on the video call, face clearly visible. The face of KUNLE is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: SEGUN's face and body react: a visible change in the eyes, a breath, a small movement of the head. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: KUNLE looks directly into IRETI's eyes while speaking (IRETI is just off-camera, exactly where the previous shot placed her). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Cut to Kunle alone at his desk in his bank office, on the video call. Horrified. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): KUNLE (angry): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: KUNLE: the free hand resting at his side, the other hand holding the phone at the ear.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: KUNLE: big Nigerian man, dark brown skin, clean bald head, dark rectangular glasses, neat goatee; wearing a dark pinstripe suit and blue tie (on screen).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.4]
+(Upload the image you made for shot 28.4, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Kunle in his bank office, sitting up sharply at his desk, talking to his laptop on the video call, face clearly visible..
+- POSITIONS: Cut to Kunle alone at his desk in his bank office, on the video call. Horrified.
+- EXPRESSIONS AND HANDS:
+  - KUNLE: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -662,18 +628,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.16 | Lola: "I signed it." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: LOLA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Lola in her London living room, talking to her laptop on the video call, horrified, face clearly visible. The face of LOLA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He looks horrified. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: LOLA looks directly into KUNLE's eyes while speaking (KUNLE is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Cut to Lola alone on her sofa in London, on the video call. Ashamed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): LOLA (sad): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: LOLA: full-figured Nigerian woman, brown skin, big voluminous dark wavy hair, polished makeup, gold drop earrings; wearing a burgundy blazer (on screen).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.7]
+(Upload the image you made for shot 28.7, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Lola in her London living room, talking to her laptop on the video call, horrified, face clearly visible..
+- POSITIONS: Cut to Lola alone on her sofa in London, on the video call. Ashamed.
+- EXPRESSIONS AND HANDS:
+  - LOLA: sad, eyes glistening, brows drawn together.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -697,18 +660,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.17 | "We all signed it." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Segun face turned three-quarters toward the camera, eyes on LOLA, never looking into the lens, closing his eyes. The face of SEGUN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She shakes her head, ashamed. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: SEGUN looks directly into LOLA's eyes while speaking (LOLA is just off-camera, exactly where the previous shot placed her). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Guilty, then determined. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): SEGUN (sad): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Segun, closing his eyes..
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Guilty, then determined.
+- PEOPLE IN THE IMAGE: only SEGUN.
+- EXPRESSIONS AND HANDS:
+  - SEGUN: sad, eyes glistening, brows drawn together. Segun's watch is on his wrist.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -731,19 +692,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.18 | "Sign the revocation." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, SEGUN. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. FEMI and SEGUN are both fully visible, faces clearly seen in three-quarter profile, looking at each other; FEMI is speaking to SEGUN. MOMENT DETAILS (use these details, but the framing above decides the camera): Femi turning from the window, face turned three-quarters toward the camera, eyes on SEGUN, never looking into the lens, firm. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He opens his eyes, ashamed. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into SEGUN's eyes while speaking. SEGUN looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Guilty, then determined. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): FEMI (determined): steady eyes that do not blink away, the jaw set, the chin lifted; SEGUN (determined): steady eyes that do not blink away, the jaw set, the chin lifted.
-HANDS IN THIS FIRST FRAME: FEMI: he pushes his glasses up with one finger; SEGUN: one hand rubbing his forehead.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie. SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, FEMI and SEGUN both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Guilty, then determined.
+- PEOPLE IN THE IMAGE: only FEMI, SEGUN.
+- EXPRESSIONS AND HANDS:
+  - FEMI: calm and determined, steady eyes, chin lifted.
+  - SEGUN: calm and determined, steady eyes, chin lifted. Segun's watch is on his wrist.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -768,19 +727,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.19 | "We'll sign." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: SEGUN, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over FEMI's shoulder onto SEGUN's face. The back of FEMI's head and shoulder are soft in the foreground on FEMI's own side of the frame; SEGUN is in sharp focus, eyes on FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Segun standing up at his desk, face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens. The face of SEGUN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: SEGUN looks directly into FEMI's eyes while speaking. FEMI looks back at SEGUN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun now stands up behind his desk on the RIGHT; Ireti still seated on the LEFT; Femi by the window. Segun guilty and determined. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): SEGUN (guilty and determined): steady eyes that do not blink away, the jaw set, the chin lifted.
-HANDS IN THIS FIRST FRAME: SEGUN: he adjusts his tie; FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind FEMI's shoulder: the back of FEMI's head and shoulder soft in the foreground, SEGUN in sharp focus facing FEMI, face in three-quarter view.
+- POSITIONS: Segun now stands up behind his desk on the RIGHT; Ireti still seated on the LEFT; Femi by the window. Segun guilty and determined.
+- PEOPLE IN THE IMAGE: only SEGUN, FEMI.
+- EXPRESSIONS AND HANDS:
+  - SEGUN: calm and determined, steady eyes, chin lifted. Segun's watch is on his wrist.
+  - FEMI: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -803,19 +760,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.20 | "Let us come ourselves." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: SEGUN, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. SEGUN and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; SEGUN is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Segun face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, eyes wet, speaking to Ireti. The face of SEGUN is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He turns to Ireti. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: SEGUN looks directly into IRETI's eyes while speaking. IRETI looks back at SEGUN. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Segun now stands up behind his desk on the RIGHT; Ireti still seated on the LEFT; Femi by the window. Segun guilty and determined. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): SEGUN (guilty and determined): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle; IRETI (sad): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-HANDS IN THIS FIRST FRAME: SEGUN: he adjusts his tie; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: SEGUN: fit Nigerian man, brown skin, short hair, full beard with grey, serious frown; wearing a charcoal suit and brown paisley tie. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, SEGUN and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Segun now stands up behind his desk on the RIGHT; Ireti still seated on the LEFT; Femi by the window. Segun guilty and determined.
+- PEOPLE IN THE IMAGE: only SEGUN, IRETI.
+- EXPRESSIONS AND HANDS:
+  - SEGUN: sad, eyes glistening, brows drawn together. Segun's watch is on his wrist.
+  - IRETI: sad, eyes glistening, brows drawn together.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -841,17 +796,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.20r | Reaction: IRETI | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of IRETI reacting to what SEGUN just said, face clearly visible in three-quarter view, eyes on SEGUN just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: Ireti nods. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Segun now stands up behind his desk on the RIGHT; Ireti still seated on the LEFT; Femi by the window. Segun guilty and determined. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.2]
+(Upload the image you made for shot 28.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of IRETI reacting to what SEGUN just said, face clearly visible in three-quarter view, eyes on SEGUN just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- POSITIONS: Segun now stands up behind his desk on the RIGHT; Ireti still seated on the LEFT; Femi by the window. Segun guilty and determined.
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -871,19 +825,19 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.21 | Into the Abuja sun | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. FEMI and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; FEMI is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Outside the tower in bright sun: Ireti walking out, Femi following her, Femi face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: IRETI's face and body react: a visible change in the eyes, a breath, a small movement of the head. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into IRETI's eyes while speaking. IRETI looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Outside the tower: Ireti and Femi walk side by side toward the camera, Ireti on the LEFT, Femi on the RIGHT. Femi amazed; Ireti calm and kind. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): FEMI (amazed): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; IRETI (calm and kind): soft eyes, a small warm smile, the face relaxed and open.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (FEMI, IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Outside: the tower entrance in strong sun.
+FRAMING: A wide two-shot showing FEMI and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; FEMI is speaking. Moment: Outside the tower in bright sun: Ireti walking out, Femi following her, Femi.
+POSITIONS: Outside the tower: Ireti and Femi walk side by side toward the camera, Ireti on the LEFT, Femi on the RIGHT.
+PEOPLE:
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie. Expression: smiling warmly, eyes bright.
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing her one good dress, a simple neat navy dress. Expression: gentle and warm, soft eyes.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -908,19 +862,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.22 | "Every family needs one." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over FEMI's shoulder onto IRETI's face. The back of FEMI's head and shoulder are soft in the foreground on FEMI's own side of the frame; IRETI is in sharp focus, eyes on FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti in the bright sun, face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens, smiling. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into FEMI's eyes while speaking. FEMI looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Outside the tower: Ireti and Femi walk side by side toward the camera, Ireti on the LEFT, Femi on the RIGHT. Femi amazed; Ireti calm and kind. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-FACES (real human expression in this exact frame): IRETI (calm and kind): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; FEMI (amazed): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist; FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing her one good dress, a simple neat navy dress. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.21]
+(Upload the image you made for shot 28.21, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind FEMI's shoulder: the back of FEMI's head and shoulder soft in the foreground, IRETI in sharp focus facing FEMI, face in three-quarter view.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling.
+  - FEMI: smiling warmly, eyes bright.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -944,17 +894,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 28.22r | Reaction: FEMI | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of FEMI reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: Femi looks at her as if seeing the whole story for the first time. Slow fade. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Outside the tower: Ireti and Femi walk side by side toward the camera, Ireti on the LEFT, Femi on the RIGHT. Femi amazed; Ireti calm and kind. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti wears her one good navy dress; Segun's watch is on his wrist.
-SETTING (identical in every shot of this scene): Abuja in bright daytime: wide roads, Aso Rock in the distance, a sleek glass office tower. Segun's office: a big desk, a large wall screen showing two video-call windows (Kunle in a Port Harcourt bank office, Lola in a London living room), a tall window with Abuja beyond. Outside: the tower entrance in strong sun.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 28.21]
+(Upload the image you made for shot 28.21, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of FEMI reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.

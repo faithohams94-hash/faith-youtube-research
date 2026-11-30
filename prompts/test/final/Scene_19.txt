@@ -6,7 +6,7 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 19.1 | The medical van | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
 FRAMING: A white medical van parked in the mansion driveway, portable scan equipment being wheeled up a ramp into the house.
@@ -28,7 +28,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.1x | Dr. Hassan arrives | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (FEMI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
@@ -59,10 +59,11 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.2 | The new scans | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (DR. HASSAN BELLO, FEMI, IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
+Use my uploaded character images and character sheets for the people in this shot (DR. HASSAN BELLO, FEMI, IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
 FRAMING: A wide two-shot showing DR. HASSAN BELLO and FEMI in their places, both faces clearly visible in three-quarter view, looking at each other; DR. HASSAN BELLO is speaking. Moment: the bedroom: Dr. Hassan clipping scans onto a lightbox; Femi beside him with sleeves rolled up; Ireti by the wall; Chief in his wheelchair with arms folded.
 POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
 PEOPLE:
@@ -72,6 +73,7 @@ PEOPLE:
 - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded. Expression: cold and distant, arms folded.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -96,17 +98,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.3 | "It's compressed." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (DR. HASSAN BELLO, FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: An over-the-shoulder shot: the back of FEMI's head and shoulder soft in the foreground; DR. HASSAN BELLO in sharp focus facing FEMI, face in three-quarter view. Moment: Dr. Hassan pointing at the scan on the lightbox; Femi soft beside him.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope. Expression: calm and hopeful.
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: hopeful, hardly breathing.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind FEMI's shoulder: the back of FEMI's head and shoulder soft in the foreground, DR. HASSAN BELLO in sharp focus facing FEMI, face in three-quarter view.
+- PEOPLE IN THE IMAGE: only DR. HASSAN BELLO, FEMI.
+- EXPRESSIONS AND HANDS:
+  - DR. HASSAN BELLO: calm and hopeful.
+  - FEMI: hopeful, hardly breathing. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -131,17 +132,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.4 | "Six months of hard rehab" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (DR. HASSAN BELLO, FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: A wide two-shot showing DR. HASSAN BELLO and FEMI in their places, both faces clearly visible in three-quarter view, looking at each other; DR. HASSAN BELLO is speaking. Moment: Dr. Hassan, hopeful but careful.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope. Expression: hopeful but careful.
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: hopeful.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, DR. HASSAN BELLO and FEMI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only DR. HASSAN BELLO, FEMI.
+- EXPRESSIONS AND HANDS:
+  - DR. HASSAN BELLO: hopeful but careful.
+  - FEMI: hopeful. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -164,16 +164,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.5 | "He can walk?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: Close-up of Femi, hardly breathing.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: stunned and hopeful, hardly breathing.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Femi, hardly breathing..
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: stunned and hopeful, hardly breathing. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -196,17 +195,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.6 | "You could walk again." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (DR. HASSAN BELLO, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: A wide two-shot showing DR. HASSAN BELLO and CHIEF ADENUGA in their places, both faces clearly visible in three-quarter view, looking at each other; DR. HASSAN BELLO is speaking. Moment: Dr. Hassan turning to Chief, gentle.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope. Expression: gentle, a small smile.
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded. Expression: cold and distant.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, DR. HASSAN BELLO and CHIEF ADENUGA both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only DR. HASSAN BELLO, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - DR. HASSAN BELLO: gentle, a small smile.
+  - CHIEF ADENUGA: cold and distant.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -231,16 +229,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.6r | Reaction: CHIEF ADENUGA | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: Close-up of CHIEF ADENUGA reacting to what DR. HASSAN BELLO just said, face clearly visible in three-quarter view, eyes on DR. HASSAN BELLO just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded. Expression: cold, a flicker of fear in his eyes.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of CHIEF ADENUGA reacting to what DR. HASSAN BELLO just said, face clearly visible in three-quarter view, eyes on DR. HASSAN BELLO just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: cold, a flicker of fear in his eyes.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -260,18 +257,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.7 | Joy in the room | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (FEMI, DR. HASSAN BELLO, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: Femi laughing and hugging Dr. Hassan; Ireti by the wall covering her mouth with both hands, eyes shining.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: laughing, joyful.
-- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope. Expression: smiling.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The blue tablet is still hidden in Ireti's scrubs pocket. Expression: happy, eyes glistening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Femi laughing and hugging Dr. Hassan; Ireti by the wall covering her mouth with both hands, eyes shining..
+- PEOPLE IN THE IMAGE: only FEMI, DR. HASSAN BELLO, IRETI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: laughing, joyful. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+  - DR. HASSAN BELLO: smiling.
+  - IRETI: happy, eyes glistening. The blue tablet is still hidden in Ireti's scrubs pocket.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -292,16 +288,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.8 | "No." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: Close-up of Chief in his wheelchair, arms folded, face like stone.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded. Expression: cold, a face like stone.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Chief in his wheelchair, arms folded, face like stone..
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: cold, a face like stone.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -324,18 +319,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.9 | After-action: the room goes silent | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (FEMI, DR. HASSAN BELLO, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: Wide shot of the bedroom: Femi frozen mid-smile, Dr. Hassan lowering his hand, Ireti by the wall, all staring toward Chief (out of frame).
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: stunned, the smile fading.
-- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope. Expression: stunned.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The blue tablet is still hidden in Ireti's scrubs pocket. Expression: stunned.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Wide shot of the bedroom: Femi frozen mid-smile, Dr. Hassan lowering his hand, Ireti by the wall, all staring toward Chief (out of frame)..
+- PEOPLE IN THE IMAGE: only FEMI, DR. HASSAN BELLO, IRETI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: stunned, the smile fading. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+  - DR. HASSAN BELLO: stunned.
+  - IRETI: stunned. The blue tablet is still hidden in Ireti's scrubs pocket.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -355,16 +349,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.10 | "…Grandpa?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: Close-up of Femi, confused.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: confused and hurt.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Femi, confused..
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: confused and hurt. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -387,17 +380,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.11 | "No surgery." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: A wide two-shot showing CHIEF ADENUGA and FEMI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Chief, calm and terrible.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded. Expression: cold and determined.
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: confused and hurt.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and FEMI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: cold and determined.
+  - FEMI: confused and hurt. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -420,16 +412,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.12 | "He just said you can walk!" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: Medium close-up of Femi, pleading.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: pleading.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Medium close-up of Femi, pleading..
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: pleading. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -452,17 +443,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.13 | "Walk to where?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: A two-shot of CHIEF ADENUGA and FEMI, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak. Moment: Chief, calm and cold.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded. Expression: cold and bitter.
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: hurt, pleading.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and FEMI, both faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: cold and bitter.
+  - FEMI: hurt, pleading. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -487,17 +477,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.14 | "Legs are not my problem." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: A two-shot of CHIEF ADENUGA and FEMI, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak. Moment: Chief, quiet and hard.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded. Expression: cold and sad, quiet.
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: hurt, pleading.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and FEMI, both faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: cold and sad, quiet.
+  - FEMI: hurt, pleading. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -521,17 +510,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.15 | "Everyone out." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: An over-the-shoulder shot: the back of FEMI's head and shoulder soft in the foreground; CHIEF ADENUGA in sharp focus facing FEMI, face in three-quarter view. Moment: Chief facing the mirror, his face visible in profile and in the mirror.
-POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded. Expression: cold and sad.
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: pleading.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind FEMI's shoulder: the back of FEMI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing FEMI, face in three-quarter view.
+- POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: cold and sad.
+  - FEMI: pleading. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -555,16 +544,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.16 | "Grandpa, please…" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: Close-up of Femi, desperate.
-POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT.
-PEOPLE:
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: pleading, desperate.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Femi, desperate..
+- POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT.
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: pleading, desperate. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -587,17 +576,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.17 | "OUT!" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: A wide two-shot showing CHIEF ADENUGA and FEMI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Chief from the side at the mirror, roaring, his face visible in profile.
-POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded. Expression: angry, roaring.
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: hurt and shocked.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.2]
+(Upload the image you made for shot 19.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and FEMI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: angry, roaring.
+  - FEMI: hurt and shocked. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -620,7 +609,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.17x | Everyone walks out | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (FEMI, DR. HASSAN BELLO, IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
@@ -653,16 +642,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.18 | Femi hits the wall | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
+Use my uploaded character images and character sheets for the person in this shot (FEMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The mansion in daytime. Upstairs corridor and the top of the staircase.
 FRAMING: The upstairs corridor: Femi with his fist against the wall, head bowed, his face visible in profile.
 POSITIONS: Upstairs corridor: Femi alone. Frustrated, heartbroken.
 PEOPLE:
 - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off). Expression: angry and hurt.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -683,10 +674,11 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.19 | "Test this." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The mansion in daytime. Upstairs corridor and the top of the staircase.
 FRAMING: A wide two-shot showing IRETI and DR. HASSAN BELLO in their places, both faces clearly visible in three-quarter view, looking at each other; IRETI is speaking. Moment: At the top of the staircase: Ireti stopping Dr. Hassan, glancing around, pressing something small into his palm.
 POSITIONS: Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing. Secretive, urgent, serious.
 PEOPLE:
@@ -694,6 +686,7 @@ PEOPLE:
 - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Expression: surprised, serious.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -720,17 +713,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.20 | "Where did you get this?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (DR. HASSAN BELLO, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: An over-the-shoulder shot: the back of IRETI's head and shoulder soft in the foreground; DR. HASSAN BELLO in sharp focus facing IRETI, face in three-quarter view. Moment: Dr. Hassan, looking at the small blue tablet in his palm, then at her.
-POSITIONS: Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing. Secretive, urgent, serious.
-PEOPLE:
-- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Expression: grave and serious.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Expression: worried and serious.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.19]
+(Upload the image you made for shot 19.19, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind IRETI's shoulder: the back of IRETI's head and shoulder soft in the foreground, DR. HASSAN BELLO in sharp focus facing IRETI, face in three-quarter view.
+- EXPRESSIONS AND HANDS:
+  - DR. HASSAN BELLO: grave and serious. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
+  - IRETI: worried and serious.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -753,17 +744,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.21 | "Every night, he gets dizzy." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.
-FRAMING: A wide two-shot showing IRETI and DR. HASSAN BELLO in their places, both faces clearly visible in three-quarter view, looking at each other; IRETI is speaking. Moment: Ireti, serious, whispering.
-POSITIONS: Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing. Secretive, urgent, serious.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Expression: worried and serious.
-- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Expression: grave and serious.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 19.19]
+(Upload the image you made for shot 19.19, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and DR. HASSAN BELLO both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - IRETI: worried and serious. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
+  - DR. HASSAN BELLO: grave and serious.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -788,7 +777,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 19.21x | Dr. Hassan leaves | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (DR. HASSAN BELLO, IRETI) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion in daytime. A white medical van in the driveway. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror. Upstairs corridor and the top of the staircase.

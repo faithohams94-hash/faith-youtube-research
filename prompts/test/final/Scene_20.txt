@@ -6,7 +6,7 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 20.1 | Moon over the lagoon | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
 FRAMING: The moon over the Lagos lagoon at night, the dark mansion with only one lamp-lit window.
@@ -27,7 +27,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.1x | Tea in the dark | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
@@ -58,9 +58,10 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.2 | Tea in the dark | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
 FRAMING: A wide two-shot showing CHIEF ADENUGA and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Ireti setting a cup of tea down and sitting on the floor beside Chief's wheelchair; Chief facing the mirror in lamplight, his face visible in profile.
 POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
@@ -69,6 +70,7 @@ PEOPLE:
 - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: cold and sad.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -91,16 +93,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.3 | "Why don't you want to walk?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Close-up of Ireti on the floor looking up, soft lamplight.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: gentle and soft.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti on the floor looking up, soft lamplight..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: gentle and soft. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -125,17 +126,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.4 | "I learned." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: A two-shot of CHIEF ADENUGA and IRETI, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak. Moment: Chief in the lamplight, barely above a whisper.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: sad, remembering.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: gentle, listening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, remembering. A cup of tea sits on the small table beside Chief's wheelchair.
+  - IRETI: gentle, listening. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -162,17 +161,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.5 | "I sold my first car." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: A two-shot of CHIEF ADENUGA and IRETI, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak. Moment: Chief, his voice breaking.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: sad, his voice breaking.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: sad, listening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, his voice breaking. A cup of tea sits on the small table beside Chief's wheelchair.
+  - IRETI: sad, listening. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -197,17 +194,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.6 | "Like a question mark." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: A two-shot of CHIEF ADENUGA and IRETI, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak. Moment: Chief, eyes wet.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: sad and bitter, eyes glistening.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: sad, listening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad and bitter, eyes glistening. A cup of tea sits on the small table beside Chief's wheelchair.
+  - IRETI: sad, listening. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -232,17 +227,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.7 | "Nobody is walking toward me." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: A two-shot of CHIEF ADENUGA and IRETI, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak. Moment: Chief finally turning to look at Ireti on the floor beside him.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: sad and broken.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: sad, gentle.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad and broken. A cup of tea sits on the small table beside Chief's wheelchair.
+  - IRETI: sad, gentle. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -266,16 +259,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.8 | After-action: Ireti decides | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Close-up of Ireti looking at her hands, then up, deciding.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: thoughtful, then determined.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti looking at her hands, then up, deciding..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: thoughtful, then determined. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -295,16 +287,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.9 | "My mother is dying." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Close-up of Ireti, steady.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: sad but steady.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, steady..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: sad but steady. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -329,16 +320,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.10 | "Thirty-eight million." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Same close-up of Ireti, tears rising.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: sad, a tear falling.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Same close-up of Ireti, tears rising..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: sad, a tear falling. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -364,17 +354,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.11 | "But I stay for you." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: A two-shot of IRETI and CHIEF ADENUGA, both faces clearly visible in three-quarter view, looking at each other; IRETI is about to speak. Moment: Ireti, a small brave smile through tears.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: a small brave smile through tears.
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: moved, listening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of IRETI and CHIEF ADENUGA, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - IRETI: a small brave smile through tears. Ireti sits on the floor.
+  - CHIEF ADENUGA: moved, listening. A cup of tea sits on the small table beside Chief's wheelchair.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -401,16 +389,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.12 | After-action: Chief hears the truth | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Close-up of Chief in the lamplight, stunned, eyes wet, lips slightly parted, looking down at Ireti (out of frame).
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: stunned and moved, eyes glistening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Chief in the lamplight, stunned, eyes wet, lips slightly parted, looking down at Ireti (out of frame)..
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: stunned and moved, eyes glistening. A cup of tea sits on the small table beside Chief's wheelchair.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -430,17 +417,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.13 | "Washing an old man's feet." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: A two-shot of CHIEF ADENUGA and IRETI, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak. Moment: Chief, hoarse.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: moved, sad.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: gentle.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: moved, sad. A cup of tea sits on the small table beside Chief's wheelchair.
+  - IRETI: gentle. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -466,17 +451,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.14 | "Don't waste it in the dark." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: A two-shot of IRETI and CHIEF ADENUGA, both faces clearly visible in three-quarter view, looking at each other; IRETI is about to speak. Moment: Ireti taking Chief's hand in both of hers, lamplight.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: gentle and warm.
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: moved, eyes glistening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of IRETI and CHIEF ADENUGA, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - IRETI: gentle and warm. Ireti sits on the floor.
+  - CHIEF ADENUGA: moved, eyes glistening. A cup of tea sits on the small table beside Chief's wheelchair.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -501,16 +484,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.15 | The mirror | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Chief looking at himself in the tall mirror, eyes filling; his face visible in the mirror and in profile.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: sad, eyes filling.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Chief looking at himself in the tall mirror, eyes filling; his face visible in the mirror and in profile..
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, eyes filling. A cup of tea sits on the small table beside Chief's wheelchair.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -530,17 +512,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.16 | "I'll pay for her surgery." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: A wide two-shot showing CHIEF ADENUGA and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Chief, decisive.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: determined.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: surprised.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: determined. A cup of tea sits on the small table beside Chief's wheelchair.
+  - IRETI: surprised. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -565,16 +545,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.17 | "No, sir." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Close-up of Ireti, firm.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: calm and determined.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, firm..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and determined. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -599,16 +578,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.18 | "Let me earn it." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Same close-up of Ireti, gentle and firm.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: gentle and determined, a slight smile.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Same close-up of Ireti, gentle and firm..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: gentle and determined, a slight smile. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -633,17 +611,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.19 | "Fine. I'll do the surgery." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: A two-shot of CHIEF ADENUGA and IRETI, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak. Moment: Chief, looking at her as if hearing a forgotten language.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: moved, gentle.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: surprised, hopeful.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: moved, gentle. A cup of tea sits on the small table beside Chief's wheelchair.
+  - IRETI: surprised, hopeful. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -669,16 +645,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.20 | "Not for the faint-hearted." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Close-up of Ireti laughing through tears.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: laughing through tears.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti laughing through tears..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: laughing through tears. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -701,17 +676,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.21 | "I'll take the risk." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: An over-the-shoulder shot: the back of IRETI's head and shoulder soft in the foreground; CHIEF ADENUGA in sharp focus facing IRETI, face in three-quarter view. Moment: Chief, a small smile.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: a small warm smile.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: smiling through tears.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind IRETI's shoulder: the back of IRETI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing IRETI, face in three-quarter view.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: a small warm smile. A cup of tea sits on the small table beside Chief's wheelchair.
+  - IRETI: smiling through tears. Ireti sits on the floor.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -734,17 +707,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.22 | The blessing | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: Ireti resting her head against the arm of the wheelchair; Chief lifting his hand to rest it on her head, both faces visible.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti sits on the floor. Expression: gentle and peaceful.
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. A cup of tea sits on the small table beside Chief's wheelchair. Expression: gentle and moved.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Ireti resting her head against the arm of the wheelchair; Chief lifting his hand to rest it on her head, both faces visible..
+- EXPRESSIONS AND HANDS:
+  - IRETI: gentle and peaceful. Ireti sits on the floor.
+  - CHIEF ADENUGA: gentle and moved. A cup of tea sits on the small table beside Chief's wheelchair.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -764,16 +735,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 20.23 | Ronke at the door | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-FRAMING: The dark corridor: Ronke with her ear pressed against the bedroom door, her face visible in profile.
-POSITIONS: Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-PEOPLE:
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar. Expression: cold and secretive.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 20.2]
+(Upload the image you made for shot 20.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: The dark corridor: Ronke with her ear pressed against the bedroom door, her face visible in profile..
+- PEOPLE IN THE IMAGE: only AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: cold and secretive.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.

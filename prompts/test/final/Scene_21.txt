@@ -6,7 +6,7 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 21.0s | The hospital at sunrise | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
 FRAMING: A modern private hospital in Lagos at sunrise: the glass entrance, an ambulance parked at the bay, a security man by the door, nurses in uniform walking in for the morning shift.
@@ -28,7 +28,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 21.0w | Waiting outside the theatre | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
@@ -58,7 +58,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 21.1 | The light switches off | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
 FRAMING: A hospital corridor at sunrise, a red light glowing above an operating theatre door.
@@ -80,7 +80,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 21.1x | The surgeon nods | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
@@ -110,10 +110,11 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 21.2 | "You're ugly in the morning." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+Use my uploaded character images and character sheets for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
 FRAMING: A wide two-shot showing CHIEF ADENUGA and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Chief in the recovery bed waking, groggy; Ireti's tired face close beside him, messy hair, dark circles under her eyes.
 POSITIONS: Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face. Exhausted, tender, joyful.
 PEOPLE:
@@ -121,6 +122,7 @@ PEOPLE:
 - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes. Ireti's hair is messy and there are dark circles under her eyes. Expression: tired and happy.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -161,16 +163,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 21.3 | "We're both lucky." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
-FRAMING: Close-up of Ireti grinning, tired and happy.
-POSITIONS: Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face. Exhausted, tender, joyful.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes. Ireti's hair is messy and there are dark circles under her eyes. Expression: smiling, tired and happy.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 21.2]
+(Upload the image you made for shot 21.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti grinning, tired and happy..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling, tired and happy. Ireti's hair is messy and there are dark circles under her eyes.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -194,16 +195,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 21.4 | The rusty laugh | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
-FRAMING: Chief in the hospital bed laughing weakly, wincing.
-POSITIONS: Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face. Exhausted, tender, joyful.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed. Expression: laughing weakly.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 21.2]
+(Upload the image you made for shot 21.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Chief in the hospital bed laughing weakly, wincing..
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: laughing weakly.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -224,16 +224,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 21.5 | "He's laughing." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (FEMI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
-FRAMING: Femi frozen in the doorway with two coffees.
-POSITIONS: Femi stands in the doorway on the far LEFT holding two coffees, looking at them. Amazed, moved.
-PEOPLE:
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees. Femi holds two cups of coffee. Expression: stunned and moved.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 21.2]
+(Upload the image you made for shot 21.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Femi frozen in the doorway with two coffees..
+- POSITIONS: Femi stands in the doorway on the far LEFT holding two coffees, looking at them. Amazed, moved.
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: stunned and moved. Femi holds two cups of coffee.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.

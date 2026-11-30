@@ -6,13 +6,12 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 14.1 | The overgrown garden | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: An overgrown mansion garden: a dry stone fountain, wild roses, a vine-covered gazebo, palm trees, grey clouds gathering.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
+FRAMING: An overgrown mansion garden: a dry stone fountain, wild roses, a vine-covered gazebo, palm trees, grey clouds gathering.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -29,19 +28,19 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.2 | One inch of sun | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Inside the dim bedroom: Ireti at the window pulling the heavy curtain open one inch, face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens; a blade of sunlight cutting across the floor toward Chief in the background.
-CONTINUITY: this frame comes straight after: Distant thunder; the camera finds the closed windows of the house. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief's bedroom: Ireti stands at the window on the LEFT holding the curtain; Chief sits in his wheelchair on the RIGHT. Chief angry; Ireti playful and calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
-FACES (real human expression in this exact frame): IRETI (playful and calm): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; CHIEF ADENUGA (angry): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. Evening in the bedroom: lamps on, curtains closed.
+FRAMING: Inside the dim bedroom: Ireti at the window pulling the heavy curtain open one inch; a blade of sunlight cutting across the floor toward Chief in the background.
+POSITIONS: Chief's bedroom: Ireti stands at the window on the LEFT holding the curtain; Chief sits in his wheelchair on the RIGHT.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, white trousers, white sneakers. Expression: smiling warmly, eyes bright.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. Expression: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -62,19 +61,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.3 | "CLOSE IT!" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief in his wheelchair, face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, shielding his eyes, furious. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Chief flinches from the light. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief's bedroom: Ireti stands at the window on the LEFT holding the curtain; Chief sits in his wheelchair on the RIGHT. Chief angry; Ireti playful and calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (angry): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down; IRETI (playful and calm): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.2]
+(Upload the image you made for shot 14.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: stern and angry, jaw tight. Chief has a wool blanket over his knees.
+  - IRETI: smiling warmly, eyes bright. Ireti's scrubs are clean and dry.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -97,19 +92,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.4 | "Doctor's orders." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over CHIEF ADENUGA's shoulder onto IRETI's face. The back of CHIEF ADENUGA's head and shoulder are soft in the foreground on CHIEF ADENUGA's own side of the frame; IRETI is in sharp focus, eyes on CHIEF ADENUGA. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti by the curtain, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, calm and cheeky. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He glares at her, breathing hard. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking. CHIEF ADENUGA looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief's bedroom: Ireti stands at the window on the LEFT holding the curtain; Chief sits in his wheelchair on the RIGHT. Chief angry; Ireti playful and calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
-FACES (real human expression in this exact frame): IRETI (playful and calm): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; CHIEF ADENUGA (angry): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.2]
+(Upload the image you made for shot 14.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind CHIEF ADENUGA's shoulder: the back of CHIEF ADENUGA's head and shoulder soft in the foreground, IRETI in sharp focus facing CHIEF ADENUGA, face in three-quarter view.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling warmly, eyes bright. Ireti's scrubs are clean and dry.
+  - CHIEF ADENUGA: stern and angry, jaw tight, eyes hard. Chief has a wool blanket over his knees.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -134,19 +125,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.5 | "Which doctor?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, suspicious. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She smiles. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief's bedroom: Ireti stands at the window on the LEFT holding the curtain; Chief sits in his wheelchair on the RIGHT. Chief angry; Ireti playful and calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (angry): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down; IRETI (playful and calm): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.2]
+(Upload the image you made for shot 14.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: stern and angry, jaw tight, eyes hard. Chief has a wool blanket over his knees.
+  - IRETI: smiling warmly, eyes bright. Ireti's scrubs are clean and dry.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -169,19 +156,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.6 | "Dr. Ireti." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, a playful smile. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Chief's bedroom: Ireti stands at the window on the LEFT holding the curtain; Chief sits in his wheelchair on the RIGHT. Chief angry; Ireti playful and calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
-FACES (real human expression in this exact frame): IRETI (playful and calm): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.2]
+(Upload the image you made for shot 14.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, a playful smile..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling warmly, eyes bright. Ireti's scrubs are clean and dry.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -204,19 +187,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.7 | "You people from the gutter" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to CHIEF ADENUGA's face): CHIEF ADENUGA and IRETI both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is about to speak, the feeling already on his face. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti pushing Chief's wheelchair toward the door; Chief face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, furious. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She walks toward his wheelchair. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti stands behind Chief's wheelchair, both hands on the handles, pushing him toward the door. Chief furious; Ireti gentle and determined. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (furious): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down; IRETI (gentle and determined): soft eyes, a small warm smile, the face relaxed and open.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.2]
+(Upload the image you made for shot 14.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti stands behind Chief's wheelchair, both hands on the handles, pushing him toward the door.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: stern and angry, jaw tight. Chief has a wool blanket over his knees.
+  - IRETI: gentle and warm, soft eyes. Ireti's scrubs are clean and dry.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -240,19 +220,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.8 | "Let me steal your frown." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. IRETI and CHIEF ADENUGA are both fully visible, faces clearly seen in three-quarter profile, looking at each other; IRETI is speaking to CHIEF ADENUGA. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti behind the wheelchair, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, pushing, gentle smile. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He grips the armrests. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking. CHIEF ADENUGA looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti stands behind Chief's wheelchair, both hands on the handles, pushing him toward the door. Chief furious; Ireti gentle and determined. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
-FACES (real human expression in this exact frame): IRETI (gentle and determined): soft eyes, a small warm smile, the face relaxed and open; CHIEF ADENUGA (furious): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.2]
+(Upload the image you made for shot 14.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and CHIEF ADENUGA both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti stands behind Chief's wheelchair, both hands on the handles, pushing him toward the door.
+- EXPRESSIONS AND HANDS:
+  - IRETI: gentle and warm, soft eyes. Ireti's scrubs are clean and dry.
+  - CHIEF ADENUGA: stern and angry, jaw tight, eyes hard. Chief has a wool blanket over his knees.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -276,19 +253,19 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.9 | Down the ramp | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Exterior: Ireti wheeling Chief down the ramp into the overgrown garden, both face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens, Chief gripping the armrests.
-CONTINUITY: this frame comes straight after: They roll out through the door. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT side, then holds the small umbrella over him. Chief furious; Ireti calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
-FACES (real human expression in this exact frame): IRETI (calm): steady eyes that do not blink away, the jaw set, the chin lifted; CHIEF ADENUGA (furious): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The mansion in the daytime. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain.
+FRAMING: Exterior: Ireti wheeling Chief down the ramp into the overgrown garden, both, Chief gripping the armrests.
+POSITIONS: Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT side, then holds the small umbrella over him.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, white trousers, white sneakers. Expression: calm and determined, steady eyes, chin lifted.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. Expression: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -309,19 +286,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.10 | The small umbrella | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over IRETI's shoulder onto CHIEF ADENUGA's face. The back of IRETI's head and shoulder are soft in the foreground on IRETI's own side of the frame; CHIEF ADENUGA is in sharp focus, eyes on IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): In the rain: Ireti holding a small umbrella over Chief, her own back getting soaked, both faces visible. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: The first raindrops start to fall. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT side, then holds the small umbrella over him. Chief furious; Ireti calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
-FACES (real human expression in this exact frame): IRETI (calm): steady eyes that do not blink away, the jaw set, the chin lifted; CHIEF ADENUGA (furious): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.9]
+(Upload the image you made for shot 14.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind IRETI's shoulder: the back of IRETI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing IRETI, face in three-quarter view.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and determined, steady eyes, chin lifted. It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
+  - CHIEF ADENUGA: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -345,19 +318,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.11 | "The ground saying thank you." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to IRETI's face): IRETI and CHIEF ADENUGA both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; IRETI is about to speak, the feeling already on her face. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti in the rain, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, breathing in deeply, eyes closed. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Ireti's back gets soaked; she keeps the umbrella over him. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking. CHIEF ADENUGA looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT side, then holds the small umbrella over him. Chief furious; Ireti calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
-FACES (real human expression in this exact frame): IRETI (calm): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; CHIEF ADENUGA (furious): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.9]
+(Upload the image you made for shot 14.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of IRETI and CHIEF ADENUGA, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling warmly, eyes bright. It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
+  - CHIEF ADENUGA: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -382,19 +351,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.12 | "You're FIRED." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief under the umbrella, face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, furious. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She opens her eyes, smiling. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT side, then holds the small umbrella over him. Chief furious; Ireti calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (furious): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down; IRETI (calm): steady eyes that do not blink away, the jaw set, the chin lifted.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.9]
+(Upload the image you made for shot 14.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: stern and angry, jaw tight. Chief stays dry under the small umbrella Ireti holds over him.
+  - IRETI: calm and determined, steady eyes, chin lifted. It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -417,18 +382,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.13 | After-action: soaked but steady | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti soaked by the rain, holding the umbrella out over Chief (out of frame), calm, with a small steady smile.
-CONTINUITY: this frame comes straight after: He turns his face away. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT side, then holds the small umbrella over him. Chief furious; Ireti calm. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
-FACES (real human expression in this exact frame): IRETI (calm): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.9]
+(Upload the image you made for shot 14.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti soaked by the rain, holding the umbrella out over Chief (out of frame), calm, with a small steady smile..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling warmly, eyes bright. It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -448,18 +410,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.14 | Femi runs up | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Medium shot of Femi running across the driveway with his jacket over his head, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She keeps the umbrella over him and her small, steady smile. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Chief hurt and scared; Femi worried; Ireti steady. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
-FACES (real human expression in this exact frame): FEMI (worried): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers, his charcoal-grey suit jacket held up over his head against the rain (not worn).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the person in this shot (FEMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The mansion in the daytime. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain.
+FRAMING: Medium shot of Femi running across the driveway with his jacket over his head.
+POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side.
+PEOPLE:
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers, his charcoal-grey suit jacket held up over his head against the rain (not worn). Expression: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -483,19 +445,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.15 | "Fire her. Today." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and FEMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens under the umbrella. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He stops beside them, breathing hard. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into FEMI's eyes while speaking. FEMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Chief hurt and scared; Femi worried; Ireti steady. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (hurt and scared): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; FEMI (worried): eyes darting, brows raised and pulled together, lips pressed tight.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers, his charcoal-grey suit jacket held up over his head against the rain (not worn).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.14]
+(Upload the image you made for shot 14.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and FEMI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: cold and distant, a very still face, eyes narrowed. Chief is dry under the umbrella.
+  - FEMI: worried and uneasy, brows drawn together, lips pressed tight.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -519,19 +478,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.16 | "That's a record." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. FEMI and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; FEMI is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Femi face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, looking at soaked Ireti holding the umbrella over his grandfather. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He looks away. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into IRETI's eyes while speaking. IRETI looks back at FEMI. CHIEF ADENUGA looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Chief hurt and scared; Femi worried; Ireti steady. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
-FACES (real human expression in this exact frame): FEMI (worried): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; IRETI (steady): steady eyes that do not blink away, the jaw set, the chin lifted; CHIEF ADENUGA (hurt and scared): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers, his charcoal-grey suit jacket held up over his head against the rain (not worn). IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.14]
+(Upload the image you made for shot 14.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, FEMI and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only FEMI, IRETI, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - FEMI: a small half-smile, a little surprised.
+  - IRETI: calm and determined, steady eyes, chin lifted. Ireti is soaked.
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together. Chief is dry under the umbrella.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -556,18 +513,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.16r | Reaction: IRETI | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of IRETI reacting to what FEMI just said, face clearly visible in three-quarter view, eyes on FEMI just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: He looks back at his grandfather. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Chief hurt and scared; Femi worried; Ireti steady. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
-FACES (real human expression in this exact frame): IRETI (steady): steady eyes that do not blink away, the jaw set, the chin lifted.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.14]
+(Upload the image you made for shot 14.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of IRETI reacting to what FEMI just said, face clearly visible in three-quarter view, eyes on FEMI just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm and determined, steady eyes, chin lifted. Ireti is soaked.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -587,19 +541,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.17 | "Nine days too many." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and FEMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens; something in his eyes isn't anger, it's fear. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: IRETI's face and body react: a visible change in the eyes, a breath, a small movement of the head. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into FEMI's eyes while speaking. FEMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Chief hurt and scared; Femi worried; Ireti steady. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (hurt and scared): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down; FEMI (worried): eyes darting, brows raised and pulled together, lips pressed tight.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers, his charcoal-grey suit jacket held up over his head against the rain (not worn).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.14]
+(Upload the image you made for shot 14.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and FEMI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: stern and angry, jaw tight, eyes hard. Chief is dry under the umbrella.
+  - FEMI: worried and uneasy, brows drawn together, lips pressed tight.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -622,19 +573,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.18 | "One more week. For me." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over CHIEF ADENUGA's shoulder onto FEMI's face. The back of CHIEF ADENUGA's head and shoulder are soft in the foreground on CHIEF ADENUGA's own side of the frame; FEMI is in sharp focus, eyes on CHIEF ADENUGA. MOMENT DETAILS (use these details, but the framing above decides the camera): Femi face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, gentle. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: His eyes show fear, not anger. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into CHIEF ADENUGA's eyes while speaking. CHIEF ADENUGA looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Chief hurt and scared; Femi worried; Ireti steady. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
-FACES (real human expression in this exact frame): FEMI (worried): eyes wide and wet, searching the other person's face, brows pulled up; CHIEF ADENUGA (hurt and scared): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers, his charcoal-grey suit jacket held up over his head against the rain (not worn). CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.14]
+(Upload the image you made for shot 14.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind CHIEF ADENUGA's shoulder: the back of CHIEF ADENUGA's head and shoulder soft in the foreground, FEMI in sharp focus facing CHIEF ADENUGA, face in three-quarter view.
+- PEOPLE IN THE IMAGE: only FEMI, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - FEMI: gentle and warm, soft eyes.
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together. Chief is dry under the umbrella.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -659,19 +607,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.19 | He turns his face away | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Chief under the umbrella turning his face away, rain all around.
-CONTINUITY: this frame comes straight after: He waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Chief hurt and scared; Femi worried; Ireti steady. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (hurt and scared): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.14]
+(Upload the image you made for shot 14.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Chief under the umbrella turning his face away, rain all around..
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together. Chief is dry under the umbrella.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -691,18 +635,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.19x | Back into the house | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: The garden in the rain: Ireti, soaked, pushing Chief's wheelchair back up the ramp toward the house, still holding the umbrella over him; Femi walking beside them on the RIGHT, his jacket over his head.
-CONTINUITY: this frame comes straight after: Rain keeps falling; he doesn't say no. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): ENTRANCE / EXIT SHOT: the character is seen walking in or walking out completely, smoothly, at a normal human pace, exactly as the timestamps say. Ireti walks behind the wheelchair, pushing it; Chief sits in it under the umbrella; Femi walks on the RIGHT beside them and holds the door. Ireti tired but warm; Chief quiet and touched; Femi surprised. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is soaked; Chief is dry under the umbrella Ireti holds over him; Femi's charcoal suit jacket is held over his head and his shoulders and trousers are wet with rain.
-FACES (real human expression in this exact frame): IRETI (tired but warm): soft eyes, a small warm smile, the face relaxed and open; CHIEF ADENUGA (quiet and touched): soft eyes, a small warm smile, the face relaxed and open; FEMI (surprised): eyebrows lifting slightly, the head tilting, the eyes narrowing in thought.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers, his charcoal-grey suit jacket held up over his head against the rain (not worn).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA, FEMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
+FRAMING: The garden in the rain: Ireti, soaked, pushing Chief's wheelchair back up the ramp toward the house, still holding the umbrella over him; Femi walking beside them on the RIGHT, his jacket over his head.
+POSITIONS: Ireti walks behind the wheelchair, pushing it; Chief sits in it under the umbrella; Femi walks on the RIGHT beside them and holds the door.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, white trousers, white sneakers. Chief is dry under the umbrella Ireti holds over him. Expression: gentle and warm, soft eyes.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. Chief is dry under the umbrella Ireti holds over him. Expression: gentle and warm, soft eyes.
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers, his charcoal-grey suit jacket held up over his head against the rain (not worn). Expression: curious, head slightly tilted.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -723,15 +667,13 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.19s | The mansion after the rain | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: The white mansion at dusk after the rain: the wet driveway shining, water dripping from the palm leaves, warm lamps coming on in the windows one by one.
-STAGING (keep exactly; this wins over anything above if different): Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Chief hurt and scared; Femi worried; Ireti steady. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
+FRAMING: The white mansion at dusk after the rain: the wet driveway shining, water dripping from the palm leaves, warm lamps coming on in the windows one by one.
+POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -750,19 +692,19 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.20 | The evening tablet | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: AUNTY RONKE, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Evening in the bedroom: Ronke holding the silver tray with water and one small blue tablet in front of Chief, both faces visible.
-CONTINUITY: this frame comes straight after: One by one, the lamps come on in the windows. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Evening, Chief's bedroom: Chief in his wheelchair on the RIGHT; Ronke stands on the LEFT holding the silver tray; Ireti stands far back in the doorway. Ronke cold and watchful; Chief tired; Ireti suspicious. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Evening: Ireti has changed into clean, dry scrubs; Chief is dry, the blanket over his knees.
-FACES (real human expression in this exact frame): AUNTY RONKE (cold and watchful): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (AUNTY RONKE, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. Evening in the bedroom: lamps on, curtains closed.
+FRAMING: Evening in the bedroom: Ronke holding the silver tray with water and one small blue tablet in front of Chief, both faces visible.
+POSITIONS: Evening, Chief's bedroom: Chief in his wheelchair on the RIGHT; Ronke stands on the LEFT holding the silver tray; Ireti stands far back in the doorway.
+PEOPLE:
+- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar. Expression: cold and distant, a very still face, eyes narrowed.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair. Expression: calm and natural.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -783,19 +725,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 14.21 | He slumps | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Chief slumped in his wheelchair, eyes heavy and glassy, face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens; Ireti in the doorway behind.
-CONTINUITY: this frame comes straight after: Ronke takes the tray back and leaves. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Evening, Chief's bedroom: Chief in his wheelchair on the RIGHT; Ronke stands on the LEFT holding the silver tray; Ireti stands far back in the doorway. Ronke cold and watchful; Chief tired; Ireti suspicious. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Evening: Ireti has changed into clean, dry scrubs; Chief is dry, the blanket over his knees.
-FACES (real human expression in this exact frame): IRETI (suspicious): eyebrows lifting slightly, the head tilting, the eyes narrowing in thought.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The mansion in the daytime. Chief's bedroom: heavy brown curtains, dim lamps. The garden: beautiful but overgrown, a dry stone fountain, wild roses, a gazebo covered in vines, a ramp down from the house, palm trees, grey clouds gathering; later rain. Evening in the bedroom: lamps on, curtains closed.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a grey kaftan, wool blanket over his knees, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, white sneakers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 14.20]
+(Upload the image you made for shot 14.20, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Chief slumped in his wheelchair, eyes heavy and glassy; Ireti in the doorway behind..
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: calm and natural. Chief is dry, the blanket over his knees.
+  - IRETI: curious, head slightly tilted. Evening: Ireti has changed into clean, dry scrubs.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.

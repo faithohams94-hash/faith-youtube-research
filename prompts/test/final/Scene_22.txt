@@ -6,7 +6,7 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 22.1 | Curtains open | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
 FRAMING: Front façade of the white mansion in morning sun, the first curtain sliding open.
@@ -27,10 +27,11 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.2 | The standing frame | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
+Use my uploaded character images and character sheets for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The Adenuga mansion over several sunny weeks. A rehab room with parallel bars, mats and a standing frame.
 FRAMING: Rehab room: Chief sweating, strapped into a standing frame; a physiotherapist counting; Ireti cheering from the side.
 POSITIONS: Rehab room: Chief strapped in the standing frame in the CENTRE; the physiotherapist on the RIGHT; Ireti standing on the LEFT cheering.
 PEOPLE:
@@ -38,6 +39,7 @@ PEOPLE:
 - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Expression: happy, cheering.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -79,17 +81,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.3 | "I'll sue you." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: A wide two-shot showing CHIEF ADENUGA and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Chief in the frame, sweating.
-POSITIONS: Rehab room: Chief strapped in the standing frame in the CENTRE; the physiotherapist on the RIGHT; Ireti standing on the LEFT cheering.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. Expression: straining, grumpy but joking.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Expression: smiling.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.2]
+(Upload the image you made for shot 22.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: straining, grumpy but joking.
+  - IRETI: smiling.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -113,16 +113,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.4 | "Come and catch us first!" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: Close-up of Ireti, laughing.
-POSITIONS: Rehab room: Chief strapped in the standing frame in the CENTRE; the physiotherapist on the RIGHT; Ireti standing on the LEFT cheering.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Expression: laughing.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.2]
+(Upload the image you made for shot 22.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, laughing..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: laughing.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -146,10 +145,11 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.5 | The easel | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The Adenuga mansion over several sunny weeks. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting.
 FRAMING: An over-the-shoulder shot: the back of CHIEF ADENUGA's head and shoulder soft in the foreground; IRETI in sharp focus facing CHIEF ADENUGA, face in three-quarter view. Moment: Grand hall: Ireti pulling a dust sheet off an easel, revealing an unfinished painting of the garden; Chief in his wheelchair nearby.
 POSITIONS: Grand hall: the easel on the LEFT with Ireti beside it; Chief in his wheelchair on the RIGHT.
 PEOPLE:
@@ -157,6 +157,7 @@ PEOPLE:
 - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. Expression: uneasy.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -180,17 +181,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.6 | "Past tense." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: A wide two-shot showing CHIEF ADENUGA and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Chief, gruff.
-POSITIONS: Grand hall: the easel on the LEFT with Ireti beside it; Chief in his wheelchair on the RIGHT.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. Expression: gruff, sad.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds the dust sheet she pulled off the easel. Expression: gentle.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.5]
+(Upload the image you made for shot 22.5, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: gruff, sad.
+  - IRETI: gentle. Ireti holds the dust sheet she pulled off the easel.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -214,17 +213,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.7 | "Present continuous." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: An over-the-shoulder shot: the back of CHIEF ADENUGA's head and shoulder soft in the foreground; IRETI in sharp focus facing CHIEF ADENUGA, face in three-quarter view. Moment: Ireti putting a paintbrush in Chief's hand, smiling.
-POSITIONS: Grand hall: the easel on the LEFT with Ireti beside it; Chief in his wheelchair on the RIGHT.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds the dust sheet she pulled off the easel. Expression: smiling, playful.
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. Expression: surprised, a small smile starting.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.5]
+(Upload the image you made for shot 22.5, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind CHIEF ADENUGA's shoulder: the back of CHIEF ADENUGA's head and shoulder soft in the foreground, IRETI in sharp focus facing CHIEF ADENUGA, face in three-quarter view.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling, playful. Ireti holds the dust sheet she pulled off the easel.
+  - CHIEF ADENUGA: surprised, a small smile starting.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -248,10 +245,11 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.8 | The puppy | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The Adenuga mansion over several sunny weeks. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
 FRAMING: A wide two-shot showing CHIEF ADENUGA and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Garden: Ireti walking up the driveway carrying a fluffy brown puppy; Chief recoiling in his wheelchair.
 POSITIONS: Garden driveway: Chief in his wheelchair on the RIGHT; Ireti walks up from the LEFT carrying the puppy.
 PEOPLE:
@@ -259,6 +257,7 @@ PEOPLE:
 - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. The fluffy brown puppy is in Ireti's arms, then on Chief's lap. Expression: grumpy, startled.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -300,17 +299,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.9 | "He needs a name." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: An over-the-shoulder shot: the back of CHIEF ADENUGA's head and shoulder soft in the foreground; IRETI in sharp focus facing CHIEF ADENUGA, face in three-quarter view. Moment: Ireti placing the puppy on Chief's lap.
-POSITIONS: Garden driveway: Chief in his wheelchair on the RIGHT; Ireti walks up from the LEFT carrying the puppy.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The fluffy brown puppy is in Ireti's arms, then on Chief's lap. Expression: smiling warmly.
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. The fluffy brown puppy is in Ireti's arms, then on Chief's lap. Expression: grumpy, softening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.8]
+(Upload the image you made for shot 22.8, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind CHIEF ADENUGA's shoulder: the back of CHIEF ADENUGA's head and shoulder soft in the foreground, IRETI in sharp focus facing CHIEF ADENUGA, face in three-quarter view.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling warmly. The fluffy brown puppy is in Ireti's arms, then on Chief's lap.
+  - CHIEF ADENUGA: grumpy, softening.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -335,17 +332,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.10 | "…Monday." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: A wide two-shot showing CHIEF ADENUGA and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Chief reluctantly stroking the puppy's ears.
-POSITIONS: Garden driveway: Chief in his wheelchair on the RIGHT; Ireti walks up from the LEFT carrying the puppy.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. The fluffy brown puppy is in Ireti's arms, then on Chief's lap. Expression: grumpy, softening, a small smile.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The fluffy brown puppy is in Ireti's arms, then on Chief's lap. Expression: smiling warmly.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.8]
+(Upload the image you made for shot 22.8, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: grumpy, softening, a small smile. The fluffy brown puppy is in Ireti's arms, then on Chief's lap.
+  - IRETI: smiling warmly.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -368,16 +363,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.11 | "Why Monday?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: Close-up of Ireti, curious.
-POSITIONS: Garden driveway: Chief in his wheelchair on the RIGHT; Ireti walks up from the LEFT carrying the puppy.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The fluffy brown puppy is in Ireti's arms, then on Chief's lap. Expression: curious, smiling.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.8]
+(Upload the image you made for shot 22.8, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, curious..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: curious, smiling. The fluffy brown puppy is in Ireti's arms, then on Chief's lap.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -401,17 +395,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.12 | "Let's see if he can fix it." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: A two-shot of CHIEF ADENUGA and IRETI, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak. Moment: Chief, the puppy on his lap, a small smile.
-POSITIONS: Garden driveway: Chief in his wheelchair on the RIGHT; Ireti walks up from the LEFT carrying the puppy.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. The fluffy brown puppy is in Ireti's arms, then on Chief's lap. Expression: a small smile.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The fluffy brown puppy is in Ireti's arms, then on Chief's lap. Expression: smiling warmly.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.8]
+(Upload the image you made for shot 22.8, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: a small smile. The fluffy brown puppy is in Ireti's arms, then on Chief's lap.
+  - IRETI: smiling warmly.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -435,16 +427,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.12r | Reaction: IRETI | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: Close-up of IRETI reacting to what CHIEF ADENUGA just said, face clearly visible in three-quarter view, eyes on CHIEF ADENUGA just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-POSITIONS: Garden driveway: Chief in his wheelchair on the RIGHT; Ireti walks up from the LEFT carrying the puppy.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The fluffy brown puppy is in Ireti's arms, then on Chief's lap. Expression: moved, smiling.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.8]
+(Upload the image you made for shot 22.8, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of IRETI reacting to what CHIEF ADENUGA just said, face clearly visible in three-quarter view, eyes on CHIEF ADENUGA just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: moved, smiling. The fluffy brown puppy is in Ireti's arms, then on Chief's lap.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -464,16 +455,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.13 | Painting in the garden | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
+Use my uploaded character images and character sheets for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The Adenuga mansion over several sunny weeks. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
 FRAMING: Late afternoon: Chief painting at the easel in the garden, the puppy asleep on his feet.
-POSITIONS: Garden: Chief at the easel; later Ireti and Mallam Audu at the fountain in front of him. Peaceful, joyful.
+POSITIONS: Peaceful, joyful.
 PEOPLE:
 - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. Chief holds a paintbrush at the easel. Expression: calm and peaceful, focused.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -493,18 +486,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.14 | The fountain bursts | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, MALLAM AUDU, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: Ireti and Mallam Audu kneeling at the dry stone fountain fixing a pipe; Chief at his easel in the background.
-POSITIONS: Garden: Chief at the easel; later Ireti and Mallam Audu at the fountain in front of him. Peaceful, joyful.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti and Mallam Audu are soaked from the fountain water, and stay soaked. Expression: laughing.
-- MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a faded blue kaftan and his white embroidered cap. Ireti and Mallam Audu are soaked from the fountain water, and stay soaked. Expression: laughing.
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing an orange-and-green ankara shirt and dark trousers. Chief holds his paintbrush. Expression: laughing.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.13]
+(Upload the image you made for shot 22.13, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Ireti and Mallam Audu kneeling at the dry stone fountain fixing a pipe; Chief at his easel in the background..
+- PEOPLE IN THE IMAGE: only IRETI, MALLAM AUDU, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - IRETI: laughing. Ireti and Mallam Audu are soaked from the fountain water, and stay soaked.
+  - MALLAM AUDU: laughing.
+  - CHIEF ADENUGA: laughing. Chief holds his paintbrush.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -543,16 +535,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 22.15 | Ronke behind the curtain | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The Adenuga mansion over several sunny weeks. The façade with curtains opening one by one. A rehab room with parallel bars, mats and a standing frame. The grand hall now with dust sheets coming off, a piano and an easel with an unfinished garden painting. The garden: green lawn, the stone fountain, palm trees, warm late-afternoon sun.
-FRAMING: An upstairs window: Ronke behind a curtain looking down at the laughing garden, not smiling.
-POSITIONS: Garden: Chief at the easel; later Ireti and Mallam Audu at the fountain in front of him. Peaceful, joyful.
-PEOPLE:
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up. Expression: cold.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 22.13]
+(Upload the image you made for shot 22.13, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: An upstairs window: Ronke behind a curtain looking down at the laughing garden, not smiling..
+- PEOPLE IN THE IMAGE: only AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: cold.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.

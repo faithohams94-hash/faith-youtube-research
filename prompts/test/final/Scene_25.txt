@@ -6,13 +6,12 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 25.1 | The empty velvet box | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: Cold close-up of an open, empty velvet jewellery box on a marble floor beside a faded nylon bag.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
+FRAMING: Cold close-up of an open, empty velvet jewellery box on a marble floor beside a faded nylon bag.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -29,19 +28,20 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.2 | "In HER bag." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: AUNTY RONKE, FEMI, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. AUNTY RONKE and FEMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; AUNTY RONKE is speaking to FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Ronke holding up a sparkling diamond necklace in front of Femi, face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens; Ireti in the doorway at the edge of the frame. The face of AUNTY RONKE is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Footsteps on marble. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: AUNTY RONKE looks directly into FEMI's eyes while speaking. FEMI looks back at AUNTY RONKE. IRETI looks back at AUNTY RONKE. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): AUNTY RONKE (triumphant and cruel): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; FEMI (cold and hurt): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; IRETI (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face.
-HANDS IN THIS FIRST FRAME: FEMI: his right hand resting on his chin, thinking; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (AUNTY RONKE, FEMI, IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
+FRAMING: A wide two-shot showing AUNTY RONKE and FEMI in their places, both faces clearly visible in three-quarter view, looking at each other; AUNTY RONKE is speaking. Moment: Ronke holding up a sparkling diamond necklace in front of Femi; Ireti in the doorway at the edge of the frame.
+POSITIONS: The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
+PEOPLE:
+- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar. Ronke holds the sparkling diamond necklace up in her hand. Expression: cold and distant, a very still face, eyes narrowed.
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie. Expression: cold and distant, a very still face, eyes narrowed.
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it. Expression: shocked, eyes wide, lips slightly parted.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -66,18 +66,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.2r | Reaction: FEMI | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of FEMI reacting to what AUNTY RONKE just said, face clearly visible in three-quarter view, eyes on AUNTY RONKE just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: She points at Ireti. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): FEMI (cold and hurt): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of FEMI reacting to what AUNTY RONKE just said, face clearly visible in three-quarter view, eyes on AUNTY RONKE just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: smiling warmly, eyes bright.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -97,19 +94,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.3 | "I've never seen it." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, AUNTY RONKE. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. IRETI and AUNTY RONKE are both fully visible, faces clearly seen in three-quarter profile, looking at each other; IRETI is speaking to AUNTY RONKE. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti face turned three-quarters toward the camera, eyes on AUNTY RONKE, never looking into the lens, stunned. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: FEMI's face and body react: a very still face, narrowed eyes, a small tight smile that never reaches the eyes, the chin slightly raised. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into AUNTY RONKE's eyes while speaking. AUNTY RONKE looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): IRETI (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face; AUNTY RONKE (triumphant and cruel): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers. AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and AUNTY RONKE both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only IRETI, AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - IRETI: stunned, eyes wide. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
+  - AUNTY RONKE: cold and distant, a very still face, eyes narrowed. Ronke holds the sparkling diamond necklace up in her hand.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -133,19 +127,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.4 | "These gutter girls." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: AUNTY RONKE, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. AUNTY RONKE and FEMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; AUNTY RONKE is speaking to FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Ronke face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens, contempt in her eyes. The face of AUNTY RONKE is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She shakes her head. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: AUNTY RONKE looks directly into FEMI's eyes while speaking. FEMI looks back at AUNTY RONKE. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): AUNTY RONKE (triumphant and cruel): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; FEMI (cold and hurt): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised.
-HANDS IN THIS FIRST FRAME: FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, AUNTY RONKE and FEMI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only AUNTY RONKE, FEMI.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: cold and distant, a very still face, eyes narrowed. Ronke holds the sparkling diamond necklace up in her hand.
+  - FEMI: cold and distant, a very still face, eyes narrowed.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -169,19 +160,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.5 | "Your thirty-eight weeks?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, AUNTY RONKE. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over AUNTY RONKE's shoulder onto FEMI's face. The back of AUNTY RONKE's head and shoulder are soft in the foreground on AUNTY RONKE's own side of the frame; FEMI is in sharp focus, eyes on AUNTY RONKE. MOMENT DETAILS (use these details, but the framing above decides the camera): Femi face turned three-quarters toward the camera, eyes on AUNTY RONKE, never looking into the lens, cold and hurt. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She folds her arms. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into AUNTY RONKE's eyes while speaking. AUNTY RONKE looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): FEMI (cold and hurt): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; AUNTY RONKE (triumphant and cruel): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised.
-HANDS IN THIS FIRST FRAME: FEMI: he pushes his glasses up with one finger.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie. AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind AUNTY RONKE's shoulder: the back of AUNTY RONKE's head and shoulder soft in the foreground, FEMI in sharp focus facing AUNTY RONKE, face in three-quarter view.
+- PEOPLE IN THE IMAGE: only FEMI, AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - FEMI: cold and distant, a very still face.
+  - AUNTY RONKE: cold and distant, a very still face, eyes narrowed. Ronke holds the sparkling diamond necklace up in her hand.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -205,18 +193,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.5r | Reaction: AUNTY RONKE | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: AUNTY RONKE. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of AUNTY RONKE reacting to what FEMI just said, face clearly visible in three-quarter view, eyes on FEMI just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: He waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: AUNTY RONKE's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): AUNTY RONKE (triumphant and cruel): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of AUNTY RONKE reacting to what FEMI just said, face clearly visible in three-quarter view, eyes on FEMI just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: smiling warmly, eyes bright. Ronke holds the sparkling diamond necklace up in her hand.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -236,19 +221,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.6 | "Listen to me." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. IRETI and FEMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; IRETI is speaking to FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens, desperate. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: AUNTY RONKE's face and body react: a very still face, narrowed eyes, a small tight smile that never reaches the eyes, the chin slightly raised. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into FEMI's eyes while speaking. FEMI looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): IRETI (shocked): eyes wide and wet, searching the other person's face, brows pulled up; FEMI (cold and hurt): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist; FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and FEMI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only IRETI, FEMI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: pleading, eyes searching the other person's face. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
+  - FEMI: cold and distant, a very still face, eyes narrowed.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -275,18 +257,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.6r | Reaction: FEMI | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of FEMI reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: She is cut off. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): FEMI (cold and hurt): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of FEMI reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only FEMI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -306,19 +285,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.7 | Ronke cuts in | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: AUNTY RONKE, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. AUNTY RONKE and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; AUNTY RONKE is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Ronke face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, loud. The face of AUNTY RONKE is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: FEMI's face and body react: quick shallow breathing, eyes darting, swallowing hard, trembling hands. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: AUNTY RONKE looks directly into IRETI's eyes while speaking. IRETI looks back at AUNTY RONKE. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): AUNTY RONKE (triumphant and cruel): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down; IRETI (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only AUNTY RONKE, IRETI.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: stern and angry, jaw tight, eyes hard. Ronke holds the sparkling diamond necklace up in her hand.
+  - IRETI: shocked, eyes wide, lips slightly parted. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -342,18 +318,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.7r | Reaction: IRETI | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of IRETI reacting to what AUNTY RONKE just said, face clearly visible in three-quarter view, eyes on AUNTY RONKE just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: She glares. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): IRETI (shocked): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of IRETI reacting to what AUNTY RONKE just said, face clearly visible in three-quarter view, eyes on AUNTY RONKE just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: stern and angry, jaw tight, eyes hard. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -373,18 +346,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.7x | The phone screen: "LEKAN B" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Femi's phone buzzing in his hand in the bright grand hall, the screen clearly showing an incoming call from "LEKAN B".
-CONTINUITY: this frame comes straight after: IRETI's face and body react: jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard, chest heaving, a pointing finger or tightening fists. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Only Femi's hand and the phone are in frame. Femi stressed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Femi holds his phone.
-FACES (real human expression in this exact frame): FEMI (stressed): eyes darting, brows raised and pulled together, lips pressed tight.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images for the person in this shot (FEMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
+FRAMING: Close-up of Femi's phone buzzing in his hand in the bright grand hall, the screen clearly showing an incoming call from "LEKAN B".
+POSITIONS: Only Femi's hand and the phone are in frame. Femi stressed.
+PEOPLE:
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie. Femi holds his phone. Expression: worried and uneasy, brows drawn together, lips pressed tight.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere except the exact words written in this prompt.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -404,19 +375,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.8 | "A thief in Chief's house" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, AUNTY RONKE. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. FEMI and AUNTY RONKE are both fully visible, faces clearly seen in three-quarter profile, looking at each other; FEMI is speaking to AUNTY RONKE. MOMENT DETAILS (use these details, but the framing above decides the camera): Femi glancing at his buzzing phone, face turned three-quarters toward the camera, eyes on AUNTY RONKE, never looking into the lens, stressed; security men behind him. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Femi's thumb hovers over the screen, his hand tense. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into AUNTY RONKE's eyes while speaking. AUNTY RONKE looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): FEMI (cold and hurt): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; AUNTY RONKE (triumphant and cruel): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised.
-HANDS IN THIS FIRST FRAME: FEMI: he pushes his glasses up with one finger.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie. AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, FEMI and AUNTY RONKE both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only FEMI, AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - FEMI: cold and distant, a very still face, eyes narrowed.
+  - AUNTY RONKE: cold and distant, a very still face, eyes narrowed. Ronke holds the sparkling diamond necklace up in her hand.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -440,18 +408,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.8r | Reaction: AUNTY RONKE | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: AUNTY RONKE. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of AUNTY RONKE reacting to what FEMI just said, face clearly visible in three-quarter view, eyes on FEMI just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: He rubs his forehead. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: AUNTY RONKE's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT. Ronke triumphant and cruel; Femi cold and hurt; Ireti shocked. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-FACES (real human expression in this exact frame): AUNTY RONKE (triumphant and cruel): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of AUNTY RONKE reacting to what FEMI just said, face clearly visible in three-quarter view, eyes on FEMI just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- PEOPLE IN THE IMAGE: only AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: stern and angry, jaw tight, eyes hard. Ronke holds the sparkling diamond necklace up in her hand.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -471,19 +436,19 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.9 | The lift dings | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and FEMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): The lift door opening at the side of the hall: Chief rolling out, sweaty and happy, the brown puppy on his lap, face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: AUNTY RONKE's face and body react: quick shallow breathing, eyes darting, swallowing hard, trembling hands. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into FEMI's eyes while speaking. FEMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT. Chief happy, then devastated. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (happy, then devastated): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; FEMI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly; FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (CHIEF ADENUGA, FEMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
+FRAMING: A wide two-shot showing CHIEF ADENUGA and FEMI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: The lift door opening at the side of the hall: Chief rolling out, sweaty and happy, the brown puppy on his lap.
+POSITIONS: The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
+PEOPLE:
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap. Expression: smiling warmly, eyes bright.
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie. Expression: smiling warmly, eyes bright.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -507,18 +472,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.10 | "The oldest trick in Lagos." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: AUNTY RONKE. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ronke leaning toward Chief, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, gentle and cold. The face of AUNTY RONKE is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He sees the necklace and the open bag; his smile drains away. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: AUNTY RONKE looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT. Chief happy, then devastated. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-FACES (real human expression in this exact frame): AUNTY RONKE (sad): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.9]
+(Upload the image you made for shot 25.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ronke leaning toward Chief, gentle and cold..
+- PEOPLE IN THE IMAGE: only AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: gentle and warm, soft eyes. Ronke holds the necklace.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -543,19 +505,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.11 | "Is it true?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Chief face turned three-quarters toward the camera, eyes on AUNTY RONKE, never looking into the lens, everything hanging on her answer. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She steps back. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into AUNTY RONKE's eyes while speaking (AUNTY RONKE is just off-camera, exactly where the previous shot placed her). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT. Chief happy, then devastated. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (happy, then devastated): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.9]
+(Upload the image you made for shot 25.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Chief, everything hanging on her answer..
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together. Chief is sweaty from rehab with the brown puppy on his lap.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -578,19 +536,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.12 | "You KNOW me." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. IRETI and CHIEF ADENUGA are both fully visible, faces clearly seen in three-quarter profile, looking at each other; IRETI is speaking to CHIEF ADENUGA. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti kneeling beside Chief's wheelchair, tears falling, looking up, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking. CHIEF ADENUGA looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now kneels beside Chief's wheelchair on his LEFT side; Chief seated on the RIGHT; Femi and Ronke stand behind Chief on the RIGHT. Ireti desperate; Chief torn and hurt. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-FACES (real human expression in this exact frame): IRETI (desperate): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling; CHIEF ADENUGA (torn and hurt): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist; CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.9]
+(Upload the image you made for shot 25.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and CHIEF ADENUGA both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti now kneels beside Chief's wheelchair on his LEFT side; Chief seated on the RIGHT; Femi and Ronke stand behind Chief on the RIGHT.
+- PEOPLE IN THE IMAGE: only IRETI, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - IRETI: crying softly, tears on the cheeks, eyes red.
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together. Chief is sweaty from rehab with the brown puppy on his lap.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -616,19 +572,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.13 | He turns his face away | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close shot of Chief's face over Ireti's shoulder.
-CONTINUITY: this frame comes straight after: She holds his eyes. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now kneels beside Chief's wheelchair on his LEFT side; Chief seated on the RIGHT; Femi and Ronke stand behind Chief on the RIGHT. Ireti desperate; Chief torn and hurt. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (torn and hurt): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle; IRETI (desperate): eyes wide and wet, searching the other person's face, brows pulled up.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.9]
+(Upload the image you made for shot 25.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close shot of Chief's face over Ireti's shoulder..
+- POSITIONS: Ireti now kneels beside Chief's wheelchair on his LEFT side; Chief seated on the RIGHT; Femi and Ronke stand behind Chief on the RIGHT.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together. Chief is sweaty from rehab with the brown puppy on his lap.
+  - IRETI: pleading, eyes searching the other person's face.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -648,19 +602,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.14 | After-action: Ireti stops breathing | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti kneeling, tears on her cheeks, staring at Chief's turned head (out of frame).
-CONTINUITY: this frame comes straight after: Then, slowly and deliberately, he turns his face away to the side. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Ireti now kneels beside Chief's wheelchair on his LEFT side; Chief seated on the RIGHT; Femi and Ronke stand behind Chief on the RIGHT. Ireti desperate; Chief torn and hurt. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-FACES (real human expression in this exact frame): IRETI (desperate): eyes wide and wet, searching the other person's face, brows pulled up.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.9]
+(Upload the image you made for shot 25.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti kneeling, tears on her cheeks, staring at Chief's turned head (out of frame)..
+- POSITIONS: Ireti now kneels beside Chief's wheelchair on his LEFT side; Chief seated on the RIGHT; Femi and Ronke stand behind Chief on the RIGHT.
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: pleading, eyes searching the other person's face.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -680,19 +631,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.15 | "Leave." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. FEMI and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; FEMI is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Femi face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, quiet and cold. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: One tear falls; she lowers her eyes. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into IRETI's eyes while speaking. IRETI looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now kneels beside Chief's wheelchair on his LEFT side; Chief seated on the RIGHT; Femi and Ronke stand behind Chief on the RIGHT. Ireti desperate; Chief torn and hurt. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-FACES (real human expression in this exact frame): FEMI (cold): a very still face, narrowed eyes, a thin smile that never reaches the eyes, the chin slightly raised; IRETI (desperate): eyes wide and wet, searching the other person's face, brows pulled up.
-HANDS IN THIS FIRST FRAME: FEMI: he pushes his glasses up with one finger; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing a tailored black suit with a light blue shirt and a dark blue tie. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.9]
+(Upload the image you made for shot 25.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, FEMI and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti now kneels beside Chief's wheelchair on his LEFT side; Chief seated on the RIGHT; Femi and Ronke stand behind Chief on the RIGHT.
+- PEOPLE IN THE IMAGE: only FEMI, IRETI.
+- EXPRESSIONS AND HANDS:
+  - FEMI: cold and distant, a very still face.
+  - IRETI: pleading, eyes searching the other person's face.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -716,18 +665,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.16 | She picks up her bag | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Medium shot of Ireti standing, picking up her bag, leaving the necklace on the floor, face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens.
-CONTINUITY: this frame comes straight after: He turns away. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Ireti stands and walks back to the doorway on the LEFT; Chief stays in his wheelchair on the RIGHT with his face turned away. Ireti heartbroken but dignified; Chief broken. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti holds her nylon bag; the necklace lies on the marble floor where she left it.
-FACES (real human expression in this exact frame): IRETI (heartbroken but dignified): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.9]
+(Upload the image you made for shot 25.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Medium shot of Ireti standing, picking up her bag, leaving the necklace on the floor..
+- POSITIONS: Ireti stands and walks back to the doorway on the LEFT; Chief stays in his wheelchair on the RIGHT with his face turned away.
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: sad, eyes glistening, brows drawn together. Ireti holds her nylon bag.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -747,19 +694,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.17 | "Take your medicine from someone else." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. IRETI and CHIEF ADENUGA are both fully visible, faces clearly seen in three-quarter profile, looking at each other; IRETI is speaking to CHIEF ADENUGA. MOMENT DETAILS (use these details, but the framing above decides the camera): Ireti at the door, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, turning back toward Chief's turned head in the background. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She picks up her bag and leaves the necklace on the floor. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking. CHIEF ADENUGA looks back at IRETI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti stands and walks back to the doorway on the LEFT; Chief stays in his wheelchair on the RIGHT with his face turned away. Ireti heartbroken but dignified; Chief broken. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti holds her nylon bag; the necklace lies on the marble floor where she left it.
-FACES (real human expression in this exact frame): IRETI (heartbroken but dignified): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle; CHIEF ADENUGA (broken): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.9]
+(Upload the image you made for shot 25.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and CHIEF ADENUGA both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti stands and walks back to the doorway on the LEFT; Chief stays in his wheelchair on the RIGHT with his face turned away.
+- PEOPLE IN THE IMAGE: only IRETI, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - IRETI: sad, eyes glistening, brows drawn together. Ireti holds her nylon bag.
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -783,18 +728,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.17r | Reaction: CHIEF ADENUGA | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of CHIEF ADENUGA reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: Her phone rings; she answers as she walks out. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Ireti stands and walks back to the doorway on the LEFT; Chief stays in his wheelchair on the RIGHT with his face turned away. Ireti heartbroken but dignified; Chief broken. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti holds her nylon bag; the necklace lies on the marble floor where she left it.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (broken): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.9]
+(Upload the image you made for shot 25.9, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of CHIEF ADENUGA reacting to what IRETI just said, face clearly visible in three-quarter view, eyes on IRETI just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- POSITIONS: Ireti stands and walks back to the doorway on the LEFT; Chief stays in his wheelchair on the RIGHT with his face turned away.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -814,18 +757,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.17x | Out through the front door | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: The tall front doors of the mansion from outside in hard daylight: Ireti walking out with her faded nylon bag, the heavy door swinging shut behind her.
-CONTINUITY: this frame comes straight after: CHIEF ADENUGA's face and body react: a visible change in the eyes, a breath, a small movement of the head. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): ENTRANCE / EXIT SHOT: the character is seen walking in or walking out completely, smoothly, at a normal human pace, exactly as the timestamps say. Ireti walks out of the door and stops at the top of the steps. Ireti heartbroken. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti holds her nylon bag; she wears her light-blue scrubs.
-FACES (real human expression in this exact frame): IRETI (heartbroken): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
+FRAMING: The tall front doors of the mansion from outside in hard daylight: Ireti walking out with her faded nylon bag, the heavy door swinging shut behind her.
+POSITIONS: Ireti walks out of the door and stops at the top of the steps. Ireti heartbroken.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers. Ireti holds her nylon bag. Expression: stern and angry, jaw tight, eyes hard.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -846,18 +787,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.18 | Dayo is calling | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti's cracked phone in her hand on the front steps of the mansion, the screen lit up and ringing, the caller name "DAYO" in clear white letters.
-CONTINUITY: this frame comes straight after: She stops at the top of the steps, holding her bag, breathing hard. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Front steps: Ireti alone with her phone. Numb. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti holds her phone and her nylon bag.
-FACES (real human expression in this exact frame): IRETI (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
+FRAMING: Close-up of Ireti's cracked phone in her hand on the front steps of the mansion, the screen lit up and ringing, the caller name "DAYO" in clear white letters.
+POSITIONS: Front steps: Ireti alone with her phone. Numb.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers. Ireti holds her phone and her nylon bag. Expression: shocked, eyes wide, lips slightly parted.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere except the exact words written in this prompt.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -878,19 +819,20 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.18b | Dayo: "Mummy collapsed!" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, DAYO. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: SPLIT SCREEN for a phone call: the 16:9 frame is divided down the middle by a thin, clean vertical line into two halves, two different places at the same moment, each half lit by its own real light. LEFT half: Ireti on the front steps of the white mansion, phone at her ear, face visible, her face starting to break. RIGHT half: Dayo in a busy, bright hospital emergency corridor in his green school shirt, crying, phone at his ear, speaking, nurses blurred behind him. The face of DAYO is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She lifts it to her ear. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: DAYO speaks into the phone at his ear, eyes looking ahead or down into the distance as people do on a call. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): SPLIT SCREEN phone call: LEFT half Ireti standing on the mansion's front steps; RIGHT half Dayo standing in a hospital emergency corridor. Dayo sobbing; Ireti breaking. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's nylon bag has dropped onto the steps beside her feet.
-FACES (real human expression in this exact frame): IRETI (breaking): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling; DAYO (sobbing): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-HANDS IN THIS FIRST FRAME: IRETI: the free hand resting at her side, the other hand holding the phone at the ear.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers. DAYO: slim Nigerian teenage boy, dark skin, low haircut, bright cheeky smile; wearing a green school shirt (voice only).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, DAYO) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
+FORMAT: a split-screen image for a phone call: the frame is divided down the middle by a thin clean vertical line into two halves, two different places at the same moment, each with its own natural light.
+FRAMING: LEFT half: Ireti on the front steps of the white mansion, phone at her ear, face visible, her face starting to break. RIGHT half: Dayo in a busy, bright hospital emergency corridor in his green school shirt, crying, phone at his ear, speaking, nurses blurred behind him.
+POSITIONS: SPLIT SCREEN phone call: LEFT half Ireti standing on the mansion's front steps; RIGHT half Dayo standing in a hospital emergency corridor.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers. Ireti's nylon bag has dropped onto the steps beside her feet. Expression: crying softly, tears on the cheeks, eyes red.
+- DAYO: a slim young man with a low haircut, wearing a green school shirt. Expression: crying softly, tears on the cheeks.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -917,19 +859,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.18c | After the call | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, DAYO. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: SPLIT SCREEN for a phone call: the 16:9 frame is divided down the middle by a thin, clean vertical line into two halves, two different places at the same moment, each half lit by its own real light. Same split screen: LEFT half Ireti on the steps lowering the phone, devastated, her bag on the ground; RIGHT half Dayo sliding down the hospital wall, crying into his phone.
-CONTINUITY: this frame comes straight after: Ireti's bag slips from her hand and drops onto the steps. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): SPLIT SCREEN phone call: LEFT half Ireti standing on the mansion's front steps; RIGHT half Dayo standing in a hospital emergency corridor. Dayo sobbing; Ireti breaking. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti's nylon bag has dropped onto the steps beside her feet.
-FACES (real human expression in this exact frame): IRETI (breaking): jaw clenched, the veins on the neck and temples standing out, nostrils flaring, eyes hard and fixed, brows pulled down; DAYO (sobbing): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-HANDS IN THIS FIRST FRAME: IRETI: the free hand resting at her side, the other hand holding the phone at the ear; DAYO: the free hand resting at his side, the other hand holding the phone at the ear.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers. DAYO: slim Nigerian teenage boy, dark skin, low haircut, bright cheeky smile; wearing a green school shirt (voice only).
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images for the people in this shot (IRETI, DAYO) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
+FORMAT: a split-screen image for a phone call: the frame is divided down the middle by a thin clean vertical line into two halves, two different places at the same moment, each with its own natural light.
+FRAMING: Same split screen: LEFT half Ireti on the steps lowering the phone, devastated, her bag on the ground; RIGHT half Dayo sliding down the hospital wall, crying into his phone.
+POSITIONS: SPLIT SCREEN phone call: LEFT half Ireti standing on the mansion's front steps; RIGHT half Dayo standing in a hospital emergency corridor.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers. Ireti's nylon bag has dropped onto the steps beside her feet. Expression: stern and angry, jaw tight, eyes hard.
+- DAYO: a slim young man with a low haircut, wearing a green school shirt. Expression: crying softly, tears on the cheeks.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -951,18 +892,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.19 | Barefoot down the driveway | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Wide shot down the long palm-lined driveway: Ireti running barefoot toward the gate, her slippers left behind, the brown puppy chasing her.
-CONTINUITY: this frame comes straight after: Ireti kicks off her slippers to run. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): The long driveway: Ireti runs away from the camera toward the gate; the puppy chases her; Mallam Audu at the gate. Desperate. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is barefoot, running; her slippers and bag are left behind on the steps.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top and white trousers, brown slippers.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
+FRAMING: Wide shot down the long palm-lined driveway: Ireti running barefoot toward the gate, her slippers left behind, the brown puppy chasing her.
+POSITIONS: Desperate.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers. Ireti is barefoot, running. Expression: calm and natural.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -982,19 +923,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 25.20 | The tear | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: AUNTY RONKE, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: The hall: Ronke picking up the necklace and smiling up at the portrait; Chief in the background with his face turned to the wall, his face visible in profile.
-CONTINUITY: this frame comes straight after: At the gate, Mallam Audu catches the puppy and watches her go. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): The grand hall: Ronke on the LEFT by the portrait; Chief in his wheelchair on the RIGHT, face turned to the wall. Ronke victorious; Chief silently crying. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ronke holds the necklace again; Chief's face is turned to the wall, a tear in his beard.
-FACES (real human expression in this exact frame): AUNTY RONKE (victorious): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; CHIEF ADENUGA (silently crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-CHARACTERS: AUNTY RONKE: Nigerian woman, dark brown skin, sharp cheekbones, neat makeup, cold eyes, tight black head wrap; wearing a black housekeeper's dress with white collar. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 25.2]
+(Upload the image you made for shot 25.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: The hall: Ronke picking up the necklace and smiling up at the portrait; Chief in the background with his face turned to the wall, his face visible in profile..
+- POSITIONS: The grand hall: Ronke on the LEFT by the portrait; Chief in his wheelchair on the RIGHT, face turned to the wall.
+- PEOPLE IN THE IMAGE: only AUNTY RONKE, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: smiling. Ronke holds the necklace again.
+  - CHIEF ADENUGA: crying softly, tears on the cheeks, eyes red. Chief's face is turned to the wall, a tear in his beard.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.

@@ -6,13 +6,12 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 27.1 | The convoy | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: Night outside the old public hospital: a broken streetlight, mud, three black SUVs pulling up, onlookers staring.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
+FRAMING: Night outside the old public hospital: a broken streetlight, mud, three black SUVs pulling up, onlookers staring.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -29,13 +28,12 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.1s | Inside the public ward | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: none (scenery only, no main characters in focus).
-Create one image, highest resolution, sharp and clear.
-FRAME: Inside the crowded old public hospital ward at night: rows of iron beds with thin mattresses, relatives sleeping on mats on the floor, a tired nurse writing at a small desk under a weak bulb, a slow ceiling fan turning, peeling green paint.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
+FRAMING: Inside the crowded old public hospital ward at night: rows of iron beds with thin mattresses, relatives sleeping on mats on the floor, a tired nurse writing at a small desk under a weak bulb, a slow ceiling fan turning, peeling green paint.
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -52,19 +50,20 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.2 | Beside her mother | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, MAMA FUNMI, DAYO. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: The dim ward: Ireti sitting on the floor holding her mother's hand, face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens; Mama Funmi on an oxygen mask; Dayo asleep against the wall.
-CONTINUITY: this frame comes straight after: The nurse at the desk looks up toward the door at the sound of cars outside. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Night ward: Mama Funmi lies in the last bed on the RIGHT by the window with an oxygen mask; Ireti sits on the floor at the LEFT side of the bed holding her hand; Dayo asleep against the wall on the far LEFT. Exhausted, grieving. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying; Mama Funmi wears an oxygen mask.
-FACES (real human expression in this exact frame): IRETI (tender): soft eyes, a small warm smile, the face relaxed and open; MAMA FUNMI (tender): soft eyes, a small warm smile, the face relaxed and open; DAYO (tender): soft eyes, a small warm smile, the face relaxed and open.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together; DAYO: his fingers fiddling with his bag strap.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen. MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask. DAYO: slim Nigerian teenage boy, dark skin, low haircut, bright cheeky smile; wearing a green school shirt.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, MAMA FUNMI, DAYO) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
+FRAMING: The dim ward: Ireti sitting on the floor holding her mother's hand; Mama Funmi on an oxygen mask; Dayo asleep against the wall.
+POSITIONS: Night ward: Mama Funmi lies in the last bed on the RIGHT by the window with an oxygen mask; Ireti sits on the floor at the LEFT side of the bed holding her hand; Dayo asleep against the wall on the far LEFT. Exhausted, grieving.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen. Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying. Expression: gentle and warm, soft eyes.
+- MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a faded blue wrapper, wine head wrap, oxygen mask. Expression: gentle and warm, soft eyes.
+- DAYO: a slim young man with a low haircut, wearing a green school shirt. Expression: asleep, eyes closed, a troubled frown.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -84,18 +83,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.3 | Down the long aisle | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Femi pushing Chief's wheelchair down the long aisle between the beds, both face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens, Chief in his royal-blue agbada.
-CONTINUITY: this frame comes straight after: The whole ward goes quiet; every patient turns toward the door. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Femi pushes Chief's wheelchair down the aisle toward the camera; patients in beds on both sides. Chief humble and determined. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying; Mama Funmi wears an oxygen mask.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (humble and determined): steady eyes that do not blink away, the jaw set, the chin lifted.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing the same tailored black suit and light blue shirt, his tie pulled loose, the jacket open. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Femi pushing Chief's wheelchair down the long aisle between the beds, both, Chief in his royal-blue agbada..
+- POSITIONS: Femi pushes Chief's wheelchair down the aisle toward the camera; patients in beds on both sides. Chief humble and determined.
+- PEOPLE IN THE IMAGE: only FEMI, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - FEMI: calm and natural.
+  - CHIEF ADENUGA: calm and determined, steady eyes, chin lifted.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -114,19 +112,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.4 | "Sir…?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti rising in shock, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Femi pushes Chief slowly down the aisle; patients watch in silence. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying; Mama Funmi wears an oxygen mask.
-FACES (real human expression in this exact frame): IRETI (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti rising in shock..
+- POSITIONS: Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed.
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: shocked, eyes wide, lips slightly parted. Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -149,19 +144,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.5 | "Forgive a stupid old man." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief stopped in front of Ireti, looking up at her, face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She stares. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying; Mama Funmi wears an oxygen mask.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (sad): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle; IRETI (sad): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, eyes glistening, brows drawn together.
+  - IRETI: sad, eyes glistening, brows drawn together. Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -186,19 +179,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.6 | "You're here. In this place." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, crying. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: His eyes fill. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying; Mama Funmi wears an oxygen mask.
-FACES (real human expression in this exact frame): IRETI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-HANDS IN THIS FIRST FRAME: IRETI: her hands clasped at her waist.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, crying..
+- POSITIONS: Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed.
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: crying softly, tears on the cheeks. Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -222,19 +212,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.7 | "I can come to yours." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over IRETI's shoulder onto CHIEF ADENUGA's face. The back of IRETI's head and shoulder are soft in the foreground on IRETI's own side of the frame; CHIEF ADENUGA is in sharp focus, eyes on IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens, gentle. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She shakes her head in disbelief. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying; Mama Funmi wears an oxygen mask.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; IRETI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly; IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind IRETI's shoulder: the back of IRETI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing IRETI, face in three-quarter view.
+- POSITIONS: Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: gentle and warm, soft eyes.
+  - IRETI: smiling warmly, eyes bright. Ireti is barefoot, in her light-blue scrubs, her eyes swollen from crying.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -258,18 +246,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.8 | Mama Funmi stirs | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MAMA FUNMI, CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. MAMA FUNMI and CHIEF ADENUGA are both fully visible, faces clearly seen in three-quarter profile, looking at each other; MAMA FUNMI is speaking to CHIEF ADENUGA. MOMENT DETAILS (use these details, but the framing above decides the camera): Mama Funmi in the bed pulling her oxygen mask down weakly, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, squinting at the man in the wheelchair. The face of MAMA FUNMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He holds her eyes. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MAMA FUNMI looks directly into CHIEF ADENUGA's eyes while speaking. CHIEF ADENUGA looks back at MAMA FUNMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Mama Funmi has pulled her oxygen mask down under her chin; Ireti is barefoot with swollen eyes.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, MAMA FUNMI and CHIEF ADENUGA both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed.
+- PEOPLE IN THE IMAGE: only MAMA FUNMI, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - MAMA FUNMI: calm and natural. Mama Funmi has pulled her oxygen mask down under her chin.
+  - CHIEF ADENUGA: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -294,19 +281,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.9 | "Your daughter saved my life." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over MAMA FUNMI's shoulder onto CHIEF ADENUGA's face. The back of MAMA FUNMI's head and shoulder are soft in the foreground on MAMA FUNMI's own side of the frame; CHIEF ADENUGA is in sharp focus, eyes on MAMA FUNMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on MAMA FUNMI, never looking into the lens, sincere. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She squints. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MAMA FUNMI's eyes while speaking. MAMA FUNMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Mama Funmi has pulled her oxygen mask down under her chin; Ireti is barefoot with swollen eyes.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (tender): soft eyes, a small warm smile, the face relaxed and open; MAMA FUNMI (tender): soft eyes, a small warm smile, the face relaxed and open.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly; MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind MAMA FUNMI's shoulder: the back of MAMA FUNMI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing MAMA FUNMI, face in three-quarter view.
+- POSITIONS: Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, MAMA FUNMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: gentle and warm, soft eyes.
+  - MAMA FUNMI: gentle and warm, soft eyes. Mama Funmi has pulled her oxygen mask down under her chin.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -330,19 +315,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.10 | "Her father was like that too." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Mama Funmi on the pillow face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, a faint smile. The face of MAMA FUNMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He bows his head slightly. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MAMA FUNMI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Mama Funmi has pulled her oxygen mask down under her chin; Ireti is barefoot with swollen eyes.
-FACES (real human expression in this exact frame): MAMA FUNMI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Mama Funmi on the pillow, a faint smile..
+- POSITIONS: Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed.
+- PEOPLE IN THE IMAGE: only MAMA FUNMI.
+- EXPRESSIONS AND HANDS:
+  - MAMA FUNMI: smiling warmly, eyes bright. Mama Funmi has pulled her oxygen mask down under her chin.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -367,18 +349,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.11 | "A black Mercedes, upside down" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Same close-up of Mama Funmi, remembering. The face of MAMA FUNMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She coughs softly. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MAMA FUNMI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Mama Funmi has pulled her oxygen mask down under her chin; Ireti is barefoot with swollen eyes.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Same close-up of Mama Funmi, remembering..
+- POSITIONS: Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed.
+- PEOPLE IN THE IMAGE: only MAMA FUNMI.
+- EXPRESSIONS AND HANDS:
+  - MAMA FUNMI: calm and natural. Mama Funmi has pulled her oxygen mask down under her chin.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -403,19 +383,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.12 | After-action: Chief goes still | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Chief face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens, frozen.
-CONTINUITY: this frame comes straight after: She pauses. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA's eyes follow the action exactly as written; he never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Mama Funmi has pulled her oxygen mask down under her chin; Ireti is barefoot with swollen eyes.
-FACES (real human expression in this exact frame): CHIEF ADENUGA at the very start of the moment, BEFORE he changes (the change comes later, in image 2): the body freezing, eyes widening.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his fingers drumming slowly on the armrest.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.2]
+(Upload the image you made for shot 27.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Chief, frozen..
+- POSITIONS: Ireti now stands on the LEFT side of the bed; Chief's wheelchair stops at the foot of the bed facing her, Femi standing behind it; Mama Funmi in the bed on the RIGHT. Everyone stays in these places for the rest of the scene unless written. Deeply emotional, shocked, then overwhelmed.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: at the start of the moment, the feeling just beginning: shocked.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -432,8 +409,7 @@ LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, m
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: CHIEF ADENUGA becomes shocked]
-(Make this straight after the image for shot 27.12, in the same ChatGPT chat.)
-Edit the image you just made for shot 27.12. Keep EVERYTHING exactly the same: the same people with the same faces, the same place, the same positions, the same clothes, props, light, colour and camera angle. Change ONLY CHIEF ADENUGA's face and body to show this moment (0:05 in the clip: His breathing stops; his eyes widen.): the face now frozen in shock: eyes wide open, the mouth slightly open, the colour gone from the face, a hand at the mouth or chest. CHIEF ADENUGA still looks at the same person or thing as before, never into the lens. Nothing else in the image changes. Photorealistic film still, natural matte skin, muted cinematic grade, same as the first image.
+The same image as shot 27.12, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except CHIEF ADENUGA's expression: now shocked, eyes wide, lips parted. CHIEF ADENUGA still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (the face now frozen in shock), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
@@ -454,15 +430,13 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.13 | Flashback: the expressway | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: KEHINDE photo (he is the man in the green shirt). I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Night on a dark highway years ago: an overturned black car with a soft orange glow behind it, a man in a green shirt running toward it, seen from a distance.
-STAGING (keep exactly; this wins over anything above if different): Flashback on the dark highway (separate place and time). The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Mama Funmi has pulled her oxygen mask down under her chin; Ireti is barefoot with swollen eyes.
-SCENERY SHOT: an establishing view of the place, full of real life and detail, cinematic and atmospheric; any people are small, unnamed background figures with no faces in focus.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+SETTING: The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
+FRAMING: Night on a dark highway years ago: an overturned black car with a soft orange glow behind it, a man in a green shirt running toward it, seen from a distance.
+POSITIONS: Flashback on the dark highway (separate place and time).
+A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -481,19 +455,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.14 | "He came home laughing." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Mama Funmi smiling through tears, face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens. The face of MAMA FUNMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He pulls another man clear and wraps his arm with his own shirt. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MAMA FUNMI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Mama Funmi has pulled her oxygen mask down under her chin; Ireti is barefoot with swollen eyes.
-FACES (real human expression in this exact frame): MAMA FUNMI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the person in this shot (MAMA FUNMI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
+FRAMING: Close-up of Mama Funmi smiling through tears.
+POSITIONS: Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy.
+PEOPLE:
+- MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a faded blue wrapper, wine head wrap, oxygen mask. Mama Funmi has pulled her oxygen mask down under her chin. Expression: smiling.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -519,19 +492,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.15 | "…And he said, 'Kehinde.'" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and MAMA FUNMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to MAMA FUNMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on MAMA FUNMI, never looking into the lens, barely breathing. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She breathes. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MAMA FUNMI's eyes while speaking. MAMA FUNMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Mama Funmi has pulled her oxygen mask down under her chin; Ireti is barefoot with swollen eyes.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling; MAMA FUNMI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly; MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and MAMA FUNMI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, MAMA FUNMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: crying softly, tears on the cheeks, eyes red.
+  - MAMA FUNMI: crying softly, tears on the cheeks, eyes red. Mama Funmi has pulled her oxygen mask down under her chin.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -554,18 +524,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.16 | After-action: Ireti's hand flies to her mouth | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti face turned three-quarters toward the camera, eyes on the other person or the action, never looking into the lens, her hand flying to her mouth.
-CONTINUITY: this frame comes straight after: Tears fill his eyes. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Mama Funmi has pulled her oxygen mask down under her chin; Ireti is barefoot with swollen eyes.
-FACES (real human expression in this exact frame): IRETI at the very start of the moment, BEFORE she changes (the change comes later, in image 2): lips pressed together, tears welling up, a shaky breath.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, her hand flying to her mouth..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: at the start of the moment, the feeling just beginning: crying softly. Ireti is barefoot with swollen eyes.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -582,8 +549,7 @@ LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, m
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:04: IRETI becomes crying]
-(Make this straight after the image for shot 27.16, in the same ChatGPT chat.)
-Edit the image you just made for shot 27.16. Keep EVERYTHING exactly the same: the same people with the same faces, the same place, the same positions, the same clothes, props, light, colour and camera angle. Change ONLY IRETI's face and body to show this moment (0:04 in the clip: Her eyes fill with tears.): the eyes turning red and glistening, tears gathering on the lower lids but not yet falling, the lips pressed together, the chin starting to tremble. IRETI still looks at the same person or thing as before, never into the lens. Nothing else in the image changes. Photorealistic film still, natural matte skin, muted cinematic grade, same as the first image.
+The same image as shot 27.16, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except IRETI's expression: eyes turning red and glistening, tears gathering but not falling. IRETI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:04 shows clearly (the eyes turning red and glistening), keep it and skip part B. If it does not, keep the clip above only up to 0:04, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
@@ -604,18 +570,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.17 | The scar | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: OVER-THE-SHOULDER SHOT: over MAMA FUNMI's shoulder onto CHIEF ADENUGA's face. The back of MAMA FUNMI's head and shoulder are soft in the foreground on MAMA FUNMI's own side of the frame; CHIEF ADENUGA is in sharp focus, eyes on MAMA FUNMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief pulling back his agbada sleeve to show an old jagged scar on his right arm, face turned three-quarters toward the camera, eyes on MAMA FUNMI, never looking into the lens. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Her eyes fill with tears. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MAMA FUNMI's eyes while speaking. MAMA FUNMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief's agbada sleeve is pulled back on his right arm, showing the old jagged scar, and stays rolled back; Mama Funmi's mask is under her chin.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind MAMA FUNMI's shoulder: the back of MAMA FUNMI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing MAMA FUNMI, face in three-quarter view.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, MAMA FUNMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: calm and natural. Chief's agbada sleeve is pulled back on his right arm, showing the old jagged scar, and stays rolled back.
+  - MAMA FUNMI: calm and natural. Mama Funmi's mask is under her chin.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -640,19 +604,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.18 | "Nobody came." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: TWO-SHOT (the camera will later move in to CHIEF ADENUGA's face): CHIEF ADENUGA and MAMA FUNMI both fully visible in their places, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is about to speak, the feeling already on his face. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on MAMA FUNMI, never looking into the lens, tears falling. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He shows the jagged scar. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into MAMA FUNMI's eyes while speaking. MAMA FUNMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief's agbada sleeve is pulled back on his right arm, showing the old jagged scar, and stays rolled back; Mama Funmi's mask is under her chin.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling; MAMA FUNMI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-HANDS IN THIS FIRST FRAME: CHIEF ADENUGA: his hand rubbing his white beard slowly; MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of CHIEF ADENUGA and MAMA FUNMI, both faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, MAMA FUNMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: crying softly, tears on the cheeks, eyes red. Chief's agbada sleeve is pulled back on his right arm, showing the old jagged scar, and stays rolled back.
+  - MAMA FUNMI: crying softly, tears on the cheeks, eyes red. Mama Funmi's mask is under her chin.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -676,19 +637,14 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.19 | "He couldn't read, sir." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MAMA FUNMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Mama Funmi face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, tears rolling. The face of MAMA FUNMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He shakes his head. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MAMA FUNMI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief's agbada sleeve is pulled back on his right arm, showing the old jagged scar, and stays rolled back; Mama Funmi's mask is under her chin.
-FACES (real human expression in this exact frame): MAMA FUNMI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-HANDS IN THIS FIRST FRAME: MAMA FUNMI: her hands clasped together.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Mama Funmi, tears rolling..
+- EXPRESSIONS AND HANDS:
+  - MAMA FUNMI: crying softly, tears on the cheeks, eyes red. Mama Funmi's mask is under her chin.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -711,19 +667,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.20 | After-action: the silent ward | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Wide shot of the dim ward: patients watching in silence, Femi frozen behind the wheelchair, Ireti with both hands over her mouth, Chief bent forward.
-CONTINUITY: this frame comes straight after: Silence. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief's agbada sleeve is pulled back on his right arm, showing the old jagged scar, and stays rolled back; Mama Funmi's mask is under her chin.
-FACES (real human expression in this exact frame): IRETI (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face; CHIEF ADENUGA (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face; FEMI (shocked): eyes wide open, the mouth falling slightly open, the colour leaving the face.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her; CHIEF ADENUGA: his fingers drumming slowly on the armrest; FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing the same tailored black suit and light blue shirt, his tie pulled loose, the jacket open.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Wide shot of the dim ward: patients watching in silence, Femi frozen behind the wheelchair, Ireti with both hands over her mouth, Chief bent forward..
+- PEOPLE IN THE IMAGE: only IRETI, CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: shocked, eyes wide, lips slightly parted.
+  - CHIEF ADENUGA: shocked, eyes wide, lips slightly parted. Chief's agbada sleeve is pulled back on his right arm, showing the old jagged scar, and stays rolled back.
+  - FEMI: shocked, eyes wide, lips slightly parted.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -743,18 +697,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.21 | The photo on the phone | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI, CHIEF ADENUGA, KEHINDE photo (on the phone screen). I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Ireti showing Chief her phone with a photo of her smiling father waving, the healed scar on his palm.
-CONTINUITY: this frame comes straight after: A patient slowly sits up to watch; Ireti's shoulders shake. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief's sleeve is pulled back showing the scar; Chief holds Ireti's phone in both hands.
-FACES (real human expression in this exact frame): IRETI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling; CHIEF ADENUGA (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Ireti showing Chief her phone with a photo of her smiling father waving, the healed scar on his palm..
+- PEOPLE IN THE IMAGE: only IRETI, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - IRETI: smiling. Chief holds Ireti's phone in both hands.
+  - CHIEF ADENUGA: smiling. Chief's sleeve is pulled back showing the scar.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -774,18 +726,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.22 | "Two Alades. Twice." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief taking both of Ireti's hands, face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Chief takes it in both hands and weeps openly. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief's sleeve is pulled back showing the scar; Chief holds Ireti's phone in both hands.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling; IRETI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: crying softly, tears on the cheeks, eyes red. Chief's sleeve is pulled back showing the scar; Chief holds Ireti's phone in both hands.
+  - IRETI: crying softly, tears on the cheeks, eyes red.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -811,19 +761,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.23 | "Her mother goes to India." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, FEMI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and FEMI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to FEMI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief face turned three-quarters toward the camera, eyes on FEMI, never looking into the lens, firm. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He squeezes her hands. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into FEMI's eyes while speaking. FEMI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief's sleeve is pulled back showing the scar; Chief holds Ireti's phone in both hands.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (determined): steady eyes that do not blink away, the jaw set, the chin lifted; FEMI (determined): steady eyes that do not blink away, the jaw set, the chin lifted.
-HANDS IN THIS FIRST FRAME: FEMI: his right hand resting on his chin, thinking.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing the same tailored black suit and light blue shirt, his tie pulled loose, the jacket open.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and FEMI both fully visible, faces in three-quarter view, looking at each other.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, FEMI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: calm and determined, steady eyes, chin lifted. Chief's sleeve is pulled back showing the scar; Chief holds Ireti's phone in both hands.
+  - FEMI: calm and determined, steady eyes, chin lifted.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -846,18 +793,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.24 | "I want to earn it…" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of Ireti face turned three-quarters toward the camera, eyes on CHIEF ADENUGA, never looking into the lens, sobbing. The face of IRETI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: He looks back at Ireti. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI looks directly into CHIEF ADENUGA's eyes while speaking (CHIEF ADENUGA is just off-camera, exactly where the previous shot placed him). Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Back in the ward: same places as before (Mama Funmi in bed on the RIGHT, Ireti on the LEFT side of the bed, Chief at the foot of the bed, Femi behind him). Overwhelmed, tearful, holy. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief's sleeve is pulled back showing the scar; Chief holds Ireti's phone in both hands.
-FACES (real human expression in this exact frame): IRETI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti, sobbing..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: crying softly, tears on the cheeks, eyes red. Chief holds Ireti's phone in both hands.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -881,19 +825,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.25 | "Your father paid in advance." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. CHIEF ADENUGA and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; CHIEF ADENUGA is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Chief squeezing Ireti's hands, face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens. The face of CHIEF ADENUGA is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: She waits. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: CHIEF ADENUGA looks directly into IRETI's eyes while speaking. IRETI looks back at CHIEF ADENUGA. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti kneels with her head in Chief's lap at the foot of the bed; Femi stands behind the wheelchair; Mama Funmi on the RIGHT; Dayo now awake by the wall on the far LEFT. Tears of relief. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti kneels with her head in Chief's lap; Chief's sleeve is pulled back.
-FACES (real human expression in this exact frame): CHIEF ADENUGA (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling; IRETI at the very start of the moment, BEFORE she changes (the change comes later, in image 2): lips pressed together, tears welling up, a shaky breath.
-HANDS IN THIS FIRST FRAME: IRETI: her hands folded in front of her.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti kneels with her head in Chief's lap at the foot of the bed; Femi stands behind the wheelchair; Mama Funmi on the RIGHT; Dayo now awake by the wall on the far LEFT. Tears of relief.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: crying softly, tears on the cheeks, eyes red. Ireti kneels with her head in Chief's lap; Chief's sleeve is pulled back.
+  - IRETI: at the start of the moment, the feeling just beginning: crying softly.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -914,8 +856,7 @@ LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, m
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:07: IRETI becomes crying]
-(Make this straight after the image for shot 27.25, in the same ChatGPT chat.)
-Edit the image you just made for shot 27.25. Keep EVERYTHING exactly the same: the same people with the same faces, the same place, the same positions, the same clothes, props, light, colour and camera angle. Change ONLY IRETI's face and body to show this moment (0:07 in the clip: Ireti collapses into his lap, crying.): eyes now red and wet, tears running down the cheeks, the lips trembling, the chin quivering, the face starting to crumple. IRETI still looks at the same person or thing as before, never into the lens. Nothing else in the image changes. Photorealistic film still, natural matte skin, muted cinematic grade, same as the first image.
+The same image as shot 27.25, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except IRETI's expression: eyes now red and glistening with tears. IRETI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:07 shows clearly (eyes now red and wet), keep it and skip part B. If it does not, keep the clip above only up to 0:07, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
@@ -936,18 +877,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.25r | Reaction: IRETI | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: Close-up of IRETI reacting to what CHIEF ADENUGA just said, face clearly visible in three-quarter view, eyes on CHIEF ADENUGA just out of frame, in exactly the same place, posture and clothes as in the previous shot.
-CONTINUITY: this frame comes straight after: Ireti collapses into his lap, crying. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: IRETI's eyes follow the action exactly as written; she never looks into the camera lens.
-STAGING (keep exactly; this wins over anything above if different): Ireti kneels with her head in Chief's lap at the foot of the bed; Femi stands behind the wheelchair; Mama Funmi on the RIGHT; Dayo now awake by the wall on the far LEFT. Tears of relief. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti kneels with her head in Chief's lap; Chief's sleeve is pulled back.
-FACES (real human expression in this exact frame): IRETI (sad): eyes turning red and wet, the lips trembling, the chin quivering, the brows pulled up in the middle; IRETI's eyes are still red and wet, with tear tracks on the cheeks, from crying a moment ago.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of IRETI reacting to what CHIEF ADENUGA just said, face clearly visible in three-quarter view, eyes on CHIEF ADENUGA just out of frame, in exactly the same place, posture and clothes as in the previous shot..
+- POSITIONS: Ireti kneels with her head in Chief's lap at the foot of the bed; Femi stands behind the wheelchair; Mama Funmi on the RIGHT; Dayo now awake by the wall on the far LEFT. Tears of relief.
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: sad, eyes glistening, brows drawn together, eyes still red and wet from crying a moment ago. Ireti kneels with her head in Chief's lap.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -967,18 +906,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.26 | "Air ambulance to Chennai." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, DAYO. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. FEMI and DAYO are both fully visible, faces clearly seen in three-quarter profile, looking at each other; FEMI is speaking to DAYO. MOMENT DETAILS (use these details, but the framing above decides the camera): Femi on his phone, face turned three-quarters toward the camera, eyes on DAYO, never looking into the lens; Dayo awake now against the wall, open-mouthed. The face of FEMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: IRETI's face and body react: the eyes turning red and wet, lips trembling, chin quivering, shoulders sinking, the breath catching, a hand wiping tears away. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: FEMI looks directly into DAYO's eyes while speaking. DAYO looks back at FEMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti kneels with her head in Chief's lap at the foot of the bed; Femi stands behind the wheelchair; Mama Funmi on the RIGHT; Dayo now awake by the wall on the far LEFT. Tears of relief. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti kneels with her head in Chief's lap; Chief's sleeve is pulled back.
-HANDS IN THIS FIRST FRAME: DAYO: his fingers fiddling with his bag strap.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing the same tailored black suit and light blue shirt, his tie pulled loose, the jacket open. DAYO: slim Nigerian teenage boy, dark skin, low haircut, bright cheeky smile; wearing a green school shirt.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, FEMI and DAYO both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti kneels with her head in Chief's lap at the foot of the bed; Femi stands behind the wheelchair; Mama Funmi on the RIGHT; Dayo now awake by the wall on the far LEFT. Tears of relief.
+- PEOPLE IN THE IMAGE: only FEMI, DAYO.
+- EXPRESSIONS AND HANDS:
+  - FEMI: calm and natural.
+  - DAYO: calm and natural.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -1004,18 +942,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.27 | "Finish what you started." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: MAMA FUNMI, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: WIDE TWO-SHOT: the whole moment exactly as the STAGING describes, everyone in their places and on their own side of the frame. MAMA FUNMI and IRETI are both fully visible, faces clearly seen in three-quarter profile, looking at each other; MAMA FUNMI is speaking to IRETI. MOMENT DETAILS (use these details, but the framing above decides the camera): Mama Funmi pulling Ireti close to whisper, face turned three-quarters toward the camera, eyes on IRETI, never looking into the lens. The face of MAMA FUNMI is clearly visible in three-quarter view with the mouth in view.
-CONTINUITY: this frame comes straight after: Dayo stares, open-mouthed. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: MAMA FUNMI looks directly into IRETI's eyes while speaking. IRETI looks back at MAMA FUNMI. Eye contact is held for the whole clip unless the timestamps say someone looks away. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): Ireti kneels with her head in Chief's lap at the foot of the bed; Femi stands behind the wheelchair; Mama Funmi on the RIGHT; Dayo now awake by the wall on the far LEFT. Tears of relief. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Ireti kneels with her head in Chief's lap; Chief's sleeve is pulled back.
-FACES (real human expression in this exact frame): MAMA FUNMI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted; IRETI (happy): eyes crinkling, a full smile that reaches the eyes, cheeks lifted.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: MAMA FUNMI: thin Nigerian woman, dark skin, thin tired face, kind eyes, wine-coloured head wrap; wearing a faded blue wrapper, wine head wrap, oxygen mask. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 27.14]
+(Upload the image you made for shot 27.14, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, MAMA FUNMI and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti kneels with her head in Chief's lap at the foot of the bed; Femi stands behind the wheelchair; Mama Funmi on the RIGHT; Dayo now awake by the wall on the far LEFT. Tears of relief.
+- PEOPLE IN THE IMAGE: only MAMA FUNMI, IRETI.
+- EXPRESSIONS AND HANDS:
+  - MAMA FUNMI: smiling warmly, eyes bright.
+  - IRETI: smiling warmly, eyes bright. Ireti kneels with her head in Chief's lap.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -1041,18 +978,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 27.27x | Chief leaves the ward | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT or Google Flow]
-CHARACTERS IN THIS IMAGE: FEMI, CHIEF ADENUGA, IRETI. I have uploaded their approved images and character sheets; they must be the same people with the same faces and body builds, not lookalikes.
-Create one image, highest resolution, sharp and clear.
-FRAME: The dim hospital ward: Femi slowly wheeling Chief back down the aisle toward the door; Ireti on the LEFT side of her mother's bed, watching them go, holding her mother's hand.
-CONTINUITY: this frame comes straight after: She smiles. Slow fade. Same positions, same eyelines, same props in their hands, same wardrobe and light.
-EYES: Everyone keeps looking where they were looking in the first frame (at each other, or at the action), and only changes when the timestamps say so. Nobody looks into the camera lens at any moment.
-STAGING (keep exactly; this wins over anything above if different): ENTRANCE / EXIT SHOT: the character is seen walking in or walking out completely, smoothly, at a normal human pace, exactly as the timestamps say. Femi walks behind the wheelchair pushing it down the aisle; Chief seated in it; Ireti stays on the LEFT side of her mother's bed. Chief grateful and determined; Ireti emotional. The camera is on the same side of the action as the other shots of this scene, so everyone stays on the same side of the frame.
-CARRIED-OVER LOOK & PROPS (keep exactly from the earlier shots): Chief's sleeve is pulled back showing the scar; Ireti is barefoot with swollen eyes; Mama Funmi's mask is under her chin.
-FACES (real human expression in this exact frame): FEMI (crying): tears running down the cheeks, red swollen eyes, the mouth pulled down, the face crumpling; CHIEF ADENUGA (grateful and determined): soft eyes, a small warm smile, the face relaxed and open; IRETI at the very start of the moment, BEFORE she changes (the change comes later, in image 2): lips pressed together, tears welling up, a shaky breath.
-SETTING (identical in every shot of this scene): The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
-CHARACTERS: FEMI: tall well-built Nigerian man, dark skin, sharp low-cut fade, short neat black beard, rimless gold-framed glasses; wearing the same tailored black suit and light blue shirt, his tie pulled loose, the jacket open. CHIEF ADENUGA: elderly Nigerian man, very dark brown skin, deep wrinkles, short snow-white hair, full white beard, heavy-lidded tired eyes, broad but frail frame; wearing a royal-blue agbada with matching fila, in his wheelchair. IRETI: slim young Nigerian woman, dark brown skin, soft round face, big expressive eyes, long black box braids pulled back into a low ponytail, small silver stud earrings, no makeup; wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen.
-Please follow these rules: 1) Create ONLY what this prompt describes. Add nothing else: no extra people, objects, signs or decorations. 2) FORMAT: one photorealistic still frame from a high-budget Nigerian drama feature film, wide 16:9 landscape, 35mm cinema lens, shallow depth of field. Never an illustration, painting or 3D render. 3) CHARACTERS: the same people as in the attached approved images and character sheets, not lookalikes. Copy each face, hairline, hairstyle, beard, skin tone, age, height, weight and body build exactly. 4) LIGHT: only from real sources in the scene (windows, lamps, sun, bulbs, candles). Match the warm, natural cinematic light and colour of the approved character images. 5) GRADE: muted, slightly desaturated, low-contrast feature-film look, soft natural light, deep but soft shadows, never oversaturated, never glossy. Matte natural skin with visible pores and texture, fine film grain. Natural matte skin, no glossy or airbrushed look. 6) CONTINUITY: the setting, props, wardrobe, weather and time of day are exactly as described for this scene, identical to the other shots of the scene. 7) Hands have five fingers and hold objects naturally. Bodies and faces are anatomically correct. 8) No readable text, logos, captions or watermarks anywhere unless this prompt gives the exact words. 9) All people are fictional adults unless stated. Ordinary, respectful, non-graphic drama.
+[IMAGE PROMPT - ChatGPT]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images for the people in this shot (FEMI, CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The public hospital at night: a broken streetlight, a muddy car park, three black SUVs arriving. The long female ward at night: dim fluorescent tubes, the ceiling fan turning, patients in beds, Mama Funmi in the last bed by the window with an oxygen mask, Dayo asleep against the wall.
+FRAMING: The dim hospital ward: Femi slowly wheeling Chief back down the aisle toward the door; Ireti on the LEFT side of her mother's bed, watching them go, holding her mother's hand.
+POSITIONS: Femi walks behind the wheelchair pushing it down the aisle; Chief seated in it; Ireti stays on the LEFT side of her mother's bed.
+PEOPLE:
+- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his tie pulled loose, the jacket open. Expression: crying softly, tears on the cheeks, eyes red.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a royal-blue agbada with matching fila, in his wheelchair. Chief's sleeve is pulled back showing the scar. Expression: gentle and warm, soft eyes.
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, white trousers, barefoot, eyes swollen. Expression: at the start of the moment, the feeling just beginning: crying softly.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -1069,8 +1006,7 @@ LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, m
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:06: IRETI becomes crying]
-(Make this straight after the image for shot 27.27x, in the same ChatGPT chat.)
-Edit the image you just made for shot 27.27x. Keep EVERYTHING exactly the same: the same people with the same faces, the same place, the same positions, the same clothes, props, light, colour and camera angle. Change ONLY IRETI's face and body to show this moment (0:06 in the clip: At the door, Chief looks back at Ireti and nods; she nods back through her tears.): eyes now red and wet, tears running down the cheeks, the lips trembling, the chin quivering, the face starting to crumple. IRETI still looks at the same person or thing as before, never into the lens. Nothing else in the image changes. Photorealistic film still, natural matte skin, muted cinematic grade, same as the first image.
+The same image as shot 27.27x, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except IRETI's expression: eyes now red and glistening with tears. IRETI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:06 shows clearly (eyes now red and wet), keep it and skip part B. If it does not, keep the clip above only up to 0:06, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 

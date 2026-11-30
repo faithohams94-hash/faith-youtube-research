@@ -6,7 +6,7 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 16.1 | The gatehouse at sunset | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
 FRAMING: A small gatehouse at sunset, an old radio on a table, two cups of steaming tea on a wooden bench, golden light through the trees.
@@ -28,7 +28,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.1x | Ireti joins Mallam Audu | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, MALLAM AUDU) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
@@ -59,10 +59,11 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.2 | "Was he always so hard?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, MALLAM AUDU) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
+Use my uploaded character images and character sheets for the people in this shot (IRETI, MALLAM AUDU) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees.
 FRAMING: A wide two-shot showing IRETI and MALLAM AUDU in their places, both faces clearly visible in three-quarter view, looking at each other; IRETI is speaking. Moment: Ireti on the bench with her tea; Mallam Audu beside her in three-quarter view.
 POSITIONS: Gatehouse bench: Ireti sits on the LEFT end of the wooden bench; Mallam Audu sits on the RIGHT end; both turned slightly toward each other, tea in their hands. They stay seated.
 PEOPLE:
@@ -70,6 +71,7 @@ PEOPLE:
 - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a light brown kaftan and his white embroidered cap. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: a gentle smile.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -112,17 +114,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.3 | "He painted pictures." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (MALLAM AUDU, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: A two-shot of MALLAM AUDU and IRETI, both faces clearly visible in three-quarter view, looking at each other; MALLAM AUDU is about to speak. Moment: Mallam Audu, smiling at the memory, sunset on his face.
-POSITIONS: Gatehouse bench: Ireti sits on the LEFT end of the wooden bench; Mallam Audu sits on the RIGHT end; both turned slightly toward each other, tea in their hands. They stay seated.
-PEOPLE:
-- MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a light brown kaftan and his white embroidered cap. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: smiling at a happy memory.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: curious, listening closely.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.2]
+(Upload the image you made for shot 16.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of MALLAM AUDU and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - MALLAM AUDU: smiling at a happy memory. Ireti and Mallam Audu each hold a cup of steaming tea.
+  - IRETI: curious, listening closely.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -148,17 +148,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.4 | Madam Abike died | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (MALLAM AUDU, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: A two-shot of MALLAM AUDU and IRETI, both faces clearly visible in three-quarter view, looking at each other; MALLAM AUDU is about to speak. Moment: Mallam Audu, sadder now.
-POSITIONS: Gatehouse bench: Ireti sits on the LEFT end of the wooden bench; Mallam Audu sits on the RIGHT end; both turned slightly toward each other, tea in their hands. They stay seated.
-PEOPLE:
-- MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a light brown kaftan and his white embroidered cap. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: sad, the smile fading.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: sad, listening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.2]
+(Upload the image you made for shot 16.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of MALLAM AUDU and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - MALLAM AUDU: sad, the smile fading. Ireti and Mallam Audu each hold a cup of steaming tea.
+  - IRETI: sad, listening.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -183,17 +181,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.5 | "And now?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, MALLAM AUDU) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: A wide two-shot showing IRETI and MALLAM AUDU in their places, both faces clearly visible in three-quarter view, looking at each other; IRETI is speaking. Moment: Ireti, listening closely.
-POSITIONS: Gatehouse bench: Ireti sits on the LEFT end of the wooden bench; Mallam Audu sits on the RIGHT end; both turned slightly toward each other, tea in their hands. They stay seated.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: curious, listening softly.
-- MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a light brown kaftan and his white embroidered cap. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: sad.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.2]
+(Upload the image you made for shot 16.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and MALLAM AUDU both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - IRETI: curious, listening softly. Ireti and Mallam Audu each hold a cup of steaming tea.
+  - MALLAM AUDU: sad.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -216,17 +212,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.6 | "Money to the money's owner." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (MALLAM AUDU, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: A two-shot of MALLAM AUDU and IRETI, both faces clearly visible in three-quarter view, looking at each other; MALLAM AUDU is about to speak. Moment: Mallam Audu, shaking his head.
-POSITIONS: Gatehouse bench: Ireti sits on the LEFT end of the wooden bench; Mallam Audu sits on the RIGHT end; both turned slightly toward each other, tea in their hands. They stay seated.
-PEOPLE:
-- MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a light brown kaftan and his white embroidered cap. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: sad, shaking his head gently.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: sad, listening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.2]
+(Upload the image you made for shot 16.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of MALLAM AUDU and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - MALLAM AUDU: sad, shaking his head gently. Ireti and Mallam Audu each hold a cup of steaming tea.
+  - IRETI: sad, listening.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -255,17 +249,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.7 | "Nobody comes." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (MALLAM AUDU, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: A two-shot of MALLAM AUDU and IRETI, both faces clearly visible in three-quarter view, looking at each other; MALLAM AUDU is about to speak. Moment: Mallam Audu, quiet.
-POSITIONS: Gatehouse bench: Ireti sits on the LEFT end of the wooden bench; Mallam Audu sits on the RIGHT end; both turned slightly toward each other, tea in their hands. They stay seated.
-PEOPLE:
-- MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a light brown kaftan and his white embroidered cap. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: sad and quiet.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: sad, eyes glistening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.2]
+(Upload the image you made for shot 16.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: a two-shot of MALLAM AUDU and IRETI, both faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - MALLAM AUDU: sad and quiet. Ireti and Mallam Audu each hold a cup of steaming tea.
+  - IRETI: sad, eyes glistening.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -291,17 +283,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.8 | "He's lonely." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, MALLAM AUDU) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: A wide two-shot showing IRETI and MALLAM AUDU in their places, both faces clearly visible in three-quarter view, looking at each other; IRETI is speaking. Moment: Ireti, eyes filling.
-POSITIONS: Gatehouse bench: Ireti sits on the LEFT end of the wooden bench; Mallam Audu sits on the RIGHT end; both turned slightly toward each other, tea in their hands. They stay seated.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: sad, eyes glistening, gentle.
-- MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a light brown kaftan and his white embroidered cap. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: gentle and kind.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.2]
+(Upload the image you made for shot 16.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, IRETI and MALLAM AUDU both fully visible, faces in three-quarter view, looking at each other.
+- EXPRESSIONS AND HANDS:
+  - IRETI: sad, eyes glistening, gentle. Ireti and Mallam Audu each hold a cup of steaming tea.
+  - MALLAM AUDU: gentle and kind.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -325,17 +315,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.9 | "The same clothes." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (MALLAM AUDU, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: An over-the-shoulder shot: the back of IRETI's head and shoulder soft in the foreground; MALLAM AUDU in sharp focus facing IRETI, face in three-quarter view. Moment: Mallam Audu, wise.
-POSITIONS: Gatehouse bench: Ireti sits on the LEFT end of the wooden bench; Mallam Audu sits on the RIGHT end; both turned slightly toward each other, tea in their hands. They stay seated.
-PEOPLE:
-- MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a light brown kaftan and his white embroidered cap. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: gentle and wise.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti and Mallam Audu each hold a cup of steaming tea. Expression: thoughtful, sad.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.2]
+(Upload the image you made for shot 16.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind IRETI's shoulder: the back of IRETI's head and shoulder soft in the foreground, MALLAM AUDU in sharp focus facing IRETI, face in three-quarter view.
+- EXPRESSIONS AND HANDS:
+  - MALLAM AUDU: gentle and wise. Ireti and Mallam Audu each hold a cup of steaming tea.
+  - IRETI: thoughtful, sad.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -358,7 +346,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.9x | Up to Chief's door | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
@@ -388,16 +376,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.10 | The man at the window | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
+Use my uploaded character images and character sheets for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: Sunday at sunset at the Adenuga mansion. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
 FRAMING: Chief's bedroom at dusk: Chief in a royal-blue agbada and fila, perfectly dressed, sitting in his wheelchair at the window in side profile, his face visible, looking down at the empty gate.
 POSITIONS: Chief's bedroom: Chief sits in his wheelchair at the window on the RIGHT, in side profile, looking down at the gate; Ireti enters at the door behind him on the LEFT.
 PEOPLE:
 - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a royal-blue agbada with a matching fila cap, in his wheelchair. Expression: sad and lonely, very still.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -417,16 +407,14 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.11 | "What do you want?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: Close-up of Chief in profile at the window, not turning, his face visible.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair at the window on the RIGHT, in side profile, looking down at the gate; Ireti enters at the door behind him on the LEFT.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a royal-blue agbada with a matching fila cap, in his wheelchair. Expression: sad and lonely, not turning.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.10]
+(Upload the image you made for shot 16.10, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Chief in profile at the window, not turning, his face visible..
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad and lonely, not turning.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -449,16 +437,15 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.12 | "Nothing, sir." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: Close-up of Ireti at the door, gentle.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair at the window on the RIGHT, in side profile, looking down at the gate; Ireti enters at the door behind him on the LEFT.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Expression: gentle and warm.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.10]
+(Upload the image you made for shot 16.10, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ireti at the door, gentle..
+- PEOPLE IN THE IMAGE: only IRETI.
+- EXPRESSIONS AND HANDS:
+  - IRETI: gentle and warm.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -481,17 +468,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.13 | She sits beside him | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: Ireti sitting on a stool beside Chief's wheelchair at the window, both in side profile, looking down at the empty gate.
-POSITIONS: Ireti sits on a stool at Chief's LEFT side; Chief in his wheelchair on the RIGHT; both look out of the window at the gate. Quiet, tender, lonely together.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Expression: gentle and calm.
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a royal-blue agbada with a matching fila cap, in his wheelchair. Expression: sad, quiet, softening.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.10]
+(Upload the image you made for shot 16.10, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Ireti sitting on a stool beside Chief's wheelchair at the window, both in side profile, looking down at the empty gate..
+- POSITIONS: Ireti sits on a stool at Chief's LEFT side; Chief in his wheelchair on the RIGHT; both look out of the window at the gate. Quiet, tender, lonely together.
+- PEOPLE IN THE IMAGE: only IRETI, CHIEF ADENUGA.
+- EXPRESSIONS AND HANDS:
+  - IRETI: gentle and calm.
+  - CHIEF ADENUGA: sad, quiet, softening.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -511,17 +498,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 16.14 | An inch apart | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: Sunday at sunset at the Adenuga mansion. The gatehouse: a small room with a wooden bench outside, an old radio playing Hausa music softly, two cups of steaming tea, golden sunset light through the trees. Chief's bedroom: the tall window looking down on the empty gate and driveway, warm dusk light.
-FRAMING: Close-up of Chief's hand on the armrest and Ireti's hand on the windowsill, an inch apart, in the last golden light.
-POSITIONS: Ireti sits on a stool at Chief's LEFT side; Chief in his wheelchair on the RIGHT; both look out of the window at the gate. Quiet, tender, lonely together.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a royal-blue agbada with a matching fila cap, in his wheelchair. Expression: sad, quiet.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Expression: gentle.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 16.10]
+(Upload the image you made for shot 16.10, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Chief's hand on the armrest and Ireti's hand on the windowsill, an inch apart, in the last golden light..
+- POSITIONS: Ireti sits on a stool at Chief's LEFT side; Chief in his wheelchair on the RIGHT; both look out of the window at the gate. Quiet, tender, lonely together.
+- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
+- EXPRESSIONS AND HANDS:
+  - CHIEF ADENUGA: sad, quiet.
+  - IRETI: gentle.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.

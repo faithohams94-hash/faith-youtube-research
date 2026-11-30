@@ -6,7 +6,7 @@ PASTE THE CHATGPT SETUP MESSAGE FIRST. In Grok: highest quality, 10 seconds, pas
 SHOT 18.1 | The dark kitchen | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
 FRAMING: A large mansion kitchen at night, only one small light over the sink, shadows everywhere.
@@ -27,7 +27,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.1x | Into the dark kitchen | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
@@ -57,9 +57,10 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.2 | The prescription list | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
+Use my uploaded character images and character sheets for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
 FRAMING: Close shot of Ireti under the sink light reading hospital discharge papers, her finger running down a printed list.
 POSITIONS: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Tense, secretive.
@@ -67,6 +68,7 @@ PEOPLE:
 - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds the hospital discharge papers. Expression: worried, a small frown.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -87,16 +89,14 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.3 | The key on the nail | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: Ireti opening the pantry door and finding a small key hanging on a nail inside, her face visible in the dim light.
-POSITIONS: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Tense, secretive.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds the hospital discharge papers. Expression: nervous and careful.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Ireti opening the pantry door and finding a small key hanging on a nail inside, her face visible in the dim light..
+- EXPRESSIONS AND HANDS:
+  - IRETI: nervous and careful. Ireti holds the hospital discharge papers.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -117,16 +117,14 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.4 | The brown bottle | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: Close-up inside the cabinet: an unlabelled brown bottle full of small blue tablets in Ireti's hand.
-POSITIONS: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Tense, secretive.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. One small blue tablet is now hidden in the pocket of Ireti's scrubs. Expression: nervous and focused.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up inside the cabinet: an unlabelled brown bottle full of small blue tablets in Ireti's hand..
+- EXPRESSIONS AND HANDS:
+  - IRETI: nervous and focused. One small blue tablet is now hidden in the pocket of Ireti's scrubs.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -146,17 +144,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.5 | "What are you looking for?" | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (AUNTY RONKE, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: A wide two-shot showing AUNTY RONKE and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; AUNTY RONKE is speaking. Moment: Ronke standing in the dark doorway in her nightgown; Ireti turning from the open cabinet in the foreground.
-POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-PEOPLE:
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. Expression: cold and suspicious.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The blue tablet stays hidden in Ireti's scrubs pocket. Expression: startled and nervous.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
+- PEOPLE IN THE IMAGE: only AUNTY RONKE, IRETI.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: cold and suspicious.
+  - IRETI: startled and nervous. The blue tablet stays hidden in Ireti's scrubs pocket.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -179,17 +177,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.6 | "Cotton wool." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: An over-the-shoulder shot: the back of AUNTY RONKE's head and shoulder soft in the foreground; IRETI in sharp focus facing AUNTY RONKE, face in three-quarter view. Moment: Ireti, calm on the outside.
-POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The blue tablet stays hidden in Ireti's scrubs pocket. Expression: calm on the outside, nervous underneath.
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. Expression: cold and suspicious.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind AUNTY RONKE's shoulder: the back of AUNTY RONKE's head and shoulder soft in the foreground, IRETI in sharp focus facing AUNTY RONKE, face in three-quarter view.
+- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
+- PEOPLE IN THE IMAGE: only IRETI, AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - IRETI: calm on the outside, nervous underneath. The blue tablet stays hidden in Ireti's scrubs pocket.
+  - AUNTY RONKE: cold and suspicious.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -213,17 +211,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.7 | "Not in my cabinet." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (AUNTY RONKE, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: A wide two-shot showing AUNTY RONKE and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; AUNTY RONKE is speaking. Moment: Ronke, stepping closer, staring past Ireti at the open cabinet.
-POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-PEOPLE:
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. Expression: cold and suspicious.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The blue tablet stays hidden in Ireti's scrubs pocket. Expression: nervous.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
+- PEOPLE IN THE IMAGE: only AUNTY RONKE, IRETI.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: cold and suspicious.
+  - IRETI: nervous. The blue tablet stays hidden in Ireti's scrubs pocket.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -247,17 +245,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.8 | "Still learning the house." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (IRETI, AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: An over-the-shoulder shot: the back of AUNTY RONKE's head and shoulder soft in the foreground; IRETI in sharp focus facing AUNTY RONKE, face in three-quarter view. Moment: Ireti, polite.
-POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The blue tablet stays hidden in Ireti's scrubs pocket. Expression: polite, nervous, eyes lowered.
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. Expression: cold.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the camera moved behind AUNTY RONKE's shoulder: the back of AUNTY RONKE's head and shoulder soft in the foreground, IRETI in sharp focus facing AUNTY RONKE, face in three-quarter view.
+- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
+- PEOPLE IN THE IMAGE: only IRETI, AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - IRETI: polite, nervous, eyes lowered. The blue tablet stays hidden in Ireti's scrubs pocket.
+  - AUNTY RONKE: cold.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -281,17 +279,17 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.9 | "Learn faster." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the people in this shot (AUNTY RONKE, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: A wide two-shot showing AUNTY RONKE and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; AUNTY RONKE is speaking. Moment: Ronke, a thin smile.
-POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-PEOPLE:
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. Expression: cold, a thin smile.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. The blue tablet stays hidden in Ireti's scrubs pocket. Expression: nervous.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: the same wide two-shot, AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other.
+- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
+- PEOPLE IN THE IMAGE: only AUNTY RONKE, IRETI.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: cold, a thin smile.
+  - IRETI: nervous. The blue tablet stays hidden in Ireti's scrubs pocket.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -314,7 +312,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.9x | Ireti walks past Ronke | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
@@ -345,16 +343,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.10 | One is missing | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: Ronke alone at the cabinet counting the blue tablets in the brown bottle with her finger.
-POSITIONS: Ronke alone at the cabinet, then in the dark pantry on the phone. Cold, worried, plotting.
-PEOPLE:
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. Ronke holds the brown bottle of blue tablets. Expression: cold, then worried.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Ronke alone at the cabinet counting the blue tablets in the brown bottle with her finger..
+- POSITIONS: Ronke alone at the cabinet, then in the dark pantry on the phone. Cold, worried, plotting.
+- PEOPLE IN THE IMAGE: only AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: cold, then worried. Ronke holds the brown bottle of blue tablets.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -375,7 +373,7 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.10x | The phone screen: "LEKAN B." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the person in this shot (AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
@@ -405,16 +403,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.11 | The call to "LEKAN B." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: In the dim pantry among sacks of rice: Ronke whispering into her phone.
-POSITIONS: Ronke alone at the cabinet, then in the dark pantry on the phone. Cold, worried, plotting.
-PEOPLE:
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. Ronke holds the brown bottle of blue tablets. Expression: worried and secretive.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: In the dim pantry among sacks of rice: Ronke whispering into her phone..
+- POSITIONS: Ronke alone at the cabinet, then in the dark pantry on the phone. Cold, worried, plotting.
+- PEOPLE IN THE IMAGE: only AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: worried and secretive. Ronke holds the brown bottle of blue tablets.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -441,16 +439,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 18.12 | "I'll handle her." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - Google Flow (also works in ChatGPT)]
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images for the person in this shot (AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: Close-up of Ronke, cold, phone to her ear.
-POSITIONS: Ronke alone at the cabinet, then in the dark pantry on the phone. Cold, worried, plotting.
-PEOPLE:
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. Ronke holds the brown bottle of blue tablets. Expression: cold.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 18.2]
+(Upload the image you made for shot 18.2, then paste this.)
+Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
+Change only:
+- CAMERA: Close-up of Ronke, cold, phone to her ear..
+- POSITIONS: Ronke alone at the cabinet, then in the dark pantry on the phone. Cold, worried, plotting.
+- PEOPLE IN THE IMAGE: only AUNTY RONKE.
+- EXPRESSIONS AND HANDS:
+  - AUNTY RONKE: cold. Ronke holds the brown bottle of blue tablets.
+Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.

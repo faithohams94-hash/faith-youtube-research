@@ -6,9 +6,11 @@ credits on all of Scenes 12-32.
 TEST SCENE: Scene 16, at the gatehouse (two people on a bench, tea, sunset; calm, so mistakes are easy to see).
 Open Scene_16.txt and use these shots:
 
-STEP 1 - IMAGES (5 minutes)
-  Make the images for 16.2, 16.3 and 16.8 in Flow or ChatGPT.
-  Check: same faces, same clothes, ONE cap on Mallam Audu's head, exactly TWO cups of tea, Ireti on the LEFT.
+STEP 1 - IMAGES IN CHATGPT (5 minutes)
+  a) Make 16.2 first: it is the MASTER for the gatehouse bench.
+     Check it carefully: same faces, same clothes, ONE cap on Mallam Audu's head, exactly TWO cups of tea, Ireti on the LEFT.
+     If it isn't right, make it again until it is. Every other bench shot copies it.
+  b) Then 16.3 and 16.8: upload the 16.2 image and paste their EDIT prompts. Only the faces and hands should change.
 
 STEP 2 - ONE LINE, THREE TAKES (5 minutes)
   Generate 16.8 ("He's lonely.") in Grok three times with the same prompt.
