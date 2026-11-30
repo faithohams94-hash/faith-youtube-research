@@ -519,7 +519,7 @@ EMOTION_ARC = {
            "AFTER": ("", "still smiling, shaking the head happily, a happy breath out")},
  "TENDER": {"START": ("", "soft eyes, the face relaxed and open"),
             "BUILD": ("soft, low and slow", "leaning in a little, a small warm smile"),
-            "PEAK": ("almost a whisper on these words, full of care", "a slow, gentle touch of the hand, eyes shining"),
+            "PEAK": ("almost a whisper on these words, full of care", "a slow gentle touch of the hand, eyes shining"),
             "AFTER": ("", "a small warm smile, holding the look, a gentle breath out")},
  "DETERMINED": {"START": ("", "one slow deep breath in, the chin lifting, the back straightening"),
                 "BUILD": ("steady, low and clear", "steady eyes that do not blink away, hands still"),
@@ -551,7 +551,7 @@ def arc_cell(s, k, phase, speaking):
     elif not speaking:
         txt += "mouth closed, "
     if s.get("split") or (len(s["who"]) == 1 and PHONE_RE.search(s["frame"])):   # alone on a call: the phone stays at the ear
-        for x, y in (("a slow, gentle touch of the hand", "the free hand pressing gently to the chest"),
+        for x, y in (("a slow gentle touch of the hand", "the free hand pressing gently to the chest"),
                      ("reaching out to touch the other person's arm", "the free hand gripping the phone tighter"),
                      ("a hand clapping or touching the other person's arm", "the free hand flying up in joy"),
                      ("a finger pointing or a fist tightening", "the free hand tightening into a fist"),
@@ -1545,6 +1545,121 @@ def chatgpt_edit(scn, s, master):
             + "- EXPRESSIONS AND HANDS:\n" + "\n".join("  " + r for r in rows) + "\n"
             + "Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.")
 
+# IMAGE-ONLY FILES (Scenes 12-32): the start image of every shot + one EDIT image for each real change inside the shot
+# (the reaction / strongest moment, and the "after" moment), so every change of face, body or hands has its own picture.
+PHASE_WORD = {"START": "at the start", "BUILD": "as the feeling grows", "PEAK": "at the strongest moment", "AFTER": "just after"}
+
+def keyframes(scn, s):
+    """Pick the moments inside a shot where faces, bodies or hands really change: (start, end, phase per person, actions)."""
+    who = s["who"]
+    if not who or not s.get("timeline"):
+        return []
+    def _sec(x):
+        m, sec = x.split(":"); return int(m) * 60 + int(sec)
+    say = []
+    for t, o, line in s["dialogue"]:
+        a, b = [_sec(x) for x in t.split("-")]
+        kind, k, _ = parse_owner(o)
+        for x, y, part in split_line(line, a, b):
+            say.append((x, y, part, k if kind == "on" else None))
+    acts = [(_sec(t.split("-")[0]), _sec(t.split("-")[1]), a) for t, a in s["timeline"]]
+    end = max([b for _, b, _ in acts] + [b for _, b, _, _ in say] + [s.get("dur", 10)])
+    cuts = sorted({0, end} | {a for a, _, _ in acts} | {b for _, b, _ in acts} | {a for a, _, _, _ in say} | {b for _, b, _, _ in say})
+    spans = [(a, b) for a, b in zip(cuts, cuts[1:]) if b > a]
+    if len(spans) < 2:
+        return []
+    first_word = min([a for a, _, _, _ in say] or [999]); last_word = max([b for _, b, _, _ in say] or [-1])
+    talk = [i for i, (a, b) in enumerate(spans) if any(x <= a and y >= b for x, y, _, _ in say)]
+    def peak(k):
+        mine = [i for i in talk if any(x <= spans[i][0] and y >= spans[i][1] and kk == k for x, y, _, kk in say)]
+        loud = [i for i in mine if any(x <= spans[i][0] and y >= spans[i][1] and kk == k and re.search(r"[!?]|[A-Z]{3,}", t) for x, y, t, kk in say)]
+        return (loud or mine or [None])[-1]
+    peaks = {k: peak(k) for k in who}
+    out = []
+    def phases(i):
+        a, b = spans[i]; spk = [k for x, y, _, k in say if x <= a and y >= b and k]; ph = {}
+        for k in who:
+            if not s["dialogue"]:
+                ph[k] = "START" if i == 0 else ("AFTER" if i == len(spans) - 1 and len(spans) > 2 else "PEAK")
+            elif a < first_word: ph[k] = "START"
+            elif a >= last_word: ph[k] = "AFTER"
+            elif k in spk: ph[k] = "PEAK" if peaks.get(k) == i else "BUILD"
+            else: ph[k] = "PEAK" if any(peaks.get(x) == i for x in spk) else "BUILD"
+        return ph, spk
+    # 1) the strongest moment (a reaction or the peak of a line), if it is not the very first second
+    pk = next((i for i in range(1, len(spans)) if "PEAK" in phases(i)[0].values()), None)
+    if pk is not None:
+        out.append(pk)
+    # 2) the after moment, when the words are done or the action has finished
+    if len(spans) - 1 not in out and spans[-1][0] >= 2:
+        out.append(len(spans) - 1)
+    res = []
+    for i in out:
+        a, b = spans[i]
+        ph, spk = phases(i)
+        doing = " ".join(x_ for x, y, x_ in acts if x <= a and y >= b)
+        words = " ".join(f'"{p}"' for x, y, p, k in say if x <= a and y >= b)
+        res.append((a, b, ph, spk, doing, words))
+    return res
+
+def keyframe_edit(scn, s, a, b, ph, spk, doing, words, first_label):
+    rows = []
+    for k in s["who"]:
+        nm = arc_name(s, k)
+        body = _flow_clean(EMOTION_ARC[nm][ph[k]][1])
+        body = re.sub(r",?\s*(the )?veins?[^,;.]*", "", body).strip(" ,")
+        shot_txt = " ".join([s["frame"], s["scene"]] + [x for _, x in s["timeline"]]).lower()
+        parts = [p_ for p_ in body.split(", ") if p_]
+        holding = s.get("_busy", {}).get(k) or bool(re.search(r"\b" + re.escape(_short(k)) + r"\b[^.;]{0,40}\b(hold|holds|holding|carr)", ((s.get("_state") or "") + " " + s["frame"]).lower())) \
+                  or bool(re.search(r"each hold", (s.get("_state") or "").lower()) and re.search(r"\b" + re.escape(_short(k)) + r"\b", (s.get("_state") or "").lower()))
+        if len(s["who"]) == 1:                               # alone in the frame: nobody to touch
+            parts = [p_ for p_ in parts if not re.search(r"other person|touch", p_)]
+        if holding:                                          # a hand that holds something does nothing else
+            parts = [p_ for p_ in parts if not re.search(r"\bhands?\b|finger|fist|\barm\b|touch|wiping|claps?", p_)]
+        if doing and re.search(r"\blook|\bturn|\bstare|\bglanc", doing.lower()):
+            parts = [p_ for p_ in parts if not re.search(r"looking|lowering|\bglanc|head tipping", p_)]
+        if not re.search(r"tears? (fall|roll|run|stream)|\bcr(y|ies|ying)\b|\bsob", shot_txt):
+            parts = [p_.replace("a tear falling down the cheek", "eyes glistening with tears").replace("tears running down", "eyes filling with tears") for p_ in parts]
+        body = ", ".join(parts) or "the feeling clear in the eyes"
+        face = (_flow_face(s, k).split(",")[0] if ph[k] == "START" else f"{nm.lower()}, {PHASE_WORD[ph[k]]}")
+        hands = ""
+        bc, _ = behaviour_cell(scn, s, k, ph[k], k in spk, [doing] if doing else [], None)
+        if holding:
+            hands = " HANDS: still holding what they were holding."
+        elif bc and not re.search(r"busy|follow the emotion|exactly what the ACTION", bc):
+            hands = " HANDS: " + bc.split(": ", 1)[1].replace(", done smoothly", "") + "."
+        talking = " Mouth open mid-word, speaking." if k in spk else " Mouth closed."
+        rows.append(f"  - {name(k)}: {face}. FACE AND BODY: {body}.{hands}{talking}")
+    return (f"(Upload {first_label} of this shot, then paste this.)\n"
+            f"Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.\n"
+            f"Change only how they look at {_ts(a)}-{_ts(b)} in this moment" + (f" ({_flow_clean(doing).rstrip('.')})" if doing else "") + (", while one of them is speaking" if words else "") + ":\n"
+            + "\n".join(rows) + "\n"
+            "Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.")
+
+def _safe(t):
+    for a_, b_ in FLOW_SOFTEN + FLOW_WORDS + [(r"\bpoisonously\b", "coldly"), (r"\bdrugging\b", "harming"), (r"\bsedatives?\b", "medicine"),
+                                             (r"\bdrugs?\b", "medicine"), (r"\bblood\b", "family"), (r"\bburning\b", "glowing"), (r"\bkill\b", "hurt"), (r"\.\.(?!\.)", ".")]:
+        t = re.sub(a_, b_, t, flags=re.I)
+    return t
+
+def write_image_files(out_dir, scn, shots, start_images):
+    lines = [f"SCENE {scn}: {SCENES[scn]['title']} - IMAGE PROMPTS ONLY (ChatGPT)",
+             "No video prompts in this file. Use one ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.",
+             "For each shot: make IMAGE 1 (the start picture), then the extra EDIT images for the moments when the face, body or hands change.",
+             "Each image can be the first frame of its own clip in Grok later. Save each with its name, e.g. '16.8 image 2'.\n"]
+    for s in shots:
+        lines.append("=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70)
+        lines.append(f"[IMAGE 1 - start picture]\n{start_images[s['id']]}\n")
+        n = 2
+        for a, b, ph, spk, doing, words in keyframes(scn, s):
+            lab = "a reaction" if any(v == "PEAK" for k, v in ph.items() if k not in spk) else ("the strongest moment" if "PEAK" in ph.values() else "just after")
+            lines.append(f"[IMAGE {n} - {_ts(a)}-{_ts(b)}: {lab}]\n{keyframe_edit(scn, s, a, b, ph, spk, doing, words, 'IMAGE 1')}\n")
+            n += 1
+        ch = s.get("_change")
+        if ch:
+            lines.append(f"[IMAGE {n} - {_ts(ch['at'])}: change of reaction, {name(ch['who'])} becomes {ch['kind'].lower()}]\n(Upload IMAGE 1 of this shot, then paste this.)\n{change_image_flow(scn, s, ch)}\n")
+    (out_dir / f"Scene_{int(scn):02d}_IMAGES.txt").write_text(_safe("\n".join(lines)))
+
 def main():
     out = HERE / "final"; out.mkdir(exist_ok=True)
     total = 0
@@ -1577,6 +1692,7 @@ def main():
             assert not missing, ("scene with locked images got a shot that needs a new image", scn, missing)
             print("   locked images; old shots no longer used:", [i for i in frozen if i not in ids])
         masters, last_key = {}, None
+        start_images = {}
         for s in shots:
             if frozen is not None:
                 img = (f"\n[IMAGE PROMPT - LOCKED: same as before, do NOT make a new image if you already have it]\n{frozen[s['id']]}\n"
@@ -1598,6 +1714,7 @@ def main():
                 last_key = key or last_key
             else:
                 img = f"\n[IMAGE PROMPT - ChatGPT or Google Flow]\n{policy_safe(scn, image(scn, s))}\n"
+            start_images[s["id"]] = img.strip().split("\n", 1)[1] if int(scn) >= 12 else ""
             ch = s.get("_change")
             txt.append(f"\n{'='*70}\nSHOT {s['id']} | {s['title']} | Start: {s['start']}\n{'='*70}\n"
                        + img
@@ -1612,6 +1729,9 @@ def main():
             elif any(parse_owner(o)[0] in ("phone", "screen", "tv") for _, o, _ in s["dialogue"]):
                 txt.append("\nBACKUP if Grok still moves the listener's mouth: regenerate once. If it happens again, make this clip with DIALOGUE: NONE and add the line in CapCut (Audio > Voice effects > Telephone).\n")
         (out / f"Scene_{int(scn):02d}.txt").write_text("".join(txt))
+        if int(scn) >= 12:
+            imgdir = HERE / "final_images"; imgdir.mkdir(exist_ok=True)
+            write_image_files(imgdir, scn, shots, start_images)
         total += len(shots)
         print(f"scene {scn}: {len(shots)} shots")
     print("TOTAL", total)
