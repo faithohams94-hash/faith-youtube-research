@@ -283,7 +283,7 @@ GESTURES = {
  "funmi": "presses a hand to her chest, adjusts her head wrap, strokes her child's hand, clasps her hands in her lap",
  "dayo": "scratches the back of his head, fidgets with his bag strap, waves his hands when excited, drops his shoulders when hurt",
  "ronke": "keeps her hands folded at her waist, smooths her dress, straightens her white collar, holds her chin a little too high",
- "audu": "holds his cap in both hands, strokes his beard, nods slowly, rests his hands on his knees",
+ "audu": "strokes his beard, nods slowly, rests his hands on his knees",
  "hassan": "clasps his hands calmly, holds a file or pen, touches the stethoscope around his neck, gives one slow nod",
  "lekan": "pats people on the arm or shoulder, adjusts his gold watch, touches his gold-rimmed glasses, spreads his hands wide",
  "grace": "clasps her hands, touches her name badge, straightens her scrubs",
@@ -581,8 +581,8 @@ BEHAVIOUR = {
              "speak":  ("his hands at his sides", "his hands wave as he talks", "his hands drop back to his sides")},
  "ronke":   {"listen": ("her hands folded neatly at her waist", "she smooths the front of her dress", "her hands fold again at her waist"),
              "speak":  ("her hands folded at her waist", "one finger lifts slightly to make her point", "the finger comes down and her hands fold again")},
- "audu":    {"listen": ("his cap held in both hands", "one hand strokes his grey beard slowly", "the hand returns to the cap"),
-             "speak":  ("his cap held in both hands", "one hand lifts gently from the cap as he speaks", "the hand returns to the cap")},
+ "audu":    {"listen": ("his hands resting together in front of him", "one hand strokes his grey beard slowly", "the hand comes down and rests with the other"),
+             "speak":  ("his hands resting together in front of him", "one hand lifts gently, palm open, as he speaks", "the hand comes back down and rests with the other")},
  "hassan":  {"listen": ("his hands clasped calmly in front of him", "one hand touches the stethoscope around his neck", "his hands clasp again"),
              "speak":  ("his hands clasped calmly", "one hand moves slowly to explain", "the hand comes down and clasps the other")},
  "lekan":   {"listen": ("he adjusts his gold watch", "one hand smooths the front of his agbada", "his hands rest at his sides"),
@@ -598,7 +598,7 @@ HOLD_RE = re.compile(r"\b(holds?|holding|held|carr(?:y|ies|ying)|grips?|gripping
 DO_RE = re.compile(r"\b(holds?|holding|carr(?:y|ies|ying)|push(?:es|ing)?|pull(?:s|ing)?|grips?|gripping|picks? up|massag\w*|paints?|painting|writes?|writing|hugs?|hugging|claps?|clapping|lifts?|lifting|presses|pressing|wheels?|wheeling|opens?|closes?|knocks?|switch\w*|pours?|sets? (?:it |the \w+ )?down|puts? (?:it |the \w+ )?down|hands (?:him|her|it|over)|takes (?!a breath|in)|catches|strokes?|stroking|wipes?|wiping|shows?|showing|taps?|tapping|raises?|reaches)\b", re.I)
 
 SETTLE = {"chief": "his hands settle back on the armrests", "chief_cane": "both hands settle back on top of the cane", "funmi": "her hands settle back together",
-          "audu": "his hands settle back on his cap", "segun": "his hands settle on the desk", "kunle": "his hands settle on the desk", "lola": "her hands settle in her lap"}
+          "audu": "his hands settle back together in front of him", "segun": "his hands settle on the desk", "kunle": "his hands settle on the desk", "lola": "her hands settle in her lap"}
 
 def _short(k):
     parts = [w for w in name(k).split() if w.lower().rstrip(".") not in ("dr", "aunty", "mallam", "mama", "commander", "uncle", "mr", "mrs")]
