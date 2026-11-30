@@ -14,15 +14,16 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:06: The camera glides toward the gate. No one speaks.
-0:06-0:10: A black car pulls up and stops. No one speaks.
+0:00-0:04: The camera glides toward the gate. No one speaks.
+0:04-0:06: A black car pulls up and stops. No one speaks.
 CAMERA: Slow glide. Smooth and steady.
-SOUND: no speech; birds, a light breeze, sunset wind; a real car engine and car doors. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.2 | "Your new house." | Start: New image
@@ -44,22 +45,26 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and MAMA FUNMI and DAYO look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Chief holds out the keys. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. MAMA FUNMI: the body freezing, eyes widening; her hands clasped together. DAYO: a smile beginning in the eyes, shoulders relaxing; his fingers fiddling with his bag strap.
-0:02-0:03: He says it warmly. CHIEF ADENUGA (in a cream agbada) says: "Madam." MAMA FUNMI, DAYO silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. MAMA FUNMI: the mouth falling slightly open, the colour leaving the face; one hand presses softly to her chest. DAYO: the smile spreading, leaning toward the other person; he scratches the back of his head.
-0:03-0:04: CHIEF ADENUGA (in a cream agbada) says: "Your new house." MAMA FUNMI, DAYO silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. MAMA FUNMI: a hand rising slowly to the mouth or chest, the breath stopping. DAYO: a full smile that reaches the eyes, head tipping back.
+0:02-0:03: He says it warmly. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Madam." MAMA FUNMI, DAYO silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. MAMA FUNMI: the mouth falling slightly open, the colour leaving the face; one hand presses softly to her chest. DAYO: the smile spreading, leaning toward the other person; he scratches the back of his head.
+0:03-0:04: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Your new house." MAMA FUNMI, DAYO silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. MAMA FUNMI: a hand rising slowly to the mouth or chest, the breath stopping. DAYO: a full smile that reaches the eyes, head tipping back.
 0:04-0:10: Mama Funmi stares, hand over her heart. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily. MAMA FUNMI: a slow breath out, still staring. DAYO: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane; MAMA FUNMI = the thin woman in a wine-coloured head wrap, wearing a cream lace iro and buba; DAYO = the slim teenage boy with a low haircut, wearing a brand-new university T-shirt.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a set of house keys out to Mama Funmi.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind; a real car engine and car doors. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.3 | "It's too much…" | Start: New image
@@ -76,21 +81,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MAMA FUNMI speaks English with a pure Yoruba-Nigerian accent of a Lagos mother, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MAMA FUNMI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Mama Funmi shakes her head. No one speaks. MAMA FUNMI: lips pressed together, tears welling up; her hands clasped together.
-0:01-0:04: She says it, crying. MAMA FUNMI (in a cream lace iro) says: "Chief, it's too much…" MAMA FUNMI: voice: breaking into a sob on these words; the face crumpling, shoulders shaking.
-0:04-0:10: She covers her mouth. No one speaks. MAMA FUNMI: a long shaky breath, eyes red and swollen; her hands settle back together.
+0:01-0:02: She says it, crying. MAMA FUNMI (in a cream lace iro) says in her Nigerian accent: "Chief, it's too much…" MAMA FUNMI: voice: wet and shaking; tears running down, the face starting to crumple; one hand moves gently with her words.
+0:02-0:03: She covers her mouth. Still finishing the same line (do not repeat it). MAMA FUNMI: voice: breaking into a sob on these words; the face crumpling, shoulders shaking.
+0:03-0:06: No one speaks. MAMA FUNMI: a long shaky breath, eyes red and swollen; her hands settle back together.
 WHO IS WHO: MAMA FUNMI = the thin woman in a wine-coloured head wrap, wearing a cream lace iro and buba.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a set of house keys out to Mama Funmi.
-VOICES: MAMA FUNMI speaks with a pure Yoruba-Nigerian accent of a Lagos mother. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.4 | "It's a debt." | Start: New image
@@ -108,22 +118,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and MAMA FUNMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief smiles. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. MAMA FUNMI: lips pressed together, tears welling up; her hands clasped together.
-0:01-0:03: He says it. CHIEF ADENUGA (in a cream agbada) says: "It's not a gift." MAMA FUNMI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. MAMA FUNMI: tears running down, the face starting to crumple; one hand presses softly to her chest.
-0:03-0:04: CHIEF ADENUGA (in a cream agbada) says: "It's a debt." MAMA FUNMI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. MAMA FUNMI: the face crumpling, shoulders shaking.
+0:01-0:03: He says it. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "It's not a gift." MAMA FUNMI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. MAMA FUNMI: tears running down, the face starting to crumple; one hand presses softly to her chest.
+0:03-0:04: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "It's a debt." MAMA FUNMI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. MAMA FUNMI: the face crumpling, shoulders shaking.
 0:04-0:10: He takes out a small old notebook. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily. MAMA FUNMI: a long shaky breath, eyes red and swollen; her hands settle back together.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane; MAMA FUNMI = the thin woman in a wine-coloured head wrap, wearing a cream lace iro and buba.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a set of house keys out to Mama Funmi.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.5 | "Paid in full." | Start: New image
@@ -141,18 +155,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and MAMA FUNMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:06: Chief writes in the notebook in big letters. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. MAMA FUNMI: a smile beginning in the eyes, shoulders relaxing; her hands clasped together.
-0:06-0:10: He shows it to her; Mama Funmi laughs through tears and hugs him. No one speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person. MAMA FUNMI: the smile spreading, leaning toward the other person.
+0:00-0:04: Chief writes in the notebook in big letters. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. MAMA FUNMI: a smile beginning in the eyes, shoulders relaxing; her hands clasped together.
+0:04-0:06: He shows it to her; Mama Funmi laughs through tears and hugs him. No one speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person. MAMA FUNMI: the smile spreading, leaning toward the other person.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane; MAMA FUNMI = the thin woman in a wine-coloured head wrap, wearing a cream lace iro and buba.
-POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a small old notebook and a pen.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a light breeze, sunset wind; real clinks of cups, plates and spoons. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:06: MAMA FUNMI becomes crying]
 The same image as shot 32.5, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except MAMA FUNMI's expression: eyes red and wet with happy tears, smiling through them. MAMA FUNMI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -160,17 +176,19 @@ The same image as shot 32.5, with everything exactly the same (the same people, 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:06 shows clearly (eyes red and wet with happy tears), keep it and skip part B. If it does not, keep the clip above only up to 0:06, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (4 seconds)]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and MAMA FUNMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:04: He shows it to her; Mama Funmi laughs through tears and hugs him. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. MAMA FUNMI: a smile beginning in the eyes, shoulders relaxing.
+0:00-0:06: He shows it to her; Mama Funmi laughs through tears and hugs him. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. MAMA FUNMI: a smile beginning in the eyes, shoulders relaxing.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane; MAMA FUNMI = the thin woman in a wine-coloured head wrap, wearing a cream lace iro and buba.
-POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a small old notebook and a pen.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a light breeze, sunset wind; real clinks of cups, plates and spoons. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 4 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.6 | "Full scholarship!" | Start: New image
@@ -187,23 +205,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): DAYO speaks English with a Lagos street Nigerian accent of a young man, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: DAYO looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Dayo holds up the letter. No one speaks. DAYO: a smile beginning in the eyes, shoulders relaxing.
-0:01-0:02: He shouts with joy. DAYO (in a brand-new university T-shirt) says: "Sister!" DAYO: voice: bright; the smile spreading, leaning toward the other person.
-0:02-0:03: DAYO (in a brand-new university T-shirt) says: "Full scholarship!" DAYO: voice: bright; the smile spreading, leaning toward the other person.
-0:03-0:05: DAYO (in a brand-new university T-shirt) says: "The Kehinde Alade Foundation!" DAYO: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:01-0:02: He shouts with joy. DAYO (in a brand-new university T-shirt) says in his Nigerian accent: "Sister!" DAYO: voice: bright; the smile spreading, leaning toward the other person.
+0:02-0:03: DAYO (in a brand-new university T-shirt) says in his Nigerian accent: "Full scholarship!" DAYO: voice: bright; the smile spreading, leaning toward the other person.
+0:03-0:05: DAYO (in a brand-new university T-shirt) says in his Nigerian accent: "The Kehinde Alade Foundation!" DAYO: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
 0:05-0:10: He jumps. No one speaks. DAYO: still smiling, shaking the head happily.
 WHO IS WHO: DAYO = the slim teenage boy with a low haircut, wearing a brand-new university T-shirt.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Dayo holds his admission letter.
-VOICES: DAYO speaks with a Lagos street Nigerian accent of a young man. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.7 | "The what foundation?" | Start: New image
@@ -221,21 +243,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI and DAYO look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti turns to Chief. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist. DAYO: a smile beginning in the eyes, shoulders relaxing.
-0:02-0:04: She asks. IRETI (in a cream lace iro) says: "The what foundation?" DAYO silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. DAYO: a full smile that reaches the eyes, head tipping back.
-0:04-0:10: She narrows her eyes, smiling. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still. DAYO: still smiling, shaking the head happily.
+0:00-0:01: Ireti turns to Chief. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist. DAYO: a smile beginning in the eyes, shoulders relaxing.
+0:01-0:02: She asks. IRETI (in a cream lace iro) says in her Nigerian accent: "The what foundation?" DAYO silent, mouth shut. IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks. DAYO: the smile spreading, leaning toward the other person.
+0:02-0:03: She narrows her eyes, smiling. Still finishing the same line (do not repeat it). DAYO silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. DAYO: a full smile that reaches the eyes, head tipping back.
+0:03-0:06: No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still. DAYO: still smiling, shaking the head happily.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a cream lace iro and buba with a gold gele at the house; DAYO = the slim teenage boy with a low haircut, wearing a brand-new university T-shirt.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Dayo holds his admission letter.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.8 | "Ask Femi." | Start: New image
@@ -253,22 +280,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief shrugs innocently. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; both hands resting on top of his ivory cane. FEMI: a smile beginning in the eyes, shoulders relaxing.
-0:01-0:03: He says it. CHIEF ADENUGA (in a cream agbada) says: "I don't know." FEMI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; one hand lifts off the cane and moves with his words. FEMI: the smile spreading, leaning toward the other person.
-0:03-0:04: CHIEF ADENUGA (in a cream agbada) says: "Ask Femi." FEMI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. FEMI: a full smile that reaches the eyes, head tipping back.
+0:01-0:03: He says it. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "I don't know." FEMI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; one hand lifts off the cane and moves with his words. FEMI: the smile spreading, leaning toward the other person.
+0:03-0:04: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Ask Femi." FEMI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. FEMI: a full smile that reaches the eyes, head tipping back.
 0:04-0:10: Behind him, Femi holds up both hands: not me. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; both hands settle back on top of the cane. FEMI: still smiling, shaking the head happily.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Joyful, tearful, grateful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Dayo holds his admission letter.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind; a real car engine and car doors. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.9 | Nursing school | Start: New image
@@ -290,18 +321,20 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: IRETI and CHIEF ADENUGA and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:06: Ireti walks proudly through the gate. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; both hands resting on top of his ivory cane. FEMI: a smile beginning in the eyes, shoulders relaxing; his right hand resting on his chin, thinking.
-0:06-0:10: She turns and waves at Chief and Femi. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: the smile spreading, leaning toward the other person; his fingers tightening around the cane handle. FEMI: the smile spreading, leaning toward the other person; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:00-0:04: Ireti walks proudly through the gate. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; both hands resting on top of his ivory cane. FEMI: a smile beginning in the eyes, shoulders relaxing; his right hand resting on his chin, thinking.
+0:04-0:06: She turns and waves at Chief and Femi. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: the smile spreading, leaning toward the other person; his fingers tightening around the cane handle. FEMI: the smile spreading, leaning toward the other person; the hand comes down from his chin and slides smoothly into his trouser pocket.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a cream lace iro and buba with a gold gele at the house; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers.
-POSITIONS: University gate: Ireti walks through the gate; Chief and Femi in the car on the RIGHT waving. Proud, happy. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: University gate: Ireti walks through the gate; Chief and Femi in the car on the RIGHT waving. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Dayo holds his admission letter.
 CAMERA: Slow tracking. Smooth and steady.
-SOUND: no speech; birds, a light breeze, sunset wind; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); a real car engine and car doors. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.10 | Tuesday, standing | Start: New image
@@ -321,18 +354,19 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:06: Chief stands tall at the microphone, speaking with his hands. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing.
-0:06-0:10: The crowd laughs and claps; the puppy wags its tail. No one speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
+0:00-0:04: Chief stands tall at the microphone, speaking with his hands. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing.
+0:04-0:06: The crowd laughs and claps; the puppy wags its tail. No one speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane.
-POSITIONS: The mansion garden: Chief stands at the microphone in front of the crowd, the puppy at his feet. Strong, joyful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The mansion garden: Chief stands at the microphone in front of the crowd, the puppy at his feet. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Dayo holds his admission letter.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a light breeze, sunset wind; real clinks of cups, plates and spoons; real clapping; the cane tapping on the floor. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.11 | The painting called "IRETI" | Start: New image
@@ -347,16 +381,17 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:10: Slow push in on the new painting; sunlight moves gently across the frame. No one speaks.
-POSITIONS: The mansion garden: Chief stands at the microphone in front of the crowd, the puppy at his feet. Strong, joyful. Nobody swaps sides; nobody looks into the camera.
+0:00-0:06: Slow push in on the new painting; sunlight moves gently across the frame. No one speaks.
+POSITIONS: The mansion garden: Chief stands at the microphone in front of the crowd, the puppy at his feet. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Dayo holds his admission letter.
 CAMERA: Slow push-in. Smooth and steady.
-SOUND: no speech; birds, a light breeze, sunset wind; the real thud and shuffle of a body being pushed. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.11x | Out to the fountain | Start: New image
@@ -375,19 +410,21 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:05: They walk slowly across the lawn toward the fountain, side by side. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; both hands resting on top of his ivory cane.
-0:05-0:08: They sit down on the fountain edge together. No one speaks. IRETI: the smile spreading, leaning toward the other person. CHIEF ADENUGA: the smile spreading, leaning toward the other person; his fingers tightening around the cane handle.
-0:08-0:10: Ireti hands Chief one of the cups of tea. No one speaks. IRETI: still smiling, shaking the head happily. CHIEF ADENUGA: still smiling, shaking the head happily.
+0:00-0:03: They walk slowly across the lawn toward the fountain, side by side. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; both hands resting on top of his ivory cane.
+0:03-0:05: They sit down on the fountain edge together. No one speaks. IRETI: the smile spreading, leaning toward the other person. CHIEF ADENUGA: the smile spreading, leaning toward the other person; his fingers tightening around the cane handle.
+0:05-0:06: Ireti hands Chief one of the cups of tea. No one speaks. IRETI: still smiling, shaking the head happily. CHIEF ADENUGA: still smiling, shaking the head happily.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a cream lace iro and buba with a gold gele at the house; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane.
-POSITIONS: Ireti on the LEFT; Chief on the RIGHT. Both peaceful and happy. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti on the LEFT; Chief on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries two cups of tea, then hands one to Chief; Chief walks with his cane.
 CAMERA: Smooth tracking alongside them, then static. Smooth and steady.
-SOUND: no speech; the fountain flowing, evening birds; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); a real splash of water at the exact moment the object or water hits; real clinks of cups, plates and spoons; the cane tapping on the floor. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.12 | "A stupid question?" | Start: New image
@@ -408,22 +445,27 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:01: Ireti sips her tea. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist. CHIEF ADENUGA: soft eyes, the face relaxed and open.
-0:01-0:02: She asks. IRETI (in a cream lace iro) says: "Sir." CHIEF ADENUGA silent, mouth shut. IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks. CHIEF ADENUGA: leaning in a little, a small warm smile.
-0:02-0:04: IRETI (in a cream lace iro) says: "Can I ask you a stupid question?" CHIEF ADENUGA silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: a slow gentle touch of the hand, eyes shining.
-0:04-0:10: She waits. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still. CHIEF ADENUGA: a small warm smile, holding the look.
+0:00-0:01: Ireti sips her tea. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: soft eyes, the face relaxed and open.
+0:01-0:02: She asks. IRETI (in a cream lace iro) says in her Nigerian accent: "Sir." CHIEF ADENUGA silent, mouth shut. IRETI: voice: bright; the smile spreading, leaning toward the other person. CHIEF ADENUGA: leaning in a little, a small warm smile.
+0:02-0:04: IRETI (in a cream lace iro) says in her Nigerian accent: "Can I ask you a stupid question?" CHIEF ADENUGA silent, mouth shut. IRETI: voice: bright; the smile spreading, leaning toward the other person. CHIEF ADENUGA: leaning in a little, a small warm smile.
+0:04-0:05: She waits. Still finishing the same line (do not repeat it). CHIEF ADENUGA silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: eyes shining.
+0:05-0:10: No one speaks. IRETI: still smiling, shaking the head happily. CHIEF ADENUGA: a small warm smile, holding the look.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a cream lace iro and buba with a gold gele at the house; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti and Chief each hold a cup of tea.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind; a real splash of water at the exact moment the object or water hits; real clinks of cups, plates and spoons. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.13 | "You've earned one." | Start: New image
@@ -440,21 +482,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Chief smiles. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:02-0:03: He says it. CHIEF ADENUGA (in a cream agbada) says: "You've earned one." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
-0:03-0:10: He sips his tea. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
+0:00-0:02: Chief smiles. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: a smile beginning in the eyes, shoulders relaxing.
+0:02-0:03: He says it. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "You've earned one." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. IRETI: the smile spreading, leaning toward the other person.
+0:03-0:04: After the last word: He sips his tea. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
+0:04-0:10: No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily. IRETI: still smiling, shaking the head happily.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane; IRETI = the young woman with long black braids in a low ponytail, wearing a cream lace iro and buba with a gold gele at the house.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti and Chief each hold a cup of tea.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind; real clinks of cups, plates and spoons. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.14 | "What did you learn?" | Start: New image
@@ -471,22 +518,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Ireti looks at him. No one speaks. IRETI: soft eyes, the face relaxed and open.
-0:02-0:03: She asks. IRETI (in a cream lace iro) says: "What did you learn?" IRETI: voice: soft; leaning in a little, a small warm smile.
-0:03-0:04: IRETI (in a cream lace iro) says: "From all of this?" IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining.
-0:04-0:10: She waits. No one speaks. IRETI: a small warm smile, holding the look.
+0:02-0:04: She asks. IRETI (in a cream lace iro) says in her Nigerian accent: "What did you learn?" IRETI: voice: soft; leaning in a little, a small warm smile.
+0:04-0:06: She waits. IRETI (in a cream lace iro) says in her Nigerian accent: "From all of this?" IRETI: voice: almost a whisper on these words; eyes shining.
+0:06-0:10: No one speaks. IRETI: a small warm smile, holding the look.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a cream lace iro and buba with a gold gele at the house.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti and Chief each hold a cup of tea.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.15 | "Hope is a person." | Start: New image
@@ -503,25 +554,29 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:01: Chief watches the sun. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
-0:01-0:03: He says it slowly, turning to her. CHIEF ADENUGA (in a cream agbada) says: "I thought hope was a feeling." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
-0:03-0:05: CHIEF ADENUGA (in a cream agbada) says: "Something you wait for at a window." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
-0:05-0:06: CHIEF ADENUGA (in a cream agbada) says: "It's not." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
-0:06-0:07: CHIEF ADENUGA (in a cream agbada) says: "Hope is a person." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
-0:07-0:09: CHIEF ADENUGA (in a cream agbada) says: "A person who refuses to leave." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a slow gentle touch of the hand, eyes shining.
-0:09-0:10: He smiles. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
+0:00-0:01: Chief watches the sun. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: soft eyes, the face relaxed and open.
+0:01-0:03: He says it slowly, turning to her. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "I thought hope was a feeling." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. IRETI: leaning in a little, a small warm smile.
+0:03-0:05: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Something you wait for at a window." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. IRETI: leaning in a little, a small warm smile.
+0:05-0:06: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "It's not." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. IRETI: leaning in a little, a small warm smile.
+0:06-0:07: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Hope is a person." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. IRETI: leaning in a little, a small warm smile.
+0:07-0:09: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "A person who refuses to leave." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: eyes shining.
+0:09-0:10: He smiles. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily. IRETI: a small warm smile, holding the look.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane; IRETI = the young woman with long black braids in a low ponytail, wearing a cream lace iro and buba with a gold gele at the house.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti and Chief each hold a cup of tea.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to CHIEF ADENUGA's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a light breeze, sunset wind. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.16 | Her head on his shoulder | Start: New image
@@ -538,18 +593,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Ireti leans her head on his shoulder. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing.
-0:05-0:10: He puts his arm around her; the fountain flows; the sun sinks. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
+0:00-0:03: Ireti leans her head on his shoulder. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing.
+0:03-0:06: He puts his arm around her; the fountain flows; the sun sinks. No one speaks. IRETI: the smile spreading, leaning toward the other person. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a cream lace iro and buba with a gold gele at the house; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada with his ivory cane.
-POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti and Chief each hold a cup of tea.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a light breeze, sunset wind; a real splash of water at the exact moment the object or water hits. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 32.17 | Final crane shot | Start: New image
@@ -564,13 +621,14 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:10: Slow, high crane shot pulling back and up, revealing the glowing mansion, the lagoon and Lagos at sunset. Fade out. No one speaks.
-POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Both stay seated. Peaceful, wise, loving. Nobody swaps sides; nobody looks into the camera.
+0:00-0:06: Slow, high crane shot pulling back and up, revealing the glowing mansion, the lagoon and Lagos at sunset. Fade out. No one speaks.
+POSITIONS: Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti and Chief each hold a cup of tea.
 CAMERA: Slow crane up and back. Smooth and steady.
-SOUND: no speech; birds, a light breeze, sunset wind; fast running footsteps and hard breathing; a real splash of water at the exact moment the object or water hits. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.

@@ -14,16 +14,17 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Rain lashes the house. No one speaks.
-0:05-0:07: Lightning lights the façade for a moment. No one speaks.
-0:07-0:10: Thunder rolls. No one speaks.
+0:00-0:03: Rain lashes the house. No one speaks.
+0:03-0:04: Lightning lights the façade for a moment. No one speaks.
+0:04-0:06: Thunder rolls. No one speaks.
 CAMERA: Slow push-in. Smooth and steady.
-SOUND: no speech; a storm: rain on windows and rolling thunder; real rain; real thunder. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.2 | The nightmare shout | Start: New image
@@ -43,23 +44,25 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA looks straight at IRETI, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief twists in his sleep, breathing hard. No one speaks. CHIEF ADENUGA: a quick glance away, swallowing hard; his hand rubbing his white beard slowly.
-0:01-0:02: He shouts out in his sleep, eyes squeezed shut, hands gripping the armrests. CHIEF ADENUGA (in a grey kaftan) says: "Kehinde!" CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight.
-0:02-0:03: CHIEF ADENUGA (in a grey kaftan) says: "KEHINDE!" CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight.
-0:03-0:05: CHIEF ADENUGA (in a grey kaftan) says: "Don't let go!" CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back.
-0:05-0:10: He keeps twisting, still asleep, breathing fast. No one speaks. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder; his hands settle back on the armrests.
+0:01-0:03: He shouts out in his sleep, eyes squeezed shut, hands gripping the armrests. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Kehinde! KEHINDE! Don't let go!" CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back.
+0:03-0:06: He keeps twisting, still asleep, breathing fast. No one speaks. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder; his hands settle back on the armrests.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The dark study: Chief alone, asleep in his wheelchair at the desk, in a nightmare. Terrified. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The dark study: Chief alone, asleep in his wheelchair at the desk, in a nightmare. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Slow push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a storm: rain on windows and rolling thunder; real thunder; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.2b | Ireti runs | Start: New image
@@ -79,18 +82,19 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:07: Ireti runs barefoot down the corridor, smoothly and fast. No one speaks. IRETI: a quick glance away, swallowing hard; her hands folded in front of her.
-0:07-0:10: She reaches the study door and pushes it open. No one speaks. IRETI: eyes darting, lips pressed tight.
+0:00-0:04: Ireti runs barefoot down the corridor, smoothly and fast. No one speaks. IRETI: a quick glance away, swallowing hard; her hands folded in front of her.
+0:04-0:06: She reaches the study door and pushes it open. No one speaks. IRETI: eyes darting, lips pressed tight.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
-POSITIONS: Dark corridor: Ireti runs alone toward the study door. Frightened. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Dark corridor: Ireti runs alone toward the study door. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
 CAMERA: Smooth tracking backward in front of her. Smooth and steady.
-SOUND: no speech; a storm: rain on windows and rolling thunder; the door handle turning and the door swinging and closing with a real wooden sound; fast running footsteps and hard breathing; the real thud and shuffle of a body being pushed; real thunder. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.3 | The nightmare | Start: New image
@@ -111,21 +115,25 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Chief twists, breathing hard. No one speaks. CHIEF ADENUGA: a quick glance away, swallowing hard; his fingers drumming slowly on the armrest. IRETI: a quick glance away, swallowing hard; her hands clasped at her waist.
-0:02-0:05: Ireti shakes him gently and speaks. IRETI (in a simple wrapper) says: "Sir. Sir! Wake up. It's a dream." CHIEF ADENUGA silent, mouth shut. CHIEF ADENUGA: eyes wide, a small step back. IRETI: voice: the voice shaking on these words; eyes wide, a small step back.
+0:02-0:05: Ireti shakes him gently and speaks. IRETI (in a simple wrapper) says in her Nigerian accent: "Sir. Sir! Wake up. It's a dream." CHIEF ADENUGA silent, mouth shut. CHIEF ADENUGA: eyes wide, a small step back. IRETI: voice: the voice shaking on these words; eyes wide, a small step back.
 0:05-0:10: He jerks awake, sweating, and grips her wrist. No one speaks. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder; his hands settle back on the armrests. IRETI: quick shallow breaths, glancing over the shoulder.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The study: Chief sits in his wheelchair at the desk on the RIGHT; Ireti stands close at his LEFT side, bending over him. The glass frame with the burnt shirt hangs on the wall behind the desk. Chief terrified, lost in a nightmare; Ireti calm and caring. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The study: Chief sits in his wheelchair at the desk on the RIGHT; Ireti stands close at his LEFT side, bending over him. The glass frame with the burnt shirt hangs on the wall behind the desk. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a storm: rain on windows and rolling thunder; fast running footsteps and hard breathing; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.4 | "The car was burning…" | Start: New image
@@ -142,22 +150,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief stares, lost. No one speaks. CHIEF ADENUGA: a quick glance away, swallowing hard. IRETI: a quick glance away, swallowing hard; her hands folded in front of her.
-0:01-0:02: He whispers. CHIEF ADENUGA (in a grey kaftan) says: "The fire…" IRETI silent, mouth shut. CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight. IRETI: eyes darting, lips pressed tight; one hand tucks a loose braid behind her ear, then comes back down.
-0:02-0:05: CHIEF ADENUGA (in a grey kaftan) says: "the car was burning…" IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back. IRETI: eyes wide, a small step back.
-0:05-0:10: He grips her wrist like a drowning man. No one speaks. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder. IRETI: quick shallow breaths, glancing over the shoulder; the hands settle naturally and stay still.
+0:01-0:02: He whispers. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "The fire…" IRETI silent, mouth shut. CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight. IRETI: eyes darting, lips pressed tight; one hand tucks a loose braid behind her ear, then comes back down.
+0:02-0:03: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "the car was burning…" IRETI silent, mouth shut. CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight. IRETI: eyes darting, lips pressed tight; the hand now resting quietly, no new gesture.
+0:03-0:04: He grips her wrist like a drowning man. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back. IRETI: eyes wide, a small step back.
+0:04-0:06: No one speaks. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder. IRETI: quick shallow breaths, glancing over the shoulder; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The study: Chief sits in his wheelchair at the desk on the RIGHT; Ireti stands close at his LEFT side, bending over him. The glass frame with the burnt shirt hangs on the wall behind the desk. Chief terrified, lost in a nightmare; Ireti calm and caring. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The study: Chief sits in his wheelchair at the desk on the RIGHT; Ireti stands close at his LEFT side, bending over him. The glass frame with the burnt shirt hangs on the wall behind the desk. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over a storm: rain on windows and rolling thunder; real thunder. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.5 | "You're home." | Start: New image
@@ -174,22 +187,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti covers his hand with hers. No one speaks. IRETI: soft eyes, the face relaxed and open. CHIEF ADENUGA: a quick glance away, swallowing hard; his fingers drumming slowly on the armrest.
-0:01-0:03: She says it softly. IRETI (in a simple wrapper) says: "You're safe, sir." CHIEF ADENUGA silent, mouth shut. IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks. CHIEF ADENUGA: eyes darting, lips pressed tight; the fingers stop and his hand grips the armrest.
-0:03-0:04: IRETI (in a simple wrapper) says: "You're home." CHIEF ADENUGA silent, mouth shut. IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining. CHIEF ADENUGA: eyes wide, a small step back.
+0:01-0:03: She says it softly. IRETI (in a simple wrapper) says in her Nigerian accent: "You're safe, sir." CHIEF ADENUGA silent, mouth shut. IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks. CHIEF ADENUGA: eyes darting, lips pressed tight; the fingers stop and his hand grips the armrest.
+0:03-0:04: IRETI (in a simple wrapper) says in her Nigerian accent: "You're home." CHIEF ADENUGA silent, mouth shut. IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining. CHIEF ADENUGA: eyes wide, a small step back.
 0:04-0:10: He slowly lets go of her wrist. No one speaks. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder; his hands settle back on the armrests.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The study: Chief sits in his wheelchair at the desk on the RIGHT; Ireti stands close at his LEFT side, bending over him. The glass frame with the burnt shirt hangs on the wall behind the desk. Chief terrified, lost in a nightmare; Ireti calm and caring. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The study: Chief sits in his wheelchair at the desk on the RIGHT; Ireti stands close at his LEFT side, bending over him. The glass frame with the burnt shirt hangs on the wall behind the desk. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a storm: rain on windows and rolling thunder; real thunder. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.6 | The frame on the wall | Start: New image
@@ -207,18 +224,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Lightning flickers softly on the frame. No one speaks. IRETI: the head tilting slightly, eyes narrowing in thought; her hands folded in front of her.
-0:05-0:10: Ireti steps toward it slowly. No one speaks. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down.
+0:00-0:03: Lightning flickers softly on the frame. No one speaks. IRETI: the head tilting slightly, eyes narrowing in thought; her hands folded in front of her.
+0:03-0:06: Ireti steps toward it slowly. No one speaks. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
-POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Ireti curious; Chief guarded and pained. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
 CAMERA: Slow push-in toward the frame. Smooth and steady.
-SOUND: no speech; a storm: rain on windows and rolling thunder; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); real clinks of cups, plates and spoons; real thunder. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.7 | "Don't touch that!" | Start: New image
@@ -236,21 +254,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief looks up sharply. No one speaks. CHIEF ADENUGA: jaw tight and working, eyes fixed hard on the other person; his hand rubbing his white beard slowly. IRETI: the head tilting slightly, eyes narrowing in thought; her hands folded in front of her.
-0:01-0:03: He snaps. CHIEF ADENUGA (in a grey kaftan) says: "Don't touch that!" IRETI silent, mouth shut. CHIEF ADENUGA: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. IRETI: leaning forward, the hand coming down from the chin.
-0:03-0:10: He stares at the frame. No one speaks. CHIEF ADENUGA: chest heaving, breathing hard through the nose; his hands settle back on the armrests. IRETI: waiting for the answer, the head still tilted; the hands settle naturally and stay still.
+0:01-0:02: He snaps. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Don't touch that!" IRETI silent, mouth shut. CHIEF ADENUGA: voice: starts low and tight; leaning forward a little, brows pulling down; the hand comes down from the beard and lifts a little with his words. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down.
+0:02-0:03: He stares at the frame. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. CHIEF ADENUGA: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. IRETI: leaning forward, the hand coming down from the chin.
+0:03-0:06: No one speaks. CHIEF ADENUGA: chest heaving, breathing hard through the nose; his hands settle back on the armrests. IRETI: waiting for the answer, the head still tilted; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Ireti curious; Chief guarded and pained. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over a storm: rain on windows and rolling thunder. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.8 | "Who is Kehinde?" | Start: New image
@@ -268,22 +291,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti stops. No one speaks. IRETI: soft eyes, the face relaxed and open; her hands clasped at her waist.
-0:01-0:03: She asks gently. IRETI (in a simple wrapper) says: "I'm sorry, sir." IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks.
-0:03-0:05: IRETI (in a simple wrapper) says: "Who is Kehinde?" IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining.
-0:05-0:10: A long silence. No one speaks. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
+0:01-0:02: She asks gently. IRETI (in a simple wrapper) says in her Nigerian accent: "I'm sorry, sir." IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks.
+0:02-0:03: IRETI (in a simple wrapper) says in her Nigerian accent: "Who is Kehinde?" IRETI: voice: soft; leaning in a little, a small warm smile; the open hand keeps moving gently with her words.
+0:03-0:04: A long silence. Still finishing the same line (do not repeat it). IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining.
+0:04-0:06: No one speaks. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Ireti curious; Chief guarded and pained. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over a storm: rain on windows and rolling thunder. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.9 | "Without sending an invoice." | Start: New image
@@ -301,22 +329,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief looks at the shirt. No one speaks. CHIEF ADENUGA: eyes lowering, a slow; his hand rubbing his white beard slowly. IRETI: the head tilting slightly, eyes narrowing in thought; her hands folded in front of her.
-0:01-0:05: He speaks slowly, moved. CHIEF ADENUGA (in a grey kaftan) says: "A man who put his hands in fire for a stranger." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand comes down from the beard and lifts a little with his words. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down.
-0:05-0:09: CHIEF ADENUGA (in a grey kaftan) says: "The only person who ever saved me without sending an invoice." IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice cracks and breaks on these words; lips trembling, chin quivering. IRETI: leaning forward, the hand coming down from the chin.
+0:01-0:05: He speaks slowly, moved. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "A man who put his hands in fire for a stranger." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand comes down from the beard and lifts a little with his words. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down.
+0:05-0:09: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "The only person who ever saved me without sending an invoice." IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice cracks and breaks on these words; lips trembling, chin quivering. IRETI: leaning forward, the hand coming down from the chin.
 0:09-0:10: He swallows. No one speaks. CHIEF ADENUGA: looking down, a shaky breath out; his hands settle back on the armrests. IRETI: waiting for the answer, the head still tilted; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Ireti curious; Chief guarded and pained. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to CHIEF ADENUGA's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over a storm: rain on windows and rolling thunder. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.10 | "My father's name was Kehinde." | Start: New image
@@ -334,21 +366,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti smiles softly. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist.
-0:01-0:04: She says it. IRETI (in a simple wrapper) says: "My father's name was Kehinde, sir." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:01-0:04: She says it. IRETI (in a simple wrapper) says in her Nigerian accent: "My father's name was Kehinde, sir." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
 0:04-0:10: She waits. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Ireti curious; Chief guarded and pained. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over a storm: rain on windows and rolling thunder. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.11 | "Half of Nigeria is called Kehinde." | Start: New image
@@ -366,22 +402,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief turns away. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his hand rubbing his white beard slowly. IRETI: eyes lowering, a slow; her hands folded in front of her.
-0:01-0:04: He says it, dismissive. CHIEF ADENUGA (in a grey kaftan) says: "Half of Nigeria is called Kehinde." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the hand comes down from the beard and lifts a little with his words. IRETI: eyes filling with tears, brows pulling up in the middle; one hand tucks a loose braid behind her ear, then comes back down.
-0:04-0:06: CHIEF ADENUGA (in a grey kaftan) says: "Go back to sleep." IRETI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. IRETI: lips trembling, chin quivering.
+0:01-0:04: He says it, dismissive. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Half of Nigeria is called Kehinde." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the hand comes down from the beard and lifts a little with his words. IRETI: eyes filling with tears, brows pulling up in the middle; one hand tucks a loose braid behind her ear, then comes back down.
+0:04-0:06: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Go back to sleep." IRETI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. IRETI: lips trembling, chin quivering.
 0:06-0:10: He stares at the dark window. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests. IRETI: looking down, a shaky breath out; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Ireti curious; Chief guarded and pained. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti has stepped away from Chief toward the frame on the wall (centre-left); Chief still sits at the desk on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over a storm: rain on windows and rolling thunder. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.11x | Ireti leaves the study | Start: New image
@@ -400,19 +440,21 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Ireti looks back at Chief once from the doorway. No one speaks. IRETI: eyes lowering, a slow; her hands folded in front of her. CHIEF ADENUGA: a quick glance away, swallowing hard; his fingers drumming slowly on the armrest.
-0:04-0:08: She walks out barefoot, smoothly and quietly. No one speaks. IRETI: eyes filling with tears, brows pulling up in the middle; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: eyes darting, lips pressed tight; the fingers stop and his hand grips the armrest.
-0:08-0:10: She pulls the door closed softly; lightning flashes on Chief's still face. No one speaks. IRETI: looking down, a shaky breath out; her hands fold together again. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder; the grip loosens and the hand rests on his knee.
+0:00-0:02: Ireti looks back at Chief once from the doorway. No one speaks. IRETI: eyes lowering, a slow; her hands folded in front of her. CHIEF ADENUGA: a quick glance away, swallowing hard; his fingers drumming slowly on the armrest.
+0:02-0:05: She walks out barefoot, smoothly and quietly. No one speaks. IRETI: eyes filling with tears, brows pulling up in the middle; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: eyes darting, lips pressed tight; the fingers stop and his hand grips the armrest.
+0:05-0:06: She pulls the door closed softly; lightning flashes on Chief's still face. No one speaks. IRETI: looking down, a shaky breath out; her hands fold together again. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder; the grip loosens and the hand rests on his knee.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
-POSITIONS: Ireti walks out through the door on the LEFT; Chief stays seated at the desk on the RIGHT, turned away. Ireti curious and hurt; Chief troubled. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti walks out through the door on the LEFT; Chief stays seated at the desk on the RIGHT, turned away. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; rain on the windows, a low roll of thunder, the door clicking shut; the door handle turning and the door swinging and closing with a real wooden sound; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); real thunder; wheelchair wheels rolling softly. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.12 | Her own palm | Start: New image
@@ -428,19 +470,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Ireti looks at her palm, thinking of her father's scar. No one speaks. IRETI: the head tilting slightly, eyes narrowing in thought.
-0:05-0:08: She frowns. No one speaks. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down.
-0:08-0:10: She shakes her head: impossible. She walks on. No one speaks. IRETI: waiting for the answer, the head still tilted; her hands fold together again.
+0:00-0:03: Ireti looks at her palm, thinking of her father's scar. No one speaks. IRETI: the head tilting slightly, eyes narrowing in thought.
+0:03-0:05: She frowns. No one speaks. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down.
+0:05-0:06: She shakes her head: impossible. She walks on. No one speaks. IRETI: waiting for the answer, the head still tilted; her hands fold together again.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a simple wrapper and T-shirt for sleeping.
-POSITIONS: Dark corridor: Ireti alone. Thoughtful, unsettled. Nobody swaps sides; nobody looks into the camera.
+POSITIONS:  Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; a storm: rain on windows and rolling thunder; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 15.13 | Chief and the shirt | Start: New image
@@ -457,15 +500,16 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:06: Chief stares at the shirt; lightning flickers softly. No one speaks. CHIEF ADENUGA: eyes lowering, a slow; his fingers drumming slowly on the armrest.
-0:06-0:10: His eyes are wet. Slow fade. No one speaks. CHIEF ADENUGA: eyes filling with tears, brows pulling up in the middle; the fingers stop and his hand grips the armrest.
+0:00-0:04: Chief stares at the shirt; lightning flickers softly. No one speaks. CHIEF ADENUGA: eyes lowering, a slow; his fingers drumming slowly on the armrest.
+0:04-0:06: His eyes are wet. Slow fade. No one speaks. CHIEF ADENUGA: eyes filling with tears, brows pulling up in the middle; the fingers stop and his hand grips the armrest.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
-POSITIONS: Dark corridor: Ireti alone. Thoughtful, unsettled. Nobody swaps sides; nobody looks into the camera.
+POSITIONS:  Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: 3 a.m.: Chief wears his grey kaftan, his brow wet with sweat; Ireti wears her sleep T-shirt and wrapper and is barefoot.
 CAMERA: Static, then fade. Smooth and steady.
-SOUND: no speech; a storm: rain on windows and rolling thunder; real thunder. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: 3 a.m., a violent storm. Dark, eerie, intimate. Lightning flashes softly through the windows, deep darkness, faces lit only in flashes and by a dim hallway glow.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.

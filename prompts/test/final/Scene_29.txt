@@ -14,14 +14,15 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:10: Rain falls on the glowing house; the camera pushes toward the rehab room window. No one speaks.
+0:00-0:06: Rain falls on the glowing house; the camera pushes toward the rehab room window. No one speaks.
 CAMERA: Slow push-in. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking; the real thud and shuffle of a body being pushed; a real thud as it hits the floor; real rain. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.1x | Into the rehab room | Start: New image
@@ -40,19 +41,21 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:03: Ireti switches on the lights; they flicker on one by one. No one speaks. IRETI: one slow deep breath in, the chin lifting. CHIEF ADENUGA: a quick glance away, swallowing hard; his fingers drumming slowly on the armrest.
-0:03-0:08: She pushes Chief in through the door toward the parallel bars. No one speaks. IRETI: steady eyes that do not blink away; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: eyes darting, lips pressed tight.
-0:08-0:10: She stops the wheelchair at the end of the bars; Chief looks at them, jaw set. No one speaks. IRETI: staying upright and still, holding the look; her hands fold together again. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder; his hands settle back on the armrests.
+0:00-0:02: Ireti switches on the lights; they flicker on one by one. No one speaks. IRETI: one slow deep breath in, the chin lifting. CHIEF ADENUGA: a quick glance away, swallowing hard; his fingers drumming slowly on the armrest.
+0:02-0:05: She pushes Chief in through the door toward the parallel bars. No one speaks. IRETI: steady eyes that do not blink away; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: eyes darting, lips pressed tight.
+0:05-0:06: She stops the wheelchair at the end of the bars; Chief looks at them, jaw set. No one speaks. IRETI: staying upright and still, holding the look; her hands fold together again. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder; his hands settle back on the armrests.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers.
-POSITIONS: Ireti walks behind the wheelchair, pushing it; Chief sits in it. Ireti determined; Chief nervous but determined. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti walks behind the wheelchair, pushing it; Chief sits in it. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers.
 CAMERA: Static wide. Smooth and steady.
-SOUND: no speech; the light switches clicking, rain on the windows, wheelchair wheels on the floor; the door handle turning and the door swinging and closing with a real wooden sound; the real thud and shuffle of a body being pushed; real rain; wheelchair wheels rolling softly. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.2 | "No frame tonight." | Start: New image
@@ -74,7 +77,10 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and IRETI and DR. HASSAN BELLO look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: The physio steps back from the frame. No one speaks. CHIEF ADENUGA: a quick glance away, swallowing hard. IRETI: the head tilting slightly, eyes narrowing in thought; her hands folded in front of her. DR. HASSAN BELLO: the head tilting slightly, eyes narrowing in thought; his hands clasped calmly in front of him.
 0:01-0:03: He says it. PHYSIO SAYS: "No frame tonight, Chief." CHIEF ADENUGA, IRETI, DR. HASSAN BELLO silent, mouth shut. CHIEF ADENUGA: eyes darting, lips pressed tight. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down. DR. HASSAN BELLO: brows lifting; one hand touches the stethoscope around his neck.
@@ -82,13 +88,13 @@ ACTION, SECOND BY SECOND:
 0:04-0:10: Chief grips the bars, breathing hard. No one speaks. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder. IRETI: waiting for the answer, the head still tilted; her hands fold together again. DR. HASSAN BELLO: waiting for the answer, the head still tilted; his hands clasp again.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
 CAMERA: Static wide. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.3 | "I'm firing all of you." | Start: New image
@@ -106,21 +112,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief grits his teeth. No one speaks. CHIEF ADENUGA: a quick glance away, swallowing hard. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:01-0:04: He says it through gritted teeth. CHIEF ADENUGA (in a white vest) says: "If I fall, I'm firing all of you." IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back. IRETI: a full smile that reaches the eyes, head tipping back.
-0:04-0:10: He tightens his grip. No one speaks. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
+0:01-0:04: He says it through gritted teeth. CHIEF ADENUGA (in a white vest) says in his Nigerian accent: "If I fall, I'm firing all of you." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:04-0:05: He tightens his grip. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back. IRETI: a full smile that reaches the eyes, head tipping back.
+0:05-0:10: No one speaks. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.4 | "I'm the one you'll fall on." | Start: New image
@@ -137,22 +148,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti opens her arms wider. No one speaks. IRETI: soft eyes, the face relaxed and open.
-0:01-0:04: She says it softly. IRETI (in a light-blue scrubs top) says: "If you fall, sir, I'm the one you'll fall on." IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks.
-0:04-0:05: IRETI (in a light-blue scrubs top) says: "Come." IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining.
-0:05-0:10: She waits, eyes shining. No one speaks. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
+0:01-0:05: She says it softly. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "If you fall, sir, I'm the one you'll fall on." IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks.
+0:05-0:06: She waits, eyes shining. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Come." IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining.
+0:06-0:10: No one speaks. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: IRETI becomes crying]
 The same image as shot 29.4, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except IRETI's expression: eyes turning red and glistening, tears gathering but not falling. IRETI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -160,17 +175,19 @@ The same image as shot 29.4, with everything exactly the same (the same people, 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (the eyes turning red and glistening), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (5 seconds)]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
 ACTION, SECOND BY SECOND:
-0:00-0:05: She waits, eyes shining. No one speaks. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
+0:00-0:06: She waits, eyes shining. No one speaks. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 5 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.5 | He stands | Start: New image
@@ -187,19 +204,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Chief pushes up; his legs shake violently. No one speaks. CHIEF ADENUGA: one slow deep breath in, the chin lifting.
-0:05-0:08: He STANDS, fully upright, trembling. No one speaks. CHIEF ADENUGA: steady eyes that do not blink away; his hand grips the armrest.
-0:08-0:10: The puppy barks wildly. No one speaks. CHIEF ADENUGA: staying upright and still, holding the look; the grip loosens and the hand rests on his knee.
+0:00-0:03: Chief pushes up; his legs shake violently. No one speaks. CHIEF ADENUGA: one slow deep breath in, the chin lifting.
+0:03-0:05: He STANDS, fully upright, trembling. No one speaks. CHIEF ADENUGA: steady eyes that do not blink away; his hand grips the armrest.
+0:05-0:06: The puppy barks wildly. No one speaks. CHIEF ADENUGA: staying upright and still, holding the look; the grip loosens and the hand rests on his knee.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
 CAMERA: Static low angle. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking; the real thud and shuffle of a body being pushed. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.6 | After-action: they see him stand | Start: New image
@@ -217,18 +235,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: IRETI and DR. HASSAN BELLO look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Ireti's hands cover her mouth as tears rise. No one speaks. IRETI: lips pressed together, tears welling up. DR. HASSAN BELLO: the body freezing, eyes widening.
-0:05-0:10: Dr. Hassan tightens his grip on the physio's arm. No one speaks. IRETI: tears running down, the face starting to crumple; one hand tucks a loose braid behind her ear, then comes back down. DR. HASSAN BELLO: the mouth falling slightly open, the colour leaving the face.
+0:00-0:03: Ireti's hands cover her mouth as tears rise. No one speaks. IRETI: lips pressed together, tears welling up. DR. HASSAN BELLO: the body freezing, eyes widening.
+0:03-0:06: Dr. Hassan tightens his grip on the physio's arm. No one speaks. IRETI: tears running down, the face starting to crumple; one hand tucks a loose braid behind her ear, then comes back down. DR. HASSAN BELLO: the mouth falling slightly open, the colour leaving the face.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking; real clinks of cups, plates and spoons. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.7 | "One step, sir." | Start: New image
@@ -245,22 +265,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Ireti breathes. No one speaks. IRETI: soft eyes, the face relaxed and open; her hands clasped at her waist.
-0:02-0:04: She whispers. IRETI (in a light-blue scrubs top) says: "One step, sir." IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks.
-0:04-0:05: IRETI (in a light-blue scrubs top) says: "Only one." IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining.
+0:02-0:04: She whispers. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "One step, sir." IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks.
+0:04-0:05: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Only one." IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining.
 0:05-0:10: She holds out her hands. No one speaks. IRETI: a small warm smile, holding the look.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.8 | The first steps | Start: New image
@@ -277,19 +301,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:03: His right foot slides forward an inch, then a full step. No one speaks. CHIEF ADENUGA: lips pressed together, tears welling up; his fingers drumming slowly on the armrest.
-0:03-0:06: Then the left. No one speaks. CHIEF ADENUGA: tears running down, the face starting to crumple; the fingers stop and his hand grips the armrest.
-0:06-0:10: Three. Four. He is crying. No one speaks. CHIEF ADENUGA: a long shaky breath, eyes red and swollen; the grip loosens and the hand rests on his knee.
+0:00-0:02: His right foot slides forward an inch, then a full step. No one speaks. CHIEF ADENUGA: lips pressed together, tears welling up; his fingers drumming slowly on the armrest.
+0:02-0:04: Then the left. No one speaks. CHIEF ADENUGA: tears running down, the face starting to crumple; the fingers stop and his hand grips the armrest.
+0:04-0:06: Three. Four. He is crying. No one speaks. CHIEF ADENUGA: a long shaky breath, eyes red and swollen; the grip loosens and the hand rests on his knee.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
 CAMERA: Slow tracking beside him. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:06: CHIEF ADENUGA becomes crying]
 The same image as shot 29.8, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except CHIEF ADENUGA's expression: eyes now red and glistening with tears. CHIEF ADENUGA still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -297,17 +322,18 @@ The same image as shot 29.8, with everything exactly the same (the same people, 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:06 shows clearly (eyes now red and wet), keep it and skip part B. If it does not, keep the clip above only up to 0:06, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (4 seconds)]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Three. Four. He is crying. No one speaks. CHIEF ADENUGA: lips pressed together, tears welling up; his fingers drumming slowly on the armrest.
+0:00-0:06: Three. Four. He is crying. No one speaks. CHIEF ADENUGA: lips pressed together, tears welling up; his fingers drumming slowly on the armrest.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
 CAMERA: Slow tracking beside him. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 4 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.9 | Five, six… seven | Start: New image
@@ -325,19 +351,21 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Five. Six. His knees wobble. No one speaks. CHIEF ADENUGA: lips pressed together, tears welling up; his fingers drumming slowly on the armrest. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:04-0:07: On seven, his knees buckle and he lunges forward. No one speaks. CHIEF ADENUGA: tears running down, the face starting to crumple; the fingers stop and his hand grips the armrest. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
-0:07-0:10: Ireti catches and holds him up; both laughing and sobbing. No one speaks. CHIEF ADENUGA: a long shaky breath, eyes red and swollen; the grip loosens and the hand rests on his knee. IRETI: still smiling, shaking the head happily.
+0:00-0:02: Five. Six. His knees wobble. No one speaks. CHIEF ADENUGA: lips pressed together, tears welling up; his fingers drumming slowly on the armrest. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
+0:02-0:04: On seven, his knees buckle and he lunges forward. No one speaks. CHIEF ADENUGA: tears running down, the face starting to crumple; the fingers stop and his hand grips the armrest. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:04-0:06: Ireti catches and holds him up; both laughing and sobbing. No one speaks. CHIEF ADENUGA: a long shaky breath, eyes red and swollen; the grip loosens and the hand rests on his knee. IRETI: still smiling, shaking the head happily.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); a real thud as it hits the floor. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.10 | "Seven." | Start: New image
@@ -355,21 +383,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Chief gasps for breath. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:02-0:03: He says it. CHIEF ADENUGA (in a white vest) says: "Seven." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
-0:03-0:10: He laughs through tears. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
+0:00-0:01: Chief gasps for breath. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
+0:01-0:02: He says it. CHIEF ADENUGA (in a white vest) says in his Nigerian accent: "Seven." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
+0:02-0:06: He laughs through tears. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); real clinks of cups, plates and spoons. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:03: CHIEF ADENUGA becomes crying]
 The same image as shot 29.10, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except CHIEF ADENUGA's expression: eyes red and wet with happy tears, smiling through them. CHIEF ADENUGA still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -377,17 +409,19 @@ The same image as shot 29.10, with everything exactly the same (the same people,
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:03 shows clearly (eyes red and wet with happy tears), keep it and skip part B. If it does not, keep the clip above only up to 0:03, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (7 seconds)]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:07: He laughs through tears. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
+0:00-0:06: He laughs through tears. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); real clinks of cups, plates and spoons. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 7 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.11 | "Seven steps!" | Start: New image
@@ -405,21 +439,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti laughs. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his fingers drumming slowly on the armrest.
-0:01-0:03: She shouts with joy. IRETI (in a light-blue scrubs top) says: "Seven steps!" CHIEF ADENUGA silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: a full smile that reaches the eyes, head tipping back.
-0:03-0:10: She holds him tight. No one speaks. IRETI: still smiling, shaking the head happily. CHIEF ADENUGA: still smiling, shaking the head happily; his hands settle back on the armrests.
+0:01-0:02: She shouts with joy. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Seven steps!" CHIEF ADENUGA silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: a full smile that reaches the eyes, head tipping back.
+0:02-0:06: She holds him tight. No one speaks. IRETI: still smiling, shaking the head happily. CHIEF ADENUGA: still smiling, shaking the head happily; his hands settle back on the armrests.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.12 | "Don't tell Femi." | Start: New image
@@ -437,21 +475,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: A glint appears in his eye. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his hand rubbing his white beard slowly. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:02-0:03: He says it. CHIEF ADENUGA (in a white vest) says: "Don't tell Femi." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
-0:03-0:10: He smiles slyly. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; his hands settle back on the armrests. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
+0:02-0:03: He says it. CHIEF ADENUGA (in a white vest) says in his Nigerian accent: "Don't tell Femi." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand comes down from the beard and lifts a little with his words. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:03-0:04: He smiles slyly. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
+0:04-0:10: No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; his hands settle back on the armrests. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.13 | "Sir?!" | Start: New image
@@ -468,21 +511,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti pulls back. No one speaks. IRETI: the head tilting slightly, eyes narrowing in thought.
-0:02-0:03: She exclaims. IRETI (in a light-blue scrubs top) says: "Sir?!" IRETI: voice: lifting with the question; leaning forward, the hand coming down from the chin.
-0:03-0:10: She stares at him. No one speaks. IRETI: waiting for the answer, the head still tilted; the hands settle naturally and stay still.
+0:00-0:01: Ireti pulls back. No one speaks. IRETI: the head tilting slightly, eyes narrowing in thought.
+0:01-0:02: She exclaims. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Sir?!" IRETI: voice: lifting with the question; leaning forward, the hand coming down from the chin.
+0:02-0:06: She stares at him. No one speaks. IRETI: waiting for the answer, the head still tilted; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.14 | "I'm allowed one drama." | Start: New image
@@ -500,24 +547,29 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief grins. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his hand rubbing his white beard slowly. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:01-0:04: He says it playfully. CHIEF ADENUGA (in a white vest) says: "Let him see it at the AGM." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
-0:04-0:05: CHIEF ADENUGA (in a white vest) says: "Let Lekan see it." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; his hands settle back on the armrests. IRETI: the smile spreading, leaning toward the other person; the hands settle naturally and stay still.
-0:05-0:07: CHIEF ADENUGA (in a white vest) says: "I'm a billionaire, Ireti." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hands stay settled and still. IRETI: the smile spreading, leaning toward the other person; the hands stay settled and still.
-0:07-0:08: CHIEF ADENUGA (in a white vest) says: "I'm allowed one drama." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hands stay settled and still. IRETI: the smile spreading, leaning toward the other person; the hands stay settled and still.
-0:08-0:10: He winks. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; the hands stay settled and still. IRETI: still smiling, shaking the head happily; the hands stay settled and still.
+0:01-0:04: He says it playfully. CHIEF ADENUGA (in a white vest) says in his Nigerian accent: "Let him see it at the AGM." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
+0:04-0:06: CHIEF ADENUGA (in a white vest) says in his Nigerian accent: "Let Lekan see it." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; his hands settle back on the armrests. IRETI: the smile spreading, leaning toward the other person; the hands settle naturally and stay still.
+0:06-0:07: CHIEF ADENUGA (in a white vest) says in his Nigerian accent: "I'm a billionaire, Ireti." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hands stay settled and still. IRETI: the smile spreading, leaning toward the other person; the hands stay settled and still.
+0:07-0:08: CHIEF ADENUGA (in a white vest) says in his Nigerian accent: "I'm allowed one drama." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hands stay settled and still. IRETI: the smile spreading, leaning toward the other person; the hands stay settled and still.
+0:08-0:09: He winks. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hands stay settled and still. IRETI: the smile spreading, leaning toward the other person; the hands stay settled and still.
+0:09-0:10: No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; the hands stay settled and still. IRETI: still smiling, shaking the head happily; the hands stay settled and still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief wears a white vest and grey track trousers, sweat pouring down his face.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to CHIEF ADENUGA's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.15 | Dayo is calling | Start: New image
@@ -535,19 +587,20 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere except the exact words written in this prompt.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:04: The phone rings on the mat, the screen clearly showing "DAYO — INDIA" No one speaks. IRETI: the head tilting slightly, eyes narrowing in thought.
-0:04-0:07: Ireti's hand grabs it. No one speaks. IRETI: brows lifting.
-0:07-0:10: She answers and holds it up in front of her face. No one speaks. IRETI: waiting for the answer, the head still tilted.
+0:00-0:02: The phone rings on the mat, the screen clearly showing "DAYO — INDIA" No one speaks. IRETI: the head tilting slightly, eyes narrowing in thought.
+0:02-0:04: Ireti's hand grabs it. No one speaks. IRETI: brows lifting.
+0:04-0:06: She answers and holds it up in front of her face. No one speaks. IRETI: waiting for the answer, the head still tilted.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Ireti kneeling on the mat at the RIGHT end of the bars with her phone. Breathless. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti kneeling on the mat at the RIGHT end of the bars with her phone. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief is sweating in his vest; Ireti holds her phone.
 CAMERA: Static close-up on the phone, then a smooth tilt up to her face. Smooth and steady.
-SOUND: no speech; the phone's ringtone, rain on the glass; the phone really ringing or buzzing. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.15b | Dayo: "She'll LIVE!" | Start: New image
@@ -569,26 +622,29 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): DAYO speaks English with a Lagos street Nigerian accent of a young man, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Dayo laughs through tears. No one speaks. IRETI: lips pressed together, tears welling up; the free hand resting at her side, the other hand holding the phone at the ear. DAYO: a smile beginning in the eyes, shoulders relaxing; the free hand resting at his side, the other hand holding the phone at the ear.
-0:01-0:02: He shouts the news; Ireti's hand flies to her mouth. DAYO (in a plain grey T-shirt) says: "Sister!" IRETI silent, mouth shut. IRETI: tears running down, the face starting to crumple. DAYO: voice: bright; the smile spreading, leaning toward the other person; the free hand moving gently with his words, the other hand holding the phone at the ear.
-0:02-0:03: DAYO (in a plain grey T-shirt) says: "Mummy is awake!" IRETI silent, mouth shut. IRETI: tears running down, the face starting to crumple. DAYO: voice: bright; the smile spreading, leaning toward the other person; still: the free hand moving gently with his words, the other hand holding the phone at the ear.
-0:03-0:05: DAYO (in a plain grey T-shirt) says: "The surgery was successful!" IRETI silent, mouth shut. IRETI: tears running down, the face starting to crumple. DAYO: voice: bright; the smile spreading, leaning toward the other person; still: the free hand moving gently with his words, the other hand holding the phone at the ear.
-0:05-0:07: DAYO (in a plain grey T-shirt) says: "The doctor said she'll live!" IRETI silent, mouth shut. IRETI: tears running down, the face starting to crumple. DAYO: voice: bright; the smile spreading, leaning toward the other person; still: the free hand moving gently with his words, the other hand holding the phone at the ear.
-0:07-0:08: DAYO (in a plain grey T-shirt) says: "She'll LIVE!" IRETI silent, mouth shut. IRETI: the face crumpling, shoulders shaking. DAYO: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:01-0:02: He shouts the news; Ireti's hand flies to her mouth. DAYO (in a plain grey T-shirt) says in his Nigerian accent: "Sister!" IRETI silent, mouth shut. IRETI: tears running down, the face starting to crumple. DAYO: voice: bright; the smile spreading, leaning toward the other person; the free hand moving gently with his words, the other hand holding the phone at the ear.
+0:02-0:03: DAYO (in a plain grey T-shirt) says in his Nigerian accent: "Mummy is awake!" IRETI silent, mouth shut. IRETI: tears running down, the face starting to crumple. DAYO: voice: bright; the smile spreading, leaning toward the other person; still: the free hand moving gently with his words, the other hand holding the phone at the ear.
+0:03-0:05: DAYO (in a plain grey T-shirt) says in his Nigerian accent: "The surgery was successful!" IRETI silent, mouth shut. IRETI: tears running down, the face starting to crumple. DAYO: voice: bright; the smile spreading, leaning toward the other person; still: the free hand moving gently with his words, the other hand holding the phone at the ear.
+0:05-0:07: DAYO (in a plain grey T-shirt) says in his Nigerian accent: "The doctor said she'll live!" IRETI silent, mouth shut. IRETI: tears running down, the face starting to crumple. DAYO: voice: bright; the smile spreading, leaning toward the other person; still: the free hand moving gently with his words, the other hand holding the phone at the ear.
+0:07-0:08: DAYO (in a plain grey T-shirt) says in his Nigerian accent: "She'll LIVE!" IRETI silent, mouth shut. IRETI: the face crumpling, shoulders shaking. DAYO: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
 0:08-0:10: Ireti breaks into sobs of joy. No one speaks. IRETI: a long shaky breath, eyes red and swollen; the free hand settles back at her side, the other hand holding the phone at the ear. DAYO: still smiling, shaking the head happily; the free hand settles back at his side, the other hand holding the phone at the ear.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; DAYO = the slim teenage boy with a low haircut, wearing a plain grey T-shirt and jeans.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 SPLIT SCREEN: LEFT half = IRETI, RIGHT half = DAYO, two different places, each holding a phone. Each speaks only in their own half. The halves never swap or merge. DAYO's voice sounds like it comes through a phone.
-POSITIONS: SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India. Pure joy. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief is sweating in his vest; Ireti holds her phone.
-VOICES: DAYO speaks with a Lagos street Nigerian accent of a young man. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static split screen. Smooth and steady.
-SOUND: the spoken words, clear, over rain on glass, a puppy barking; real clinks of cups, plates and spoons. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.15c | After the call | Start: New image
@@ -608,19 +664,20 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Ireti collapses onto the mat, sobbing with joy. No one speaks. IRETI: lips pressed together, tears welling up; the free hand resting at her side, the other hand holding the phone at the ear. DAYO: a smile beginning in the eyes, shoulders relaxing; the free hand resting at his side, the other hand holding the phone at the ear.
-0:05-0:10: Dayo hugs a nurse, laughing and crying. No one speaks. IRETI: tears running down, the face starting to crumple; one hand tucks a loose braid behind her ear, then comes back down, the other hand holding the phone at the ear. DAYO: the smile spreading, leaning toward the other person.
+0:00-0:03: Ireti collapses onto the mat, sobbing with joy. No one speaks. IRETI: lips pressed together, tears welling up; the free hand resting at her side, the other hand holding the phone at the ear. DAYO: a smile beginning in the eyes, shoulders relaxing; the free hand resting at his side, the other hand holding the phone at the ear.
+0:03-0:06: Dayo hugs a nurse, laughing and crying. No one speaks. IRETI: tears running down, the face starting to crumple; one hand tucks a loose braid behind her ear, then comes back down, the other hand holding the phone at the ear. DAYO: the smile spreading, leaning toward the other person.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; DAYO = the slim teenage boy with a low haircut, wearing a plain grey T-shirt and jeans.
 SPLIT SCREEN: LEFT half = IRETI, RIGHT half = DAYO, two different places, each holding a phone. Each speaks only in their own half. The halves never swap or merge. DAYO's voice sounds like it comes through a phone.
-POSITIONS: SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India. Pure joy. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief is sweating in his vest; Ireti holds her phone.
 CAMERA: Static split screen. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 29.16 | Nine steps | Start: New image
@@ -639,15 +696,17 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:06: Chief takes two more wobbly steps toward the phone. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: lips pressed together, tears welling up.
-0:06-0:10: Nine steps; he smiles through tears. Slow fade. No one speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person. IRETI: tears running down, the face starting to crumple.
+0:00-0:04: Chief takes two more wobbly steps toward the phone. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: lips pressed together, tears welling up.
+0:04-0:06: Nine steps; he smiles through tears. Slow fade. No one speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person. IRETI: tears running down, the face starting to crumple.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a white vest and grey track trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Ireti on the mat at the RIGHT end holding her phone; Chief still holding the bars, coming toward her from the LEFT. Pure joy. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti on the mat at the RIGHT end holding her phone; Chief still holding the bars, coming toward her from the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief is sweating in his vest; Ireti holds her phone.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; rain on glass, a puppy barking; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); real clinks of cups, plates and spoons. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.

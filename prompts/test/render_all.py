@@ -610,6 +610,8 @@ def hands_busy_all_shot(scn, s, k):
     for cl in re.split(r"[;.]", (s["frame"] + ". " + (s.get("_state") or "")).lower()):
         m = re.search(r"\b" + re.escape(_short(k)) + r"\b", cl)
         if not m: continue
+        if re.search(r"\beach hold", cl):
+            return True
         rest = cl[m.end():]
         nxt = min([rest.find(" " + _short(x)) for x in s["who"] if x != k and rest.find(" " + _short(x)) >= 0] or [len(rest)])
         part = rest[:nxt]                                    # only the words about THIS person
@@ -704,7 +706,7 @@ def second_by_second(scn, s, _sec, compact=False):
         a, b = [_sec(x) for x in t.split("-")]
         kind, k, look = parse_owner(o)
         if kind == "on" and compact:
-            nm = short_tag(scn, k); verb = "says"
+            nm = short_tag(scn, k); verb = f"says in {pro(k)} Nigerian accent"
         elif kind == "on":
             nm = f"{name(k).upper()} ({ident(scn, k)})"; verb = "IS THE ONLY ONE TALKING and SAYS"
         elif kind == "x":
@@ -738,6 +740,7 @@ def second_by_second(scn, s, _sec, compact=False):
     peaks = {k: peak_row(k) for k in who}
     prev_doing = None
     prev_beh = {}
+    said = set()
     s["_busy"] = {k: hands_busy_all_shot(scn, s, k) for k in who}
     for i, (a, b) in enumerate(spans):
         words = [txt for x, y, txt, _ in say if x <= a and y >= b]
@@ -747,9 +750,14 @@ def second_by_second(scn, s, _sec, compact=False):
         if compact:
             bits = []
             if doing and doing != prev_doing:
-                bits.append(" ".join(doing).rstrip("."))
+                still = words and all(w_ in said for w_ in words)
+                bits.append(("After the last word: " if still and re.search(r"\b(sips?|drinks?|eats?)\b", " ".join(doing)) else "") + " ".join(doing).rstrip("."))
             if words:
-                bits.append(" ".join(words))
+                new_words = [w_ for w_ in words if w_ not in said]
+                if new_words:
+                    bits.append(" ".join(new_words)); said.update(new_words)
+                else:
+                    bits.append("Still finishing the same line (do not repeat it)")
             quiet = [k for k in who if k not in spk] if words else []
             if quiet:
                 bits.append(", ".join(name(k) for k in quiet) + " silent, mouth shut")
@@ -763,8 +771,8 @@ def second_by_second(scn, s, _sec, compact=False):
                 elif k in spk: ph = "PEAK" if peaks.get(k) == i else "BUILD"
                 else: ph = "PEAK" if any(peaks.get(x) == i for x in spk) else "BUILD"
                 v, body = EMOTION_ARC[arc_name(s, k)][ph]
-                if ph != "PEAK":
-                    body = ", ".join(x for x in body.split(", ") if not re.search(r"\bhands?\b|finger|fist|\barm\b", x)) or "the feeling held in the face"
+                if ph != "PEAK" or s.get("_busy", {}).get(k):
+                    body = ", ".join(x for x in body.split(", ") if not re.search(r"\bhands?\b|finger|fist|\barm\b|touch|clap", x)) or "the feeling held in the face"
                 body = ", ".join(body.split(", ")[:2])
                 face = f"{name(k)}: " + (f"voice: {v.split(',')[0]}; " if k in spk and v else "") + body
                 bc, prev_beh[k] = behaviour_cell(scn, s, k, ph, k in spk, doing, prev_beh.get(k))
@@ -811,13 +819,58 @@ def second_by_second(scn, s, _sec, compact=False):
     if not compact: rows.append("   OUTSIDE THESE ROWS NOTHING HAPPENS: no extra words, no extra gestures, no extra expressions, no extra movements, no extra people, no extra sounds. You must NOT do anything outside these rows.")
     return rows
 
+# CLIP LENGTH (from Scene 12): Grok clips are 6 or 10 seconds. Each prompt is re-timed to the shortest length that lets
+# every line be spoken fully at a natural pace (about 2.5 words a second), so no line is ever cut off.
+WPS = 2.5
+def fit_length(s):
+    def _sec(x):
+        m, sec = x.split(":"); return int(m) * 60 + int(sec)
+    tl = [(_sec(t.split("-")[0]), _sec(t.split("-")[1]), a) for t, a in s["timeline"]]
+    dl = [(_sec(t.split("-")[0]), _sec(t.split("-")[1]), o, l) for t, o, l in s["dialogue"]]
+    old = max([b for _, b, _ in tl] + [b for _, b, _, _ in dl] + [1])
+    for new in (6, 10):
+        f = new / old
+        ok = all(((b - a) * f) >= len(l.split()) / WPS for a, b, _, l in dl) and \
+             (not dl or max(b for _, b, _, _ in dl) * f <= new - 1)
+        if ok or new == 10:
+            break
+    if new == 10:
+        f = 1.0 if old <= 10 else 10 / old
+    def sc(a, b):
+        a2, b2 = round(a * f), round(b * f)
+        if b2 <= a2: b2 = a2 + 1
+        return f"{_ts(min(a2, new - 1))}-{_ts(min(b2, new))}"
+    s2 = dict(s, timeline=[(sc(a, b), x) for a, b, x in tl], dialogue=[(sc(a, b), o, l) for a, b, o, l in dl], dur=new)
+    # a line still too long for its window: give it more room, up to one second before the end
+    fixed = []
+    for t, o, l in s2["dialogue"]:
+        a, b = [_sec(x) for x in t.split("-")]
+        need = int(len(l.split()) / WPS + 0.999)
+        if b - a < need: b = min(new - 1, a + need)
+        fixed.append((f"{_ts(a)}-{_ts(b)}", o, l))
+    s2["dialogue"] = fixed
+    return s2
+
 def video_short(scn, s):
     """Scenes 12-32: a SHORT Grok prompt with the action first (Grok follows the start of a prompt best)."""
+    s = fit_length(s)
     who = s["who"]
     def _sec(x):
         m, sec = x.split(":"); return int(m) * 60 + int(sec)
     dur = s.get("dur", 10)
-    L = ["DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear."]
+    L = [f"SET GROK TO {dur} SECONDS.",
+         "DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear."]
+    talkers0 = list(dict.fromkeys(parse_owner(o)[1] for _, o, _ in s["dialogue"] if parse_owner(o)[0] == "on" and parse_owner(o)[1] in C))
+    if talkers0:
+        L.append("ACCENT (most important): " + " ".join(f"{name(k)} speaks English with {ACCENT.get(k, 'a Nigerian accent')}, exactly like a Nollywood actor from Nigeria." for k in talkers0)
+                 + " NOT an American accent, NOT a British accent. Every word sounds Nigerian.")
+    if len(who) >= 2 and not s.get("split"):
+        L.append("EYES: " + " and ".join(name(k) for k in who) + " look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.")
+    elif len(who) == 1 and (s.get("_partner") or s.get("_speaker")):
+        other = s.get("_partner") if s.get("_partner") and s.get("_partner") != who[0] else None
+        L.append(f"EYES: {name(who[0])} looks straight at {name(other) if other else 'the person they are with'}, just off-camera, the whole time. Never into the camera.")
+    if s["dialogue"]:
+        L.append("DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.")
     if s.get("ref"):
         L.append("REFERENCES: image 1 is the first frame. " + " ".join(f"Image {i+2} is {name(k)}'s face: keep it exactly." for i, k in enumerate(s["ref"])))
     L.append("ACTION, SECOND BY SECOND:")
@@ -832,25 +885,23 @@ def video_short(scn, s):
     if s.get("split") and len(who) >= 2:
         L.append(f"SPLIT SCREEN: LEFT half = {name(who[0])}, RIGHT half = {name(who[1])}, two different places, each holding a phone. Each speaks only in their own half. The halves never swap or merge. {name(who[1])}'s voice sounds like it comes through a phone.")
     if s.get("_block"):
-        blk = re.sub(r"^ENTRANCE / EXIT SHOT:[^.]*\.\s*", "", s["_block"])
-        L.append(f"POSITIONS: {blk} Nobody swaps sides; nobody looks into the camera.")
+        L.append(f"POSITIONS: {_positions_only(s['_block'])} Nobody swaps sides; nobody looks into the camera.")
     if s.get("_state"):
         L.append(f"KEEP FROM EARLIER CLIPS: {s['_state']}")
     talkers = list(dict.fromkeys(parse_owner(o)[1] for _, o, _ in s["dialogue"] if parse_owner(o)[0] == "on" and parse_owner(o)[1] in C))
     if talkers:
-        L.append("VOICES: " + " ".join(f"{name(k)} speaks with {ACCENT.get(k, 'a natural Nigerian accent')}." for k in talkers) + " Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.")
+        L.append("VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.")
     cam = s["camera"]
     if s.get("_cover") == "WIDE": cam = "Static wide two-shot, a very slow gentle push-in."
     elif s.get("_cover") == "CLOSE": cam = "Static medium close-up on the speaker."
     elif s.get("_cover") == "OTS": cam = "Static over-the-shoulder shot."
     elif s.get("_cover") == "PUSH": cam = f"Starts as a two-shot; slowly moves in to {name(s['_speaker'])}'s face while {she(s['_speaker'])} speaks, then slowly back out to the two-shot after the last word."
     L.append(f"CAMERA: {cam} Smooth and steady.")
-    snd = (s.get("sound") or build.AMBIENCE.get(scn, "quiet room tone")).strip().rstrip(".")
-    fx = action_sounds(s)
-    L.append(f"SOUND: {'the spoken words, clear, over ' if s['dialogue'] else 'no speech; '}{snd[0].lower() + snd[1:]}" + (f"; {'; '.join(fx)}" if fx else "") + ". No music.")
+    L.append("SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else."
+             if s["dialogue"] else "SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.")
     L.append(f"MOOD & LIGHT: {s.get('mood') or MOODS[scn]}")
     L.append("LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.")
-    L.append(f"END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly {dur} seconds.")
+    L.append(f"END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly {dur} seconds; the last spoken word is finished before the end.")
     return "\n".join(L)
 
 def video(scn, s):

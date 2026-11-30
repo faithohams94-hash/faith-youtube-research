@@ -14,15 +14,16 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:06: Two technicians wheel the equipment up the ramp. No one speaks.
-0:06-0:10: Palm trees sway; the camera pans toward the house. No one speaks.
+0:00-0:04: Two technicians wheel the equipment up the ramp. No one speaks.
+0:04-0:06: Palm trees sway; the camera pans toward the house. No one speaks.
 CAMERA: Slow pan. Smooth and steady.
-SOUND: no speech; daytime birds outside, quiet equipment beeps; a real car engine and car doors. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.1x | Dr. Hassan arrives | Start: New image
@@ -41,19 +42,21 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: FEMI and DR. HASSAN BELLO look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Femi pushes open the front door and steps aside for Dr. Hassan. No one speaks. FEMI: the head tilting slightly, eyes narrowing in thought. DR. HASSAN BELLO: one slow deep breath in, the chin lifting.
-0:04-0:08: They walk across the hall to the staircase, the technicians following. No one speaks. FEMI: brows lifting. DR. HASSAN BELLO: steady eyes that do not blink away.
-0:08-0:10: They start up the stairs. No one speaks. FEMI: waiting for the answer, the head still tilted. DR. HASSAN BELLO: staying upright and still, holding the look.
+0:00-0:02: Femi pushes open the front door and steps aside for Dr. Hassan. No one speaks. FEMI: the head tilting slightly, eyes narrowing in thought. DR. HASSAN BELLO: one slow deep breath in, the chin lifting.
+0:02-0:05: They walk across the hall to the staircase, the technicians following. No one speaks. FEMI: brows lifting. DR. HASSAN BELLO: steady eyes that do not blink away.
+0:05-0:06: They start up the stairs. No one speaks. FEMI: waiting for the answer, the head still tilted. DR. HASSAN BELLO: staying upright and still, holding the look.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers; DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt.
-POSITIONS: Femi walks in front on the LEFT; Dr. Hassan beside him on the RIGHT. Femi hopeful; Dr. Hassan calm and professional. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Femi walks in front on the LEFT; Dr. Hassan beside him on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi carries his suit jacket over his arm, his light grey shirt sleeves rolled up; Dr. Hassan carries his medical bag.
 CAMERA: Static wide. Smooth and steady.
-SOUND: no speech; the heavy front door, footsteps echoing on marble; the door handle turning and the door swinging and closing with a real wooden sound; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); the real thud and shuffle of a body being pushed. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.2 | The new scans | Start: New image
@@ -76,23 +79,27 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): DR. HASSAN BELLO speaks English with a northern Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: DR. HASSAN BELLO and FEMI and IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Dr. Hassan clips the scan up. No one speaks. DR. HASSAN BELLO: one slow deep breath in, the chin lifting; his hands clasped calmly. FEMI: the head tilting slightly, eyes narrowing in thought; his right hand resting on his chin, thinking. IRETI: the head tilting slightly, eyes narrowing in thought; her hands folded in front of her. CHIEF ADENUGA: very still face, a slow blink; his fingers drumming slowly on the armrest.
-0:01-0:04: He speaks, pointing. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "The swelling has gone down." FEMI, IRETI, CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; one hand moves slowly to explain. FEMI: brows lifting; the hand comes down from his chin and slides smoothly into his trouser pocket. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; the fingers stop and his hand grips the armrest.
-0:04-0:05: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "And this…" FEMI, IRETI, CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; still: one hand moves slowly to explain. FEMI: brows lifting; his hand stays calmly in his trouser pocket. IRETI: brows lifting; the hand now resting quietly, no new gesture. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; his hand keeps gripping the armrest.
-0:05-0:06: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "is good news." FEMI, IRETI, CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: firm and final on these words; the jaw set, one small firm nod. FEMI: leaning forward, the hand coming down from the chin. IRETI: leaning forward, the hand coming down from the chin. CHIEF ADENUGA: eyes narrowing, leaning in slightly.
+0:01-0:04: He speaks, pointing. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "The swelling has gone down." FEMI, IRETI, CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; one hand moves slowly to explain. FEMI: brows lifting; the hand comes down from his chin and slides smoothly into his trouser pocket. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; the fingers stop and his hand grips the armrest.
+0:04-0:05: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "And this…" FEMI, IRETI, CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; still: one hand moves slowly to explain. FEMI: brows lifting; his hand stays calmly in his trouser pocket. IRETI: brows lifting; the hand now resting quietly, no new gesture. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; his hand keeps gripping the armrest.
+0:05-0:06: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "is good news." FEMI, IRETI, CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: firm and final on these words; the jaw set, one small firm nod. FEMI: leaning forward, the hand coming down from the chin. IRETI: leaning forward, the hand coming down from the chin. CHIEF ADENUGA: eyes narrowing, leaning in slightly.
 0:06-0:10: Femi leans in. No one speaks. DR. HASSAN BELLO: staying upright and still, holding the look; the hands settle naturally and stay still. FEMI: waiting for the answer, the head still tilted; the hands settle naturally and stay still. IRETI: waiting for the answer, the head still tilted; the hands settle naturally and stay still. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests.
 WHO IS WHO: DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: DR. HASSAN BELLO speaks with a northern Hausa-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.3 | "It's compressed." | Start: New image
@@ -110,23 +117,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): DR. HASSAN BELLO speaks English with a northern Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: DR. HASSAN BELLO and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Dr. Hassan taps the scan. No one speaks. DR. HASSAN BELLO: one slow deep breath in, the chin lifting. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking.
-0:01-0:04: He explains clearly. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "The nerve isn't severed." FEMI silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; one hand moves slowly to explain. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:04-0:05: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "It's compressed." FEMI silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; still: one hand moves slowly to explain. FEMI: leaning forward a little, brows pulling down; his hand stays calmly in his trouser pocket.
-0:05-0:06: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "Pinched." FEMI silent, mouth shut. DR. HASSAN BELLO: voice: firm and final on these words; the jaw set, one small firm nod. FEMI: the veins on the neck and temples standing out, nostrils flaring.
-0:06-0:10: He turns to Femi. No one speaks. DR. HASSAN BELLO: staying upright and still, holding the look; the hands settle naturally and stay still. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still.
+0:01-0:02: He explains clearly. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "The nerve isn't severed." FEMI silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; one hand moves slowly to explain. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:02-0:03: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "It's compressed." FEMI silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; still: one hand moves slowly to explain. FEMI: leaning forward a little, brows pulling down; his hand stays calmly in his trouser pocket.
+0:03-0:04: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "Pinched." FEMI silent, mouth shut. DR. HASSAN BELLO: voice: firm and final on these words; the jaw set, one small firm nod. FEMI: the veins on the neck and temples standing out, nostrils flaring.
+0:04-0:06: He turns to Femi. No one speaks. DR. HASSAN BELLO: staying upright and still, holding the look; the hands settle naturally and stay still. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still.
 WHO IS WHO: DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: DR. HASSAN BELLO speaks with a northern Hausa-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.4 | "Six months of hard rehab" | Start: New image
@@ -144,21 +155,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): DR. HASSAN BELLO speaks English with a northern Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: DR. HASSAN BELLO and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Dr. Hassan takes a breath. No one speaks. DR. HASSAN BELLO: the head tilting slightly, eyes narrowing in thought; his hands clasped calmly. FEMI: the head tilting slightly, eyes narrowing in thought; his right hand resting on his chin, thinking.
-0:01-0:07: He speaks carefully. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "With decompression surgery on the spine, and then six months of hard rehabilitation…" FEMI silent, mouth shut. DR. HASSAN BELLO: voice: lifting with the question; leaning forward, the hand coming down from the chin. FEMI: leaning forward, the hand coming down from the chin.
+0:01-0:07: He speaks carefully. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "With decompression surgery on the spine, and then six months of hard rehabilitation…" FEMI silent, mouth shut. DR. HASSAN BELLO: voice: lifting with the question; leaning forward, the hand coming down from the chin. FEMI: leaning forward, the hand coming down from the chin.
 0:07-0:10: He pauses. No one speaks. DR. HASSAN BELLO: waiting for the answer, the head still tilted; the hands settle naturally and stay still. FEMI: waiting for the answer, the head still tilted; the hands settle naturally and stay still.
 WHO IS WHO: DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: DR. HASSAN BELLO speaks with a northern Hausa-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.5 | "He can walk?" | Start: New image
@@ -175,21 +190,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: FEMI looks straight at DR. HASSAN BELLO, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Femi stares. No one speaks. FEMI: jaw tight and working, eyes fixed hard on the other person; he pushes his glasses up with one finger.
-0:02-0:04: He asks, barely breathing. FEMI (in a light grey shirt) says: "He can walk?" FEMI: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring.
-0:04-0:10: He waits. No one speaks. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still.
+0:00-0:01: Femi stares. No one speaks. FEMI: jaw tight and working, eyes fixed hard on the other person; he pushes his glasses up with one finger.
+0:01-0:02: He asks, barely breathing. FEMI (in a light grey shirt) says in his Nigerian accent: "He can walk?" FEMI: voice: starts low and tight; leaning forward a little, brows pulling down; the hand comes down and moves with his words, palm open.
+0:02-0:03: He waits. Still finishing the same line (do not repeat it). FEMI: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring.
+0:03-0:06: No one speaks. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: FEMI speaks with an educated Lagos Nigerian accent (clearly Nigerian, not American or British). Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.6 | "You could walk again." | Start: New image
@@ -207,23 +227,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): DR. HASSAN BELLO speaks English with a northern Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: DR. HASSAN BELLO and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Dr. Hassan turns to Chief. No one speaks. DR. HASSAN BELLO: a smile beginning in the eyes, shoulders relaxing; his hands clasped calmly. CHIEF ADENUGA: very still face, a slow blink; his fingers drumming slowly on the armrest.
-0:01-0:02: He says it gently. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "I can't promise." CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: bright; the smile spreading, leaning toward the other person; one hand moves slowly to explain. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; the fingers stop and his hand grips the armrest.
-0:02-0:05: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "But there's a real chance." CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: bright; the smile spreading, leaning toward the other person; still: one hand moves slowly to explain. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; his hand keeps gripping the armrest.
-0:05-0:07: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "Chief, you could walk again." CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: eyes narrowing, leaning in slightly.
+0:01-0:02: He says it gently. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "I can't promise." CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: bright; the smile spreading, leaning toward the other person; one hand moves slowly to explain. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; the fingers stop and his hand grips the armrest.
+0:02-0:05: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "But there's a real chance." CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: bright; the smile spreading, leaning toward the other person; still: one hand moves slowly to explain. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; his hand keeps gripping the armrest.
+0:05-0:07: DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "Chief, you could walk again." CHIEF ADENUGA silent, mouth shut. DR. HASSAN BELLO: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: eyes narrowing, leaning in slightly.
 0:07-0:10: He smiles. No one speaks. DR. HASSAN BELLO: still smiling, shaking the head happily; the hands settle naturally and stay still. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests.
 WHO IS WHO: DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: DR. HASSAN BELLO speaks with a northern Hausa-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.6r | Reaction: CHIEF ADENUGA | Start: New image
@@ -240,18 +264,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
 0:00-0:02: CHIEF ADENUGA hears the last words and takes them in, eyes on DR. HASSAN BELLO. No one speaks. CHIEF ADENUGA: very still face, a slow blink.
-0:02-0:05: CHIEF ADENUGA's face and body react: a visible change in the eyes, a breath, a small movement of the head. No one speaks. CHIEF ADENUGA: eyes narrowing, leaning in slightly.
+0:02-0:06: CHIEF ADENUGA's face and body react: a visible change in the eyes, a breath, a small movement of the head. No one speaks. CHIEF ADENUGA: eyes narrowing, leaning in slightly.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
 CAMERA: Static close-up. Smooth and steady.
-SOUND: no speech; daytime birds outside, quiet equipment beeps; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 5 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.7 | Joy in the room | Start: New image
@@ -270,19 +295,21 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: FEMI and DR. HASSAN BELLO and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Femi laughs out loud and hugs Dr. Hassan. No one speaks. FEMI: a smile beginning in the eyes, shoulders relaxing. DR. HASSAN BELLO: a smile beginning in the eyes, shoulders relaxing. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:05-0:08: Ireti covers her mouth, eyes shining. No one speaks. FEMI: the smile spreading, leaning toward the other person; his right hand slides smoothly into his trouser pocket. DR. HASSAN BELLO: the smile spreading, leaning toward the other person; one hand touches the stethoscope around his neck. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
-0:08-0:10: Everyone turns toward Chief. No one speaks. FEMI: still smiling, shaking the head happily; the hand comes back out of the pocket and rests at his side. DR. HASSAN BELLO: still smiling, shaking the head happily; his hands clasp again. IRETI: still smiling, shaking the head happily; her hands fold together again.
+0:00-0:03: Femi laughs out loud and hugs Dr. Hassan. No one speaks. FEMI: a smile beginning in the eyes, shoulders relaxing. DR. HASSAN BELLO: a smile beginning in the eyes, shoulders relaxing. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
+0:03-0:05: Ireti covers her mouth, eyes shining. No one speaks. FEMI: the smile spreading, leaning toward the other person; his right hand slides smoothly into his trouser pocket. DR. HASSAN BELLO: the smile spreading, leaning toward the other person; one hand touches the stethoscope around his neck. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:05-0:06: Everyone turns toward Chief. No one speaks. FEMI: still smiling, shaking the head happily; the hand comes back out of the pocket and rests at his side. DR. HASSAN BELLO: still smiling, shaking the head happily; his hands clasp again. IRETI: still smiling, shaking the head happily; her hands fold together again.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers; DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; daytime birds outside, quiet equipment beeps. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.8 | "No." | Start: New image
@@ -299,21 +326,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA looks straight at DR. HASSAN BELLO, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:03: Chief stares at nothing. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his hand rubbing his white beard slowly.
-0:03-0:04: He says it. CHIEF ADENUGA (in a grey kaftan) says: "No." CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly.
-0:04-0:10: Silence. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests.
+0:00-0:02: Chief stares at nothing. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his hand rubbing his white beard slowly.
+0:02-0:03: He says it. Silence. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "No." CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly.
+0:03-0:06: Silence. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.9 | After-action: the room goes silent | Start: New image
@@ -332,18 +363,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: FEMI and DR. HASSAN BELLO and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Nobody moves; Femi's smile slowly fades. No one speaks. FEMI: a smile beginning in the eyes, shoulders relaxing; his right hand resting on his chin, thinking. DR. HASSAN BELLO: the body freezing, eyes widening; his hands clasped calmly in front of him. IRETI: the body freezing, eyes widening; her hands folded in front of her.
-0:05-0:10: Dr. Hassan glances at Femi; Ireti's hands drop. No one speaks. FEMI: the smile spreading, leaning toward the other person; the hand comes down from his chin and slides smoothly into his trouser pocket. DR. HASSAN BELLO: the mouth falling slightly open, the colour leaving the face; one hand touches the stethoscope around his neck. IRETI: the mouth falling slightly open, the colour leaving the face.
+0:00-0:03: Nobody moves; Femi's smile slowly fades. No one speaks. FEMI: a smile beginning in the eyes, shoulders relaxing; his right hand resting on his chin, thinking. DR. HASSAN BELLO: the body freezing, eyes widening; his hands clasped calmly in front of him. IRETI: the body freezing, eyes widening; her hands folded in front of her.
+0:03-0:06: Dr. Hassan glances at Femi; Ireti's hands drop. No one speaks. FEMI: the smile spreading, leaning toward the other person; the hand comes down from his chin and slides smoothly into his trouser pocket. DR. HASSAN BELLO: the mouth falling slightly open, the colour leaving the face; one hand touches the stethoscope around his neck. IRETI: the mouth falling slightly open, the colour leaving the face.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers; DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; daytime birds outside, quiet equipment beeps. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.10 | "…Grandpa?" | Start: New image
@@ -360,21 +393,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: FEMI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Femi stares. No one speaks. FEMI: eyes lowering, a slow; he pushes his glasses up with one finger.
-0:02-0:04: He says it quietly. FEMI (in a light grey shirt) says: "…Grandpa?" FEMI: voice: the voice cracks and breaks on these words; lips trembling, chin quivering.
-0:04-0:10: He waits. No one speaks. FEMI: looking down, a shaky breath out; the hands settle naturally and stay still.
+0:00-0:01: Femi stares. No one speaks. FEMI: eyes lowering, a slow; he pushes his glasses up with one finger.
+0:01-0:02: He says it quietly. FEMI (in a light grey shirt) says in his Nigerian accent: "…Grandpa?" FEMI: voice: the voice cracks and breaks on these words; lips trembling, chin quivering.
+0:02-0:06: He waits. No one speaks. FEMI: looking down, a shaky breath out; the hands settle naturally and stay still.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: FEMI speaks with an educated Lagos Nigerian accent (clearly Nigerian, not American or British). Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.11 | "No surgery." | Start: New image
@@ -392,21 +429,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Chief looks at Femi. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his hand rubbing his white beard slowly. FEMI: eyes lowering, a slow; his right hand resting on his chin, thinking.
-0:02-0:04: He says it firmly. CHIEF ADENUGA (in a grey kaftan) says: "No surgery." FEMI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: lips trembling, chin quivering.
-0:04-0:10: He holds his stare. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person. FEMI: looking down, a shaky breath out; the hands settle naturally and stay still.
+0:00-0:01: Chief looks at Femi. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his hand rubbing his white beard slowly. FEMI: eyes lowering, a slow; his right hand resting on his chin, thinking.
+0:01-0:02: He says it firmly. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "No surgery." FEMI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: lips trembling, chin quivering.
+0:02-0:06: He holds his stare. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person. FEMI: looking down, a shaky breath out; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.12 | "He just said you can walk!" | Start: New image
@@ -423,21 +464,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: FEMI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Femi steps forward. No one speaks. FEMI: leaning in, eyes searching the other person's face; he pushes his glasses up with one finger.
-0:01-0:04: He pleads. FEMI (in a light grey shirt) says: "Grandpa, he just said you can walk!" FEMI: voice: breaking and begging on these words; a hand reaching out toward the other person, eyes wide and wet.
+0:01-0:04: He pleads. FEMI (in a light grey shirt) says in his Nigerian accent: "Grandpa, he just said you can walk!" FEMI: voice: breaking and begging on these words; a hand reaching out toward the other person, eyes wide and wet.
 0:04-0:10: He spreads his hands. No one speaks. FEMI: waiting, eyes still searching.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: FEMI speaks with an educated Lagos Nigerian accent (clearly Nigerian, not American or British). Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.13 | "Walk to where?" | Start: New image
@@ -455,23 +500,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief tilts his head. No one speaks. CHIEF ADENUGA: jaw tight and working, eyes fixed hard on the other person; his hand rubbing his white beard slowly. FEMI: eyes lowering, a slow; his right hand resting on his chin, thinking.
-0:01-0:03: He speaks slowly and bitterly. CHIEF ADENUGA (in a grey kaftan) says: "Walk to where, Femi?" FEMI silent, mouth shut. CHIEF ADENUGA: voice: starts low and tight; leaning forward a little, brows pulling down; the hand comes down from the beard and lifts a little with his words. FEMI: eyes filling with tears, brows pulling up in the middle; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:03-0:04: CHIEF ADENUGA (in a grey kaftan) says: "To the window?" FEMI silent, mouth shut. CHIEF ADENUGA: voice: starts low and tight; leaning forward a little, brows pulling down; the hand keeps moving gently with his words. FEMI: eyes filling with tears, brows pulling up in the middle; his hand stays calmly in his trouser pocket.
-0:04-0:07: CHIEF ADENUGA (in a grey kaftan) says: "To wait for children who don't come?" FEMI silent, mouth shut. CHIEF ADENUGA: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. FEMI: lips trembling, chin quivering.
+0:01-0:03: He speaks slowly and bitterly. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Walk to where, Femi?" FEMI silent, mouth shut. CHIEF ADENUGA: voice: starts low and tight; leaning forward a little, brows pulling down; the hand comes down from the beard and lifts a little with his words. FEMI: eyes filling with tears, brows pulling up in the middle; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:03-0:04: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "To the window?" FEMI silent, mouth shut. CHIEF ADENUGA: voice: starts low and tight; leaning forward a little, brows pulling down; the hand keeps moving gently with his words. FEMI: eyes filling with tears, brows pulling up in the middle; his hand stays calmly in his trouser pocket.
+0:04-0:07: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "To wait for children who don't come?" FEMI silent, mouth shut. CHIEF ADENUGA: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. FEMI: lips trembling, chin quivering.
 0:07-0:10: His jaw tightens. No one speaks. CHIEF ADENUGA: chest heaving, breathing hard through the nose; his hands settle back on the armrests. FEMI: looking down, a shaky breath out; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to CHIEF ADENUGA's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.14 | "Legs are not my problem." | Start: New image
@@ -489,22 +538,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief breathes in. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his hand rubbing his white beard slowly. FEMI: eyes lowering, a slow; his right hand resting on his chin, thinking.
-0:01-0:06: He says it quietly. CHIEF ADENUGA (in a grey kaftan) says: "I walked on two good legs for seventy-five years, and they still left me." FEMI silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the hand comes down from the beard and lifts a little with his words. FEMI: eyes filling with tears, brows pulling up in the middle; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:06-0:08: CHIEF ADENUGA (in a grey kaftan) says: "Legs are not my problem." FEMI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: lips trembling, chin quivering.
-0:08-0:10: He turns his wheelchair toward the mirror. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests. FEMI: looking down, a shaky breath out; the hands settle naturally and stay still.
+0:01-0:07: He says it quietly. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "I walked on two good legs for seventy-five years, and they still left me." FEMI silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the hand comes down from the beard and lifts a little with his words. FEMI: eyes filling with tears, brows pulling up in the middle; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:07-0:08: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Legs are not my problem." FEMI silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the hand keeps moving gently with his words. FEMI: eyes filling with tears, brows pulling up in the middle; his hand stays calmly in his trouser pocket.
+0:08-0:09: He turns his wheelchair toward the mirror. Still finishing the same line (do not repeat it). FEMI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: lips trembling, chin quivering.
+0:09-0:10: No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests. FEMI: looking down, a shaky breath out; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Hassan hopeful; Femi eager; Chief closed and cold; Ireti hopeful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to CHIEF ADENUGA's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.15 | "Everyone out." | Start: New image
@@ -523,22 +577,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief stares at the mirror. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his hand rubbing his white beard slowly. FEMI: leaning in, eyes searching the other person's face; his right hand resting on his chin, thinking.
-0:01-0:03: He says it. CHIEF ADENUGA (in a grey kaftan) says: "Let me sit." FEMI silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the hand comes down from the beard and lifts a little with his words. FEMI: brows pulled up, eyes wet; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:03-0:04: CHIEF ADENUGA (in a grey kaftan) says: "Everyone out." FEMI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: a hand reaching out toward the other person, eyes wide and wet.
+0:01-0:03: He says it. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Let me sit." FEMI silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the hand comes down from the beard and lifts a little with his words. FEMI: brows pulled up, eyes wet; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:03-0:04: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Everyone out." FEMI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: a hand reaching out toward the other person, eyes wide and wet.
 0:04-0:10: He doesn't move. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests. FEMI: waiting, eyes still searching; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT. Chief bitter and broken; Femi desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.16 | "Grandpa, please…" | Start: New image
@@ -556,21 +614,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: FEMI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Femi steps toward him. No one speaks. FEMI: leaning in, eyes searching the other person's face; he pushes his glasses up with one finger.
-0:02-0:04: He pleads softly. FEMI (in a light grey shirt) says: "Grandpa, please…" FEMI: voice: breaking and begging on these words; a hand reaching out toward the other person, eyes wide and wet.
-0:04-0:10: He stops. No one speaks. FEMI: waiting, eyes still searching; the hands settle naturally and stay still.
+0:00-0:01: Femi steps toward him. No one speaks. FEMI: leaning in, eyes searching the other person's face; he pushes his glasses up with one finger.
+0:01-0:02: He pleads softly. FEMI (in a light grey shirt) says in his Nigerian accent: "Grandpa, please…" FEMI: voice: breaking and begging on these words; a hand reaching out toward the other person, eyes wide and wet.
+0:02-0:06: He stops. No one speaks. FEMI: waiting, eyes still searching; the hands settle naturally and stay still.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT. Chief bitter and broken; Femi desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: FEMI speaks with an educated Lagos Nigerian accent (clearly Nigerian, not American or British). Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.17 | "OUT!" | Start: New image
@@ -589,21 +651,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief grips the armrests. No one speaks. CHIEF ADENUGA: jaw tight and working, eyes fixed hard on the other person. FEMI: eyes lowering, a slow; his right hand resting on his chin, thinking.
-0:01-0:02: He roars. CHIEF ADENUGA (in a grey kaftan) says: "OUT!" FEMI silent, mouth shut. CHIEF ADENUGA: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. FEMI: lips trembling, chin quivering.
-0:02-0:10: Footsteps leave; he stays still, breathing hard. No one speaks. CHIEF ADENUGA: chest heaving, breathing hard through the nose; his hands settle back on the armrests. FEMI: looking down, a shaky breath out; the hands settle naturally and stay still.
+0:01-0:02: He roars. Footsteps leave; he stays still, breathing hard. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "OUT!" FEMI silent, mouth shut. CHIEF ADENUGA: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. FEMI: lips trembling, chin quivering.
+0:02-0:06: Footsteps leave; he stays still, breathing hard. No one speaks. CHIEF ADENUGA: chest heaving, breathing hard through the nose; his hands settle back on the armrests. FEMI: looking down, a shaky breath out; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT. Chief bitter and broken; Femi desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief has turned his wheelchair to face the mirror on the RIGHT, his back half to the room; Femi stands behind him on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.17x | Everyone walks out | Start: New image
@@ -624,19 +690,21 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: FEMI and DR. HASSAN BELLO and IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Femi walks out first, his head down, shaking with anger. No one speaks. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking. DR. HASSAN BELLO: eyes lowering, a slow; his hands clasped calmly in front of him. IRETI: a quick glance away, swallowing hard; her hands folded in front of her. CHIEF ADENUGA: eyes lowering, a slow; his fingers drumming slowly on the armrest.
-0:04-0:07: Dr. Hassan follows with his bag; Ireti goes last and looks back at Chief. No one speaks. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket. DR. HASSAN BELLO: eyes filling with tears, brows pulling up in the middle; one hand touches the stethoscope around his neck. IRETI: eyes darting, lips pressed tight; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: eyes filling with tears, brows pulling up in the middle; the fingers stop and his hand grips the armrest.
-0:07-0:10: Ireti closes the door; Chief stays alone at the mirror. No one speaks. FEMI: chest heaving, breathing hard through the nose; the hand comes back out of the pocket and rests at his side. DR. HASSAN BELLO: looking down, a shaky breath out; his hands clasp again. IRETI: quick shallow breaths, glancing over the shoulder. CHIEF ADENUGA: looking down, a shaky breath out; the grip loosens and the hand rests on his knee.
+0:00-0:02: Femi walks out first, his head down, shaking with anger. No one speaks. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking. DR. HASSAN BELLO: eyes lowering, a slow; his hands clasped calmly in front of him. IRETI: a quick glance away, swallowing hard; her hands folded in front of her. CHIEF ADENUGA: eyes lowering, a slow; his fingers drumming slowly on the armrest.
+0:02-0:04: Dr. Hassan follows with his bag; Ireti goes last and looks back at Chief. No one speaks. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket. DR. HASSAN BELLO: eyes filling with tears, brows pulling up in the middle; one hand touches the stethoscope around his neck. IRETI: eyes darting, lips pressed tight; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: eyes filling with tears, brows pulling up in the middle; the fingers stop and his hand grips the armrest.
+0:04-0:06: Ireti closes the door; Chief stays alone at the mirror. No one speaks. FEMI: chest heaving, breathing hard through the nose; the hand comes back out of the pocket and rests at his side. DR. HASSAN BELLO: looking down, a shaky breath out; his hands clasp again. IRETI: quick shallow breaths, glancing over the shoulder. CHIEF ADENUGA: looking down, a shaky breath out; the grip loosens and the hand rests on his knee.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers; DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
-POSITIONS: Femi, Dr. Hassan and Ireti walk out through the door on the LEFT; Chief stays seated at the mirror on the RIGHT, his back to them. Femi hurt and angry; Ireti worried; Chief hard and alone. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Hassan and Ireti walk out through the door on the LEFT; Chief stays seated at the mirror on the RIGHT, his back to them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's sleeves are rolled up; the blue tablet is still hidden in Ireti's scrubs pocket.
 CAMERA: Static wide. Smooth and steady.
-SOUND: no speech; footsteps, then the door closing; the door handle turning and the door swinging and closing with a real wooden sound; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.18 | Femi hits the wall | Start: New image
@@ -656,19 +724,20 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Femi punches the wall softly. No one speaks. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking.
-0:04-0:07: He breathes hard. No one speaks. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:07-0:10: He walks off down the corridor. No one speaks. FEMI: chest heaving, breathing hard through the nose; the hand comes back out of the pocket and rests at his side.
+0:00-0:02: Femi punches the wall softly. No one speaks. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking.
+0:02-0:04: He breathes hard. No one speaks. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:04-0:06: He walks off down the corridor. No one speaks. FEMI: chest heaving, breathing hard through the nose; the hand comes back out of the pocket and rests at his side.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers.
-POSITIONS: Upstairs corridor: Femi alone. Frustrated, heartbroken. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Upstairs corridor: Femi alone. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; daytime birds outside, quiet equipment beeps; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.19 | "Test this." | Start: New image
@@ -689,25 +758,29 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI and DR. HASSAN BELLO look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti glances around. No one speaks. IRETI: a quick glance away, swallowing hard; her hands clasped at her waist. DR. HASSAN BELLO: one slow deep breath in, the chin lifting.
-0:01-0:02: She whispers urgently. IRETI (in a light-blue scrubs top) says: "Doctor, please." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; one hand opens gently, palm up, as she speaks. DR. HASSAN BELLO: steady eyes that do not blink away.
-0:02-0:03: IRETI (in a light-blue scrubs top) says: "Test this." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; the open hand keeps moving gently with her words. DR. HASSAN BELLO: steady eyes that do not blink away.
-0:03-0:04: IRETI (in a light-blue scrubs top) says: "Quietly." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; the open hand keeps moving gently with her words. DR. HASSAN BELLO: steady eyes that do not blink away.
-0:04-0:06: IRETI (in a light-blue scrubs top) says: "Don't tell anyone in this house." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; the open hand keeps moving gently with her words. DR. HASSAN BELLO: steady eyes that do not blink away.
-0:06-0:08: IRETI (in a light-blue scrubs top) says: "Not even Aunty Ronke." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: the voice shaking on these words; eyes wide, a small step back. DR. HASSAN BELLO: the jaw set, one small firm nod.
+0:01-0:02: She whispers urgently. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Doctor, please." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; one hand opens gently, palm up, as she speaks. DR. HASSAN BELLO: steady eyes that do not blink away.
+0:02-0:03: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Test this." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; the open hand keeps moving gently with her words. DR. HASSAN BELLO: steady eyes that do not blink away.
+0:03-0:04: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Quietly." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; the open hand keeps moving gently with her words. DR. HASSAN BELLO: steady eyes that do not blink away.
+0:04-0:06: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Don't tell anyone in this house." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; the open hand keeps moving gently with her words. DR. HASSAN BELLO: steady eyes that do not blink away.
+0:06-0:08: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Not even Aunty Ronke." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: the voice shaking on these words; eyes wide, a small step back. DR. HASSAN BELLO: the jaw set, one small firm nod.
 0:08-0:10: She presses the tablet into his palm. No one speaks. IRETI: quick shallow breaths, glancing over the shoulder. DR. HASSAN BELLO: staying upright and still, holding the look.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing. Secretive, urgent, serious. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's sleeves are rolled up; Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.20 | "Where did you get this?" | Start: New image
@@ -724,21 +797,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): DR. HASSAN BELLO speaks English with a northern Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: DR. HASSAN BELLO and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Dr. Hassan looks at the tablet. No one speaks. DR. HASSAN BELLO: one slow deep breath in, the chin lifting. IRETI: a quick glance away, swallowing hard; her hands folded in front of her.
-0:02-0:04: He asks quietly. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says: "Where did you get this?" IRETI silent, mouth shut. DR. HASSAN BELLO: voice: firm and final on these words; the jaw set, one small firm nod. IRETI: eyes wide, a small step back.
+0:02-0:04: He asks quietly. DR. HASSAN BELLO (in a clean white doctor's coat over a light blue shirt) says in his Nigerian accent: "Where did you get this?" IRETI silent, mouth shut. DR. HASSAN BELLO: voice: firm and final on these words; the jaw set, one small firm nod. IRETI: eyes wide, a small step back.
 0:04-0:10: He looks up at her. No one speaks. DR. HASSAN BELLO: staying upright and still, holding the look. IRETI: quick shallow breaths, glancing over the shoulder; the hands settle naturally and stay still.
 WHO IS WHO: DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing. Secretive, urgent, serious. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's sleeves are rolled up; Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
-VOICES: DR. HASSAN BELLO speaks with a northern Hausa-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.21 | "Every night, he gets dizzy." | Start: New image
@@ -755,23 +832,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI and DR. HASSAN BELLO look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti leans in. No one speaks. IRETI: a quick glance away, swallowing hard; her hands clasped at her waist. DR. HASSAN BELLO: one slow deep breath in, the chin lifting.
-0:01-0:03: She whispers. IRETI (in a light-blue scrubs top) says: "From his evening tray." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; one hand opens gently, palm up, as she speaks. DR. HASSAN BELLO: steady eyes that do not blink away.
-0:03-0:04: IRETI (in a light-blue scrubs top) says: "Every night." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; the open hand keeps moving gently with her words. DR. HASSAN BELLO: steady eyes that do not blink away.
-0:04-0:06: IRETI (in a light-blue scrubs top) says: "And every night, he gets dizzy." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: the voice shaking on these words; eyes wide, a small step back. DR. HASSAN BELLO: the jaw set, one small firm nod.
+0:01-0:03: She whispers. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "From his evening tray." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; one hand opens gently, palm up, as she speaks. DR. HASSAN BELLO: steady eyes that do not blink away.
+0:03-0:04: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Every night." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: quick; eyes darting, lips pressed tight; the open hand keeps moving gently with her words. DR. HASSAN BELLO: steady eyes that do not blink away.
+0:04-0:06: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "And every night, he gets dizzy." DR. HASSAN BELLO silent, mouth shut. IRETI: voice: the voice shaking on these words; eyes wide, a small step back. DR. HASSAN BELLO: the jaw set, one small firm nod.
 0:06-0:10: Dr. Hassan's hand closes around the tablet at the edge of the frame. Slow fade. No one speaks. IRETI: quick shallow breaths, glancing over the shoulder; the hands settle naturally and stay still. DR. HASSAN BELLO: staying upright and still, holding the look.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers; DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing. Secretive, urgent, serious. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's sleeves are rolled up; Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over daytime birds outside, quiet equipment beeps. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 19.21x | Dr. Hassan leaves | Start: New image
@@ -790,15 +871,17 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: DR. HASSAN BELLO and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:06: Dr. Hassan walks down the stairs, smoothly and steadily, without looking back. No one speaks. DR. HASSAN BELLO: one slow deep breath in, the chin lifting. IRETI: a quick glance away, swallowing hard; her hands folded in front of her.
-0:06-0:10: At the top, Ireti watches him go, worried. No one speaks. DR. HASSAN BELLO: steady eyes that do not blink away. IRETI: eyes darting, lips pressed tight; one hand tucks a loose braid behind her ear, then comes back down.
+0:00-0:04: Dr. Hassan walks down the stairs, smoothly and steadily, without looking back. No one speaks. DR. HASSAN BELLO: one slow deep breath in, the chin lifting. IRETI: a quick glance away, swallowing hard; her hands folded in front of her.
+0:04-0:06: At the top, Ireti watches him go, worried. No one speaks. DR. HASSAN BELLO: steady eyes that do not blink away. IRETI: eyes darting, lips pressed tight; one hand tucks a loose braid behind her ear, then comes back down.
 WHO IS WHO: DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Dr. Hassan walks down the stairs away from the camera; Ireti stands still at the top of the stairs in the foreground on the LEFT. Dr. Hassan calm and secretive; Ireti worried. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Hassan walks down the stairs away from the camera; Ireti stands still at the top of the stairs in the foreground on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Femi's sleeves are rolled up; Dr. Hassan holds the small blue tablet closed in his hand and carries his bag.
 CAMERA: Static wide from the top of the stairs. Smooth and steady.
-SOUND: no speech; daytime birds outside, quiet equipment beeps; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.

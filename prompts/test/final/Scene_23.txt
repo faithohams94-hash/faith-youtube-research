@@ -21,24 +21,28 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief scowls at the TV. No one speaks. CHIEF ADENUGA: eyes lowering, a slow; his hand rubbing his white beard slowly. IRETI: the head tilting slightly, eyes narrowing in thought; her hands folded in front of her.
-0:01-0:03: He grumbles, then turns wistful. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "This boy is talking rubbish." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand comes down from the beard and lifts a little with his words. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down.
-0:03-0:05: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "I used to teach young people for free." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand keeps moving gently with his words. IRETI: brows lifting; the hand now resting quietly, no new gesture.
-0:05-0:06: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "Every Tuesday." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand keeps moving gently with his words. IRETI: brows lifting; the hand now resting quietly, no new gesture.
-0:06-0:08: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "Two hundred of them in this garden." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand keeps moving gently with his words. IRETI: brows lifting; the hand now resting quietly, no new gesture.
-0:08-0:09: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "I miss it." IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice cracks and breaks on these words; lips trembling, chin quivering. IRETI: leaning forward, the hand coming down from the chin.
+0:01-0:03: He grumbles, then turns wistful. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "This boy is talking rubbish." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand comes down from the beard and lifts a little with his words. IRETI: brows lifting; one hand tucks a loose braid behind her ear, then comes back down.
+0:03-0:05: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "I used to teach young people for free." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand keeps moving gently with his words. IRETI: brows lifting; the hand now resting quietly, no new gesture.
+0:05-0:06: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "Every Tuesday." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand keeps moving gently with his words. IRETI: brows lifting; the hand now resting quietly, no new gesture.
+0:06-0:08: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "Two hundred of them in this garden." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the hand keeps moving gently with his words. IRETI: brows lifting; the hand now resting quietly, no new gesture.
+0:08-0:09: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "I miss it." IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice cracks and breaks on these words; lips trembling, chin quivering. IRETI: leaning forward, the hand coming down from the chin.
 0:09-0:10: Ireti glances at him. No one speaks. CHIEF ADENUGA: looking down, a shaky breath out; his hands settle back on the armrests. IRETI: waiting for the answer, the head still tilted; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Living room a week earlier: Chief in his wheelchair on the RIGHT; Ireti sits on the sofa on the LEFT; the TV in front of them. Chief grumpy, then wistful; Ireti thoughtful. Nobody swaps sides; nobody looks into the camera.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+POSITIONS: Living room a week earlier: Chief in his wheelchair on the RIGHT; Ireti sits on the sofa on the LEFT; the TV in front of them. Nobody swaps sides; nobody looks into the camera.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a crowd murmuring, a microphone; real clinks of cups, plates and spoons. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.2 | An idea | Start: New image
@@ -55,17 +59,18 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Ireti looks at Chief, thinking. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:05-0:10: A small smile spreads: an idea. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:00-0:03: Ireti looks at Chief, thinking. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
+0:03-0:06: A small smile spreads: an idea. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Living room a week earlier: Chief in his wheelchair on the RIGHT; Ireti sits on the sofa on the LEFT; the TV in front of them. Chief grumpy, then wistful; Ireti thoughtful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Living room a week earlier: Chief in his wheelchair on the RIGHT; Ireti sits on the sofa on the LEFT; the TV in front of them. Nobody swaps sides; nobody looks into the camera.
 CAMERA: Very slow push-in. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.3 | The flyer | Start: New image
@@ -82,17 +87,18 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Ireti taps to post the flyer. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing.
-0:04-0:10: The share count on the screen rises fast; she smiles. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:00-0:02: Ireti taps to post the flyer. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing.
+0:02-0:06: The share count on the screen rises fast; she smiles. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: Living room a week earlier: Chief in his wheelchair on the RIGHT; Ireti sits on the sofa on the LEFT; the TV in front of them. Chief grumpy, then wistful; Ireti thoughtful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Living room a week earlier: Chief in his wheelchair on the RIGHT; Ireti sits on the sofa on the LEFT; the TV in front of them. Nobody swaps sides; nobody looks into the camera.
 CAMERA: Static close-up. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.4 | "TWO HUNDRED young people!" | Start: New image
@@ -114,23 +120,28 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MALLAM AUDU speaks English with a pure Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MALLAM AUDU and CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Mallam Audu runs up, out of breath. No one speaks. MALLAM AUDU: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: the head tilting slightly, eyes narrowing in thought; his fingers drumming slowly on the armrest. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:02-0:03: He shouts the news. MALLAM AUDU (in a cream kaftan) says: "Oga!" CHIEF ADENUGA, IRETI silent, mouth shut. MALLAM AUDU: voice: bright; the smile spreading, leaning toward the other person. CHIEF ADENUGA: brows lifting; the fingers stop and his hand grips the armrest. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
-0:03-0:04: MALLAM AUDU (in a cream kaftan) says: "Oga!" CHIEF ADENUGA, IRETI silent, mouth shut. MALLAM AUDU: voice: bright; the smile spreading, leaning toward the other person. CHIEF ADENUGA: brows lifting; his hand keeps gripping the armrest. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
-0:04-0:05: MALLAM AUDU (in a cream kaftan) says: "There are…" CHIEF ADENUGA, IRETI silent, mouth shut. MALLAM AUDU: voice: bright; the smile spreading, leaning toward the other person. CHIEF ADENUGA: brows lifting; his hand keeps gripping the armrest. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
-0:05-0:07: MALLAM AUDU (in a cream kaftan) says: "there are TWO HUNDRED young people at the gate!" CHIEF ADENUGA, IRETI silent, mouth shut. MALLAM AUDU: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: leaning forward, the hand coming down from the chin. IRETI: a full smile that reaches the eyes, head tipping back.
-0:07-0:10: He bends over, catching his breath. No one speaks. MALLAM AUDU: still smiling, shaking the head happily. CHIEF ADENUGA: waiting for the answer, the head still tilted; his hands settle back on the armrests. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
+0:02-0:03: He shouts the news. MALLAM AUDU (in a cream kaftan) says in his Nigerian accent: "Oga!" CHIEF ADENUGA, IRETI silent, mouth shut. MALLAM AUDU: voice: bright; the smile spreading, leaning toward the other person. CHIEF ADENUGA: brows lifting; the fingers stop and his hand grips the armrest. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:03-0:04: Still finishing the same line (do not repeat it). CHIEF ADENUGA, IRETI silent, mouth shut. MALLAM AUDU: voice: bright; the smile spreading, leaning toward the other person. CHIEF ADENUGA: brows lifting; his hand keeps gripping the armrest. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
+0:04-0:05: MALLAM AUDU (in a cream kaftan) says in his Nigerian accent: "There are…" CHIEF ADENUGA, IRETI silent, mouth shut. MALLAM AUDU: voice: bright; the smile spreading, leaning toward the other person. CHIEF ADENUGA: brows lifting; his hand keeps gripping the armrest. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
+0:05-0:07: MALLAM AUDU (in a cream kaftan) says in his Nigerian accent: "there are TWO HUNDRED young people at the gate!" CHIEF ADENUGA, IRETI silent, mouth shut. MALLAM AUDU: voice: bright; the smile spreading, leaning toward the other person. CHIEF ADENUGA: brows lifting; his hand keeps gripping the armrest. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
+0:07-0:08: He bends over, catching his breath. Still finishing the same line (do not repeat it). CHIEF ADENUGA, IRETI silent, mouth shut. MALLAM AUDU: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: leaning forward, the hand coming down from the chin. IRETI: a full smile that reaches the eyes, head tipping back.
+0:08-0:10: No one speaks. MALLAM AUDU: still smiling, shaking the head happily. CHIEF ADENUGA: waiting for the answer, the head still tilted; his hands settle back on the armrests. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: MALLAM AUDU = the older man with a grey-white beard and a white cap, wearing a cream kaftan; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Garden path: Chief in his wheelchair on the RIGHT, Ireti standing at his LEFT; Mallam Audu runs up toward them from the gate in the background. Audu excited; Chief stunned; Ireti innocent. Nobody swaps sides; nobody looks into the camera.
-VOICES: MALLAM AUDU speaks with a pure Hausa-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+POSITIONS: Garden path: Chief in his wheelchair on the RIGHT, Ireti standing at his LEFT; Mallam Audu runs up toward them from the gate in the background. Nobody swaps sides; nobody looks into the camera.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a crowd murmuring, a microphone; fast running footsteps and hard breathing. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.5 | "What did you do?" | Start: New image
@@ -148,20 +159,24 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Chief turns to her. No one speaks. CHIEF ADENUGA: the body freezing, eyes widening; his hand rubbing his white beard slowly. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:02-0:04: He asks, stunned. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "What did you do?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: the words come out in disbelief; a hand rising slowly to the mouth or chest, the breath stopping. IRETI: a full smile that reaches the eyes, head tipping back.
+0:02-0:04: He asks, stunned. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "What did you do?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: the words come out in disbelief; a hand rising slowly to the mouth or chest, the breath stopping. IRETI: a full smile that reaches the eyes, head tipping back.
 0:04-0:10: He waits. No one speaks. CHIEF ADENUGA: a slow breath out, still staring; his hands settle back on the armrests. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Garden path: Chief in his wheelchair on the RIGHT, Ireti standing at his LEFT; Mallam Audu runs up toward them from the gate in the background. Audu excited; Chief stunned; Ireti innocent. Nobody swaps sides; nobody looks into the camera.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+POSITIONS: Garden path: Chief in his wheelchair on the RIGHT, Ireti standing at his LEFT; Mallam Audu runs up toward them from the gate in the background. Nobody swaps sides; nobody looks into the camera.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a crowd murmuring, a microphone. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.6 | "You do the rest." | Start: New image
@@ -178,21 +193,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti smiles innocently. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist.
-0:01-0:03: She says it. IRETI (in a light-blue scrubs top) says: "I opened the gate, sir." IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks.
-0:03-0:05: IRETI (in a light-blue scrubs top) says: "You do the rest." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:01-0:03: She says it. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "I opened the gate, sir." IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks.
+0:03-0:05: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "You do the rest." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
 0:05-0:10: She shrugs. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Garden path: Chief in his wheelchair on the RIGHT, Ireti standing at his LEFT; Mallam Audu runs up toward them from the gate in the background. Audu excited; Chief stunned; Ireti innocent. Nobody swaps sides; nobody looks into the camera.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+POSITIONS: Garden path: Chief in his wheelchair on the RIGHT, Ireti standing at his LEFT; Mallam Audu runs up toward them from the gate in the background. Nobody swaps sides; nobody looks into the camera.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a crowd murmuring, a microphone. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.6x | The young people arrive | Start: New image
@@ -210,18 +229,19 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Young people walk in through the gate, talking and smiling. No one speaks. MALLAM AUDU: a smile beginning in the eyes, shoulders relaxing.
-0:05-0:10: Mallam Audu waves them up the driveway with his cap, laughing. No one speaks. MALLAM AUDU: the smile spreading, leaning toward the other person.
+0:00-0:03: Young people walk in through the gate, talking and smiling. No one speaks. MALLAM AUDU: a smile beginning in the eyes, shoulders relaxing.
+0:03-0:06: Mallam Audu waves them up the driveway with his cap, laughing. No one speaks. MALLAM AUDU: the smile spreading, leaning toward the other person.
 WHO IS WHO: MALLAM AUDU = the older man with a grey-white beard and a white cap, wearing a cream kaftan.
-POSITIONS: Mallam Audu stands at the gate on the RIGHT; the young people walk in from the LEFT. Audu joyful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Mallam Audu stands at the gate on the RIGHT; the young people walk in from the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Mallam Audu holds his cap.
 CAMERA: Static wide. Smooth and steady.
-SOUND: no speech; many footsteps, cheerful chatter, birds; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: MALLAM AUDU becomes happy]
 The same image as shot 23.6x, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except MALLAM AUDU's expression: now smiling warmly. MALLAM AUDU still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -229,17 +249,18 @@ The same image as shot 23.6x, with everything exactly the same (the same people,
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (the face now open with joy), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (5 seconds)]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Mallam Audu waves them up the driveway with his cap, laughing. No one speaks. MALLAM AUDU: a smile beginning in the eyes, shoulders relaxing.
+0:00-0:06: Mallam Audu waves them up the driveway with his cap, laughing. No one speaks. MALLAM AUDU: a smile beginning in the eyes, shoulders relaxing.
 WHO IS WHO: MALLAM AUDU = the older man with a grey-white beard and a white cap, wearing a cream kaftan.
-POSITIONS: Mallam Audu stands at the gate on the RIGHT; the young people walk in from the LEFT. Audu joyful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Mallam Audu stands at the gate on the RIGHT; the young people walk in from the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Mallam Audu holds his cap.
 CAMERA: Static wide. Smooth and steady.
-SOUND: no speech; many footsteps, cheerful chatter, birds. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 5 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.7 | The lawn full of young people | Start: New image
@@ -254,15 +275,16 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:10: The crowd settles on the grass, chatting and opening notebooks. No one speaks.
-POSITIONS: Garden path: Chief in his wheelchair on the RIGHT, Ireti standing at his LEFT; Mallam Audu runs up toward them from the gate in the background. Audu excited; Chief stunned; Ireti innocent. Nobody swaps sides; nobody looks into the camera.
+0:00-0:06: The crowd settles on the grass, chatting and opening notebooks. No one speaks.
+POSITIONS: Garden path: Chief in his wheelchair on the RIGHT, Ireti standing at his LEFT; Mallam Audu runs up toward them from the gate in the background. Nobody swaps sides; nobody looks into the camera.
 CAMERA: Slow crane down over the crowd. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.8 | Rule number one | Start: New image
@@ -283,23 +305,27 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Chief looks terrified, then breathes. No one speaks. CHIEF ADENUGA: a quick glance away, swallowing hard. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:02-0:03: He speaks, looking toward Ireti. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "Rule number one of business." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
-0:03-0:06: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "Never despise the person who serves your food." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
-0:06-0:09: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "One day she might be the one who serves you your life back." IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back. IRETI: a full smile that reaches the eyes, head tipping back.
+0:02-0:03: He speaks, looking toward Ireti. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "Rule number one of business." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:03-0:06: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "Never despise the person who serves your food." IRETI silent, mouth shut. CHIEF ADENUGA: voice: quick; eyes darting, lips pressed tight. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
+0:06-0:09: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "One day she might be the one who serves you your life back." IRETI silent, mouth shut. CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back. IRETI: a full smile that reaches the eyes, head tipping back.
 0:09-0:10: The crowd claps. No one speaks. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Chief nervous, then confident and moved; Ireti proud. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a microphone; Chief wears a bright ankara shirt.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a crowd murmuring, a microphone; real clinks of cups, plates and spoons; real clapping; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.9 | After-action: Ireti embarrassed | Start: New image
@@ -316,18 +342,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Ireti looks down, embarrassed. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:05-0:10: She smiles, eyes wet. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:00-0:03: Ireti looks down, embarrassed. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
+0:03-0:06: She smiles, eyes wet. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Chief nervous, then confident and moved; Ireti proud. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a microphone; Chief wears a bright ankara shirt.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: IRETI becomes crying]
 The same image as shot 23.9, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except IRETI's expression: eyes red and wet with happy tears, smiling through them. IRETI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -335,17 +362,18 @@ The same image as shot 23.9, with everything exactly the same (the same people, 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (eyes red and wet with happy tears), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (5 seconds)]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: She smiles, eyes wet. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
+0:00-0:06: She smiles, eyes wet. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers.
-POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Chief nervous, then confident and moved; Ireti proud. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a microphone; Chief wears a bright ankara shirt.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 5 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.10 | The young man's question | Start: New image
@@ -362,20 +390,23 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: The young man raises his hand. No one speaks. CHIEF ADENUGA: one slow deep breath in, the chin lifting.
 0:01-0:04: He asks. YOUNG MAN SAYS: "Sir, what's the biggest mistake you ever made?" CHIEF ADENUGA silent, mouth shut. CHIEF ADENUGA: steady eyes that do not blink away.
-0:04-0:10: The crowd goes quiet. No one speaks. CHIEF ADENUGA: staying upright and still, holding the look.
+0:04-0:05: The crowd goes quiet. Still finishing the same line (do not repeat it). CHIEF ADENUGA silent, mouth shut. CHIEF ADENUGA: steady eyes that do not blink away.
+0:05-0:10: No one speaks. CHIEF ADENUGA: staying upright and still, holding the look.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Chief nervous, then confident and moved; Ireti proud. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a microphone; Chief wears a bright ankara shirt.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a crowd murmuring, a microphone. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.11 | "Except my time." | Start: New image
@@ -392,22 +423,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA looks straight at MR. LEKAN, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: A long pause. No one speaks. CHIEF ADENUGA: eyes lowering, a slow.
-0:02-0:05: He says it slowly. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "I gave my children everything except my time." CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle.
-0:05-0:09: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "And then I was surprised when they gave me everything except theirs." CHIEF ADENUGA: voice: the voice cracks and breaks on these words; lips trembling, chin quivering.
+0:02-0:05: He says it slowly. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "I gave my children everything except my time." CHIEF ADENUGA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle.
+0:05-0:09: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "And then I was surprised when they gave me everything except theirs." CHIEF ADENUGA: voice: the voice cracks and breaks on these words; lips trembling, chin quivering.
 0:09-0:10: The garden is silent. No one speaks. CHIEF ADENUGA: looking down, a shaky breath out.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Chief nervous, then confident and moved; Ireti proud. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a microphone; Chief wears a bright ankara shirt.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Very slow push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a crowd murmuring, a microphone. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.12 | Applause | Start: New image
@@ -424,18 +459,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: The applause is even louder; people stand. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open.
-0:05-0:10: Chief nods slowly, eyes wet. No one speaks. CHIEF ADENUGA: leaning in a little, a small warm smile.
+0:00-0:03: The applause is even louder; people stand. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open.
+0:03-0:06: Chief nods slowly, eyes wet. No one speaks. CHIEF ADENUGA: leaning in a little, a small warm smile.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers.
-POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Chief nervous, then confident and moved; Ireti proud. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a microphone; Chief wears a bright ankara shirt.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone; real clapping. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: CHIEF ADENUGA becomes crying]
 The same image as shot 23.12, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except CHIEF ADENUGA's expression: eyes turning red and glistening, tears gathering but not falling. CHIEF ADENUGA still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -443,17 +479,18 @@ The same image as shot 23.12, with everything exactly the same (the same people,
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (the eyes turning red and glistening), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (5 seconds)]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Chief nods slowly, eyes wet. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open.
+0:00-0:06: Chief nods slowly, eyes wet. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers.
-POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Chief nervous, then confident and moved; Ireti proud. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The lawn: Chief in his wheelchair at the front, facing the seated crowd; Ireti stands at the LEFT edge of the crowd. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds a microphone; Chief wears a bright ankara shirt.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone; real clapping. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 5 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.13 | Lekan arrives | Start: New image
@@ -473,19 +510,20 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Lekan steps out with flowers. No one speaks. MR. LEKAN: very still face, a slow blink.
-0:04-0:07: He sees the crowd and freezes. No one speaks. MR. LEKAN: the chin rising slightly, a thin smile starting at the corner of the mouth.
-0:07-0:10: He forces a smile. No one speaks. MR. LEKAN: a small cold smile, looking down at the other person.
+0:00-0:02: Lekan steps out with flowers. No one speaks. MR. LEKAN: very still face, a slow blink.
+0:02-0:04: He sees the crowd and freezes. No one speaks. MR. LEKAN: the chin rising slightly, a thin smile starting at the corner of the mouth.
+0:04-0:06: He forces a smile. No one speaks. MR. LEKAN: a small cold smile, looking down at the other person.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a wine-coloured agbada with gold embroidery.
-POSITIONS: The driveway: Lekan arrives from the RIGHT and stands at Chief's RIGHT side. Lekan fake-friendly, cold underneath; Chief happy and alive. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The driveway: Lekan arrives from the RIGHT and stands at Chief's RIGHT side. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds a bouquet of white lilies; Chief holds the microphone.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); a real car engine and car doors. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.14 | "Is it good for your heart?" | Start: New image
@@ -503,24 +541,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MR. LEKAN speaks English with a smooth Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MR. LEKAN and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Lekan smiles widely. No one speaks. MR. LEKAN: very still face, a slow blink. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing.
-0:01-0:02: He says it with fake concern. MR. LEKAN (in a wine-coloured agbada) says: "Chief!" CHIEF ADENUGA silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
-0:02-0:03: MR. LEKAN (in a wine-coloured agbada) says: "Ah!" CHIEF ADENUGA silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
-0:03-0:04: MR. LEKAN (in a wine-coloured agbada) says: "All this excitement…" CHIEF ADENUGA silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
-0:04-0:06: MR. LEKAN (in a wine-coloured agbada) says: "is it good for your heart?" CHIEF ADENUGA silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. CHIEF ADENUGA: a full smile that reaches the eyes, head tipping back.
+0:01-0:02: He says it with fake concern. MR. LEKAN (in a wine-coloured agbada) says in his Nigerian accent: "Chief!" CHIEF ADENUGA silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
+0:02-0:03: MR. LEKAN (in a wine-coloured agbada) says in his Nigerian accent: "Ah!" CHIEF ADENUGA silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
+0:03-0:04: MR. LEKAN (in a wine-coloured agbada) says in his Nigerian accent: "All this excitement…" CHIEF ADENUGA silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. CHIEF ADENUGA: the smile spreading, leaning toward the other person.
+0:04-0:06: MR. LEKAN (in a wine-coloured agbada) says in his Nigerian accent: "is it good for your heart?" CHIEF ADENUGA silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. CHIEF ADENUGA: a full smile that reaches the eyes, head tipping back.
 0:06-0:10: He waits. No one speaks. MR. LEKAN: a small cold smile, looking down at the other person. CHIEF ADENUGA: still smiling, shaking the head happily.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a wine-coloured agbada with gold embroidery; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The driveway: Lekan arrives from the RIGHT and stands at Chief's RIGHT side. Lekan fake-friendly, cold underneath; Chief happy and alive. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The driveway: Lekan arrives from the RIGHT and stands at Chief's RIGHT side. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds a bouquet of white lilies; Chief holds the microphone.
-VOICES: MR. LEKAN speaks with a smooth Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a crowd murmuring, a microphone; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.15 | "Let it work." | Start: New image
@@ -538,22 +580,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and MR. LEKAN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief smiles. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. MR. LEKAN: very still face, a slow blink.
-0:01-0:05: He says it. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "My heart has been bored for ten years, Lekan." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. MR. LEKAN: the chin rising slightly, a thin smile starting at the corner of the mouth.
-0:05-0:06: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says: "Let it work." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. MR. LEKAN: eyes narrowing, leaning in slightly.
+0:01-0:05: He says it. CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "My heart has been bored for ten years, Lekan." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person. MR. LEKAN: the chin rising slightly, a thin smile starting at the corner of the mouth.
+0:05-0:06: CHIEF ADENUGA (in a blue-and-yellow ankara shirt) says in his Nigerian accent: "Let it work." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. MR. LEKAN: eyes narrowing, leaning in slightly.
 0:06-0:10: He turns back to the crowd. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily. MR. LEKAN: a small cold smile, looking down at the other person.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a blue-and-yellow ankara shirt and dark trousers; MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a wine-coloured agbada with gold embroidery.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: The driveway: Lekan arrives from the RIGHT and stands at Chief's RIGHT side. Lekan fake-friendly, cold underneath; Chief happy and alive. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The driveway: Lekan arrives from the RIGHT and stands at Chief's RIGHT side. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds a bouquet of white lilies; Chief holds the microphone.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over birds, a crowd murmuring, a microphone. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.16 | The look to the window | Start: New image
@@ -571,18 +617,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: MR. LEKAN and AUNTY RONKE look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Lekan's smile stays; his eyes go cold. No one speaks. MR. LEKAN: very still face, a slow blink. AUNTY RONKE: very still face, a slow blink; her hands folded neatly at her waist.
-0:05-0:10: He glances up at the window; Ronke looks back down. Slow fade. No one speaks. MR. LEKAN: the chin rising slightly, a thin smile starting at the corner of the mouth. AUNTY RONKE: the chin rising slightly, a thin smile starting at the corner of the mouth; she smooths the front of her dress.
+0:00-0:03: Lekan's smile stays; his eyes go cold. No one speaks. MR. LEKAN: very still face, a slow blink. AUNTY RONKE: very still face, a slow blink; her hands folded neatly at her waist.
+0:03-0:06: He glances up at the window; Ronke looks back down. Slow fade. No one speaks. MR. LEKAN: the chin rising slightly, a thin smile starting at the corner of the mouth. AUNTY RONKE: the chin rising slightly, a thin smile starting at the corner of the mouth; she smooths the front of her dress.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a wine-coloured agbada with gold embroidery; AUNTY RONKE = the woman in a tight black head wrap and white collar.
-POSITIONS: The driveway: Lekan arrives from the RIGHT and stands at Chief's RIGHT side. Lekan fake-friendly, cold underneath; Chief happy and alive. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The driveway: Lekan arrives from the RIGHT and stands at Chief's RIGHT side. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds a bouquet of white lilies; Chief holds the microphone.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 23.16x | Lekan leaves | Start: New image
@@ -600,16 +648,17 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Lekan walks to his car; his smile drops into a cold, hard face. No one speaks. MR. LEKAN: jaw tight and working, eyes fixed hard on the other person; he adjusts his gold watch.
-0:05-0:08: His driver opens the door; he gets in. No one speaks. MR. LEKAN: leaning forward a little, brows pulling down.
-0:08-0:10: The door closes and the car pulls away. No one speaks. MR. LEKAN: chest heaving, breathing hard through the nose.
+0:00-0:03: Lekan walks to his car; his smile drops into a cold, hard face. No one speaks. MR. LEKAN: jaw tight and working, eyes fixed hard on the other person; he adjusts his gold watch.
+0:03-0:05: His driver opens the door; he gets in. No one speaks. MR. LEKAN: leaning forward a little, brows pulling down.
+0:05-0:06: The door closes and the car pulls away. No one speaks. MR. LEKAN: chest heaving, breathing hard through the nose.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a wine-coloured agbada with gold embroidery.
-POSITIONS: Lekan walks alone to his black car on the RIGHT; his driver stands at the car door. Lekan angry and cold inside. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Lekan walks alone to his black car on the RIGHT; his driver stands at the car door. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan's hands are empty; the bouquet of white lilies is left behind.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; birds, a crowd murmuring, a microphone; the door handle turning and the door swinging and closing with a real wooden sound; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); a real thud as it hits the floor; a real car engine and car doors. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright Tuesday morning. Big, hopeful, uplifting. Clear sunlight on a green lawn, crowds of young people, warm natural colour.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.

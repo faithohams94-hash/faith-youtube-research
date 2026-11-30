@@ -14,15 +14,16 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Reporters adjust cameras and chatter. No one speaks.
-0:05-0:10: The camera tilts up the glass tower to the 40th floor. No one speaks.
+0:00-0:03: Reporters adjust cameras and chatter. No one speaks.
+0:03-0:06: The camera tilts up the glass tower to the 40th floor. No one speaks.
 CAMERA: Slow tilt up. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble; real clinks of cups, plates and spoons. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.1x | The board takes its seats | Start: New image
@@ -41,19 +42,21 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: MR. LEKAN and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Board members sit down, quietly talking. No one speaks. MR. LEKAN: a smile beginning in the eyes, shoulders relaxing. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking.
-0:04-0:08: Lekan walks in and strides to the head of the table, smiling. No one speaks. MR. LEKAN: the smile spreading, leaning toward the other person. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:08-0:10: Femi watches him from the far end, his jaw tight. No one speaks. MR. LEKAN: still smiling, shaking the head happily. FEMI: chest heaving, breathing hard through the nose; the hand comes back out of the pocket and rests at his side.
+0:00-0:02: Board members sit down, quietly talking. No one speaks. MR. LEKAN: a smile beginning in the eyes, shoulders relaxing. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking.
+0:02-0:05: Lekan walks in and strides to the head of the table, smiling. No one speaks. MR. LEKAN: the smile spreading, leaning toward the other person. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:05-0:06: Femi watches him from the far end, his jaw tight. No one speaks. MR. LEKAN: still smiling, shaking the head happily. FEMI: chest heaving, breathing hard through the nose; the hand comes back out of the pocket and rests at his side.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit.
-POSITIONS: Lekan walks to the head of the table on the LEFT; Femi sits at the far end on the RIGHT. Lekan smug and confident; Femi tense and angry. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Lekan walks to the head of the table on the LEFT; Femi sits at the far end on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds the remote and three proxy forms; Femi sits.
 CAMERA: Static wide down the length of the table. Smooth and steady.
-SOUND: no speech; chairs moving, low murmuring, footsteps on marble; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.2 | "Permanently incapacitated." | Start: New image
@@ -74,22 +77,26 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MR. LEKAN speaks English with a smooth Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MR. LEKAN and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Lekan clicks the remote. No one speaks. MR. LEKAN: very still face, a slow blink. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking.
-0:01-0:05: He speaks with fake sadness. MR. LEKAN (in a black agbada) says: "Ladies and gentlemen, it breaks my heart." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:05-0:09: MR. LEKAN (in a black agbada) says: "Our founder, Chief Babatunde Adenuga, is permanently incapacitated." FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: the veins on the neck and temples standing out, nostrils flaring.
+0:01-0:05: He speaks with fake sadness. MR. LEKAN (in a black agbada) says in his Nigerian accent: "Ladies and gentlemen, it breaks my heart." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:05-0:09: MR. LEKAN (in a black agbada) says in his Nigerian accent: "Our founder, Chief Babatunde Adenuga, is permanently incapacitated." FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: the veins on the neck and temples standing out, nostrils flaring.
 0:09-0:10: He pauses for effect. No one speaks. MR. LEKAN: a small cold smile, looking down at the other person. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds the remote and three proxy forms; Femi sits.
-VOICES: MR. LEKAN speaks with a smooth Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.3 | "Not the man we knew." | Start: New image
@@ -106,24 +113,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MR. LEKAN speaks English with a smooth Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MR. LEKAN and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Lekan shakes his head. No one speaks. MR. LEKAN: very still face, a slow blink. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking.
-0:01-0:03: He speaks with fake regret. MR. LEKAN (in a black agbada) says: "Paralysed, depressed, mentally unstable." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:03-0:04: MR. LEKAN (in a black agbada) says: "He smashes phones." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; his hand stays calmly in his trouser pocket.
-0:04-0:06: MR. LEKAN (in a black agbada) says: "He took a waitress to a concert." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; his hand stays calmly in his trouser pocket.
-0:06-0:09: MR. LEKAN (in a black agbada) says: "He is not the man we knew." FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: the veins on the neck and temples standing out, nostrils flaring.
+0:01-0:03: He speaks with fake regret. MR. LEKAN (in a black agbada) says in his Nigerian accent: "Paralysed, depressed, mentally unstable." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:03-0:04: MR. LEKAN (in a black agbada) says in his Nigerian accent: "He smashes phones." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; his hand stays calmly in his trouser pocket.
+0:04-0:06: MR. LEKAN (in a black agbada) says in his Nigerian accent: "He took a waitress to a concert." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; his hand stays calmly in his trouser pocket.
+0:06-0:09: MR. LEKAN (in a black agbada) says in his Nigerian accent: "He is not the man we knew." FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: the veins on the neck and temples standing out, nostrils flaring.
 0:09-0:10: He sighs. No one speaks. MR. LEKAN: a small cold smile, looking down at the other person. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds the remote and three proxy forms; Femi sits.
-VOICES: MR. LEKAN speaks with a smooth Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to MR. LEKAN's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.4 | "That doctor never examined him!" | Start: New image
@@ -140,21 +151,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: FEMI and MR. LEKAN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Femi stands. No one speaks. FEMI: jaw tight and working, eyes fixed hard on the other person; he pushes his glasses up with one finger. MR. LEKAN: very still face, a slow blink.
-0:01-0:03: He shouts. FEMI (in a navy three-piece suit) says: "That doctor never examined him!" MR. LEKAN silent, mouth shut. FEMI: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. MR. LEKAN: eyes narrowing, leaning in slightly.
+0:01-0:03: He shouts. FEMI (in a navy three-piece suit) says in his Nigerian accent: "That doctor never examined him!" MR. LEKAN silent, mouth shut. FEMI: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. MR. LEKAN: eyes narrowing, leaning in slightly.
 0:03-0:10: He glares down the table. No one speaks. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still. MR. LEKAN: a small cold smile, looking down at the other person.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit; MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds the remote and three proxy forms; Femi sits.
-VOICES: FEMI speaks with an educated Lagos Nigerian accent (clearly Nigerian, not American or British). Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.5 | "Sit down, Femi." | Start: New image
@@ -171,22 +186,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MR. LEKAN speaks English with a smooth Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MR. LEKAN and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Lekan holds up the forms. No one speaks. MR. LEKAN: very still face, a slow blink. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking.
-0:01-0:02: He says it calmly. MR. LEKAN (in a black agbada) says: "Sit down, Femi." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:02-0:07: MR. LEKAN (in a black agbada) says: "His own children, Segun, Kunle and Lola, have given me their proxy votes." FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: the veins on the neck and temples standing out, nostrils flaring.
-0:07-0:10: He smiles. No one speaks. MR. LEKAN: a small cold smile, looking down at the other person. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still.
+0:01-0:02: He says it calmly. MR. LEKAN (in a black agbada) says in his Nigerian accent: "Sit down, Femi." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:02-0:07: MR. LEKAN (in a black agbada) says in his Nigerian accent: "His own children, Segun, Kunle and Lola, have given me their proxy votes." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; his hand stays calmly in his trouser pocket.
+0:07-0:08: He smiles. Still finishing the same line (do not repeat it). FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: the veins on the neck and temples standing out, nostrils flaring.
+0:08-0:10: No one speaks. MR. LEKAN: a small cold smile, looking down at the other person. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds the remote and three proxy forms; Femi sits.
-VOICES: MR. LEKAN speaks with a smooth Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to MR. LEKAN's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble; paper rustling. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.6 | The motion | Start: New image
@@ -203,22 +223,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MR. LEKAN speaks English with a smooth Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MR. LEKAN and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Lekan leans on the table. No one speaks. MR. LEKAN: very still face, a slow blink. FEMI: jaw tight and working, eyes fixed hard on the other person; his right hand resting on his chin, thinking.
-0:01-0:07: He says it smoothly. MR. LEKAN (in a black agbada) says: "I move that Chief's fifty-one percent be placed in a board trust under the Vice-Chairman's control." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:07-0:09: MR. LEKAN (in a black agbada) says: "And no confidence in our young CEO." FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: the veins on the neck and temples standing out, nostrils flaring.
+0:01-0:07: He says it smoothly. MR. LEKAN (in a black agbada) says in his Nigerian accent: "I move that Chief's fifty-one percent be placed in a board trust under the Vice-Chairman's control." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: leaning forward a little, brows pulling down; the hand comes down from his chin and slides smoothly into his trouser pocket.
+0:07-0:09: MR. LEKAN (in a black agbada) says in his Nigerian accent: "And no confidence in our young CEO." FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: the veins on the neck and temples standing out, nostrils flaring.
 0:09-0:10: Murmurs around the table. No one speaks. MR. LEKAN: a small cold smile, looking down at the other person. FEMI: chest heaving, breathing hard through the nose; the hands settle naturally and stay still.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds the remote and three proxy forms; Femi sits.
-VOICES: MR. LEKAN speaks with a smooth Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to MR. LEKAN's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.7 | "He'll never walk again." | Start: New image
@@ -235,24 +259,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MR. LEKAN speaks English with a smooth Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MR. LEKAN and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Lekan turns to Femi. No one speaks. MR. LEKAN: very still face, a slow blink. FEMI: eyes lowering, a slow.
-0:01-0:03: He says it almost kindly. MR. LEKAN (in a black agbada) says: "Because he can't walk, Femi." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: eyes filling with tears, brows pulling up in the middle.
-0:03-0:05: MR. LEKAN (in a black agbada) says: "He'll never walk again." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: eyes filling with tears, brows pulling up in the middle.
-0:05-0:08: MR. LEKAN (in a black agbada) says: "Let the old man rest." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: eyes filling with tears, brows pulling up in the middle.
-0:08-0:09: MR. LEKAN (in a black agbada) says: "All in favour…" FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: lips trembling, chin quivering.
+0:01-0:03: He says it almost kindly. MR. LEKAN (in a black agbada) says in his Nigerian accent: "Because he can't walk, Femi." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: eyes filling with tears, brows pulling up in the middle.
+0:03-0:05: MR. LEKAN (in a black agbada) says in his Nigerian accent: "He'll never walk again." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: eyes filling with tears, brows pulling up in the middle.
+0:05-0:08: MR. LEKAN (in a black agbada) says in his Nigerian accent: "Let the old man rest." FEMI silent, mouth shut. MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. FEMI: eyes filling with tears, brows pulling up in the middle.
+0:08-0:09: MR. LEKAN (in a black agbada) says in his Nigerian accent: "All in favour…" FEMI silent, mouth shut. MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. FEMI: lips trembling, chin quivering.
 0:09-0:10: Hands begin to rise. No one speaks. MR. LEKAN: a small cold smile, looking down at the other person. FEMI: looking down, a shaky breath out.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds the remote and three proxy forms; Femi sits.
-VOICES: MR. LEKAN speaks with a smooth Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to MR. LEKAN's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.7r | Reaction: FEMI | Start: New image
@@ -269,18 +297,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
 0:00-0:02: FEMI hears the last words and takes them in, eyes on MR. LEKAN. No one speaks. FEMI: eyes lowering, a slow.
-0:02-0:05: FEMI's face and body react: a visible change in the eyes, a breath, a small movement of the head. No one speaks. FEMI: lips trembling, chin quivering.
+0:02-0:06: FEMI's face and body react: a visible change in the eyes, a breath, a small movement of the head. No one speaks. FEMI: lips trembling, chin quivering.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit.
-POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds the remote and three proxy forms; Femi sits.
 CAMERA: Static close-up. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass). No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 5 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.8 | TAP. | Start: New image
@@ -295,18 +324,19 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:03: A sharp TAP sounds outside the doors. No one speaks.
-0:03-0:06: Everyone turns. TAP. No one speaks.
-0:06-0:10: The sound of an ivory cane tip on marble. TAP. No one speaks.
-POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Lekan smug and confident; Femi angry and trapped. Nobody swaps sides; nobody looks into the camera.
+0:00-0:02: A sharp TAP sounds outside the doors. No one speaks.
+0:02-0:04: Everyone turns. TAP. No one speaks.
+0:04-0:06: The sound of an ivory cane tip on marble. TAP. No one speaks.
+POSITIONS: Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan holds the remote and three proxy forms; Femi sits.
 CAMERA: Very slow push-in. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble; the door handle turning and the door swinging and closing with a real wooden sound; the cane tapping on the floor. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.9 | The doors open | Start: New image
@@ -330,19 +360,21 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and IRETI and GABRIEL and DR. HASSAN BELLO and AUNTY RONKE look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:04: The doors swing open. No one speaks. CHIEF ADENUGA: one slow deep breath in, the chin lifting. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her. GABRIEL: one slow deep breath in, the chin lifting; his arms folded. DR. HASSAN BELLO: one slow deep breath in, the chin lifting; his hands clasped calmly in front of him. AUNTY RONKE: eyes lowering, a slow; her hands folded neatly at her waist.
-0:04-0:07: Chief stands still in the doorway; the room stops breathing. No one speaks. CHIEF ADENUGA: steady eyes that do not blink away. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down. GABRIEL: steady eyes that do not blink away; one hand comes up and adjusts his glasses. DR. HASSAN BELLO: steady eyes that do not blink away; one hand touches the stethoscope around his neck. AUNTY RONKE: eyes filling with tears, brows pulling up in the middle; she smooths the front of her dress.
-0:07-0:10: He gently takes his arm out of Ireti's; she nods. No one speaks. CHIEF ADENUGA: staying upright and still, holding the look. IRETI: still smiling, shaking the head happily. GABRIEL: staying upright and still, holding the look; his arms unfold and his hands rest at his sides. DR. HASSAN BELLO: staying upright and still, holding the look; his hands clasp again. AUNTY RONKE: looking down, a shaky breath out; her hands fold again at her waist.
+0:00-0:02: The doors swing open. No one speaks. CHIEF ADENUGA: one slow deep breath in, the chin lifting. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her. GABRIEL: one slow deep breath in, the chin lifting; his arms folded. DR. HASSAN BELLO: one slow deep breath in, the chin lifting; his hands clasped calmly in front of him. AUNTY RONKE: eyes lowering, a slow; her hands folded neatly at her waist.
+0:02-0:04: Chief stands still in the doorway; the room stops breathing. No one speaks. CHIEF ADENUGA: steady eyes that do not blink away. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down. GABRIEL: steady eyes that do not blink away; one hand comes up and adjusts his glasses. DR. HASSAN BELLO: steady eyes that do not blink away; one hand touches the stethoscope around his neck. AUNTY RONKE: eyes filling with tears, brows pulling up in the middle; she smooths the front of her dress.
+0:04-0:06: He gently takes his arm out of Ireti's; she nods. No one speaks. CHIEF ADENUGA: staying upright and still, holding the look. IRETI: still smiling, shaking the head happily. GABRIEL: staying upright and still, holding the look; his arms unfold and his hands rest at his sides. DR. HASSAN BELLO: staying upright and still, holding the look; his hands clasp again. AUNTY RONKE: looking down, a shaky breath out; her hands fold again at her waist.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada; IRETI = the young woman with long black braids in a low ponytail, wearing a simple neat navy dress; GABRIEL = the man with curly hair, a full thick beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie; DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt; AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black dress.
-POSITIONS: The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke in handcuffs behind them. Stunned silence. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke in handcuffs behind them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble; the door handle turning and the door swinging and closing with a real wooden sound; the cane tapping on the floor. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.10 | He walks alone | Start: New image
@@ -360,18 +392,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:07: Step by slow step, Chief walks the length of the room alone. No one speaks. CHIEF ADENUGA: one slow deep breath in, the chin lifting.
-0:07-0:10: Every head turns with him. No one speaks. CHIEF ADENUGA: steady eyes that do not blink away.
+0:00-0:04: Step by slow step, Chief walks the length of the room alone. No one speaks. CHIEF ADENUGA: one slow deep breath in, the chin lifting.
+0:04-0:06: Every head turns with him. No one speaks. CHIEF ADENUGA: steady eyes that do not blink away.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada.
-POSITIONS: Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT. Chief powerful and calm; the board amazed; Lekan terrified. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
 CAMERA: Slow backward move in front of him. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); the cane tapping on the floor. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.11 | After-action: Lekan's face drains | Start: New image
@@ -389,18 +422,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Lekan's raised hand slowly drops. No one speaks. MR. LEKAN: a smile beginning in the eyes, shoulders relaxing.
-0:05-0:10: His smile disappears; he swallows hard. No one speaks. MR. LEKAN: the smile spreading, leaning toward the other person.
+0:00-0:03: Lekan's raised hand slowly drops. No one speaks. MR. LEKAN: a smile beginning in the eyes, shoulders relaxing.
+0:03-0:06: His smile disappears; he swallows hard. No one speaks. MR. LEKAN: the smile spreading, leaning toward the other person.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery.
-POSITIONS: Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT. Chief powerful and calm; the board amazed; Lekan terrified. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.12 | Femi is speechless | Start: New image
@@ -418,22 +452,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: FEMI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:04: Femi rises slowly; his mouth opens but nothing comes out. No one speaks. FEMI: lips pressed together, tears welling up.
 0:04-0:07: His eyes fill. No one speaks. FEMI: lips pressed together, tears welling up; he pushes his glasses up with one finger.
-0:07-0:09: He whispers. FEMI (in a navy three-piece suit) says: "…Grandpa." FEMI: voice: breaking into a sob on these words; the face crumpling, shoulders shaking.
+0:07-0:09: He whispers. FEMI (in a navy three-piece suit) says in his Nigerian accent: "…Grandpa." FEMI: voice: breaking into a sob on these words; the face crumpling, shoulders shaking.
 0:09-0:10: A tear falls. No one speaks. FEMI: a long shaky breath, eyes red and swollen; the hands settle naturally and stay still.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT. Chief powerful and calm; the board amazed; Lekan terrified. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief walks alone from the doors on the LEFT along the table toward Lekan at the head on the RIGHT; Ireti, Gabriel, Hassan and the police stay by the doors on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-VOICES: FEMI speaks with an educated Lagos Nigerian accent (clearly Nigerian, not American or British). Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Very slow push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble; real footsteps matching every step on the floor surface (marble, tiles, concrete or grass); real clinks of cups, plates and spoons. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.13 | "About my legs?" | Start: New image
@@ -452,23 +490,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and MR. LEKAN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Chief rests both hands on the cane. No one speaks. CHIEF ADENUGA: very still face, a slow blink. MR. LEKAN: the body freezing, eyes widening.
-0:02-0:03: He says it calmly. CHIEF ADENUGA (in a cream agbada) says: "Lekan." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: the mouth falling slightly open, the colour leaving the face.
-0:03-0:04: CHIEF ADENUGA (in a cream agbada) says: "You were saying something…" MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: the mouth falling slightly open, the colour leaving the face.
-0:04-0:06: CHIEF ADENUGA (in a cream agbada) says: "about my legs?" MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. MR. LEKAN: a hand rising slowly to the mouth or chest, the breath stopping.
+0:02-0:03: He says it calmly. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Lekan." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: the mouth falling slightly open, the colour leaving the face.
+0:03-0:04: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "You were saying something…" MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: the mouth falling slightly open, the colour leaving the face.
+0:04-0:06: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "about my legs?" MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. MR. LEKAN: the breath stopping.
 0:06-0:10: He waits. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person. MR. LEKAN: a slow breath out, still staring.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada; MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble; the cane tapping on the floor. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.14 | "This is a miracle!" | Start: New image
@@ -486,23 +528,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MR. LEKAN speaks English with a smooth Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MR. LEKAN looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Lekan forces a smile. No one speaks. MR. LEKAN: very still face, a slow blink.
-0:01-0:02: He stammers. MR. LEKAN (in a black agbada) says: "Chief…" MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth.
-0:02-0:04: MR. LEKAN (in a black agbada) says: "Chief, God is great, this is a miracle!" MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly.
-0:04-0:05: MR. LEKAN (in a black agbada) says: "I was only…" MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth.
-0:05-0:10: He is cut off. No one speaks. MR. LEKAN: a small cold smile, looking down at the other person.
+0:01-0:02: He stammers. MR. LEKAN (in a black agbada) says in his Nigerian accent: "Chief…" MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth.
+0:02-0:05: MR. LEKAN (in a black agbada) says in his Nigerian accent: "Chief, God is great, this is a miracle!" MR. LEKAN: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly.
+0:05-0:06: He is cut off. MR. LEKAN (in a black agbada) says in his Nigerian accent: "I was only…" MR. LEKAN: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth.
+0:06-0:10: No one speaks. MR. LEKAN: a small cold smile, looking down at the other person.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-VOICES: MR. LEKAN speaks with a smooth Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.15 | "Putting me to sleep." | Start: New image
@@ -521,23 +567,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and MR. LEKAN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief looks at him. No one speaks. CHIEF ADENUGA: very still face, a slow blink. MR. LEKAN: a quick glance away, swallowing hard.
-0:01-0:03: He says it coldly. CHIEF ADENUGA (in a cream agbada) says: "You were only putting me to sleep." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: eyes darting, lips pressed tight.
-0:03-0:04: CHIEF ADENUGA (in a cream agbada) says: "Every evening." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: eyes darting, lips pressed tight.
-0:04-0:05: CHIEF ADENUGA (in a cream agbada) says: "For six years." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. MR. LEKAN: eyes wide, a small step back.
-0:05-0:10: He nods to Gabriel. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person. MR. LEKAN: quick shallow breaths, glancing over the shoulder.
+0:01-0:04: He says it coldly. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "You were only putting me to sleep." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: eyes darting, lips pressed tight.
+0:04-0:05: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Every evening." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: eyes darting, lips pressed tight.
+0:05-0:06: He nods to Gabriel. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "For six years." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. MR. LEKAN: eyes wide, a small step back.
+0:06-0:10: No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person. MR. LEKAN: quick shallow breaths, glancing over the shoulder.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada; MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.15r | Reaction: MR. LEKAN | Start: New image
@@ -555,18 +605,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
 0:00-0:02: MR. LEKAN hears the last words and takes them in, eyes on CHIEF ADENUGA. No one speaks. MR. LEKAN: a quick glance away, swallowing hard.
-0:02-0:05: MR. LEKAN's face and body react: a very still face, narrowed eyes, a small tight smile that never reaches the eyes, the chin slightly raised. No one speaks. MR. LEKAN: eyes wide, a small step back.
+0:02-0:06: MR. LEKAN's face and body react: a very still face, narrowed eyes, a small tight smile that never reaches the eyes, the chin slightly raised. No one speaks. MR. LEKAN: eyes wide, a small step back.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery.
-POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
 CAMERA: Static close-up. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 5 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.16 | The proxy revocations | Start: New image
@@ -584,22 +635,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): GABRIEL speaks English with a pure Igbo-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: GABRIEL looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Gabriel lays the papers down. No one speaks. GABRIEL: one slow deep breath in, the chin lifting.
-0:01-0:06: He speaks. GABRIEL (in a sharp navy suit) says: "Proxy revocations, signed last night by Segun, Kunle and Lola Adenuga." GABRIEL: voice: steady; steady eyes that do not blink away.
-0:06-0:07: GABRIEL (in a sharp navy suit) says: "And this…" GABRIEL: voice: firm and final on these words; the jaw set, one small firm nod.
+0:01-0:06: He speaks. GABRIEL (in a sharp navy suit) says in his Nigerian accent: "Proxy revocations, signed last night by Segun, Kunle and Lola Adenuga." GABRIEL: voice: steady; steady eyes that do not blink away.
+0:06-0:07: GABRIEL (in a sharp navy suit) says in his Nigerian accent: "And this…" GABRIEL: voice: firm and final on these words; the jaw set, one small firm nod.
 0:07-0:10: He holds up his phone and presses play. No one speaks. GABRIEL: staying upright and still, holding the look.
 WHO IS WHO: GABRIEL = the man with curly hair, a full thick beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-VOICES: GABRIEL speaks with a pure Igbo-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble; paper rustling. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.17 | The recording | Start: New image
@@ -657,22 +712,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): DR. HASSAN BELLO speaks English with a northern Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: DR. HASSAN BELLO and GABRIEL look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Dr. Hassan lays down a report. No one speaks. DR. HASSAN BELLO: one slow deep breath in, the chin lifting; his hands clasped calmly. GABRIEL: one slow deep breath in, the chin lifting.
-0:01-0:03: He says it calmly. DR. HASSAN BELLO (in a dark suit) says: "And the lab report on the tablets." GABRIEL silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; one hand moves slowly to explain. GABRIEL: steady eyes that do not blink away.
-0:03-0:05: DR. HASSAN BELLO (in a dark suit) says: "The police have a copy." GABRIEL silent, mouth shut. DR. HASSAN BELLO: voice: firm and final on these words; the jaw set, one small firm nod. GABRIEL: the jaw set, one small firm nod.
-0:05-0:10: Lekan looks around for an ally; no one meets his eyes. No one speaks. DR. HASSAN BELLO: staying upright and still, holding the look; the hands settle naturally and stay still. GABRIEL: staying upright and still, holding the look.
+0:01-0:04: He says it calmly. DR. HASSAN BELLO (in a dark suit) says in his Nigerian accent: "And the lab report on the tablets." GABRIEL silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; one hand moves slowly to explain. GABRIEL: steady eyes that do not blink away.
+0:04-0:05: DR. HASSAN BELLO (in a dark suit) says in his Nigerian accent: "The police have a copy." GABRIEL silent, mouth shut. DR. HASSAN BELLO: voice: steady; steady eyes that do not blink away; still: one hand moves slowly to explain. GABRIEL: steady eyes that do not blink away.
+0:05-0:06: Lekan looks around for an ally; no one meets his eyes. Still finishing the same line (do not repeat it). GABRIEL silent, mouth shut. DR. HASSAN BELLO: voice: firm and final on these words; the jaw set, one small firm nod. GABRIEL: the jaw set, one small firm nod.
+0:06-0:10: No one speaks. DR. HASSAN BELLO: staying upright and still, holding the look; the hands settle naturally and stay still. GABRIEL: staying upright and still, holding the look.
 WHO IS WHO: DR. HASSAN BELLO = the doctor with greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt; GABRIEL = the man with curly hair, a full thick beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-VOICES: DR. HASSAN BELLO speaks with a northern Hausa-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble; paper rustling. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.18r | Reaction: GABRIEL | Start: New image
@@ -690,18 +750,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
 0:00-0:02: GABRIEL hears the last words and takes them in, eyes on DR. HASSAN BELLO. No one speaks. GABRIEL: one slow deep breath in, the chin lifting.
-0:02-0:05: GABRIEL's face and body react: chin lifted, steady eyes that do not blink away, one slow deep breath, a still, upright posture. No one speaks. GABRIEL: the jaw set, one small firm nod.
+0:02-0:06: GABRIEL's face and body react: chin lifted, steady eyes that do not blink away, one slow deep breath, a still, upright posture. No one speaks. GABRIEL: the jaw set, one small firm nod.
 WHO IS WHO: GABRIEL = the man with curly hair, a full thick beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie.
-POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
 CAMERA: Static close-up. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble; paper rustling. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 5 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.19 | "Twenty years!" | Start: New image
@@ -719,22 +780,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): MR. LEKAN speaks English with a smooth Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: MR. LEKAN looks straight at DR. HASSAN BELLO, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Lekan turns to Chief. No one speaks. MR. LEKAN: leaning in, eyes searching the other person's face; his hands at his sides.
-0:01-0:02: He begs. MR. LEKAN (in a black agbada) says: "Chief, twenty years!" MR. LEKAN: voice: urgent; brows pulled up, eyes wet; his hands spread wide as he talks.
-0:02-0:05: MR. LEKAN (in a black agbada) says: "Twenty years I stood by you!" MR. LEKAN: voice: breaking and begging on these words; a hand reaching out toward the other person, eyes wide and wet.
+0:01-0:02: He begs. MR. LEKAN (in a black agbada) says in his Nigerian accent: "Chief, twenty years!" MR. LEKAN: voice: urgent; brows pulled up, eyes wet; his hands spread wide as he talks.
+0:02-0:05: MR. LEKAN (in a black agbada) says in his Nigerian accent: "Twenty years I stood by you!" MR. LEKAN: voice: breaking and begging on these words; a hand reaching out toward the other person, eyes wide and wet.
 0:05-0:10: He waits. No one speaks. MR. LEKAN: waiting, eyes still searching; the hands settle naturally and stay still.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-VOICES: MR. LEKAN speaks with a smooth Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.20 | "A waitress picked me up." | Start: New image
@@ -753,23 +818,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and MR. LEKAN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief looks at him. No one speaks. CHIEF ADENUGA: very still face, a slow blink. MR. LEKAN: leaning in, eyes searching the other person's face; he adjusts his gold watch.
-0:01-0:03: He says it slowly. CHIEF ADENUGA (in a cream agbada) says: "Twenty years you stood by me, Lekan." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: brows pulled up, eyes wet; one hand smooths the front of his agbada.
-0:03-0:05: CHIEF ADENUGA (in a cream agbada) says: "Waiting for me to fall." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: brows pulled up, eyes wet; the hand now resting quietly, no new gesture.
-0:05-0:08: CHIEF ADENUGA (in a cream agbada) says: "And when I fell, a waitress picked me up." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. MR. LEKAN: a hand reaching out toward the other person, eyes wide and wet.
-0:08-0:10: He turns away. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person. MR. LEKAN: waiting, eyes still searching; the hands settle naturally and stay still.
+0:01-0:04: He says it slowly. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Twenty years you stood by me, Lekan." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: brows pulled up, eyes wet; one hand smooths the front of his agbada.
+0:04-0:06: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Waiting for me to fall." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: brows pulled up, eyes wet; the hand now resting quietly, no new gesture.
+0:06-0:08: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "And when I fell, a waitress picked me up." MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. MR. LEKAN: brows pulled up, eyes wet; the hand now resting quietly, no new gesture.
+0:08-0:09: He turns away. Still finishing the same line (do not repeat it). MR. LEKAN silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. MR. LEKAN: a hand reaching out toward the other person, eyes wide and wet.
+0:09-0:10: No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person. MR. LEKAN: waiting, eyes still searching; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada; MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Chief commanding; Lekan cornered and desperate. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief now stands at the head of the table on the RIGHT beside Lekan, both hands on his cane; Femi standing at the far LEFT end; Gabriel and Hassan come forward to the table. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone; Chief holds his cane.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.21 | Led away | Start: New image
@@ -787,18 +857,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:06: The officers take Lekan by the arms and lead him out calmly. No one speaks. MR. LEKAN: jaw tight and working, eyes fixed hard on the other person.
-0:06-0:10: Down below through the window, camera flashes from the reporters. No one speaks. MR. LEKAN: leaning forward a little, brows pulling down.
+0:00-0:04: The officers take Lekan by the arms and lead him out calmly. No one speaks. MR. LEKAN: jaw tight and working, eyes fixed hard on the other person.
+0:04-0:06: Down below through the window, camera flashes from the reporters. No one speaks. MR. LEKAN: leaning forward a little, brows pulling down.
 WHO IS WHO: MR. LEKAN = the heavy-set man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery.
-POSITIONS: Two police officers lead Lekan out toward the doors on the LEFT. Lekan defeated. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Two police officers lead Lekan out toward the doors on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan's hands are empty, his arms held by the police officers.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.22 | "All in favour?" | Start: New image
@@ -816,24 +887,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA looks straight at MR. LEKAN, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief faces the board. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; both hands resting on top of his ivory cane.
-0:01-0:03: He says it with a small smile. CHIEF ADENUGA (in a cream agbada) says: "I have a motion." CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; one hand lifts off the cane and moves with his words.
-0:03-0:04: CHIEF ADENUGA (in a cream agbada) says: "Femi Adenuga remains CEO." CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; still: one hand lifts off the cane and moves with his words.
-0:04-0:07: CHIEF ADENUGA (in a cream agbada) says: "And Babatunde Adenuga remains alive." CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; still: one hand lifts off the cane and moves with his words.
-0:07-0:08: CHIEF ADENUGA (in a cream agbada) says: "All in favour?" CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:01-0:03: He says it with a small smile. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "I have a motion." CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; one hand lifts off the cane and moves with his words.
+0:03-0:04: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "Femi Adenuga remains CEO." CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; still: one hand lifts off the cane and moves with his words.
+0:04-0:07: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "And Babatunde Adenuga remains alive." CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; still: one hand lifts off the cane and moves with his words.
+0:07-0:08: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "All in favour?" CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
 0:08-0:10: Every hand goes up. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan's hands are empty, his arms held by the police officers.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.23 | Applause | Start: New image
@@ -848,16 +923,17 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:10: Board members stand one by one and applaud. No one speaks.
-POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears. Nobody swaps sides; nobody looks into the camera.
+0:00-0:06: Board members stand one by one and applaud. No one speaks.
+POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan's hands are empty, his arms held by the police officers.
 CAMERA: Slow pan along the table. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble; real clapping. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.24 | "You WALKED." | Start: New image
@@ -876,22 +952,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: FEMI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Femi hugs him hard. No one speaks. FEMI: lips pressed together, tears welling up. CHIEF ADENUGA: soft eyes, the face relaxed and open; both hands resting on top of his ivory cane.
-0:02-0:04: He says it, crying into his shoulder. FEMI (in a navy three-piece suit) says: "You walked." CHIEF ADENUGA silent, mouth shut. FEMI: voice: wet and shaking; tears running down, the face starting to crumple; one hand moves with his words, palm open. CHIEF ADENUGA: leaning in a little, a small warm smile; his fingers tightening around the cane handle.
-0:04-0:05: FEMI (in a navy three-piece suit) says: "You WALKED." CHIEF ADENUGA silent, mouth shut. FEMI: voice: breaking into a sob on these words; the face crumpling, shoulders shaking. CHIEF ADENUGA: a slow gentle touch of the hand, eyes shining.
-0:05-0:10: Chief pats his back. No one speaks. FEMI: a long shaky breath, eyes red and swollen; the hands settle naturally and stay still. CHIEF ADENUGA: a small warm smile, holding the look; both hands settle back on top of the cane.
+0:00-0:01: Femi hugs him hard. No one speaks. FEMI: lips pressed together, tears welling up. CHIEF ADENUGA: soft eyes, the face relaxed and open; both hands resting on top of his ivory cane.
+0:01-0:02: He says it, crying into his shoulder. FEMI (in a navy three-piece suit) says in his Nigerian accent: "You walked." CHIEF ADENUGA silent, mouth shut. FEMI: voice: wet and shaking; tears running down, the face starting to crumple; one hand moves with his words, palm open. CHIEF ADENUGA: leaning in a little, a small warm smile; his fingers tightening around the cane handle.
+0:02-0:03: FEMI (in a navy three-piece suit) says in his Nigerian accent: "You WALKED." CHIEF ADENUGA silent, mouth shut. FEMI: voice: breaking into a sob on these words; the face crumpling, shoulders shaking. CHIEF ADENUGA: a slow gentle touch of the hand, eyes shining.
+0:03-0:06: Chief pats his back. No one speaks. FEMI: a long shaky breath, eyes red and swollen; the hands settle naturally and stay still. CHIEF ADENUGA: a small warm smile, holding the look; both hands settle back on top of the cane.
 WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a navy three-piece suit; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan's hands are empty, his arms held by the police officers.
-VOICES: FEMI speaks with an educated Lagos Nigerian accent (clearly Nigerian, not American or British). Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 30.25 | "She walked me." | Start: New image
@@ -910,22 +990,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Chief looks over Femi's shoulder at Ireti. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; both hands resting on top of his ivory cane. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:02-0:04: He says it softly. CHIEF ADENUGA (in a cream agbada) says: "No, my son." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; one hand lifts off the cane and moves with his words. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
-0:04-0:05: CHIEF ADENUGA (in a cream agbada) says: "She walked me." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
+0:02-0:04: He says it softly. CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "No, my son." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; one hand lifts off the cane and moves with his words. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:04-0:05: CHIEF ADENUGA (in a cream agbada) says in his Nigerian accent: "She walked me." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
 0:05-0:10: Ireti smiles through tears by the door. Slow fade. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; both hands settle back on top of the cane. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada; IRETI = the young woman with long black braids in a low ponytail, wearing a simple neat navy dress.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan's hands are empty, his arms held by the police officers.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over a boardroom hush, a cane tapping on marble; real clinks of cups, plates and spoons. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: IRETI becomes crying]
 The same image as shot 30.25, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except IRETI's expression: eyes red and wet with happy tears, smiling through them. IRETI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -933,14 +1017,16 @@ The same image as shot 30.25, with everything exactly the same (the same people,
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (eyes red and wet with happy tears), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (5 seconds)]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Ireti smiles through tears by the door. Slow fade. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; both hands resting on top of his ivory cane. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
+0:00-0:06: Ireti smiles through tears by the door. Slow fade. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; both hands resting on top of his ivory cane. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a cream agbada; IRETI = the young woman with long black braids in a low ponytail, wearing a simple neat navy dress.
-POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Triumph and tears. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief at the head of the table on the RIGHT; board members standing; Femi comes around the table to hug him; Ireti by the doors on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Lekan's hands are empty, his arms held by the police officers.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: no speech; a boardroom hush, a cane tapping on marble; real clinks of cups, plates and spoons. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 5 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.

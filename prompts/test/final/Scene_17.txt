@@ -14,15 +14,16 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: The old footage plays, slightly flickering like old film. No one speaks.
-0:05-0:10: The camera slowly pulls back to reveal the room. No one speaks.
+0:00-0:03: The old footage plays, slightly flickering like old film. No one speaks.
+0:03-0:06: The camera slowly pulls back to reveal the room. No one speaks.
 CAMERA: Slow pull back. Smooth and steady.
-SOUND: no speech; juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.2 | Dancing fingers | Start: New image
@@ -43,22 +44,26 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:03: Chief's fingers tap perfectly to the music. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing.
-0:03-0:04: Ireti teases. IRETI (in a light-blue scrubs top) says: "Sir." CHIEF ADENUGA silent, mouth shut. IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person; his hand grips the armrest.
-0:04-0:05: IRETI (in a light-blue scrubs top) says: "Your fingers are dancing." CHIEF ADENUGA silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: a full smile that reaches the eyes, head tipping back.
+0:03-0:04: Ireti teases. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Sir." CHIEF ADENUGA silent, mouth shut. IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person; his hand grips the armrest.
+0:04-0:05: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Your fingers are dancing." CHIEF ADENUGA silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: a full smile that reaches the eyes, head tipping back.
 0:05-0:10: His fingers stop. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still. CHIEF ADENUGA: still smiling, shaking the head happily; his hands settle back on the armrests.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum; real clinks of cups, plates and spoons; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.3 | "They're not." | Start: New image
@@ -75,21 +80,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Chief stops his fingers. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:02-0:03: He says it. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "They're not." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
+0:02-0:03: He says it. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "They're not." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
 0:03-0:10: He looks at the TV. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; his hands settle back on the armrests. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.4 | The juju dance | Start: New image
@@ -106,21 +115,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti grins. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist.
-0:01-0:04: She teases. IRETI (in a light-blue scrubs top) says: "They are. I saw them. They were doing… this." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
-0:04-0:10: She does a funny juju shoulder dance. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
+0:01-0:02: She teases. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "They are." IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks.
+0:02-0:03: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "I saw them." IRETI: voice: bright; the smile spreading, leaning toward the other person; the open hand keeps moving gently with her words.
+0:03-0:04: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "They were doing…" IRETI: voice: bright; the smile spreading, leaning toward the other person; the open hand keeps moving gently with her words.
+0:04-0:05: She does a funny juju shoulder dance. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "this." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:05-0:10: No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum; real clinks of cups, plates and spoons. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.5 | "A chicken in a generator." | Start: New image
@@ -137,22 +153,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: A tiny breath of a laugh escapes. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his hand rubbing his white beard slowly. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:01-0:03: He says it, gruff. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "That's not how you dance juju." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand comes down from the beard and lifts a little with his words. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
-0:03-0:06: CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "You look like a chicken in a generator." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
-0:06-0:10: His mouth twitches. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; his hands settle back on the armrests. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
+0:01-0:04: He says it, gruff. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "That's not how you dance juju." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand comes down from the beard and lifts a little with his words. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:04-0:06: CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "You look like a chicken in a generator." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand keeps moving gently with his words. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
+0:06-0:07: His mouth twitches. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a full smile that reaches the eyes, head tipping back.
+0:07-0:10: No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; his hands settle back on the armrests. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to CHIEF ADENUGA's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.6 | "Eleven times. I counted." | Start: New image
@@ -169,24 +190,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief watches the TV. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his hand rubbing his white beard slowly. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
-0:01-0:02: He speaks softly, remembering. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "1978." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand comes down from the beard and lifts a little with his words. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
-0:02-0:06: CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "I danced to that exact song with Abike, in her father's compound in Ibadan." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand keeps moving gently with his words. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
-0:06-0:08: CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "She stepped on my feet eleven times." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand keeps moving gently with his words. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
-0:08-0:09: CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "I counted." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a slow gentle touch of the hand, eyes shining.
+0:01-0:02: He speaks softly, remembering. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "1978." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand comes down from the beard and lifts a little with his words. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
+0:02-0:06: CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "I danced to that exact song with Abike, in her father's compound in Ibadan." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand keeps moving gently with his words. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
+0:06-0:08: CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "She stepped on my feet eleven times." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bright; the smile spreading, leaning toward the other person; the hand keeps moving gently with his words. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
+0:08-0:09: CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "I counted." IRETI silent, mouth shut. CHIEF ADENUGA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: a slow gentle touch of the hand, eyes shining.
 0:09-0:10: A small smile. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; his hands settle back on the armrests. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a two-shot; slowly moves in to CHIEF ADENUGA's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.7 | The farewell concert | Start: New image
@@ -203,23 +228,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti looks up. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist.
-0:01-0:04: She says it, hopeful. IRETI (in a light-blue scrubs top) says: "Sir, Commander Ajala is doing his farewell concert." IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks.
-0:04-0:05: IRETI (in a light-blue scrubs top) says: "This Saturday." IRETI: voice: bright; the smile spreading, leaning toward the other person; the open hand keeps moving gently with her words.
-0:05-0:06: IRETI (in a light-blue scrubs top) says: "At Civic Hall." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
-0:06-0:10: She waits. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
+0:01-0:05: She says it, hopeful. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Sir, Commander Ajala is doing his farewell concert." IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks.
+0:05-0:06: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "This Saturday." IRETI: voice: bright; the smile spreading, leaning toward the other person; the open hand keeps moving gently with her words.
+0:06-0:07: She waits. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "At Civic Hall." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:07-0:10: No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.8 | "Who will carry a cripple?" | Start: New image
@@ -236,22 +265,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief's face goes cold. No one speaks. CHIEF ADENUGA: jaw tight and working, eyes fixed hard on the other person; his hand rubbing his white beard slowly. IRETI: one slow deep breath in, the chin lifting; her hands folded in front of her.
-0:01-0:04: He says it bitterly. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "And who will carry a cripple to a concert?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: starts low and tight; leaning forward a little, brows pulling down; the hand comes down from the beard and lifts a little with his words. IRETI: steady eyes that do not blink away; one hand tucks a loose braid behind her ear, then comes back down.
-0:04-0:05: CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "You?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. IRETI: the jaw set, one small firm nod.
+0:01-0:04: He says it bitterly. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "And who will carry a cripple to a concert?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: starts low and tight; leaning forward a little, brows pulling down; the hand comes down from the beard and lifts a little with his words. IRETI: steady eyes that do not blink away; one hand tucks a loose braid behind her ear, then comes back down.
+0:04-0:05: CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "You?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. IRETI: the jaw set, one small firm nod.
 0:05-0:10: He looks away. No one speaks. CHIEF ADENUGA: chest heaving, breathing hard through the nose; his hands settle back on the armrests. IRETI: staying upright and still, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.9 | "Yes, sir. Me." | Start: New image
@@ -268,22 +301,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti meets his eyes. No one speaks. IRETI: one slow deep breath in, the chin lifting; her hands clasped at her waist.
-0:02-0:03: She says it simply. IRETI (in a light-blue scrubs top) says: "Yes, sir." IRETI: voice: steady; steady eyes that do not blink away; one hand opens gently, palm up, as she speaks.
-0:03-0:04: IRETI (in a light-blue scrubs top) says: "Me." IRETI: voice: firm and final on these words; the jaw set, one small firm nod.
-0:04-0:10: She doesn't look away. No one speaks. IRETI: staying upright and still, holding the look; the hands settle naturally and stay still.
+0:00-0:01: Ireti meets his eyes. No one speaks. IRETI: one slow deep breath in, the chin lifting; her hands clasped at her waist.
+0:01-0:02: She says it simply. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Yes, sir." IRETI: voice: steady; steady eyes that do not blink away; one hand opens gently, palm up, as she speaks.
+0:02-0:03: She doesn't look away. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Me." IRETI: voice: firm and final on these words; the jaw set, one small firm nod.
+0:03-0:06: No one speaks. IRETI: staying upright and still, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.10 | He stops himself | Start: New image
@@ -300,22 +337,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Chief scoffs. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his hand rubbing his white beard slowly. IRETI: eyes lowering, a slow; her hands folded in front of her.
-0:01-0:02: He speaks, then stops himself. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "With what money?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. IRETI: lips trembling, chin quivering.
-0:02-0:05: CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "Those tickets cost more than your father's…" IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; his hands settle back on the armrests. IRETI: eyes filling with tears, brows pulling up in the middle; the hands settle naturally and stay still.
+0:01-0:02: He speaks, then stops himself. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "With what money?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. IRETI: lips trembling, chin quivering.
+0:02-0:05: CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "Those tickets cost more than your father's…" IRETI silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; his hands settle back on the armrests. IRETI: eyes filling with tears, brows pulling up in the middle; the hands settle naturally and stay still.
 0:05-0:10: He looks away, ashamed. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person; the hands stay settled and still. IRETI: looking down, a shaky breath out; the hands stay settled and still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.11 | After-action: her eyes flicker | Start: New image
@@ -332,18 +373,19 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Ireti's smile stays. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:05-0:10: Her eyes flicker with hurt, then steady. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
+0:00-0:03: Ireti's smile stays. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
+0:03-0:06: Her eyes flicker with hurt, then steady. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
-POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Chief guarded, then softening; Ireti playful and warm. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the TV; Ireti kneels at his feet on the LEFT, massaging his legs. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti kneels massaging Chief's legs; the old concert plays on the TV.
 CAMERA: Static. Smooth and steady.
-SOUND: no speech; juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.12 | Civic Hall | Start: New image
@@ -358,17 +400,18 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:05: The crowd arrives, laughing and greeting. No one speaks.
-0:05-0:10: Muffled band music from inside. No one speaks.
-POSITIONS: Outside the concert hall at night. Nobody swaps sides; nobody looks into the camera.
+0:00-0:03: The crowd arrives, laughing and greeting. No one speaks.
+0:03-0:06: Muffled band music from inside. No one speaks.
+POSITIONS:  Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
 CAMERA: Slow pan. Smooth and steady.
-SOUND: no speech; juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night: warm neon and street lights, festive.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.13 | Up the ramp | Start: New image
@@ -386,21 +429,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Ireti pushes him up the ramp. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: a quick glance away, swallowing hard; his hand rubbing his white beard slowly.
-0:02-0:05: Chief grumbles. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "If anybody I know sees me here…" IRETI silent, mouth shut. IRETI: a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back.
+0:02-0:05: Chief grumbles. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "If anybody I know sees me here…" IRETI silent, mouth shut. IRETI: a full smile that reaches the eyes, head tipping back. CHIEF ADENUGA: voice: the voice shaking on these words; eyes wide, a small step back.
 0:05-0:10: They keep moving. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still. CHIEF ADENUGA: quick shallow breaths, glancing over the shoulder; his hands settle back on the armrests.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Ireti stands behind Chief's wheelchair pushing him up the ramp. Chief nervous and grumpy; Ireti excited. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti stands behind Chief's wheelchair pushing him up the ramp. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum; the real thud and shuffle of a body being pushed. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.14 | "Breaking news." | Start: New image
@@ -418,22 +465,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti smiles. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist.
-0:01-0:04: She teases. IRETI (in a light-blue scrubs top) says: "Then they'll see you enjoying yourself, sir." IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks.
-0:04-0:06: IRETI (in a light-blue scrubs top) says: "It'll be breaking news." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:01-0:04: She teases. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Then they'll see you enjoying yourself, sir." IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks.
+0:04-0:06: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "It'll be breaking news." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
 0:06-0:10: She pushes him inside. No one speaks. IRETI: still smiling, shaking the head happily.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Ireti stands behind Chief's wheelchair pushing him up the ramp. Chief nervous and grumpy; Ireti excited. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti stands behind Chief's wheelchair pushing him up the ramp. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum; the real thud and shuffle of a body being pushed; real clinks of cups, plates and spoons; wheelchair wheels rolling softly. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.15 | Commander Ajala spots him | Start: New image
@@ -453,23 +504,27 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): COMMANDER AJALA speaks English with a pure Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: COMMANDER AJALA looks straight at IRETI, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: The band stops; Ajala shades his eyes. No one speaks. COMMANDER AJALA: a smile beginning in the eyes, shoulders relaxing.
-0:02-0:03: He shouts into the microphone. COMMANDER AJALA (in a crisp cream suit) says: "Wait…" COMMANDER AJALA: voice: bright; the smile spreading, leaning toward the other person.
-0:03-0:04: COMMANDER AJALA (in a crisp cream suit) says: "wait!" COMMANDER AJALA: voice: bright; the smile spreading, leaning toward the other person.
-0:04-0:06: COMMANDER AJALA (in a crisp cream suit) says: "Is that Chief Babatunde Adenuga in the house?!" COMMANDER AJALA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:02-0:03: He shouts into the microphone. COMMANDER AJALA (in a crisp cream suit) says in his Nigerian accent: "Wait…" COMMANDER AJALA: voice: bright; the smile spreading, leaning toward the other person.
+0:03-0:04: COMMANDER AJALA (in a crisp cream suit) says in his Nigerian accent: "wait!" COMMANDER AJALA: voice: bright; the smile spreading, leaning toward the other person.
+0:04-0:06: COMMANDER AJALA (in a crisp cream suit) says in his Nigerian accent: "Is that Chief Babatunde Adenuga in the house?!" COMMANDER AJALA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
 0:06-0:10: A spotlight swings toward the crowd. No one speaks. COMMANDER AJALA: still smiling, shaking the head happily.
 WHO IS WHO: COMMANDER AJALA = the elderly man in a cream fedora and round dark sunglasses, wearing a crisp cream suit.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: On stage: Commander Ajala stands at the microphone. Joyful showman. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: On stage: Commander Ajala stands at the microphone. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
-VOICES: COMMANDER AJALA speaks with a pure Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Warm golden stage lights, festive.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.16 | Commander Ajala's dedication | Start: New image
@@ -486,23 +541,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): COMMANDER AJALA speaks English with a pure Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: COMMANDER AJALA looks straight at IRETI, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ajala leans into the microphone, pointing. No one speaks. COMMANDER AJALA: a smile beginning in the eyes, shoulders relaxing.
-0:01-0:02: He shouts it joyfully into the microphone, his whole body alive. COMMANDER AJALA (in a crisp cream suit) says: "Baba Abike!" COMMANDER AJALA: voice: bright; the smile spreading, leaning toward the other person.
-0:02-0:06: COMMANDER AJALA (in a crisp cream suit) says: "The man who danced to my first record before I had shoes!" COMMANDER AJALA: voice: bright; the smile spreading, leaning toward the other person.
-0:06-0:08: COMMANDER AJALA (in a crisp cream suit) says: "This one is for you, Chief!" COMMANDER AJALA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
-0:08-0:10: He laughs and lifts his gold guitar; the crowd cheers. No one speaks. COMMANDER AJALA: still smiling, shaking the head happily.
+0:01-0:02: He shouts it joyfully into the microphone, his whole body alive. COMMANDER AJALA (in a crisp cream suit) says in his Nigerian accent: "Baba Abike!" COMMANDER AJALA: voice: bright; the smile spreading, leaning toward the other person.
+0:02-0:07: COMMANDER AJALA (in a crisp cream suit) says in his Nigerian accent: "The man who danced to my first record before I had shoes!" COMMANDER AJALA: voice: bright; the smile spreading, leaning toward the other person.
+0:07-0:08: COMMANDER AJALA (in a crisp cream suit) says in his Nigerian accent: "This one is for you, Chief!" COMMANDER AJALA: voice: bright; the smile spreading, leaning toward the other person.
+0:08-0:09: He laughs and lifts his gold guitar; the crowd cheers. Still finishing the same line (do not repeat it). COMMANDER AJALA: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:09-0:10: No one speaks. COMMANDER AJALA: still smiling, shaking the head happily.
 WHO IS WHO: COMMANDER AJALA = the elderly man in a cream fedora and round dark sunglasses, wearing a crisp cream suit.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: On stage: Commander Ajala at the microphone, pointing into the crowd. Joyful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: On stage: Commander Ajala at the microphone, pointing into the crowd. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
-VOICES: COMMANDER AJALA speaks with a pure Yoruba-Nigerian accent. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static, then a slow push-in. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.16b | Chief in the spotlight | Start: New image
@@ -523,19 +583,21 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:04: The crowd turns toward Chief and cheers. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open; his fingers drumming slowly on the armrest. IRETI: a smile beginning in the eyes, shoulders relaxing.
-0:04-0:08: Chief's chin trembles; his eyes fill. No one speaks. CHIEF ADENUGA: leaning in a little, a small warm smile; the fingers stop and his hand grips the armrest. IRETI: the smile spreading, leaning toward the other person.
-0:08-0:10: Ireti squeezes his shoulder, smiling. No one speaks. CHIEF ADENUGA: a small warm smile, holding the look; the grip loosens and the hand rests on his knee. IRETI: still smiling, shaking the head happily.
+0:00-0:02: The crowd turns toward Chief and cheers. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open; his fingers drumming slowly on the armrest. IRETI: a smile beginning in the eyes, shoulders relaxing.
+0:02-0:05: Chief's chin trembles; his eyes fill. No one speaks. CHIEF ADENUGA: leaning in a little, a small warm smile; the fingers stop and his hand grips the armrest. IRETI: the smile spreading, leaning toward the other person.
+0:05-0:06: Ireti squeezes his shoulder, smiling. No one speaks. CHIEF ADENUGA: a small warm smile, holding the look; the grip loosens and the hand rests on his knee. IRETI: still smiling, shaking the head happily.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
-POSITIONS: In the crowd: Chief in his wheelchair in the CENTRE, Ireti standing behind him holding the handles, the crowd around them. Chief overwhelmed; Ireti joyful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: In the crowd: Chief in his wheelchair in the CENTRE, Ireti standing behind him holding the handles, the crowd around them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
 CAMERA: Slow push-in. Smooth and steady.
-SOUND: no speech; juju music from the TV; a concert crowd and brass band; a car engine hum; wheelchair wheels rolling softly. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:04: CHIEF ADENUGA becomes crying]
 The same image as shot 17.16b, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except CHIEF ADENUGA's expression: eyes turning red and glistening, tears gathering but not falling. CHIEF ADENUGA still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -543,18 +605,20 @@ The same image as shot 17.16b, with everything exactly the same (the same people
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:04 shows clearly (the eyes turning red and glistening), keep it and skip part B. If it does not, keep the clip above only up to 0:04, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (6 seconds)]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
 0:00-0:04: Chief's chin trembles; his eyes fill. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open; his fingers drumming slowly on the armrest. IRETI: a smile beginning in the eyes, shoulders relaxing.
 0:04-0:06: Ireti squeezes his shoulder, smiling. No one speaks. CHIEF ADENUGA: leaning in a little, a small warm smile; the fingers stop and his hand grips the armrest. IRETI: the smile spreading, leaning toward the other person.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
-POSITIONS: In the crowd: Chief in his wheelchair in the CENTRE, Ireti standing behind him holding the handles, the crowd around them. Chief overwhelmed; Ireti joyful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: In the crowd: Chief in his wheelchair in the CENTRE, Ireti standing behind him holding the handles, the crowd around them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
 CAMERA: Slow push-in. Smooth and steady.
-SOUND: no speech; juju music from the TV; a concert crowd and brass band; a car engine hum; wheelchair wheels rolling softly. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.17 | Dancing the wheelchair | Start: New image
@@ -571,18 +635,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:05: The band starts; Ireti rocks the wheelchair gently in rhythm, dancing around it. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his fingers drumming slowly on the armrest.
-0:05-0:10: The crowd joins in, dancing around them. No one speaks. IRETI: the smile spreading, leaning toward the other person. CHIEF ADENUGA: the smile spreading, leaning toward the other person; the fingers stop and his hand grips the armrest.
+0:00-0:03: The band starts; Ireti rocks the wheelchair gently in rhythm, dancing around it. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his fingers drumming slowly on the armrest.
+0:03-0:06: The crowd joins in, dancing around them. No one speaks. IRETI: the smile spreading, leaning toward the other person. CHIEF ADENUGA: the smile spreading, leaning toward the other person; the fingers stop and his hand grips the armrest.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom.
-POSITIONS: In the crowd: Chief in his wheelchair in the CENTRE, Ireti standing behind him holding the handles, the crowd around them. Chief overwhelmed; Ireti joyful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: In the crowd: Chief in his wheelchair in the CENTRE, Ireti standing behind him holding the handles, the crowd around them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
 CAMERA: Slow circling move. Smooth and steady.
-SOUND: no speech; juju music from the TV; a concert crowd and brass band; a car engine hum; wheelchair wheels rolling softly. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Warm golden stage lights, joyful.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.18 | The first real smile | Start: New image
@@ -599,19 +665,20 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
 ACTION, SECOND BY SECOND:
-0:00-0:04: Chief's mouth twitches. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his fingers drumming slowly on the armrest.
-0:04-0:08: It breaks into a wide smile, eyes wet. No one speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person; the fingers stop and his hand grips the armrest.
-0:08-0:10: He nods to the music. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; the grip loosens and the hand rests on his knee.
+0:00-0:02: Chief's mouth twitches. No one speaks. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his fingers drumming slowly on the armrest.
+0:02-0:05: It breaks into a wide smile, eyes wet. No one speaks. CHIEF ADENUGA: the smile spreading, leaning toward the other person; the fingers stop and his hand grips the armrest.
+0:05-0:06: He nods to the music. No one speaks. CHIEF ADENUGA: still smiling, shaking the head happily; the grip loosens and the hand rests on his knee.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom.
-POSITIONS: In the crowd: Chief in his wheelchair in the CENTRE, Ireti standing behind him holding the handles, the crowd around them. Chief overwhelmed; Ireti joyful. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: In the crowd: Chief in his wheelchair in the CENTRE, Ireti standing behind him holding the handles, the crowd around them. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
 CAMERA: Very slow push-in. Smooth and steady.
-SOUND: no speech; juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Warm golden stage lights, joyful.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.18x | Leaving the concert | Start: New image
@@ -630,18 +697,20 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:05: Ireti pushes the wheelchair out through the doors; people nod and clap. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his fingers drumming slowly on the armrest.
-0:05-0:10: They roll down the ramp toward a waiting car; Chief is still smiling. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: the smile spreading, leaning toward the other person; the fingers stop and his hand grips the armrest.
+0:00-0:03: Ireti pushes the wheelchair out through the doors; people nod and clap. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. CHIEF ADENUGA: a smile beginning in the eyes, shoulders relaxing; his fingers drumming slowly on the armrest.
+0:03-0:06: They roll down the ramp toward a waiting car; Chief is still smiling. No one speaks. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down. CHIEF ADENUGA: the smile spreading, leaning toward the other person; the fingers stop and his hand grips the armrest.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom.
-POSITIONS: Ireti walks behind the wheelchair, pushing it; Chief sits in it, facing forward. Both happy and glowing. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Ireti walks behind the wheelchair, pushing it; Chief sits in it, facing forward. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Concert night: Ireti wears her simple neat dress; Chief wears his royal-blue agbada and fila.
 CAMERA: Smooth tracking alongside them. Smooth and steady.
-SOUND: no speech; juju music from the TV; a concert crowd and brass band; a car engine hum; the real thud and shuffle of a body being pushed; real clapping; wheelchair wheels rolling softly; a real car engine and car doors. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night. The bedroom: warm lamps, TV glow. The concert: warm golden stage lights, joyful crowd, energy. The car: city lights sliding past, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.19 | The ticket stub | Start: New image
@@ -662,21 +731,25 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:03: Chief turns the stub over and reads it. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open. IRETI: one slow deep breath in, the chin lifting; her hands folded in front of her.
-0:03-0:06: He says it quietly. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "You paid for these yourself." IRETI silent, mouth shut. CHIEF ADENUGA: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining. IRETI: the jaw set, one small firm nod.
+0:03-0:06: He says it quietly. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "You paid for these yourself." IRETI silent, mouth shut. CHIEF ADENUGA: voice: almost a whisper on these words; eyes shining. IRETI: the jaw set, one small firm nod.
 0:06-0:10: He looks at her. No one speaks. CHIEF ADENUGA: a small warm smile, holding the look. IRETI: staying upright and still, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum; a real car engine and car doors. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night: city lights sliding across their faces, intimate.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.20 | "Yes, sir." | Start: New image
@@ -693,21 +766,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Ireti looks out the window. No one speaks. IRETI: one slow deep breath in, the chin lifting; her hands clasped at her waist.
-0:02-0:03: She answers. IRETI (in a light-blue scrubs top) says: "Yes, sir." IRETI: voice: firm and final on these words; the jaw set, one small firm nod.
+0:02-0:03: She answers. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Yes, sir." IRETI: voice: firm and final on these words; the jaw set, one small firm nod.
 0:03-0:10: She keeps looking out. No one speaks. IRETI: staying upright and still, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum; a real car engine and car doors. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night: city lights sliding across her face.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.21 | "Why?" | Start: New image
@@ -724,21 +801,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Chief studies her. No one speaks. CHIEF ADENUGA: the head tilting slightly, eyes narrowing in thought. IRETI: one slow deep breath in, the chin lifting; her hands folded in front of her.
-0:02-0:03: He asks. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "Why?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: lifting with the question; leaning forward, the hand coming down from the chin. IRETI: the jaw set, one small firm nod.
-0:03-0:10: He waits. No one speaks. CHIEF ADENUGA: waiting for the answer, the head still tilted. IRETI: staying upright and still, holding the look; the hands settle naturally and stay still.
+0:00-0:01: Chief studies her. No one speaks. CHIEF ADENUGA: the head tilting slightly, eyes narrowing in thought. IRETI: one slow deep breath in, the chin lifting; her hands folded in front of her.
+0:01-0:02: He asks. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "Why?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: lifting with the question; leaning forward, eyes fixed on the other person. IRETI: the jaw set, one small firm nod.
+0:02-0:06: He waits. No one speaks. CHIEF ADENUGA: waiting for the answer, the head still tilted. IRETI: staying upright and still, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum; a real car engine and car doors. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night: city lights sliding across his face.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.22 | "At that price, it was cheap." | Start: New image
@@ -755,22 +836,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti turns to him. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist.
-0:01-0:03: She says it simply, then shrugs. IRETI (in a light-blue scrubs top) says: "Because you smiled tonight, sir." IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks.
-0:03-0:06: IRETI (in a light-blue scrubs top) says: "At that price, it was cheap." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:01-0:03: She says it simply, then shrugs. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Because you smiled tonight, sir." IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks.
+0:03-0:06: IRETI (in a light-blue scrubs top) says in her Nigerian accent: "At that price, it was cheap." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
 0:06-0:10: She smiles. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night: city lights sliding across her face.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.23 | "What's your name again?" | Start: New image
@@ -787,21 +872,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Chief looks at her for a long moment. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
-0:02-0:04: He asks. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "What's your name again?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining. IRETI: a slow gentle touch of the hand, eyes shining.
+0:02-0:04: He asks. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "What's your name again?" IRETI silent, mouth shut. CHIEF ADENUGA: voice: almost a whisper on these words; eyes shining. IRETI: a slow gentle touch of the hand, eyes shining.
 0:04-0:10: He waits. No one speaks. CHIEF ADENUGA: a small warm smile, holding the look. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night: city lights sliding across his face.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.24 | "Twenty-three days" | Start: New image
@@ -818,21 +907,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:01: Ireti smiles. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist.
-0:01-0:05: She teases. IRETI (in a light-blue scrubs top) says: "Twenty-three days, sir, and you still don't know my name?" IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:01-0:05: She teases. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Twenty-three days, sir, and you still don't know my name?" IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
 0:05-0:10: She waits. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum; real clinks of cups, plates and spoons. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night: city lights sliding across her face.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.25 | "I'm asking now." | Start: New image
@@ -849,21 +942,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 10 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
 0:00-0:02: Chief looks at her. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
-0:02-0:03: He says it softly. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "I'm asking now." IRETI silent, mouth shut. CHIEF ADENUGA: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining. IRETI: a slow gentle touch of the hand, eyes shining.
-0:03-0:10: He waits. No one speaks. CHIEF ADENUGA: a small warm smile, holding the look. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
+0:02-0:03: He says it softly. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "I'm asking now." IRETI silent, mouth shut. CHIEF ADENUGA: voice: soft; leaning in a little, a small warm smile. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
+0:03-0:04: He waits. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. CHIEF ADENUGA: voice: almost a whisper on these words; eyes shining. IRETI: a slow gentle touch of the hand, eyes shining.
+0:04-0:10: No one speaks. CHIEF ADENUGA: a small warm smile, holding the look. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night: city lights sliding across his face.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.26 | "Ireti." | Start: New image
@@ -880,21 +978,25 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti looks at him. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist.
-0:02-0:03: She says her name. IRETI (in a light-blue scrubs top) says: "Ireti." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
-0:03-0:10: She smiles. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
+0:00-0:01: Ireti looks at him. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist.
+0:01-0:02: She says her name. IRETI (in a light-blue scrubs top) says in her Nigerian accent: "Ireti." IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
+0:02-0:06: She smiles. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
 WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
-VOICES: IRETI speaks with a pure Yoruba-Nigerian accent of a young Lagos woman. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night: city lights sliding across her face.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.27 | "Ireti. Hope." | Start: New image
@@ -911,22 +1013,26 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
+DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
 ACTION, SECOND BY SECOND:
-0:00-0:03: Chief turns to the window. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
-0:03-0:04: He says it very softly. CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "Ireti." IRETI silent, mouth shut. CHIEF ADENUGA: voice: soft; leaning in a little, a small warm smile. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
-0:04-0:06: CHIEF ADENUGA (in a grey kaftan in the bedroom) says: "Hope." IRETI silent, mouth shut. CHIEF ADENUGA: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining. IRETI: a slow gentle touch of the hand, eyes shining.
-0:06-0:10: He keeps looking out. No one speaks. CHIEF ADENUGA: a small warm smile, holding the look. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
+0:00-0:02: Chief turns to the window. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
+0:02-0:03: He says it very softly. CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "Ireti." IRETI silent, mouth shut. CHIEF ADENUGA: voice: soft; leaning in a little, a small warm smile. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
+0:03-0:04: CHIEF ADENUGA (in a grey kaftan in the bedroom) says in his Nigerian accent: "Hope." IRETI silent, mouth shut. CHIEF ADENUGA: voice: almost a whisper on these words; eyes shining. IRETI: a slow gentle touch of the hand, eyes shining.
+0:04-0:06: He keeps looking out. No one speaks. CHIEF ADENUGA: a small warm smile, holding the look. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
-VOICES: CHIEF ADENUGA speaks with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief. Genuinely Nigerian voices, never American or British; each voice stays the same in every clip.
+VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static over-the-shoulder shot. Smooth and steady.
-SOUND: the spoken words, clear, over juju music from the TV; a concert crowd and brass band; a car engine hum. No music.
+SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Night: city lights sliding across his face.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
 
 ======================================================================
 SHOT 17.28 | His hand on hers | Start: New image
@@ -943,15 +1049,17 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
+SET GROK TO 6 SECONDS.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 ACTION, SECOND BY SECOND:
-0:00-0:06: Chief's hand slowly moves and rests on top of hers. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
-0:06-0:10: Neither looks down; city lights slide across their hands. Slow fade. No one speaks. CHIEF ADENUGA: leaning in a little, a small warm smile. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
+0:00-0:04: Chief's hand slowly moves and rests on top of hers. No one speaks. CHIEF ADENUGA: soft eyes, the face relaxed and open. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
+0:04-0:06: Neither looks down; city lights slide across their hands. Slow fade. No one speaks. CHIEF ADENUGA: leaning in a little, a small warm smile. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
 WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan in the bedroom; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top and white trousers in the bedroom.
-POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Both stay seated. Quiet, tender, moved. Nobody swaps sides; nobody looks into the camera.
+POSITIONS: Back seat of the car at night: Chief sits on the RIGHT side of the back seat; Ireti sits on the LEFT side by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: In the car: Chief holds the concert ticket stub in his hand; Ireti's hands rest in her lap.
 CAMERA: Static, then fade. Smooth and steady.
-SOUND: no speech; juju music from the TV; a concert crowd and brass band; a car engine hum; a real car engine and car doors. No music.
+SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Night: city lights sliding across their hands.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
