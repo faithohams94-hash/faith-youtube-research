@@ -1475,7 +1475,7 @@ def change_image_flow(scn, s, ch):
 # CHATGPT MASTER-IMAGE METHOD (Scenes 12-32): the first shot at each place is the MASTER (full prompt);
 # every later shot at the same place is an EDIT of that master, so the set, light and layout never change.
 def loc_key(s):
-    if not s["who"] or re.search(r"phone screen|screen:|extreme close-up of .*phone", (s["title"] + " " + s["frame"]).lower()):
+    if not s["who"] or re.search(r"phone screen|screen:|extreme close-up of .*phone|is calling|caller name|close-up of .{0,20}phone (in|on)", (s["title"] + " " + s["frame"]).lower()):
         return None                                         # scenery and phone-screen inserts stand alone
     if s.get("split"):
         return "split:" + ",".join(sorted(s["who"]))
@@ -1495,6 +1495,7 @@ def loc_key(s):
 def _positions_only(blk):
     blk = re.sub(r"^ENTRANCE / EXIT SHOT:[^.]*\.\s*", "", blk or "")
     sents = re.split(r"(?<=\.)\s+", blk.strip())
+    sents = [x for x in sents if re.search(r"LEFT|RIGHT|CENTRE|stand|sit|kneel|behind|beside|door|bench|wheelchair|desk|bed|walk|table|stair|window|frame|bars|car|half", x) or len(x.split()) > 8]
     keep = [x for x in sents if not (";" in x and not re.search(r"LEFT|RIGHT|CENTRE|stand|sit|kneel|behind|beside|door|bench|wheelchair|desk|bed", x)) and not re.fullmatch(r"[A-Z][^.;]*\b(tense|warm|happy|sad|scared|hurt|steady|joy|breathless)\b[^.;]*\.", x)]
     return " ".join(keep)
 
@@ -1658,7 +1659,174 @@ def write_image_files(out_dir, scn, shots, start_images):
         ch = s.get("_change")
         if ch:
             lines.append(f"[IMAGE {n} - {_ts(ch['at'])}: change of reaction, {name(ch['who'])} becomes {ch['kind'].lower()}]\n(Upload IMAGE 1 of this shot, then paste this.)\n{change_image_flow(scn, s, ch)}\n")
-    (out_dir / f"Scene_{int(scn):02d}_IMAGES.txt").write_text(_safe("\n".join(lines)))
+    (out_dir / f"Scene_{int(scn):02d}_IMAGES.txt").write_text(_kids_ok(_safe("\n".join(lines))))
+
+# IMAGE FILES v2 (Scenes 17-32): a LOCK block from each place's master is repeated in EVERY picture of that place,
+# and every kind of shot gets its own labelled picture (wide talk, close talk, reaction, post-action reaction,
+# emotion change, body change, phone detail, entering, leaving).
+LOOK_V2 = ("LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. "
+           "Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, "
+           "softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. "
+           "All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.")
+BODY_RE = re.compile(r"\b(stands? up|rises|rising|jumps?|slams?|hands? (?:on|to) (?:his|her) head|drops? to (?:his|her) knees|falls? to (?:his|her) knees|kneels|collapses|recoils|steps? back|punch\w*|throws?|hugs?|hugging|turns? away|spins?|storms?|lunges?|grabs?|clutch\w*|covers? (?:his|her) (?:mouth|face)|hand flies|hands fly|buries (?:his|her) face|walks? out|walks? in|walks? away)\b", re.I)
+
+def _lock_block(scn, group, master):
+    people = []
+    for x in group:
+        for k in x["who"]:
+            if k not in people: people.append(k)
+    rows = []
+    for k in people:
+        d = re.sub(r"\s*\(voice only\)", "", flow_look(k, scn).split(": ", 1)[1])
+        rows.append(f"  - {name(k)}: {d}")
+    pos = _positions_only(master.get("_block"))
+    props = _flow_clean(master.get("_state") or "")
+    return ("THE SAME SCENE - copy this exactly in every picture of this place, never change it:\n"
+            f"  - PLACE: {_flow_clean(_setting_for(scn, master))}\n"
+            f"  - LIGHT: {_flow_clean(master.get('mood') or MOODS[scn])} The faces are always bright and clearly lit.\n"
+            "  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):\n" + "\n".join(rows) + "\n"
+            + (f"  - WHERE EVERYONE IS (left stays left, right stays right): {_flow_clean(pos)}\n" if pos else "")
+            + (f"  - PROPS AND LOOK CARRIED OVER: {props}\n" if props else ""))
+
+def _shot_kind(s):
+    t = (s["title"] + " " + s["scene"] + " " + s["frame"]).lower()
+    if not s["who"]: return "ESTABLISHING SHOT - the place before the action"
+    if re.search(r"phone screen|screen:|caller name|\bflyer\b|recording|photo on the phone|is calling", t): return "DETAIL SHOT - the phone, filling the frame, every letter readable"
+    if s["id"].endswith("x") or s["id"].endswith("w"):
+        if re.search(r"leav|walks out|exit|out through|back down|goes|drives off|pulls away", t): return "LEAVING THE SCENE"
+        return "ENTERING THE SCENE"
+    if s["id"].endswith("r"): return "REACTION SHOT - close on the listener"
+    if s.get("split"): return "PHONE CALL - split screen"
+    cov = s.get("_cover")
+    if cov in ("WIDE", "PUSH"): return "WIDE SHOT - both in the conversation"
+    if cov == "CLOSE": return "CLOSE SHOT - the speaker"
+    if cov == "OTS": return "OVER-THE-SHOULDER SHOT - the speaker"
+    if len(s["who"]) == 1:
+        return f"CLOSE SHOT - {name(s['who'][0])}" + (" speaking" if s["dialogue"] else "")
+    return "GROUP SHOT - everyone in the moment"
+
+def _people_rows(scn, s, who, phase=None, spk=(), doing=""):
+    rows, used = [], set()
+    for k in who:
+        if phase:
+            nm = arc_name(s, k)
+            parts = [p_ for p_ in _flow_clean(EMOTION_ARC[nm][phase.get(k, 'BUILD')][1]).split(", ") if p_ and not re.search(r"veins?", p_)]
+            if len(who) == 1: parts = [p_ for p_ in parts if not re.search(r"other person|touch", p_)]
+            holding = bool(re.search(r"\b" + re.escape(_short(k)) + r"\b[^.;]{0,40}\b(hold|holds|holding|carr)|each hold", ((s.get("_state") or "") + " " + s["frame"]).lower()))
+            if holding: parts = [p_ for p_ in parts if not re.search(r"\bhands?\b|finger|fist|\barm\b|touch|wiping|claps?", p_)]
+            shot_txt = " ".join([s["frame"], s["scene"]] + [x for _, x in s["timeline"]]).lower()
+            if not re.search(r"tears? (fall|roll|run|stream)|\bcr(y|ies|ying)\b|\bsob", shot_txt):
+                parts = [p_.replace("a tear falling down the cheek", "eyes glistening with tears") for p_ in parts]
+            face = f"{nm.lower()}, {PHASE_WORD[phase.get(k, 'BUILD')]}: " + (", ".join(parts) or "the feeling clear in the eyes")
+        else:
+            face = _flow_face(s, k)
+        st = _flow_state(s, k)
+        st = "; ".join(c for c in st.split("; ") if c and c not in used and not re.search(r"\bwears?\b", c.lower())); used.update(st.split("; "))
+        mouth = " Mouth open mid-word, speaking." if k in spk else (" Mouth closed." if phase else "")
+        rows.append(f"  - {name(k)}: {face}." + (f" {st[:1].upper() + st[1:]}." if st else "") + mouth)
+    return "\n".join(rows)
+
+def _picture(scn, s, lock, master, camera, who, rows, label, upload_master=True):
+    head = (f"(Upload the master picture of this place - shot {master['id']} - and the character sheets, then paste this.)\nEdit the master picture into this new picture. "
+            if upload_master else "Create one picture. ")
+    return (f"[{label}]\n{head}\n{lock}"
+            f"THIS PICTURE:\n  - CAMERA: {camera}\n  - IN THE PICTURE: {', '.join(name(k) for k in who) if who else 'the place only'}.\n"
+            f"  - FACES, BODIES AND HANDS:\n{rows}\n"
+            "Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.\n" + LOOK_V2 + "\n")
+
+def _kids_ok(txt):
+    """Pictures with the grandchildren: no 'all adults' line, a respectful family scene instead."""
+    out = []
+    for blk in txt.split("\n[PICTURE "):
+        if re.search(r"twin|grandchildren|children|young boys|two sons", blk, re.I):
+            blk = blk.replace("All people shown are adults.", "A warm, respectful family scene; the children are fully and normally dressed.")
+        out.append(blk)
+    return "\n[PICTURE ".join(out)
+
+def write_image_files_v2(out_dir, scn, shots, start_images):
+    lines = [f"SCENE {scn}: {SCENES[scn]['title']} - IMAGE PROMPTS ONLY (ChatGPT)",
+             "No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.",
+             "The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.",
+             "Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.\n"]
+    masters, groups, last_key, key_of = {}, {}, None, {}
+    for s in shots:                                          # group shots by place
+        key = loc_key(s)
+        if key == "INHERIT": key = last_key
+        if s["id"].endswith("r") and last_key: key = last_key
+        key_of[s["id"]] = key
+        if key:
+            groups.setdefault(key, []).append(s); masters.setdefault(key, s)
+        last_key = key or last_key
+    locks = {k: _lock_block(scn, g, masters[k]) for k, g in groups.items()}
+    for s in shots:
+        key = key_of[s["id"]]
+        lines.append("=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70)
+        kind = _shot_kind(s)
+        n = 1
+        def add(txt):
+            nonlocal n
+            lines.append(txt.replace("[", f"[PICTURE {n} - ", 1)); n += 1
+        if not key:                                          # a picture on its own
+            body = start_images[s["id"]]
+            if kind.startswith("DETAIL"):
+                body += ("\nThe phone screen fills most of the frame, straight on and perfectly sharp; the name and every word on the screen are clearly readable, spelled exactly as written. "
+                         "The hand holding it is natural with five fingers.")
+            add(f"[{kind}]\n{body}\n" + LOOK_V2 + "\n")
+            continue
+        master = masters[key]; lock = locks[key]
+        is_master = master is s
+        who = s["who"]
+        # 1) the shot itself (wide / close / OTS / reaction / call ...)
+        if s.get("_cover"):
+            S, P, cov = s["_speaker"], s["_partner"], s["_cover"]
+            cam = {"WIDE": f"wide two-shot: {name(S)} and {name(P)} both fully visible, faces in three-quarter view, looking at each other; {name(S)} is speaking.",
+                   "PUSH": f"two-shot: {name(S)} and {name(P)} both visible, faces in three-quarter view, looking at each other; {name(S)} is about to speak.",
+                   "CLOSE": f"close shot on {name(S)}'s face and shoulders while {she(S)} speaks, face in three-quarter view, eyes on {name(P)} just out of frame; the background is the same, just softer.",
+                   "OTS": f"over {name(P)}'s shoulder onto {name(S)}: the back of {name(P)}'s head soft in the foreground, {name(S)}'s face sharp in three-quarter view."}[cov]
+        else:
+            cam = _flow_clean(FRAMING_RE.sub("", s["frame"])) if not is_master else _flow_clean(s["frame"])
+        spk0 = [parse_owner(o)[1] for _, o, _ in s["dialogue"] if parse_owner(o)[0] == "on"][:1]
+        add(_picture(scn, s, lock, master, cam, who, _people_rows(scn, s, who, spk=spk0 if s.get('_cover') in ('CLOSE', 'OTS') else ()),
+                     f"{'MASTER - make this first. ' if is_master else ''}{kind}", upload_master=not is_master))
+        # 2) the other coverage of a conversation: the wide AND the close
+        S, P = s.get("_speaker"), s.get("_partner")
+        if S and P and P in who and s.get("_cover"):
+            if s["_cover"] in ("WIDE", "PUSH", "OTS"):
+                add(_picture(scn, s, lock, master, f"close shot on {name(S)}'s face and shoulders while {she(S)} speaks, face in three-quarter view, eyes on {name(P)} just out of frame; the background is the same, just softer.",
+                             [S], _people_rows(scn, s, [S], spk=[S]), f"CLOSE SHOT - {name(S)} speaking (for the close-up clip)"))
+            else:
+                add(_picture(scn, s, lock, master, f"wide two-shot: {name(S)} and {name(P)} both fully visible, faces in three-quarter view, looking at each other; {name(S)} is speaking.",
+                             [S, P], _people_rows(scn, s, [S, P], spk=[S]), "WIDE SHOT - both in the conversation (for the wide clip)"))
+        # 3) reactions and the post-action reaction, 4) body changes
+        seen = set()
+        for a, b, ph, spk, doing, words in keyframes(scn, s):
+            listeners = [k for k in who if k not in spk]
+            if spk and listeners and any(ph.get(k) == "PEAK" for k in listeners):
+                L_ = listeners[0]
+                add(_picture(scn, s, lock, master, f"close shot on {name(L_)}'s face and shoulders, three-quarter view, reacting while {name(spk[0])} speaks; the background is the same, just softer.",
+                             [L_], _people_rows(scn, s, [L_], ph, (), doing), f"REACTION DURING THE LINE - {name(L_)} at {_ts(a)}"))
+            elif ph and all(v == "AFTER" for v in ph.values()):
+                add(_picture(scn, s, lock, master, "the same framing as the shot, a moment later, everyone still in place.",
+                             who, _people_rows(scn, s, who, ph, (), doing), f"POST-ACTION REACTION - after the words, {_ts(a)}-{_ts(b)}"))
+            elif "PEAK" in ph.values():
+                add(_picture(scn, s, lock, master, "the same framing as the shot, at its strongest moment.",
+                             who, _people_rows(scn, s, who, ph, spk, doing), f"STRONGEST MOMENT - {_ts(a)}-{_ts(b)}"))
+            seen.add(a)
+        for t, act in s["timeline"]:
+            m = BODY_RE.search(act)
+            st_ = int(t.split("-")[0].split(":")[1])
+            if m and st_ >= 1 and kind not in ("ENTERING THE SCENE", "LEAVING THE SCENE", "DETAIL SHOT - the phone, filling the frame, every letter readable"):
+                add(_picture(scn, s, lock, master, f"wide enough to show the whole body movement clearly ({_flow_clean(act).rstrip('.')}).",
+                             who, _people_rows(scn, s, who), f"BODY CHANGE - {_ts(st_)}: {_flow_clean(act).rstrip('.')}"))
+                seen.add(st_)
+        # 5) a drastic change of emotion (eyes turning red, tears, shock, a laugh)
+        ch = s.get("_change")
+        if ch:
+            k = ch["who"]
+            face = change_image_flow(scn, s, ch).split("expression: ", 1)[-1].split(".")[0]
+            add(_picture(scn, s, lock, master, f"close shot on {name(k)}'s face and shoulders, three-quarter view; the background is the same, just softer.",
+                         [k], f"  - {name(k)}: {face}. The change is clearly visible in the eyes and face.", f"EMOTION CHANGE - {_ts(ch['at'])}: {name(k)} becomes {ch['kind'].lower()}"))
+    (out_dir / f"Scene_{int(scn):02d}_IMAGES.txt").write_text(_kids_ok(_safe("\n".join(lines))))
 
 def main():
     out = HERE / "final"; out.mkdir(exist_ok=True)
@@ -1731,7 +1899,7 @@ def main():
         (out / f"Scene_{int(scn):02d}.txt").write_text("".join(txt))
         if int(scn) >= 12:
             imgdir = HERE / "final_images"; imgdir.mkdir(exist_ok=True)
-            write_image_files(imgdir, scn, shots, start_images)
+            (write_image_files_v2 if int(scn) >= 17 else write_image_files)(imgdir, scn, shots, start_images)
         total += len(shots)
         print(f"scene {scn}: {len(shots)} shots")
     print("TOTAL", total)

@@ -27,18 +27,16 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 24.2 | Dr. Hassan is calling | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT: MASTER]
-MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+[IMAGE PROMPT - ChatGPT]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images and character sheets for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo.
+Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
 FRAMING: Close-up of Ireti's phone in her hand behind the gazebo, the screen lit up and ringing, the caller name "DR. HASSAN" in clear white letters.
 POSITIONS: Behind the gazebo: Ireti alone with her phone. Uneasy.
 PEOPLE:
 - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds her phone. Expression: calm, then curious.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere except the exact words written in this prompt.
-Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -140,7 +138,7 @@ SHOT 24.3r | On the call: IRETI reacts | Start: New image
 Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
 Change only:
 - CAMERA: Full-frame close-up of IRETI alone in her own place on the other end of the phone call (exactly the same place, light and clothes as her half of the split screen), the phone pressed to her ear, face clearly visible in three-quarter view, reacting to what DR. HASSAN BELLO just said..
-- POSITIONS: Only IRETI is in the frame, alone in her own place, holding the phone to her ear. No split screen in this shot.
+- POSITIONS: Only IRETI is in the frame, alone in her own place, holding the phone to her ear.
 - PEOPLE IN THE IMAGE: only IRETI.
 - EXPRESSIONS AND HANDS:
   - IRETI: shocked. Ireti holds her phone.
@@ -269,15 +267,18 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 24.6 | "Without ever touching him." | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT: EDIT of master shot 24.2]
-(Upload the image you made for shot 24.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Close-up of Ireti lowering the phone..
-- POSITIONS: Behind the gazebo: Ireti alone, the phone lowered. Horrified, then determined.
-- EXPRESSIONS AND HANDS:
-  - IRETI: shocked, then determined. Ireti holds her phone, lowered at her side.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[IMAGE PROMPT - ChatGPT: MASTER]
+MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images and character sheets for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo.
+FRAMING: Close-up of Ireti lowering the phone.
+POSITIONS: 
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds her phone, lowered at her side. Expression: shocked, then determined.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
@@ -300,12 +301,11 @@ END: everyone keeps moving and breathing naturally to the very last moment; no f
 SHOT 24.7 | Running to the house | Start: New image
 ======================================================================
 
-[IMAGE PROMPT - ChatGPT: EDIT of master shot 24.2]
-(Upload the image you made for shot 24.2, then paste this.)
+[IMAGE PROMPT - ChatGPT: EDIT of master shot 24.6]
+(Upload the image you made for shot 24.6, then paste this.)
 Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
 Change only:
 - CAMERA: Ireti running across the sunny lawn toward the house..
-- POSITIONS: Behind the gazebo: Ireti alone, the phone lowered. Horrified, then determined.
 - EXPRESSIONS AND HANDS:
   - IRETI: determined, worried. Ireti holds her phone, lowered at her side.
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.

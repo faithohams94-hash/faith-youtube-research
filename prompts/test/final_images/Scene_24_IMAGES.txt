@@ -1,86 +1,100 @@
 SCENE 24: The lab result | Mansion garden and gazebo · hot afternoon - IMAGE PROMPTS ONLY (ChatGPT)
-No video prompts in this file. Use one ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
-For each shot: make IMAGE 1 (the start picture), then the extra EDIT images for the moments when the face, body or hands change.
-Each image can be the first frame of its own clip in Grok later. Save each with its name, e.g. '16.8 image 2'.
+No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
+The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
+Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
 
 ======================================================================
 SHOT 24.1 | Monday chases a butterfly
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - ESTABLISHING SHOT - the place before the action]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
 FRAMING: A small fluffy brown puppy chasing a butterfly across a sunny lawn, the fountain behind.
 A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.2 | Dr. Hassan is calling
 ======================================================================
-[IMAGE 1 - start picture]
-MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
+[PICTURE 1 - DETAIL SHOT - the phone, filling the frame, every letter readable]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images and character sheets for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo.
+Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
 FRAMING: Close-up of Ireti's phone in her hand behind the gazebo, the screen lit up and ringing, the caller name "DR. HASSAN" in clear white letters.
 POSITIONS: Behind the gazebo: Ireti alone with her phone. Uneasy.
 PEOPLE:
 - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds her phone. Expression: calm, then curious.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere except the exact words written in this prompt.
-Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
-
-[IMAGE 2 - 0:04-0:07: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:07 in this moment (Ireti's thumb answers it):
-  - IRETI: determined, at the strongest moment. FACE AND BODY: the jaw set, one small firm nod. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (She lifts it smoothly to her ear):
-  - IRETI: determined, just after. FACE AND BODY: staying upright and still, holding the look. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+The phone screen fills most of the frame, straight on and perfectly sharp; the name and every word on the screen are clearly readable, spelled exactly as written. The hand holding it is natural with five fingers.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.2b | Dr. Hassan: "That tablet."
 ======================================================================
-[IMAGE 1 - start picture]
-MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images and character sheets for the people in this shot (IRETI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
-FORMAT: a split-screen image for a phone call: the frame is divided down the middle by a thin clean vertical line into two halves, two different places at the same moment, each with its own natural light.
-FRAMING: LEFT half: Ireti behind the vine-covered gazebo in the sunny garden, the phone at her ear, face visible, listening. RIGHT half: Dr. Hassan in his quiet hospital office in his white coat over a light blue shirt, sitting at his desk with a lab report in front of him, the phone at his ear, grave, speaking.
-POSITIONS: SPLIT SCREEN phone call: LEFT half Ireti standing behind the gazebo in the garden; RIGHT half Dr. Hassan sitting at his desk in his hospital office.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds her phone. Expression: shocked, very still.
-- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat. Expression: grave and serious.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
+[PICTURE 1 - MASTER - make this first. PHONE CALL - split screen]
+Create one picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN phone call: LEFT half Ireti standing behind the gazebo in the garden; RIGHT half Dr. Hassan sitting at his desk in his hospital office.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: LEFT half: Ireti behind the vine-covered gazebo in the sunny garden, the phone at her ear, face visible, listening. RIGHT half: Dr. Hassan in his quiet hospital office in his white coat over a light blue shirt, sitting at his desk with a lab report in front of him, the phone at his ear, grave, speaking.
+  - IN THE PICTURE: IRETI, DR. HASSAN BELLO.
+  - FACES, BODIES AND HANDS:
+  - IRETI: shocked, very still. Ireti holds her phone.
+  - DR. HASSAN BELLO: grave and serious.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:04-0:08: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:08 in this moment (He speaks gravely into the phone; Ireti listens, her face going still), while one of them is speaking:
-  - IRETI: shocked, at the strongest moment. FACE AND BODY: the breath stopping. HANDS: still holding what they were holding. Mouth closed.
-  - DR. HASSAN BELLO: determined, at the strongest moment. FACE AND BODY: the jaw set, one small firm nod, eyes not moving from the other person. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:04]
+(Upload the master picture of this place - shot 24.2b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN phone call: LEFT half Ireti standing behind the gazebo in the garden; RIGHT half Dr. Hassan sitting at his desk in his hospital office.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while DR. HASSAN BELLO speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: shocked, at the strongest moment: the breath stopping. Ireti holds her phone. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:08-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:08-0:10 in this moment (Ireti's breath stops):
-  - IRETI: shocked, just after. FACE AND BODY: a slow breath out, still staring. HANDS: still holding what they were holding. Mouth closed.
-  - DR. HASSAN BELLO: determined, just after. FACE AND BODY: staying upright and still, holding the look. HANDS: the free hand settles back at his side, the other hand holding the phone at the ear. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
+(Upload the master picture of this place - shot 24.2b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN phone call: LEFT half Ireti standing behind the gazebo in the garden; RIGHT half Dr. Hassan sitting at his desk in his hospital office.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI, DR. HASSAN BELLO.
+  - FACES, BODIES AND HANDS:
+  - IRETI: shocked, just after: a slow breath out, still staring. Ireti holds her phone. Mouth closed.
+  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.3 | Dr. Hassan: "And he'll fall."
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - DETAIL SHOT - the phone, filling the frame, every letter readable]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
@@ -92,48 +106,73 @@ PEOPLE:
 - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat. Expression: grave and serious.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:07-0:08: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:08 in this moment (He explains slowly; Ireti's hand rises to cover her mouth), while one of them is speaking:
-  - IRETI: shocked, at the strongest moment. FACE AND BODY: the breath stopping. HANDS: still holding what they were holding. Mouth closed.
-  - DR. HASSAN BELLO: determined, at the strongest moment. FACE AND BODY: the jaw set, one small firm nod, eyes not moving from the other person. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:08-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:08-0:10 in this moment (Ireti's eyes widen):
-  - IRETI: shocked, just after. FACE AND BODY: a slow breath out, still staring. HANDS: still holding what they were holding. Mouth closed.
-  - DR. HASSAN BELLO: determined, just after. FACE AND BODY: staying upright and still, holding the look. HANDS: the free hand settles back at his side, the other hand holding the phone at the ear. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+The phone screen fills most of the frame, straight on and perfectly sharp; the name and every word on the screen are clearly readable, spelled exactly as written. The hand holding it is natural with five fingers.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.3r | On the call: IRETI reacts
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 24.2b, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Full-frame close-up of IRETI alone in her own place on the other end of the phone call (exactly the same place, light and clothes as her half of the split screen), the phone pressed to her ear, face clearly visible in three-quarter view, reacting to what DR. HASSAN BELLO just said.
-- POSITIONS: Only IRETI is in the frame, alone in her own place, holding the phone to her ear. No split screen in this shot.
-- PEOPLE IN THE IMAGE: only IRETI.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - REACTION SHOT - close on the listener]
+(Upload the master picture of this place - shot 24.2b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN phone call: LEFT half Ireti standing behind the gazebo in the garden; RIGHT half Dr. Hassan sitting at his desk in his hospital office.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: Full-frame close-up of IRETI alone in her own place on the other end of the phone call (exactly the same place, light and clothes as her half of the split screen), the phone pressed to her ear, face clearly visible in three-quarter view, reacting to what DR. HASSAN BELLO just said.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
   - IRETI: shocked. Ireti holds her phone.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:02-0:05: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:02-0:05 in this moment (IRETI's face and body react: eyes widening, the breath stopping, the mouth falling slightly open, a hand rising to the mouth or chest, the whole body going still):
-  - IRETI: shocked, at the strongest moment. FACE AND BODY: the breath stopping. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:02-0:05]
+(Upload the master picture of this place - shot 24.2b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN phone call: LEFT half Ireti standing behind the gazebo in the garden; RIGHT half Dr. Hassan sitting at his desk in his hospital office.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: shocked, at the strongest moment: the breath stopping. Ireti holds her phone. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 3 - BODY CHANGE - 0:02: IRETI's face and body react: eyes widening, the breath stopping, the mouth falling slightly open, a hand rising to the mouth or chest, the whole body going still]
+(Upload the master picture of this place - shot 24.2b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN phone call: LEFT half Ireti standing behind the gazebo in the garden; RIGHT half Dr. Hassan sitting at his desk in his hospital office.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: wide enough to show the whole body movement clearly (IRETI's face and body react: eyes widening, the breath stopping, the mouth falling slightly open, a hand rising to the mouth or chest, the whole body going still).
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: shocked. Ireti holds her phone.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.4 | Ireti: "The stairs."
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - DETAIL SHOT - the phone, filling the frame, every letter readable]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
@@ -145,27 +184,13 @@ PEOPLE:
 - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat. Expression: grave and serious.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:02-0:04: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:02-0:04 in this moment (She whispers it), while one of them is speaking:
-  - IRETI: shocked, at the strongest moment. FACE AND BODY: the breath stopping. HANDS: still holding what they were holding. Mouth open mid-word, speaking.
-  - DR. HASSAN BELLO: determined, at the strongest moment. FACE AND BODY: the jaw set, one small firm nod, eyes not moving from the other person. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:04-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:10 in this moment (Dr. Hassan nods slowly, grim):
-  - IRETI: shocked, just after. FACE AND BODY: a slow breath out, still staring. HANDS: still holding what they were holding. Mouth closed.
-  - DR. HASSAN BELLO: determined, just after. FACE AND BODY: staying upright and still, holding the look. HANDS: the free hand settles back at his side, the other hand holding the phone at the ear. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+The phone screen fills most of the frame, straight on and perfectly sharp; the name and every word on the screen are clearly readable, spelled exactly as written. The hand holding it is natural with five fingers.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.5 | Dr. Hassan: "Tell Femi. Today."
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - DETAIL SHOT - the phone, filling the frame, every letter readable]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
@@ -177,27 +202,13 @@ PEOPLE:
 - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat. Expression: grave and serious, urgent.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:05-0:06: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:06 in this moment (He says it urgently; Ireti listens, pale), while one of them is speaking:
-  - IRETI: shocked, at the strongest moment. FACE AND BODY: the breath stopping. HANDS: still holding what they were holding. Mouth closed.
-  - DR. HASSAN BELLO: determined, at the strongest moment. FACE AND BODY: the jaw set, one small firm nod, eyes not moving from the other person. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:06-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:06-0:10 in this moment (Ireti nods, already turning toward the house):
-  - IRETI: shocked, just after. FACE AND BODY: a slow breath out, still staring. HANDS: still holding what they were holding. Mouth closed.
-  - DR. HASSAN BELLO: determined, just after. FACE AND BODY: staying upright and still, holding the look. HANDS: the free hand settles back at his side, the other hand holding the phone at the ear. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+The phone screen fills most of the frame, straight on and perfectly sharp; the name and every word on the screen are clearly readable, spelled exactly as written. The hand holding it is natural with five fingers.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.5b | After the call
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - DETAIL SHOT - the phone, filling the frame, every letter readable]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
@@ -209,86 +220,124 @@ PEOPLE:
 - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat. Expression: worried.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:04-0:07: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:07 in this moment (Dr. Hassan rubs his forehead, looking at the report):
-  - IRETI: shocked, at the strongest moment. FACE AND BODY: the breath stopping. HANDS: still holding what they were holding. Mouth closed.
-  - DR. HASSAN BELLO: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (Ireti stares toward the house, breathing fast):
-  - IRETI: shocked, just after. FACE AND BODY: a slow breath out, still staring. HANDS: still holding what they were holding. Mouth closed.
-  - DR. HASSAN BELLO: afraid, just after. FACE AND BODY: quick shallow breaths. HANDS: the free hand settles back at his side, the other hand holding the phone at the ear. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+The phone screen fills most of the frame, straight on and perfectly sharp; the name and every word on the screen are clearly readable, spelled exactly as written. The hand holding it is natural with five fingers.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.6 | "Without ever touching him."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 24.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Close-up of Ireti lowering the phone.
-- POSITIONS: Behind the gazebo: Ireti alone, the phone lowered. Horrified, then determined.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - MASTER - make this first. CLOSE SHOT - IRETI speaking]
+Create one picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone, lowered at her side.
+THIS PICTURE:
+  - CAMERA: Close-up of Ireti lowering the phone.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
   - IRETI: shocked, then determined. Ireti holds her phone, lowered at her side.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:01-0:06: the strongest moment]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:01-0:06 in this moment (She whispers), while one of them is speaking:
-  - IRETI: shocked, at the strongest moment. FACE AND BODY: the breath stopping. HANDS: still holding what they were holding. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:01-0:06]
+(Upload the master picture of this place - shot 24.6 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone, lowered at her side.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: shocked, at the strongest moment: the breath stopping. Ireti holds her phone, lowered at her side. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:06-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:06-0:10 in this moment (She turns and starts running):
-  - IRETI: shocked, just after. FACE AND BODY: a slow breath out, still staring. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:06-0:10]
+(Upload the master picture of this place - shot 24.6 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone, lowered at her side.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: shocked, just after: a slow breath out, still staring. Ireti holds her phone, lowered at her side. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.7 | Running to the house
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 24.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Ireti running across the sunny lawn toward the house.
-- POSITIONS: Behind the gazebo: Ireti alone, the phone lowered. Horrified, then determined.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - CLOSE SHOT - IRETI]
+(Upload the master picture of this place - shot 24.6 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone, lowered at her side.
+THIS PICTURE:
+  - CAMERA: Ireti running across the sunny lawn toward the house.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
   - IRETI: determined, worried. Ireti holds her phone, lowered at her side.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 24.8 | Her bag on the floor
 ======================================================================
-[IMAGE 1 - start picture]
-MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images and character sheets for the people in this shot (FEMI, AUNTY RONKE, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: A hot afternoon at the mansion. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
-FRAMING: From the doorway: the bright grand hall with Femi, Ronke and two security men standing around Ireti's faded nylon bag lying open on the marble floor; Ireti in the foreground.
-POSITIONS: The grand hall: Femi, Ronke and two security men stand in a group on the RIGHT around Ireti's open bag on the floor; Ireti stands in the doorway on the LEFT.
-PEOPLE:
-- FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie. Expression: cold and hurt.
-- AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar. Expression: cold and satisfied.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds her phone, lowered at her side. Expression: out of breath, worried.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
+[PICTURE 1 - MASTER - make this first. GROUP SHOT - everyone in the moment]
+Create one picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand in a group on the RIGHT around Ireti's open bag on the floor; Ireti stands in the doorway on the LEFT.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone, lowered at her side.
+THIS PICTURE:
+  - CAMERA: From the doorway: the bright grand hall with Femi, Ronke and two security men standing around Ireti's faded nylon bag lying open on the marble floor; Ireti in the foreground.
+  - IN THE PICTURE: FEMI, AUNTY RONKE, IRETI.
+  - FACES, BODIES AND HANDS:
+  - FEMI: cold and hurt.
+  - AUNTY RONKE: cold and satisfied.
+  - IRETI: out of breath, worried. Ireti holds her phone, lowered at her side.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:04-0:10: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:10 in this moment (Everyone turns to look at her. Silence. Slow fade):
-  - FEMI: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:04-0:10]
+(Upload the master picture of this place - shot 24.8 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: A hot afternoon at the mansion. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
+  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand in a group on the RIGHT around Ireti's open bag on the floor; Ireti stands in the doorway on the LEFT.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone, lowered at her side.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: FEMI, AUNTY RONKE, IRETI.
+  - FACES, BODIES AND HANDS:
+  - FEMI: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
+  - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
+  - IRETI: afraid, at the strongest moment: eyes wide, a small step back. Ireti holds her phone, lowered at her side. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.

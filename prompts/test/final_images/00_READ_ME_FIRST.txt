@@ -21,3 +21,20 @@ HOW TO USE THEM
      change of face and every hand movement can get its own clip, cut together in CapCut.
   6. Credits: you don't have to animate every extra image. Use them for the key emotional moments,
      and as a check that the face and hands look right.
+
+SCENES 17-32: THE NEW, LOCKED FORMAT
+=====================================================================
+1. THE MASTER: the first picture of each place says "MASTER - make this first". It is the full normal prompt:
+   THE SAME SCENE (place, light, every person with their exact clothes, where everyone stands, the props) + THIS PICTURE.
+2. EVERY OTHER PICTURE OF THAT PLACE repeats the same THE SAME SCENE block word for word, then THIS PICTURE
+   (camera, who is in it, faces, bodies, hands). Upload the master picture + the character sheets, then paste.
+   Because the same block is pasted every time, ChatGPT keeps the same place, light, clothes and sides.
+3. LOOK in every picture: cinematic, photorealistic, faces bright, clearly lit and accurate.
+4. EVERY KIND OF SHOT HAS ITS OWN LABELLED PICTURE:
+   - WIDE SHOT: both people in the conversation           - CLOSE SHOT: the person speaking
+   - REACTION DURING THE LINE: the listener's face          - POST-ACTION REACTION: everyone just after
+   - STRONGEST MOMENT: the peak of the line                 - EMOTION CHANGE: eyes turning red, tears, shock, a laugh
+   - BODY CHANGE: standing up, covering the face, collapsing, stepping back, turning away, jumping
+   - DETAIL SHOT: the phone filling the frame, the caller's name or message clearly readable
+   - ENTERING THE SCENE / LEAVING THE SCENE                 - ESTABLISHING SHOT: the place before the action
+5. Every face in Scenes 15-32 was checked by hand against the script.

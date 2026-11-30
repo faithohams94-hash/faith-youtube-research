@@ -1,22 +1,23 @@
 SCENE 18: The blue tablet | Mansion kitchen, medicine cabinet and pantry · after midnight - IMAGE PROMPTS ONLY (ChatGPT)
-No video prompts in this file. Use one ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
-For each shot: make IMAGE 1 (the start picture), then the extra EDIT images for the moments when the face, body or hands change.
-Each image can be the first frame of its own clip in Grok later. Save each with its name, e.g. '16.8 image 2'.
+No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
+The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
+Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
 
 ======================================================================
 SHOT 18.1 | The dark kitchen
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - ESTABLISHING SHOT - the place before the action]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
 FRAMING: A large mansion kitchen at night, only one small light over the sink, shadows everywhere.
 A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.1x | Into the dark kitchen
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - ENTERING THE SCENE]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
@@ -26,255 +27,597 @@ PEOPLE:
 - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds the hospital discharge papers. Expression: nervous and careful.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:04-0:08: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:08 in this moment (She walks carefully across the dark kitchen to the light over the sink):
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:08-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:08-0:10 in this moment (She stops under the light and unfolds the papers):
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.2 | The prescription list
 ======================================================================
-[IMAGE 1 - start picture]
-MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images and character sheets for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
-FRAMING: Close shot of Ireti under the sink light reading hospital discharge papers, her finger running down a printed list.
-POSITIONS: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Tense, secretive.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds the hospital discharge papers. Expression: worried, a small frown.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
+[PICTURE 1 - MASTER - make this first. CLOSE SHOT - IRETI]
+Create one picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: Close shot of Ireti under the sink light reading hospital discharge papers, her finger running down a printed list.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: worried, a small frown. Ireti holds the hospital discharge papers.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:05-0:08: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:08 in this moment (She stops and frowns: no blue tablet):
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:05-0:08]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, at the strongest moment: eyes wide, a small step back. Ireti holds the hospital discharge papers. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:08-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:08-0:10 in this moment (She looks up at the locked medicine cabinet):
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. Ireti holds the hospital discharge papers. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.3 | The key on the nail
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Ireti opening the pantry door and finding a small key hanging on a nail inside, her face visible in the dim light.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - CLOSE SHOT - IRETI]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: Ireti opening the pantry door and finding a small key hanging on a nail inside, her face visible in the dim light.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
   - IRETI: nervous and careful. Ireti holds the hospital discharge papers.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:04-0:06: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:06 in this moment (She glances behind her):
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:04-0:06]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, at the strongest moment: eyes wide, a small step back. Ireti holds the hospital discharge papers. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:06-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:06-0:10 in this moment (She unlocks the cabinet slowly):
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:06-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. Ireti holds the hospital discharge papers. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.4 | The brown bottle
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Close-up inside the cabinet: an unlabelled brown bottle full of small blue tablets in Ireti's hand.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - CLOSE SHOT - IRETI]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: inside the cabinet: an unlabelled brown bottle full of small blue tablets in Ireti's hand.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
   - IRETI: nervous and focused. One small blue tablet is now hidden in the pocket of Ireti's scrubs.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:05-0:10: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:10 in this moment (She slips it into her scrubs pocket and closes the bottle):
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:05-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, at the strongest moment: eyes wide, a small step back, a trembling hand pressing to the chest. One small blue tablet is now hidden in the pocket of Ireti's scrubs. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.5 | "What are you looking for?"
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: the same wide two-shot, AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other.
-- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-- PEOPLE IN THE IMAGE: only AUNTY RONKE, IRETI.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - WIDE SHOT - both in the conversation]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: wide two-shot: AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other; AUNTY RONKE is speaking.
+  - IN THE PICTURE: AUNTY RONKE, IRETI.
+  - FACES, BODIES AND HANDS:
   - AUNTY RONKE: cold and suspicious.
   - IRETI: startled and nervous. The blue tablet stays hidden in Ireti's scrubs pocket.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:01-0:03: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:01-0:03 in this moment (She asks coldly), while one of them is speaking:
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth open mid-word, speaking.
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - AUNTY RONKE speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on AUNTY RONKE's face and shoulders while she speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold and suspicious. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:03-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:10 in this moment (Ireti spins around):
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile, hands folding calmly, looking down at the other person. HANDS: the hands settle naturally and stay still. Mouth closed.
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:01]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while AUNTY RONKE speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, at the strongest moment: eyes wide, a small step back, a trembling hand pressing to the chest. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:03-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: AUNTY RONKE, IRETI.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
+  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 5 - BODY CHANGE - 0:03: Ireti spins around]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: wide enough to show the whole body movement clearly (Ireti spins around).
+  - IN THE PICTURE: AUNTY RONKE, IRETI.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold and suspicious.
+  - IRETI: startled and nervous. The blue tablet stays hidden in Ireti's scrubs pocket.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.6 | "Cotton wool."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: the camera moved behind AUNTY RONKE's shoulder: the back of AUNTY RONKE's head and shoulder soft in the foreground, IRETI in sharp focus facing AUNTY RONKE, face in three-quarter view.
-- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-- PEOPLE IN THE IMAGE: only IRETI, AUNTY RONKE.
-- EXPRESSIONS AND HANDS:
-  - IRETI: calm on the outside, nervous underneath. The blue tablet stays hidden in Ireti's scrubs pocket.
+[PICTURE 1 - OVER-THE-SHOULDER SHOT - the speaker]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: over AUNTY RONKE's shoulder onto IRETI: the back of AUNTY RONKE's head soft in the foreground, IRETI's face sharp in three-quarter view.
+  - IN THE PICTURE: IRETI, AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - IRETI: calm on the outside, nervous underneath. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth open mid-word, speaking.
   - AUNTY RONKE: cold and suspicious.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:02-0:04: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:02-0:04 in this moment (She answers calmly), while one of them is speaking:
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth open mid-word, speaking.
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: calm on the outside, nervous underneath. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:04-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:10 in this moment (She holds still):
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. Mouth closed.
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile, hands folding calmly, looking down at the other person. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:02]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on AUNTY RONKE's face and shoulders, three-quarter view, reacting while IRETI speaks; the background is the same, just softer.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI, AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth closed.
+  - AUNTY RONKE: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.7 | "Not in my cabinet."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: the same wide two-shot, AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other.
-- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-- PEOPLE IN THE IMAGE: only AUNTY RONKE, IRETI.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - WIDE SHOT - both in the conversation]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: wide two-shot: AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other; AUNTY RONKE is speaking.
+  - IN THE PICTURE: AUNTY RONKE, IRETI.
+  - FACES, BODIES AND HANDS:
   - AUNTY RONKE: cold and suspicious.
   - IRETI: nervous. The blue tablet stays hidden in Ireti's scrubs pocket.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:03-0:05: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:05 in this moment (She says it coldly), while one of them is speaking:
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth open mid-word, speaking.
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - AUNTY RONKE speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on AUNTY RONKE's face and shoulders while she speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold and suspicious. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:05-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:10 in this moment (She stares at the cabinet):
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile, hands folding calmly. HANDS: the hands settle naturally and stay still. Mouth closed.
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:03]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while AUNTY RONKE speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, at the strongest moment: eyes wide, a small step back, a trembling hand pressing to the chest. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: AUNTY RONKE, IRETI.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
+  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.8 | "Still learning the house."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: the camera moved behind AUNTY RONKE's shoulder: the back of AUNTY RONKE's head and shoulder soft in the foreground, IRETI in sharp focus facing AUNTY RONKE, face in three-quarter view.
-- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-- PEOPLE IN THE IMAGE: only IRETI, AUNTY RONKE.
-- EXPRESSIONS AND HANDS:
-  - IRETI: polite, nervous, eyes lowered. The blue tablet stays hidden in Ireti's scrubs pocket.
+[PICTURE 1 - OVER-THE-SHOULDER SHOT - the speaker]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: over AUNTY RONKE's shoulder onto IRETI: the back of AUNTY RONKE's head soft in the foreground, IRETI's face sharp in three-quarter view.
+  - IN THE PICTURE: IRETI, AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - IRETI: polite, nervous, eyes lowered. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth open mid-word, speaking.
   - AUNTY RONKE: cold.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:02-0:04: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:02-0:04 in this moment (She apologises), while one of them is speaking:
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth open mid-word, speaking.
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: polite, nervous, eyes lowered. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:04-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:10 in this moment (She waits):
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. HANDS: the hands settle naturally and stay still. Mouth closed.
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile, hands folding calmly, looking down at the other person. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:02]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on AUNTY RONKE's face and shoulders, three-quarter view, reacting while IRETI speaks; the background is the same, just softer.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI, AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth closed.
+  - AUNTY RONKE: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.9 | "Learn faster."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: the same wide two-shot, AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other.
-- POSITIONS: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing.
-- PEOPLE IN THE IMAGE: only AUNTY RONKE, IRETI.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - WIDE SHOT - both in the conversation]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: wide two-shot: AUNTY RONKE and IRETI both fully visible, faces in three-quarter view, looking at each other; AUNTY RONKE is speaking.
+  - IN THE PICTURE: AUNTY RONKE, IRETI.
+  - FACES, BODIES AND HANDS:
   - AUNTY RONKE: cold, a thin smile.
   - IRETI: nervous. The blue tablet stays hidden in Ireti's scrubs pocket.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:02-0:03: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:02-0:03 in this moment (She says it), while one of them is speaking:
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth open mid-word, speaking.
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - AUNTY RONKE speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on AUNTY RONKE's face and shoulders while she speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, a thin smile. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:03-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:10 in this moment (She watches Ireti leave):
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile, hands folding calmly, looking down at the other person. HANDS: the hands settle naturally and stay still. Mouth closed.
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:02]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while AUNTY RONKE speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: afraid, at the strongest moment: eyes wide, a small step back, a trembling hand pressing to the chest. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:03-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: AUNTY RONKE, IRETI.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
+  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. The blue tablet stays hidden in Ireti's scrubs pocket. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.9x | Ireti walks past Ronke
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - LEAVING THE SCENE]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
@@ -285,55 +628,72 @@ PEOPLE:
 - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. The medicine cabinet stands open behind Ronke. Expression: cold and suspicious.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:03-0:07: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:07 in this moment (She walks past her and out through the doorway, calm on the outside):
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (Ronke stares after her, then turns slowly toward the open medicine cabinet):
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths. HANDS: the hands settle naturally and stay still. Mouth closed.
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile, hands folding calmly. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.10 | One is missing
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Ronke alone at the cabinet counting the blue tablets in the brown bottle with her finger.
-- POSITIONS: Ronke alone at the cabinet, then in the dark pantry on the phone. Cold, worried, plotting.
-- PEOPLE IN THE IMAGE: only AUNTY RONKE.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - CLOSE SHOT - AUNTY RONKE]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: Ronke alone at the cabinet counting the blue tablets in the brown bottle with her finger.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
   - AUNTY RONKE: cold, then worried. Ronke holds the brown bottle of blue tablets.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:05-0:07: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:07 in this moment (She stops and counts again):
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:05-0:07]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Ronke holds the brown bottle of blue tablets. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (Her face changes: one is missing. She locks the cabinet):
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, just after: a small cold smile. Ronke holds the brown bottle of blue tablets. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.10x | The phone screen: "LEKAN B."
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - DETAIL SHOT - the phone, filling the frame, every letter readable]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the person in this shot (AUNTY RONKE) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
@@ -343,73 +703,125 @@ PEOPLE:
 - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap. Ronke holds her phone. Expression: cold and secretive.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere except the exact words written in this prompt.
-
-[IMAGE 2 - 0:04-0:07: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:07 in this moment (She presses call; the screen shows it calling):
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (She lifts the phone toward her ear):
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+The phone screen fills most of the frame, straight on and perfectly sharp; the name and every word on the screen are clearly readable, spelled exactly as written. The hand holding it is natural with five fingers.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.11 | The call to "LEKAN B."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: In the dim pantry among sacks of rice: Ronke whispering into her phone.
-- POSITIONS: Ronke alone at the cabinet, then in the dark pantry on the phone. Cold, worried, plotting.
-- PEOPLE IN THE IMAGE: only AUNTY RONKE.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - CLOSE SHOT - AUNTY RONKE speaking]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: In the dim pantry among sacks of rice: Ronke whispering into her phone.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
   - AUNTY RONKE: worried and secretive. Ronke holds the brown bottle of blue tablets.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:07-0:09: the strongest moment]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:09 in this moment (She whispers urgently), while one of them is speaking:
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. HANDS: still holding what they were holding. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:07-0:09]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Ronke holds the brown bottle of blue tablets. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:09-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:09-0:10 in this moment (She listens):
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:09-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, just after: a small cold smile. Ronke holds the brown bottle of blue tablets. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 18.12 | "I'll handle her."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 18.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Close-up of Ronke, cold, phone to her ear.
-- POSITIONS: Ronke alone at the cabinet, then in the dark pantry on the phone. Cold, worried, plotting.
-- PEOPLE IN THE IMAGE: only AUNTY RONKE.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - CLOSE SHOT - AUNTY RONKE speaking]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: Ronke, cold, phone to her ear.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
   - AUNTY RONKE: cold. Ronke holds the brown bottle of blue tablets.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:01-0:05: the strongest moment]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:01-0:05 in this moment (She whispers), while one of them is speaking:
-  - AUNTY RONKE: cold, at the strongest moment. FACE AND BODY: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. HANDS: still holding what they were holding. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:01-0:05]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Ronke holds the brown bottle of blue tablets. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (She hangs up and looks up toward Chief's room. Slow fade):
-  - AUNTY RONKE: cold, just after. FACE AND BODY: a small cold smile. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
+(Upload the master picture of this place - shot 18.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion kitchen after midnight: one small light over the sink, the rest in deep shadow, a big fridge humming, a locked wooden medicine cabinet on the wall, a pantry door with a key hanging on a nail inside it. The pantry: shelves and sacks of rice, very dim.
+  - LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a long dark nightgown, black head wrap
+  - WHERE EVERYONE IS (left stays left, right stays right): The dark kitchen: Ireti alone at the medicine cabinet and pantry.
+  - PROPS AND LOOK CARRIED OVER: Ireti holds the hospital discharge papers.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: AUNTY RONKE.
+  - FACES, BODIES AND HANDS:
+  - AUNTY RONKE: cold, just after: a small cold smile. Ronke holds the brown bottle of blue tablets. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.

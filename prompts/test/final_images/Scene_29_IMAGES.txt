@@ -1,491 +1,1118 @@
 SCENE 29: Seven steps | Mansion rehab room · night, rain - IMAGE PROMPTS ONLY (ChatGPT)
-No video prompts in this file. Use one ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
-For each shot: make IMAGE 1 (the start picture), then the extra EDIT images for the moments when the face, body or hands change.
-Each image can be the first frame of its own clip in Grok later. Save each with its name, e.g. '16.8 image 2'.
+No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
+The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
+Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
 
 ======================================================================
 SHOT 29.1 | Every light on
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - ESTABLISHING SHOT - the place before the action]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
 FRAMING: The mansion at night in the rain with every window lit.
 A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.1x | Into the rehab room
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - ENTERING THE SCENE]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, CHIEF ADENUGA) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
 FRAMING: The rehab room at night: Ireti switching on the lights and pushing Chief in his wheelchair in through the door toward the parallel bars, rain on the dark windows.
 POSITIONS: Ireti walks behind the wheelchair, pushing it; Chief sits in it.
 PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Expression: calm and determined, steady eyes, chin lifted.
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating. Expression: worried and uneasy, brows drawn together, lips pressed tight.
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Expression: determined, focused.
+- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating. Expression: nervous but determined.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:03-0:08: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:08 in this moment (She pushes Chief in through the door toward the parallel bars):
-  - IRETI: determined, at the strongest moment. FACE AND BODY: the jaw set, one small firm nod, eyes not moving from the other person. Mouth closed.
-  - CHIEF ADENUGA: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:08-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:08-0:10 in this moment (She stops the wheelchair at the end of the bars; Chief looks at them, jaw set):
-  - IRETI: determined, just after. FACE AND BODY: staying upright and still, holding the look. HANDS: the hands settle naturally and stay still. Mouth closed.
-  - CHIEF ADENUGA: afraid, just after. FACE AND BODY: quick shallow breaths. HANDS: his hands settle back on the armrests. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.2 | "No frame tonight."
 ======================================================================
-[IMAGE 1 - start picture]
-MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images and character sheets for the people in this shot (CHIEF ADENUGA, IRETI, DR. HASSAN BELLO) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
-FRAMING: Wide shot down the parallel bars: Chief gripping the bars at one end, sweat on his face; Ireti at the far end with her arms open; Dr. Hassan and a physiotherapist beside the bars; the physiotherapist.
-POSITIONS: Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti. Tense, hopeful, then overjoyed.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating. Expression: stern and angry, jaw tight, eyes hard.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Expression: stern and angry, jaw tight, eyes hard.
-- DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt. Expression: stern and angry, jaw tight, eyes hard.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
+[PICTURE 1 - MASTER - make this first. GROUP SHOT - everyone in the moment]
+Create one picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: Wide shot down the parallel bars: Chief gripping the bars at one end, sweat on his face; Ireti at the far end with her arms open; Dr. Hassan and a physiotherapist beside the bars; the physiotherapist.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI, DR. HASSAN BELLO.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: nervous but determined, sweating.
+  - IRETI: hopeful and encouraging.
+  - DR. HASSAN BELLO: hopeful, watching closely.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:04-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:10 in this moment (Chief grips the bars, breathing hard):
-  - CHIEF ADENUGA: angry, just after. FACE AND BODY: chest heaving, breathing hard through the nose, eyes still hard. HANDS: still holding what they were holding. Mouth closed.
-  - IRETI: angry, just after. FACE AND BODY: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. HANDS: the hands settle naturally and stay still. Mouth closed.
-  - DR. HASSAN BELLO: angry, just after. FACE AND BODY: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - POST-ACTION REACTION - after the words, 0:04-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI, DR. HASSAN BELLO.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: afraid, just after: quick shallow breaths, glancing over the shoulder. Mouth closed.
+  - IRETI: curious, just after: waiting for the answer, the head still tilted. Mouth closed.
+  - DR. HASSAN BELLO: curious, just after: waiting for the answer, the head still tilted. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.3 | "I'm firing all of you."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: the same wide two-shot, CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other.
-- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
-- EXPRESSIONS AND HANDS:
-  - CHIEF ADENUGA: worried and uneasy, brows drawn together, lips pressed tight.
-  - IRETI: worried and uneasy, brows drawn together, lips pressed tight.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - WIDE SHOT - both in the conversation]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: wide two-shot: CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other; CHIEF ADENUGA is speaking.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: determined, sweating, joking through fear.
+  - IRETI: hopeful, smiling.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:01-0:04: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:01-0:04 in this moment (He says it through gritted teeth), while one of them is speaking:
-  - CHIEF ADENUGA: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back. HANDS: still holding what they were holding. Mouth open mid-word, speaking.
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: determined, sweating, joking through fear. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:04-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:10 in this moment (He tightens his grip):
-  - CHIEF ADENUGA: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. HANDS: still holding what they were holding. Mouth closed.
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:01]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while CHIEF ADENUGA speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: afraid, just after: quick shallow breaths, glancing over the shoulder. Mouth closed.
+  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.4 | "I'm the one you'll fall on."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Ireti at the far end of the bars, arms open.
-- PEOPLE IN THE IMAGE: only IRETI.
-- EXPRESSIONS AND HANDS:
-  - IRETI: at the start of the moment, the feeling just beginning: gentle and warm.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - CLOSE SHOT - IRETI speaking]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: Ireti at the far end of the bars, arms open.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: gentle and encouraging, eyes glistening.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:04-0:05: the strongest moment]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:05 in this moment (She says it softly), while one of them is speaking:
-  - IRETI: tender, at the strongest moment. FACE AND BODY: eyes shining. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:04-0:05]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: tender, at the strongest moment: eyes shining. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:05-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:10 in this moment (She waits, eyes shining):
-  - IRETI: tender, just after. FACE AND BODY: a small warm smile, holding the look, a gentle breath out. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:05-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: tender, just after: a small warm smile, holding the look, a gentle breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 4 - 0:05: change of reaction, IRETI becomes crying]
-(Upload IMAGE 1 of this shot, then paste this.)
-The same image as shot 29.4, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except IRETI's expression: eyes turning red and glistening, tears gathering but not falling. IRETI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
+[PICTURE 4 - EMOTION CHANGE - 0:05: IRETI becomes crying]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: eyes turning red and glistening, tears gathering but not falling. The change is clearly visible in the eyes and face.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.5 | He stands
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Low-angle shot of Chief pushing himself up on the bars, legs shaking.
-- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
-- EXPRESSIONS AND HANDS:
-  - CHIEF ADENUGA: calm and determined, steady eyes, chin lifted.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - CLOSE SHOT - CHIEF ADENUGA]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: Chief pushing himself up on the bars, legs shaking.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: determined, straining.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:05-0:08: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:08 in this moment (He STANDS, fully upright, trembling):
-  - CHIEF ADENUGA: determined, at the strongest moment. FACE AND BODY: the jaw set, one small firm nod. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:05-0:08]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: determined, at the strongest moment: the jaw set, one small firm nod. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:08-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:08-0:10 in this moment (The puppy barks wildly):
-  - CHIEF ADENUGA: determined, just after. FACE AND BODY: staying upright and still, holding the look. HANDS: his hands settle back on the armrests. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: determined, just after: staying upright and still, holding the look. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.6 | After-action: they see him stand
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Ireti at the far end of the bars with her hands over her mouth, eyes filling; Dr. Hassan behind her gripping the physiotherapist's arm.
-- PEOPLE IN THE IMAGE: only IRETI, DR. HASSAN BELLO.
-- EXPRESSIONS AND HANDS:
-  - IRETI: crying softly, tears on the cheeks, eyes red.
-  - DR. HASSAN BELLO: crying softly, tears on the cheeks, eyes red.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - GROUP SHOT - everyone in the moment]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: Ireti at the far end of the bars with her hands over her mouth, eyes filling; Dr. Hassan behind her gripping the physiotherapist's arm.
+  - IN THE PICTURE: IRETI, DR. HASSAN BELLO.
+  - FACES, BODIES AND HANDS:
+  - IRETI: overjoyed, eyes filling with tears.
+  - DR. HASSAN BELLO: stunned and happy.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:05-0:10: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:10 in this moment (Dr. Hassan tightens his grip on the physio's arm):
-  - IRETI: crying, at the strongest moment. FACE AND BODY: the face crumpling, shoulders shaking, a hand covering the mouth. Mouth closed.
-  - DR. HASSAN BELLO: crying, at the strongest moment. FACE AND BODY: the face crumpling, shoulders shaking. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:05-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI, DR. HASSAN BELLO.
+  - FACES, BODIES AND HANDS:
+  - IRETI: crying, at the strongest moment: the face crumpling, shoulders shaking, a hand covering the mouth. Mouth closed.
+  - DR. HASSAN BELLO: shocked, at the strongest moment: a hand rising slowly to the mouth or chest, the breath stopping. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.7 | "One step, sir."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Close-up of Ireti, whispering.
-- PEOPLE IN THE IMAGE: only IRETI.
-- EXPRESSIONS AND HANDS:
-  - IRETI: calm and natural.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - CLOSE SHOT - IRETI speaking]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: Ireti, whispering.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: gentle and encouraging.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:04-0:05: the strongest moment]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:05 in this moment (She whispers), while one of them is speaking:
-  - IRETI: calm, at the strongest moment. FACE AND BODY: one open hand gesture, eyes steady. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:04-0:05]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: tender, at the strongest moment: eyes shining. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:05-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:10 in this moment (She holds out her hands):
-  - IRETI: calm, just after. FACE AND BODY: the hand settling, natural breathing. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:05-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: tender, just after: a small warm smile, holding the look, a gentle breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.8 | The first steps
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Side tracking shot of Chief between the bars, facing forward with his face in profile, his right foot sliding forward.
-- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
-- EXPRESSIONS AND HANDS:
-  - CHIEF ADENUGA: at the start of the moment, the feeling just beginning: crying softly.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - CLOSE SHOT - CHIEF ADENUGA]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: Side tracking shot of Chief between the bars, facing forward with his face in profile, his right foot sliding forward.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: determined, crying.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:03-0:06: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:06 in this moment (Then the left):
-  - CHIEF ADENUGA: crying, at the strongest moment. FACE AND BODY: the face crumpling, shoulders shaking, a hand covering the mouth. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:03-0:06]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: crying, at the strongest moment: the face crumpling, shoulders shaking, a hand covering the mouth. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:06-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:06-0:10 in this moment (Three. Four. He is crying):
-  - CHIEF ADENUGA: crying, just after. FACE AND BODY: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. HANDS: his hands settle back on the armrests. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:06-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 4 - 0:06: change of reaction, CHIEF ADENUGA becomes crying]
-(Upload IMAGE 1 of this shot, then paste this.)
-The same image as shot 29.8, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except CHIEF ADENUGA's expression: eyes now red and glistening with tears. CHIEF ADENUGA still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
+[PICTURE 4 - EMOTION CHANGE - 0:06: CHIEF ADENUGA becomes crying]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders, three-quarter view; the background is the same, just softer.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: eyes now red and glistening with tears. The change is clearly visible in the eyes and face.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.9 | Five, six… seven
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Chief near the end of the bars, knees wobbling, lunging forward into Ireti's arms, both faces visible.
-- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
-- EXPRESSIONS AND HANDS:
-  - CHIEF ADENUGA: smiling warmly, eyes bright, eyes still red and wet from crying a moment ago.
-  - IRETI: smiling warmly, eyes bright.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - GROUP SHOT - everyone in the moment]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: Chief near the end of the bars, knees wobbling, lunging forward into Ireti's arms, both faces visible.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: determined, crying with joy.
+  - IRETI: laughing and crying with joy.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:04-0:07: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:07 in this moment (On seven, his knees buckle and he lunges forward):
-  - CHIEF ADENUGA: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-  - IRETI: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:04-0:07]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: crying, at the strongest moment: the face crumpling, shoulders shaking, a hand covering the mouth. Mouth closed.
+  - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (Ireti catches and holds him up; both laughing and sobbing):
-  - CHIEF ADENUGA: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: his hands settle back on the armrests. Mouth closed.
-  - IRETI: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Mouth closed.
+  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - BODY CHANGE - 0:04: On seven, his knees buckle and he lunges forward]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: wide enough to show the whole body movement clearly (On seven, his knees buckle and he lunges forward).
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: determined, crying with joy.
+  - IRETI: laughing and crying with joy.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.10 | "Seven."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: the camera moved behind IRETI's shoulder: the back of IRETI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing IRETI, face in three-quarter view.
-- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
-- EXPRESSIONS AND HANDS:
-  - CHIEF ADENUGA: at the start of the moment, the feeling just beginning: smiling warmly.
-  - IRETI: smiling warmly, eyes bright.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - OVER-THE-SHOULDER SHOT - the speaker]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: over IRETI's shoulder onto CHIEF ADENUGA: the back of IRETI's head soft in the foreground, CHIEF ADENUGA's face sharp in three-quarter view.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: laughing through tears, out of breath. Mouth open mid-word, speaking.
+  - IRETI: laughing through tears.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:02-0:03: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:02-0:03 in this moment (He says it), while one of them is speaking:
-  - CHIEF ADENUGA: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back. HANDS: still holding what they were holding. Mouth open mid-word, speaking.
-  - IRETI: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: laughing through tears, out of breath. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:03-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:10 in this moment (He laughs through tears):
-  - CHIEF ADENUGA: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: still holding what they were holding. Mouth closed.
-  - IRETI: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:02]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while CHIEF ADENUGA speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 4 - 0:03: change of reaction, CHIEF ADENUGA becomes crying]
-(Upload IMAGE 1 of this shot, then paste this.)
-The same image as shot 29.10, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except CHIEF ADENUGA's expression: eyes red and wet with happy tears, smiling through them. CHIEF ADENUGA still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:03-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 5 - EMOTION CHANGE - 0:03: CHIEF ADENUGA becomes crying]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders, three-quarter view; the background is the same, just softer.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: eyes red and wet with happy tears, smiling through them. The change is clearly visible in the eyes and face.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.11 | "Seven steps!"
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: the same wide two-shot, IRETI and CHIEF ADENUGA both fully visible, faces in three-quarter view, looking at each other.
-- PEOPLE IN THE IMAGE: only IRETI, CHIEF ADENUGA.
-- EXPRESSIONS AND HANDS:
-  - IRETI: crying softly, tears on the cheeks.
-  - CHIEF ADENUGA: crying softly, tears on the cheeks, eyes still red and wet from crying a moment ago.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - WIDE SHOT - both in the conversation]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: wide two-shot: IRETI and CHIEF ADENUGA both fully visible, faces in three-quarter view, looking at each other; IRETI is speaking.
+  - IN THE PICTURE: IRETI, CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - IRETI: laughing, crying with joy.
+  - CHIEF ADENUGA: laughing through tears.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:01-0:03: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:01-0:03 in this moment (She shouts with joy), while one of them is speaking:
-  - IRETI: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back. HANDS: still holding what they were holding. Mouth open mid-word, speaking.
-  - CHIEF ADENUGA: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: laughing, crying with joy. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:03-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:10 in this moment (She holds him tight):
-  - IRETI: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: still holding what they were holding. Mouth closed.
-  - CHIEF ADENUGA: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: his hands settle back on the armrests. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:01]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders, three-quarter view, reacting while IRETI speaks; the background is the same, just softer.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:03-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI, CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.12 | "Don't tell Femi."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: the camera moved behind IRETI's shoulder: the back of IRETI's head and shoulder soft in the foreground, CHIEF ADENUGA in sharp focus facing IRETI, face in three-quarter view.
-- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
-- EXPRESSIONS AND HANDS:
-  - CHIEF ADENUGA: smiling warmly, eyes bright.
-  - IRETI: smiling warmly, eyes bright.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - OVER-THE-SHOULDER SHOT - the speaker]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: over IRETI's shoulder onto CHIEF ADENUGA: the back of IRETI's head soft in the foreground, CHIEF ADENUGA's face sharp in three-quarter view.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: smiling slyly, playful. Mouth open mid-word, speaking.
+  - IRETI: surprised, smiling.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:02-0:03: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:02-0:03 in this moment (He says it), while one of them is speaking:
-  - CHIEF ADENUGA: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth open mid-word, speaking.
-  - IRETI: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: smiling slyly, playful. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:03-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:10 in this moment (He smiles slyly):
-  - CHIEF ADENUGA: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: his hands settle back on the armrests. Mouth closed.
-  - IRETI: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:02]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while CHIEF ADENUGA speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:03-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.13 | "Sir?!"
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Close-up of Ireti pulling back, surprised.
-- PEOPLE IN THE IMAGE: only IRETI.
-- EXPRESSIONS AND HANDS:
-  - IRETI: curious, head slightly tilted.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - CLOSE SHOT - IRETI speaking]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: Ireti pulling back, surprised.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: surprised.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:02-0:03: the strongest moment]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:02-0:03 in this moment (She exclaims), while one of them is speaking:
-  - IRETI: curious, at the strongest moment. FACE AND BODY: leaning forward, the hand coming down from the chin. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:02-0:03]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: curious, at the strongest moment: leaning forward, the hand coming down from the chin. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:03-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:10 in this moment (She stares at him):
-  - IRETI: curious, just after. FACE AND BODY: waiting for the answer, the head still tilted. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:03-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: curious, just after: waiting for the answer, the head still tilted. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.14 | "I'm allowed one drama."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: a two-shot of CHIEF ADENUGA and IRETI, both faces in three-quarter view, looking at each other.
-- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
-- EXPRESSIONS AND HANDS:
-  - CHIEF ADENUGA: smiling warmly, eyes bright.
-  - IRETI: smiling warmly, eyes bright.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - WIDE SHOT - both in the conversation]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: two-shot: CHIEF ADENUGA and IRETI both visible, faces in three-quarter view, looking at each other; CHIEF ADENUGA is about to speak.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: grinning, playful.
+  - IRETI: laughing.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:01-0:04: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:01-0:04 in this moment (He says it playfully), while one of them is speaking:
-  - CHIEF ADENUGA: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth open mid-word, speaking.
-  - IRETI: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: grinning, playful. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:08-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:08-0:10 in this moment (He winks):
-  - CHIEF ADENUGA: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: his hands settle back on the armrests. Mouth closed.
-  - IRETI: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:01]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while CHIEF ADENUGA speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:08-0:10]
+(Upload the master picture of this place - shot 29.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt
+  - WHERE EVERYONE IS (left stays left, right stays right): Rehab room: the parallel bars run across the frame; Chief stands at the LEFT end gripping the bars; Ireti stands at the RIGHT end with her arms open; Dr. Hassan and the physiotherapist stand beside the bars in the middle background. Chief walks from LEFT to RIGHT toward Ireti.
+  - PROPS AND LOOK CARRIED OVER: Chief wears a white sleeveless sports top and grey track trousers, sweat pouring down his face.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.15 | Dayo is calling
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Close-up of Ireti's phone on the rehab mat, the screen lit up and ringing with an incoming video call, the caller name "DAYO — INDIA" in clear white letters.
-- POSITIONS: Ireti kneeling on the mat at the RIGHT end of the bars with her phone. Breathless.
-- PEOPLE IN THE IMAGE: only IRETI.
-- EXPRESSIONS AND HANDS:
-  - IRETI: shocked, eyes wide, lips slightly parted. Ireti holds her phone.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
-
-[IMAGE 2 - 0:04-0:07: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:07 in this moment (Ireti's hand grabs it):
-  - IRETI: shocked, at the strongest moment. FACE AND BODY: the breath stopping. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (She answers and holds it up in front of her face):
-  - IRETI: shocked, just after. FACE AND BODY: a slow breath out, still staring. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 1 - DETAIL SHOT - the phone, filling the frame, every letter readable]
+A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
+Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
+SETTING: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+FRAMING: Close-up of Ireti's phone on the rehab mat, the screen lit up and ringing with an incoming video call, the caller name "DAYO — INDIA" in clear white letters.
+POSITIONS: Ireti kneeling on the mat at the RIGHT end of the bars with her phone. Breathless.
+PEOPLE:
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds her phone. Expression: surprised, hopeful.
+Nobody looks into the camera; people look at each other or at what they are doing.
+LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere except the exact words written in this prompt.
+The phone screen fills most of the frame, straight on and perfectly sharp; the name and every word on the screen are clearly readable, spelled exactly as written. The hand holding it is natural with five fingers.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.15b | Dayo: "She'll LIVE!"
 ======================================================================
-[IMAGE 1 - start picture]
-MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images and character sheets for the people in this shot (IRETI, DAYO) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
-FORMAT: a split-screen image for a phone call: the frame is divided down the middle by a thin clean vertical line into two halves, two different places at the same moment, each with its own natural light.
-FRAMING: LEFT half: Ireti kneeling on the rehab mat at night, holding the phone up in front of her face on a video call, face visible, breathless. RIGHT half: Dayo in a bright hospital corridor in India, holding his phone up on the video call, crying with joy, speaking.
-POSITIONS: SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India.
-PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds her phone. Expression: crying softly, tears on the cheeks, eyes red.
-- DAYO: a slim young man with a low haircut, wearing a plain grey T-shirt and jeans. Expression: crying softly, tears on the cheeks.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
+[PICTURE 1 - MASTER - make this first. PHONE CALL - split screen]
+Create one picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DAYO: a slim young man with a low haircut, wearing a plain grey T-shirt and jeans
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India.
+  - PROPS AND LOOK CARRIED OVER: Chief is sweating in his vest; Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: LEFT half: Ireti kneeling on the rehab mat at night, holding the phone up in front of her face on a video call, face visible, breathless. RIGHT half: Dayo in a bright hospital corridor in India, holding his phone up on the video call, crying with joy, speaking.
+  - IN THE PICTURE: IRETI, DAYO.
+  - FACES, BODIES AND HANDS:
+  - IRETI: overjoyed, crying with joy. Ireti holds her phone.
+  - DAYO: laughing through tears, overjoyed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:07-0:08: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:08 in this moment (He shouts the news; Ireti's hand flies to her mouth), while one of them is speaking:
-  - IRETI: crying, at the strongest moment. FACE AND BODY: the face crumpling, shoulders shaking. HANDS: still holding what they were holding. Mouth closed.
-  - DAYO: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:07]
+(Upload the master picture of this place - shot 29.15b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DAYO: a slim young man with a low haircut, wearing a plain grey T-shirt and jeans
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India.
+  - PROPS AND LOOK CARRIED OVER: Chief is sweating in his vest; Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while DAYO speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: crying, at the strongest moment: the face crumpling, shoulders shaking. Ireti holds her phone. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:08-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:08-0:10 in this moment (Ireti breaks into sobs of joy):
-  - IRETI: crying, just after. FACE AND BODY: a long shaky breath, eyes red and swollen. HANDS: still holding what they were holding. Mouth closed.
-  - DAYO: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: the free hand settles back at his side, the other hand holding the phone at the ear. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
+(Upload the master picture of this place - shot 29.15b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DAYO: a slim young man with a low haircut, wearing a plain grey T-shirt and jeans
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India.
+  - PROPS AND LOOK CARRIED OVER: Chief is sweating in his vest; Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI, DAYO.
+  - FACES, BODIES AND HANDS:
+  - IRETI: crying, just after: a long shaky breath, eyes red and swollen. Ireti holds her phone. Mouth closed.
+  - DAYO: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 4 - BODY CHANGE - 0:01: He shouts the news; Ireti's hand flies to her mouth]
+(Upload the master picture of this place - shot 29.15b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DAYO: a slim young man with a low haircut, wearing a plain grey T-shirt and jeans
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India.
+  - PROPS AND LOOK CARRIED OVER: Chief is sweating in his vest; Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: wide enough to show the whole body movement clearly (He shouts the news; Ireti's hand flies to her mouth).
+  - IN THE PICTURE: IRETI, DAYO.
+  - FACES, BODIES AND HANDS:
+  - IRETI: overjoyed, crying with joy. Ireti holds her phone.
+  - DAYO: laughing through tears, overjoyed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.15c | After the call
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - DETAIL SHOT - the phone, filling the frame, every letter readable]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the people in this shot (IRETI, DAYO) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
@@ -493,38 +1120,54 @@ FORMAT: a split-screen image for a phone call: the frame is divided down the mid
 FRAMING: Same split screen: LEFT half Ireti collapsed on the mat, sobbing with joy, holding the phone to her chest; RIGHT half Dayo hugging a nurse in the corridor, laughing and crying.
 POSITIONS: SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India. Pure joy.
 PEOPLE:
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds her phone. Expression: smiling warmly, eyes bright.
-- DAYO: a slim young man with a low haircut, wearing a plain grey T-shirt and jeans. Expression: laughing.
+- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers. Ireti holds her phone. Expression: crying with joy.
+- DAYO: a slim young man with a low haircut, wearing a plain grey T-shirt and jeans. Expression: laughing, crying with joy.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:05-0:10: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:10 in this moment (Dayo hugs a nurse, laughing and crying):
-  - IRETI: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back. HANDS: still holding what they were holding. Mouth closed.
-  - DAYO: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+The phone screen fills most of the frame, straight on and perfectly sharp; the name and every word on the screen are clearly readable, spelled exactly as written. The hand holding it is natural with five fingers.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 29.16 | Nine steps
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 29.15b, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Chief, still holding the bars, taking wobbly steps toward Ireti's phone on the mat, smiling through tears.
-- POSITIONS: Ireti on the mat at the RIGHT end holding her phone; Chief still holding the bars, coming toward her from the LEFT.
-- PEOPLE IN THE IMAGE: only CHIEF ADENUGA, IRETI.
-- EXPRESSIONS AND HANDS:
-  - CHIEF ADENUGA: smiling. Chief is sweating in his vest.
-  - IRETI: smiling. Ireti holds her phone.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+[PICTURE 1 - GROUP SHOT - everyone in the moment]
+(Upload the master picture of this place - shot 29.15b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DAYO: a slim young man with a low haircut, wearing a plain grey T-shirt and jeans
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India.
+  - PROPS AND LOOK CARRIED OVER: Chief is sweating in his vest; Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: Chief, still holding the bars, taking wobbly steps toward Ireti's phone on the mat, smiling through tears.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: smiling through tears. Chief is sweating in his vest.
+  - IRETI: crying with joy. Ireti holds her phone.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:06-0:10: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:06-0:10 in this moment (Nine steps; he smiles through tears. Slow fade):
-  - CHIEF ADENUGA: crying, at the strongest moment. FACE AND BODY: the face crumpling, shoulders shaking. HANDS: still holding what they were holding. Mouth closed.
-  - IRETI: crying, at the strongest moment. FACE AND BODY: the face crumpling, shoulders shaking. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:06-0:10]
+(Upload the master picture of this place - shot 29.15b - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The mansion at night with every light on and rain on the glass. The rehab room: long parallel bars, mats, warm practical lights, rain streaking the big window, the brown puppy on a mat.
+  - LIGHT: Night, rain on the glass, every light in the house on. Triumphant and tearful. Warm practical lights in the rehab room, rain streaks on the window, faces glowing with sweat and tears. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
+  - DAYO: a slim young man with a low haircut, wearing a plain grey T-shirt and jeans
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a white sleeveless sports top and grey track trousers, sweating
+  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN video call: LEFT half Ireti kneeling on the rehab mat; RIGHT half Dayo in a hospital corridor in India.
+  - PROPS AND LOOK CARRIED OVER: Chief is sweating in his vest; Ireti holds her phone.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Chief is sweating in his vest. Mouth closed.
+  - IRETI: crying, at the strongest moment: the face crumpling, shoulders shaking. Ireti holds her phone. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.

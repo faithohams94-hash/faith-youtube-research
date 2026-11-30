@@ -1,22 +1,23 @@
 SCENE 21: The first face | Private hospital recovery room · sunrise - IMAGE PROMPTS ONLY (ChatGPT)
-No video prompts in this file. Use one ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
-For each shot: make IMAGE 1 (the start picture), then the extra EDIT images for the moments when the face, body or hands change.
-Each image can be the first frame of its own clip in Grok later. Save each with its name, e.g. '16.8 image 2'.
+No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
+The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
+Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
 
 ======================================================================
 SHOT 21.0s | The hospital at sunrise
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - ESTABLISHING SHOT - the place before the action]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
 FRAMING: A modern private hospital in Lagos at sunrise: the glass entrance, an ambulance parked at the bay, a security man by the door, nurses in uniform walking in for the morning shift.
 A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 21.0w | Waiting outside the theatre
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - ENTERING THE SCENE]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
@@ -26,35 +27,23 @@ PEOPLE:
 - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes. Ireti's hair is messy and there are dark circles under her eyes. Expression: worried and tired.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:04-0:07: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:07 in this moment (A nurse walks past; Ireti looks up hopefully, then down again):
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (She presses her clasped hands to her lips, praying silently):
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 21.1 | The light switches off
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - ESTABLISHING SHOT - the place before the action]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
 FRAMING: A hospital corridor at sunrise, a red light glowing above an operating theatre door.
 A scenery shot of the place itself, full of real detail and atmosphere; any people are small background figures.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 21.1x | The surgeon nods
 ======================================================================
-[IMAGE 1 - start picture]
+[PICTURE 1 - ENTERING THE SCENE]
 A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
 Use my uploaded character images for the person in this shot (IRETI) and keep their faces, hairstyles and builds the same as in those images.
 SETTING: The private hospital at sunrise. A corridor with a lit sign above the operating theatre door (no readable text). A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
@@ -64,136 +53,297 @@ PEOPLE:
 - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes. Ireti's hair is messy and there are dark circles under her eyes. Expression: worried, then relieved.
 Nobody looks into the camera; people look at each other or at what they are doing.
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-
-[IMAGE 2 - 0:03-0:06: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:06 in this moment (He gives Ireti a tired, kind nod; she breathes out, both hands flying to her mouth):
-  - IRETI: afraid, at the strongest moment. FACE AND BODY: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
-
-[IMAGE 3 - 0:06-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:06-0:10 in this moment (A nurse waves her in, and Ireti walks quickly through the doors):
-  - IRETI: afraid, just after. FACE AND BODY: quick shallow breaths, glancing over the shoulder. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 21.2 | "You're ugly in the morning."
 ======================================================================
-[IMAGE 1 - start picture]
-MASTER IMAGE FOR THIS PLACE: make this one first. Every other shot here will be an edit of it.
-A photorealistic still frame from a Nigerian drama film, wide 16:9, shot on a 35mm cinema lens with shallow depth of field.
-Use my uploaded character images and character sheets for the people in this shot (CHIEF ADENUGA, IRETI) and keep their faces, hairstyles and builds the same as in those images.
-SETTING: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
-FRAMING: A wide two-shot showing CHIEF ADENUGA and IRETI in their places, both faces clearly visible in three-quarter view, looking at each other; CHIEF ADENUGA is speaking. Moment: Chief in the recovery bed waking, groggy; Ireti's tired face close beside him, messy hair, dark circles under her eyes.
-POSITIONS: Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face. Exhausted, tender, joyful.
-PEOPLE:
-- CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light light hospital gown, in bed. Expression: tired, a small smile.
-- IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes. Ireti's hair is messy and there are dark circles under her eyes. Expression: tired and happy.
-Nobody looks into the camera; people look at each other or at what they are doing.
-LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
-Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
+[PICTURE 1 - MASTER - make this first. WIDE SHOT - both in the conversation]
+Create one picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: wide two-shot: CHIEF ADENUGA and IRETI both fully visible, faces in three-quarter view, looking at each other; CHIEF ADENUGA is speaking.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: tired, a small smile.
+  - IRETI: tired and happy. Ireti's hair is messy and there are dark circles under her eyes.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:03-0:06: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:06 in this moment (He croaks it), while one of them is speaking:
-  - CHIEF ADENUGA: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth open mid-word, speaking.
-  - IRETI: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: tired, a small smile. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:06-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:06-0:10 in this moment (Ireti grins):
-  - CHIEF ADENUGA: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: his hands settle back on the armrests. Mouth closed.
-  - IRETI: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: the hands settle naturally and stay still. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:03]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while CHIEF ADENUGA speaks; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Ireti's hair is messy and there are dark circles under her eyes. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 4 - 0:06: change of reaction, IRETI becomes happy]
-(Upload IMAGE 1 of this shot, then paste this.)
-The same image as shot 21.2, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except IRETI's expression: now smiling warmly. IRETI still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
+[PICTURE 4 - POST-ACTION REACTION - after the words, 0:06-0:10]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Ireti's hair is messy and there are dark circles under her eyes. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
+
+[PICTURE 5 - EMOTION CHANGE - 0:06: IRETI becomes happy]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view; the background is the same, just softer.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: now smiling warmly. The change is clearly visible in the eyes and face.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 21.3 | "We're both lucky."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 21.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Close-up of Ireti grinning, tired and happy.
-- PEOPLE IN THE IMAGE: only IRETI.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - CLOSE SHOT - IRETI speaking]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: Ireti grinning, tired and happy.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
   - IRETI: smiling, tired and happy. Ireti's hair is messy and there are dark circles under her eyes.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:03-0:05: the strongest moment]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:03-0:05 in this moment (She says it warmly), while one of them is speaking:
-  - IRETI: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:03-0:05]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Ireti's hair is messy and there are dark circles under her eyes. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:05-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:05-0:10 in this moment (She squeezes his hand):
-  - IRETI: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:05-0:10]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: IRETI.
+  - FACES, BODIES AND HANDS:
+  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Ireti's hair is messy and there are dark circles under her eyes. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 21.4 | The rusty laugh
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 21.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Chief in the hospital bed laughing weakly, wincing.
-- PEOPLE IN THE IMAGE: only CHIEF ADENUGA.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - CLOSE SHOT - CHIEF ADENUGA]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: Chief in the hospital bed laughing weakly, wincing.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: laughing weakly.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:04-0:07: a reaction]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:07 in this moment (He winces):
-  - CHIEF ADENUGA: happy, at the strongest moment. FACE AND BODY: a full smile that reaches the eyes, head tipping back. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:04-0:07]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:07-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:07-0:10 in this moment (He laughs again):
-  - CHIEF ADENUGA: happy, just after. FACE AND BODY: still smiling, shaking the head happily, a happy breath out. HANDS: his hands settle back on the armrests. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: CHIEF ADENUGA.
+  - FACES, BODIES AND HANDS:
+  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
 ======================================================================
 SHOT 21.5 | "He's laughing."
 ======================================================================
-[IMAGE 1 - start picture]
-(Upload the image you made for shot 21.2, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, the same background, the same props, the same light and colours, and the same side of the frame for each person.
-Change only:
-- CAMERA: Femi frozen in the doorway with two coffees.
-- POSITIONS: Femi stands in the doorway on the far LEFT holding two coffees, looking at them. Amazed, moved.
-- PEOPLE IN THE IMAGE: only FEMI.
-- EXPRESSIONS AND HANDS:
+[PICTURE 1 - CLOSE SHOT - FEMI speaking]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: Femi frozen in the doorway with two coffees.
+  - IN THE PICTURE: FEMI.
+  - FACES, BODIES AND HANDS:
   - FEMI: stunned and moved. Femi holds two cups of coffee.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 2 - 0:04-0:06: the strongest moment]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:04-0:06 in this moment (He whispers it to himself), while one of them is speaking:
-  - FEMI: shocked, at the strongest moment. FACE AND BODY: the breath stopping. HANDS: still holding what they were holding. Mouth open mid-word, speaking.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 2 - STRONGEST MOMENT - 0:04-0:06]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, at its strongest moment.
+  - IN THE PICTURE: FEMI.
+  - FACES, BODIES AND HANDS:
+  - FEMI: shocked, at the strongest moment: the breath stopping. Femi holds two cups of coffee. Mouth open mid-word, speaking.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[IMAGE 3 - 0:06-0:10: just after]
-(Upload IMAGE 1 of this shot, then paste this.)
-Edit this image. Keep EVERYTHING the same: the same people with the same faces and clothes, the same place, background, props, light, colours and camera angle, and the same side of the frame for each person.
-Change only how they look at 0:06-0:10 in this moment (He looks at Ireti, really looks at her, for the first time. Slow fade):
-  - FEMI: shocked, just after. FACE AND BODY: a slow breath out, still staring. HANDS: still holding what they were holding. Mouth closed.
-Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain.
+[PICTURE 3 - POST-ACTION REACTION - after the words, 0:06-0:10]
+(Upload the master picture of this place - shot 21.2 - and the character sheets, then paste this.)
+Edit the master picture into this new picture. 
+THE SAME SCENE - copy this exactly in every picture of this place, never change it:
+  - PLACE: The private hospital at sunrise. A bright, clean recovery room with soft early sunlight through blinds, a monitor beeping, white sheets.
+  - LIGHT: Sunrise in a private hospital. Clean, soft, warm early light through blinds. Exhausted, tender, then joyful. The faces are always bright and clearly lit.
+  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
+  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a pale blue light hospital gown, in bed
+  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top, hair messy, tired eyes
+  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a dark green polo shirt and beige chinos (he came straight to the hospital at dawn), holding two coffees
+  - WHERE EVERYONE IS (left stays left, right stays right): Recovery room: Chief lies in the bed on the RIGHT; Ireti sits on a chair at the bedside on the LEFT, leaning close to his face.
+  - PROPS AND LOOK CARRIED OVER: Ireti's hair is messy and there are dark circles under her eyes; Chief wears a light light hospital gown.
+THIS PICTURE:
+  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
+  - IN THE PICTURE: FEMI.
+  - FACES, BODIES AND HANDS:
+  - FEMI: shocked, just after: a slow breath out, still staring. Femi holds two cups of coffee. Mouth closed.
+Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
+LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.

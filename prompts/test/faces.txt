@@ -268,3 +268,318 @@
 24.8 | ireti | out of breath, worried
 24.8 | femi | cold and hurt
 24.8 | ronke | cold and satisfied
+# Scenes 25-32
+25.2 | ronke | cold and accusing, loud
+25.2 | femi | shocked and hurt
+25.2 | ireti | shocked, frozen
+25.2r | femi | cold and hurt, jaw tight
+25.3 | ireti | shocked, stunned
+25.3 | ronke | cold, a thin smile
+25.4 | ronke | cold, a thin smile, contempt in her eyes
+25.4 | femi | cold and hurt
+25.5 | femi | cold and hurt
+25.5 | ronke | cold, a thin smile
+25.5r | ronke | cold, a thin satisfied smile
+25.6 | ireti | desperate, pleading
+25.6 | femi | cold, not listening
+25.6r | femi | worried and unsure
+25.7 | ronke | angry and loud
+25.7 | ireti | shocked and desperate
+25.7r | ireti | shocked and hurt
+25.7x | femi | worried and stressed
+25.8 | femi | worried and stressed
+25.8 | ronke | cold, a thin smile
+25.8r | ronke | cold and satisfied
+25.9 | chief | happy and sweaty, then the smile fading
+25.9 | femi | worried and uneasy
+25.10 | ronke | gentle on the outside, cold underneath
+25.11 | chief | sad and hurt, everything hanging on her answer
+25.12 | ireti | crying, pleading
+25.12 | chief | hurt, eyes glistening
+25.13 | chief | hurt and cold, turning away
+25.13 | ireti | crying, pleading
+25.14 | ireti | crying softly, broken
+25.15 | femi | cold and hurt
+25.15 | ireti | crying softly
+25.16 | ireti | sad, calm and dignified
+25.17 | ireti | sad and gentle, tears on her cheeks
+25.17 | chief | sad, his face turned away
+25.17r | chief | sad and torn, eyes glistening
+25.17x | ireti | crying softly, heartbroken
+25.18 | ireti | sad, tears on her cheeks
+25.18b | ireti | shocked and frightened
+25.18b | dayo | crying, frightened
+25.18c | ireti | shocked and frightened, then determined
+25.18c | dayo | crying
+25.19 | ireti | frightened and determined, running
+25.20 | ronke | cold, a satisfied smile
+25.20 | chief | sad, a tear in his beard
+26.2 | ronke | cold and calm
+26.2 | chief | thoughtful and suspicious
+26.3 | chief | suspicious, eyes narrowing
+26.4 | audu | humble and determined
+26.4 | ronke | surprised and angry
+26.5 | ronke | angry, sharp
+26.5 | audu | calm and determined
+26.6 | audu | calm and determined
+26.6 | chief | stunned, listening closely
+26.7 | audu | calm and serious
+26.7 | ronke | frightened, frozen
+26.8 | ronke | frightened, frozen
+26.9 | hassan | grave and serious
+26.9 | chief | stunned
+26.10 | hassan | grave and serious
+26.10 | chief | stunned, listening
+26.11 | chief | shocked, then cold and angry
+26.12 | chief | cold and angry, very still
+26.12 | ronke | frightened
+26.13 | ronke | frightened and panicking
+26.14 | chief | cold and angry
+26.14 | ronke | frightened
+26.15 | ronke | crying and frightened
+26.16 | ronke | crying, broken
+26.17 | femi | shocked, going pale
+26.17 | ronke | crying
+26.18 | chief | cold and calm, determined
+26.18 | femi | shocked, listening
+26.19 | chief | gentle, worried
+26.19 | femi | ashamed
+26.20 | femi | ashamed and sad
+26.21 | chief | determined
+26.22 | chief | determined
+26.22 | femi | surprised
+26.23 | femi | surprised
+26.24 | chief | calm and determined
+26.24 | femi | surprised, then determined
+26.24x | femi | determined, hurrying
+26.24x | chief | determined
+26.25 | chief | calm and determined
+26.25 | audu | calm and serious
+27.2 | ireti | sad and tired, eyes swollen
+27.2 | funmi | weak, asleep, eyes closed
+27.2 | dayo | sad and tired
+27.3 | femi | sad and serious
+27.3 | chief | determined, sad
+27.4 | ireti | shocked, stunned
+27.5 | chief | sad and ashamed, eyes glistening
+27.5 | ireti | shocked, crying softly
+27.6 | ireti | crying, overwhelmed
+27.7 | chief | gentle, a small sad smile
+27.7 | ireti | crying softly
+27.8 | funmi | weak and curious, squinting
+27.8 | chief | gentle
+27.9 | chief | moved, sincere
+27.9 | funmi | weak, surprised
+27.10 | funmi | a faint smile, weak
+27.11 | funmi | weak, remembering
+27.12 | chief | shocked, frozen
+27.14 | funmi | smiling through tears
+27.15 | chief | shocked, eyes filling with tears
+27.15 | funmi | smiling through tears
+27.16 | ireti | shocked, eyes filling with tears
+27.17 | chief | moved, shaking, eyes glistening
+27.17 | funmi | stunned, eyes glistening
+27.18 | chief | crying softly
+27.18 | funmi | crying softly
+27.19 | funmi | crying softly
+27.20 | ireti | crying softly
+27.20 | chief | crying softly
+27.20 | femi | stunned and moved
+27.21 | ireti | crying softly
+27.21 | chief | crying openly, moved
+27.22 | chief | crying, gentle
+27.22 | ireti | crying softly
+27.23 | chief | determined, eyes still wet
+27.23 | femi | moved, listening
+27.24 | ireti | crying, pleading
+27.25 | chief | gentle, eyes wet
+27.25 | ireti | crying
+27.25r | ireti | crying, overwhelmed
+27.26 | femi | determined, focused
+27.26 | dayo | stunned, mouth open
+27.27 | funmi | a weak warm smile
+27.27 | ireti | crying, listening
+27.27x | femi | calm and determined
+27.27x | chief | moved, gentle
+27.27x | ireti | crying softly, grateful
+28.1x | ireti | nervous but upright
+28.1x | femi | calm and encouraging
+28.1x | segun | curious, busy
+28.2 | segun | busy and impatient
+28.2 | ireti | nervous but determined
+28.2 | femi | serious
+28.3 | ireti | calm and determined
+28.3 | segun | surprised
+28.3r | segun | uneasy, surprised
+28.4 | kunle | cold and dismissive
+28.5 | ireti | calm and determined, gentle
+28.6 | ireti | sad and determined, moved
+28.7 | lola | shocked, eyes filling with tears
+28.8 | ireti | sad and steady
+28.9 | ireti | sad and steady
+28.9 | segun | uneasy
+28.10 | segun | shocked, guilty
+28.11 | segun | ashamed and sad
+28.11 | ireti | gentle
+28.12 | ireti | gentle and soft
+28.12 | segun | sad
+28.13 | segun | crying softly, ashamed
+28.13 | ireti | gentle
+28.14 | ireti | serious and determined
+28.14 | segun | shocked
+28.14r | segun | shocked and angry
+28.15 | kunle | shocked
+28.16 | lola | ashamed and shocked
+28.17 | segun | ashamed
+28.18 | femi | determined
+28.18 | segun | ashamed, listening
+28.19 | segun | determined
+28.19 | femi | determined
+28.20 | segun | moved, eyes glistening
+28.20 | ireti | gentle and moved
+28.20r | ireti | moved, a small smile
+28.21 | femi | surprised and impressed
+28.21 | ireti | calm, a small smile
+28.22 | ireti | smiling warmly
+28.22 | femi | moved, surprised
+28.22r | femi | moved, smiling
+29.1x | ireti | determined, focused
+29.1x | chief | nervous but determined
+29.2 | chief | nervous but determined, sweating
+29.2 | ireti | hopeful and encouraging
+29.2 | hassan | hopeful, watching closely
+29.3 | chief | determined, sweating, joking through fear
+29.3 | ireti | hopeful, smiling
+29.4 | ireti | gentle and encouraging, eyes glistening
+29.5 | chief | determined, straining
+29.6 | ireti | overjoyed, eyes filling with tears
+29.6 | hassan | stunned and happy
+29.7 | ireti | gentle and encouraging
+29.8 | chief | determined, crying
+29.9 | chief | determined, crying with joy
+29.9 | ireti | laughing and crying with joy
+29.10 | chief | laughing through tears, out of breath
+29.10 | ireti | laughing through tears
+29.11 | ireti | laughing, crying with joy
+29.11 | chief | laughing through tears
+29.12 | chief | smiling slyly, playful
+29.12 | ireti | surprised, smiling
+29.13 | ireti | surprised
+29.14 | chief | grinning, playful
+29.14 | ireti | laughing
+29.15 | ireti | surprised, hopeful
+29.15b | ireti | overjoyed, crying with joy
+29.15b | dayo | laughing through tears, overjoyed
+29.15c | ireti | crying with joy
+29.15c | dayo | laughing, crying with joy
+29.16 | chief | smiling through tears
+29.16 | ireti | crying with joy
+30.1x | lekan | a confident, smug smile
+30.1x | femi | tense and angry
+30.2 | lekan | a false sad smile
+30.2 | femi | tense and angry
+30.3 | lekan | a false sad smile
+30.3 | femi | angry
+30.4 | femi | angry
+30.4 | lekan | calm, a false smile
+30.5 | lekan | calm and smug
+30.5 | femi | angry and hurt
+30.6 | lekan | confident and smug
+30.6 | femi | angry, desperate
+30.7 | lekan | a false gentle smile
+30.7 | femi | desperate and hurt
+30.7r | femi | desperate and hurt
+30.9 | chief | calm and determined, standing tall
+30.9 | ireti | proud, eyes glistening
+30.9 | gabriel | calm and determined
+30.9 | hassan | calm and serious
+30.9 | ronke | ashamed, eyes down
+30.10 | chief | calm and determined
+30.11 | lekan | shocked, the smile draining away
+30.12 | femi | stunned, eyes filling with tears
+30.13 | chief | calm and cold
+30.13 | lekan | shocked and frightened
+30.14 | lekan | frightened, a forced smile
+30.15 | chief | cold and determined
+30.15 | lekan | frightened
+30.15r | lekan | frightened, trapped
+30.16 | gabriel | calm and determined
+30.17 | hassan | grave and serious
+30.18 | hassan | calm and serious
+30.18 | gabriel | calm and serious
+30.18r | gabriel | calm and serious
+30.19 | lekan | desperate, pleading
+30.20 | chief | calm and steady, cold
+30.20 | lekan | desperate
+30.21 | lekan | ashamed and angry
+30.22 | chief | calm, a small smile
+30.24 | femi | crying with joy
+30.24 | chief | moved, gentle
+30.25 | chief | moved, gentle, a warm smile
+30.25 | ireti | smiling through tears
+31.2 | chief | calm, a little sad
+31.2 | ireti | gentle and warm
+31.3 | chief | a sad small smile
+31.3 | ireti | gentle
+31.5 | chief | shocked, hopeful
+31.6 | segun | happy and moved, looking up
+31.6 | kunle | happy, looking up
+31.6 | lola | happy, waving, eyes glistening
+31.7 | chief | moved, eyes filling with tears
+31.7 | ireti | smiling through tears
+31.8 | ireti | smiling through tears
+31.9 | chief | moved and determined
+31.10 | segun | crying softly, ashamed
+31.10 | ireti | moved, smiling
+31.11 | chief | determined, moved
+31.11 | ireti | moved, smiling
+31.12 | chief | crying with joy, eyes closed
+31.12 | segun | crying with joy
+31.12 | kunle | moved, smiling
+31.12 | lola | crying with joy
+31.12x | chief | happy, smiling
+31.12x | ireti | happy, smiling
+31.12x | segun | happy, moved
+31.13 | chief | happy, smiling
+31.13 | ireti | calm, a small smile
+31.14 | ireti | smiling, gentle
+31.15 | chief | smiling warmly
+31.15 | ireti | surprised
+31.16 | segun | sad, gentle
+31.17 | chief | gentle and calm
+31.18 | chief | smiling warmly
+31.19 | chief | smiling warmly, proud
+31.19 | ireti | moved, eyes glistening
+31.20 | lola | smiling warmly
+31.20 | segun | smiling warmly
+31.20 | chief | happy, eyes closed, smiling
+31.20 | ireti | moved, smiling
+32.2 | chief | warm, smiling
+32.2 | funmi | stunned, a hand over her heart
+32.2 | dayo | happy, amazed
+32.3 | funmi | crying, overwhelmed
+32.4 | chief | gentle, smiling
+32.4 | funmi | crying softly
+32.5 | chief | smiling warmly
+32.5 | funmi | laughing through tears
+32.6 | dayo | overjoyed, laughing
+32.7 | ireti | surprised, a suspicious smile
+32.7 | dayo | happy
+32.8 | chief | innocent, a playful smile
+32.8 | femi | playful, smiling
+32.9 | ireti | proud and happy, smiling
+32.9 | chief | proud, smiling
+32.9 | femi | happy, smiling
+32.10 | chief | happy and confident
+32.11x | ireti | peaceful, smiling
+32.11x | chief | peaceful, smiling
+32.12 | ireti | calm and curious, a small smile
+32.12 | chief | calm and peaceful
+32.13 | chief | smiling warmly
+32.13 | ireti | smiling
+32.14 | ireti | curious and gentle
+32.14 | chief | calm and peaceful
+32.15 | chief | gentle and wise, smiling
+32.15 | ireti | moved, gentle
+32.16 | ireti | peaceful, smiling
+32.16 | chief | peaceful, smiling
