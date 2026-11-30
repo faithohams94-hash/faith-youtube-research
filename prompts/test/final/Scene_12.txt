@@ -14,16 +14,17 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:03: The black gates slowly swing open. No one speaks.
-0:03-0:06: The camera moves forward down the driveway; all the curtains stay closed. No one speaks.
-CAMERA: Slow push forward. Smooth and steady.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.1 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:03 | ACTION: The black gates slowly swing open, done smoothly | NO ONE TALKS: every mouth shut
+0:03-0:06 | ACTION: The camera moves forward down the driveway; all the curtains stay closed, done smoothly | NO ONE TALKS: every mouth shut
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
+CAMERA: Slow push forward.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.1x | Ireti arrives at the gate | Start: New image
@@ -42,21 +43,23 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.1x (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt; MALLAM AUDU = the older man with a grey-white beard and a white cap, wearing a long white kaftan and white cap.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (The camera moves forward down the driveway; all the curtains stay closed), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and MALLAM AUDU look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti steps in through the side gate and stops, looking up at the mansion. No one speaks. IRETI: a quick glance away, swallowing hard. MALLAM AUDU: soft eyes, the face relaxed and open; his hands resting together in front of him.
-0:02-0:04: Mallam Audu stands up from his stool and gives her a small, kind nod. No one speaks. IRETI: eyes darting, lips pressed tight. MALLAM AUDU: leaning in a little, a small warm smile; one hand strokes his grey beard slowly.
-0:04-0:06: Ireti grips her bag tighter and walks toward the gatehouse. No one speaks. IRETI: quick shallow breaths, glancing over the shoulder. MALLAM AUDU: a small warm smile, holding the look; the hand comes down and rests with the other.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt; MALLAM AUDU = the older man with a grey-white beard and a white cap, wearing a long white kaftan and white cap.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Ireti steps in through the side gate and stops, looking up at the mansion, done smoothly | NO ONE TALKS: every mouth shut | IRETI (afraid) - FACE: swallowing hard; BODY & HANDS: hands stay on what they are holding or doing | MALLAM AUDU (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: his hands resting together in front of him
+0:02-0:04 | ACTION: Mallam Audu stands up from his stool and gives her a small, kind nod, done smoothly | NO ONE TALKS: every mouth shut | IRETI (afraid) - FACE: lips pressed tight, shoulders rising; BODY & HANDS: hands stay on what they are holding or doing | MALLAM AUDU (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: one hand strokes his grey beard slowly
+0:04-0:06 | ACTION: Ireti grips her bag tighter and walks toward the gatehouse, done smoothly | NO ONE TALKS: every mouth shut | IRETI (afraid) - FACE: quick shallow breaths; BODY & HANDS: hands stay on what they are holding or doing | MALLAM AUDU (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: the hand comes down and rests with the other
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Standing up: the hands press down, the body leans forward, then rises smoothly to standing, steady on the feet. Walking or running: natural steps, the arms swinging naturally, the body weight moving from foot to foot, the feet touching the ground properly. Nodding: a slow, small, natural nod.
 POSITIONS: Ireti walks in from the RIGHT; Mallam Audu stands at the gatehouse on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
-CAMERA: Static wide, then a slow gentle pan following Ireti. Smooth and steady.
+CAMERA: Static wide, then a slow gentle pan following Ireti.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Mallam Audu smiles kindly). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.2 | Mallam Audu at the gatehouse | Start: New image
@@ -77,25 +80,27 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): MALLAM AUDU speaks English with a pure Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 12.2 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): MALLAM AUDU = the older man with a grey-white beard and a white cap, wearing a long white kaftan and white cap; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+ACCENT (most important): MALLAM AUDU speaks English with a pure Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: soft, warm, husky, strong Hausa-Nigerian accent, slow and gentle. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Ireti grips her bag tighter and walks toward the gatehouse), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: MALLAM AUDU and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Mallam Audu smiles kindly. No one speaks. MALLAM AUDU: a smile beginning in the eyes, shoulders relaxing; his hands resting together in front of him. IRETI: a quick glance away, swallowing hard.
-0:01-0:03: He asks. MALLAM AUDU (in a long white kaftan) says in his Nigerian accent: "You're the new one?" IRETI silent, mouth shut. MALLAM AUDU: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. IRETI: eyes wide, a small step back.
-0:03-0:10: He looks at her small nylon bag. No one speaks. MALLAM AUDU: still smiling, shaking the head happily; his hands settle back together in front of him. IRETI: quick shallow breaths, glancing over the shoulder.
-WHO IS WHO: MALLAM AUDU = the older man with a grey-white beard and a white cap, wearing a long white kaftan and white cap; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Mallam Audu smiles kindly | NO ONE TALKS: every mouth shut | MALLAM AUDU (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: his hands resting together in front of him | IRETI (afraid) - FACE: swallowing hard; BODY & HANDS: hands stay on what they are holding or doing
+0:01-0:03 | ACTION: He asks | TALKING: MALLAM AUDU (in a long white kaftan) says in his Nigerian accent: "You're the new one?" | MOUTH SHUT: IRETI (in a faded yellow ankara blouse) - lips together, not talking, until MALLAM AUDU stops | MALLAM AUDU (happy) - FACE: a full smile that reaches the eyes, head tipping back; VOICE: a laugh bursting through these words | IRETI (afraid) - FACE: eyes wide, a small step back; BODY & HANDS: hands stay on what they are holding or doing
+0:03-0:10 | ACTION: He looks at her small nylon bag | NO ONE TALKS: every mouth shut | MALLAM AUDU (happy) - FACE: still smiling, shaking the head happily; BODY & HANDS: his hands settle back together in front of him | IRETI (afraid) - FACE: quick shallow breaths; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Gatehouse: Mallam Audu stands at the gatehouse door on the LEFT; Ireti stands on the RIGHT with her nylon bag, facing him. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Mallam Audu nods). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.3 | "You'll need it." | Start: New image
@@ -112,27 +117,29 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): MALLAM AUDU speaks English with a pure Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 12.3 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): MALLAM AUDU = the older man with a grey-white beard and a white cap, wearing a long white kaftan and white cap.
+ACCENT (most important): MALLAM AUDU speaks English with a pure Hausa-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: soft, warm, husky, strong Hausa-Nigerian accent, slow and gentle. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He looks at her small nylon bag), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: MALLAM AUDU looks straight at AUNTY RONKE, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Mallam Audu nods. No one speaks. MALLAM AUDU: a smile beginning in the eyes, shoulders relaxing; his hands resting together in front of him.
-0:01-0:02: He says it gently. MALLAM AUDU (in a long white kaftan) says in his Nigerian accent: "Sannu, my daughter." MALLAM AUDU: voice: bright; the smile spreading, leaning toward the other person; one hand lifts gently, palm open, as he speaks.
-0:02-0:05: MALLAM AUDU (in a long white kaftan) says in his Nigerian accent: "Drink water before you enter." MALLAM AUDU: voice: bright; the smile spreading, leaning toward the other person; still: one hand lifts gently, palm open, as he speaks.
-0:05-0:06: MALLAM AUDU (in a long white kaftan) says in his Nigerian accent: "You'll need it." MALLAM AUDU: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
-0:06-0:10: He smiles and steps back. No one speaks. MALLAM AUDU: still smiling, shaking the head happily; his hands settle back together in front of him.
-WHO IS WHO: MALLAM AUDU = the older man with a grey-white beard and a white cap, wearing a long white kaftan and white cap.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Mallam Audu nods, done smoothly | NO ONE TALKS: every mouth shut | MALLAM AUDU (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: his hands resting together in front of him
+0:01-0:02 | ACTION: He says it gently | TALKING: MALLAM AUDU (in a long white kaftan) says in his Nigerian accent: "Sannu, my daughter." | MALLAM AUDU (happy) - FACE: the smile spreading, leaning toward the other person; VOICE: bright; BODY & HANDS: one hand lifts gently, palm open, as he speaks
+0:02-0:05 | ACTION: still he says it gently | TALKING: MALLAM AUDU (in a long white kaftan) says in his Nigerian accent: "Drink water before you enter." | MALLAM AUDU (happy) - FACE: the smile spreading, leaning toward the other person; VOICE: bright; BODY & HANDS: still: one hand lifts gently, palm open, as he speaks
+0:05-0:06 | ACTION: still he says it gently | TALKING: MALLAM AUDU (in a long white kaftan) says in his Nigerian accent: "You'll need it." | MALLAM AUDU (happy) - FACE: a full smile that reaches the eyes, head tipping back; VOICE: a laugh bursting through these words
+0:06-0:10 | ACTION: He smiles and steps back, done smoothly | NO ONE TALKS: every mouth shut | MALLAM AUDU (happy) - FACE: still smiling, shaking the head happily; BODY & HANDS: his hands settle back together in front of him
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Nodding: a slow, small, natural nod.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Gatehouse: Mallam Audu stands at the gatehouse door on the LEFT; Ireti stands on the RIGHT with her nylon bag, facing him. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti steps in slowly, looking around at the dust sheets). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.4 | The grand hall | Start: New image
@@ -152,19 +159,21 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:03: Ireti steps in slowly, looking around at the dust sheets. No one speaks. IRETI: relaxed face, natural breathing.
-0:03-0:06: She looks up at the portrait; dust floats in a thin beam of light. No one speaks. IRETI: small natural nods.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.4 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He smiles and steps back), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:03 | ACTION: Ireti steps in slowly, looking around at the dust sheets, done smoothly | NO ONE TALKS: every mouth shut | IRETI (calm) - FACE: relaxed face, natural breathing; BODY & HANDS: hands stay on what they are holding or doing
+0:03-0:06 | ACTION: She looks up at the portrait; dust floats in a thin beam of light | NO ONE TALKS: every mouth shut | IRETI (calm) - FACE: small natural nods; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Walking or running: natural steps, the arms swinging naturally, the body weight moving from foot to foot, the feet touching the ground properly.
 POSITIONS: Grand hall: Ireti stands alone just inside the doorway, small in the room. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
-CAMERA: Slow push-in. Smooth and steady.
+CAMERA: Slow push-in.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ronke looks Ireti up and down). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.5 | "I run this house." | Start: New image
@@ -182,27 +191,29 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): AUNTY RONKE speaks English with a crisp Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 12.5 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+ACCENT (most important): AUNTY RONKE speaks English with a crisp Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: low, crisp, cold alto, clipped Yoruba-Nigerian accent, every word precise and controlled. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She looks up at the portrait; dust floats in a thin beam of light), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: AUNTY RONKE looks straight at MALLAM AUDU, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ronke looks Ireti up and down. No one speaks. AUNTY RONKE: very still face, a slow blink; her hands folded at her waist.
-0:01-0:02: She speaks, cold and polite. AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "You're welcome." AUNTY RONKE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; one finger lifts slightly to make her point.
-0:02-0:04: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "I'm Aunty Ronke." AUNTY RONKE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; still: one finger lifts slightly to make her point.
-0:04-0:06: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "I run this house." AUNTY RONKE: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly.
-0:06-0:10: She smiles with only her mouth. No one speaks. AUNTY RONKE: a small cold smile, looking down at the other person; the hands settle naturally and stay still.
-WHO IS WHO: AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ronke looks Ireti up and down | NO ONE TALKS: every mouth shut | AUNTY RONKE (cold) - FACE: very still face, a slow blink; BODY & HANDS: her hands folded at her waist
+0:01-0:02 | ACTION: She speaks, cold and polite | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "You're welcome." | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: one finger lifts slightly to make her point
+0:02-0:04 | ACTION: still she speaks, cold and polite | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "I'm Aunty Ronke." | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: still: one finger lifts slightly to make her point
+0:04-0:06 | ACTION: still she speaks, cold and polite | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "I run this house." | AUNTY RONKE (cold) - FACE: eyes narrowing, leaning in slightly; VOICE: each word placed slowly like a blade
+0:06-0:10 | ACTION: She smiles with only her mouth | NO ONE TALKS: every mouth shut | AUNTY RONKE (cold) - FACE: a small cold smile; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Grand hall: Aunty Ronke stands on the LEFT with five cooks in white lined up behind her; Ireti stands on the RIGHT facing her, holding her bag. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ronke tilts her head). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.6 | "You'll be out of this house." | Start: New image
@@ -220,27 +231,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): AUNTY RONKE speaks English with a crisp Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 12.6 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+ACCENT (most important): AUNTY RONKE speaks English with a crisp Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: low, crisp, cold alto, clipped Yoruba-Nigerian accent, every word precise and controlled. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She smiles with only her mouth), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: AUNTY RONKE looks straight at MALLAM AUDU, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ronke tilts her head. No one speaks. AUNTY RONKE: a smile beginning in the eyes, shoulders relaxing; her hands folded at her waist.
-0:01-0:03: She says it, polite and threatening. AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "This job is very hard." AUNTY RONKE: voice: bright; the smile spreading, leaning toward the other person; one finger lifts slightly to make her point.
-0:03-0:08: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "And I promise you, before the first month ends, you'll be out of this house." AUNTY RONKE: voice: bright; the smile spreading, leaning toward the other person; still: one finger lifts slightly to make her point.
-0:08-0:09: She holds the smile. Still finishing the same line (do not repeat it). AUNTY RONKE: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back.
-0:09-0:10: No one speaks. AUNTY RONKE: still smiling, shaking the head happily.
-WHO IS WHO: AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ronke tilts her head | NO ONE TALKS: every mouth shut | AUNTY RONKE (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: her hands folded at her waist
+0:01-0:03 | ACTION: She says it, polite and threatening | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "This job is very hard." | AUNTY RONKE (happy) - FACE: the smile spreading, leaning toward the other person; VOICE: bright; BODY & HANDS: one finger lifts slightly to make her point
+0:03-0:10 | ACTION: still she says it, polite and threatening | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "And I promise you, before the first month ends, you'll be out of this house." | AUNTY RONKE (happy) - FACE: a full smile that reaches the eyes, head tipping back; VOICE: a laugh bursting through these words
+0:10-0:12 | ACTION: She holds the smile, done smoothly | NO ONE TALKS: every mouth shut | AUNTY RONKE (happy) - FACE: still smiling, shaking the head happily; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Grand hall: Aunty Ronke stands on the LEFT with five cooks in white lined up behind her; Ireti stands on the RIGHT facing her, holding her bag. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Very slow push-in. Smooth and steady.
+CAMERA: Very slow push-in.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti smiles politely). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.7 | "Then I'll enjoy the month." | Start: New image
@@ -259,26 +271,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 12.7 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt; AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She holds the smile), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and AUNTY RONKE look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti smiles politely. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing. AUNTY RONKE: very still face, a slow blink; her hands folded neatly at her waist.
-0:02-0:04: She answers. IRETI (in a faded yellow ankara blouse) says in her Nigerian accent: "Then I'll enjoy the month, ma." AUNTY RONKE silent, mouth shut. IRETI: voice: bright; the smile spreading, leaning toward the other person. AUNTY RONKE: the chin rising slightly, a thin smile starting at the corner of the mouth; she smooths the front of her dress.
-0:04-0:05: Behind her, a young cook hides a laugh. Still finishing the same line (do not repeat it). AUNTY RONKE silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. AUNTY RONKE: eyes narrowing, leaning in slightly.
-0:05-0:10: No one speaks. IRETI: still smiling, shaking the head happily. AUNTY RONKE: a small cold smile, looking down at the other person; the hands settle naturally and stay still.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt; AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Ireti smiles politely | NO ONE TALKS: every mouth shut | IRETI (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: hands stay on what they are holding or doing | AUNTY RONKE (cold) - FACE: very still face, a slow blink; BODY & HANDS: her hands folded neatly at her waist
+0:02-0:05 | ACTION: She answers, done smoothly | TALKING: IRETI (in a faded yellow ankara blouse) says in her Nigerian accent: "Then I'll enjoy the month, ma." | MOUTH SHUT: AUNTY RONKE (in a black housekeeper's dress) - lips together, not talking, until IRETI stops | IRETI (happy) - FACE: a full smile that reaches the eyes, head tipping back; VOICE: a laugh bursting through these words; BODY & HANDS: hands stay on what they are holding or doing | AUNTY RONKE (cold) - FACE: eyes narrowing, leaning in slightly
+0:05-0:12 | ACTION: Behind her, a young cook hides a laugh | NO ONE TALKS: every mouth shut | IRETI (happy) - FACE: still smiling, shaking the head happily; BODY & HANDS: hands stay on what they are holding or doing | AUNTY RONKE (cold) - FACE: a small cold smile; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Grand hall: Aunty Ronke stands on the LEFT with five cooks in white lined up behind her; Ireti stands on the RIGHT facing her, holding her bag. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ronke's smile tightens). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.8 | After-action: Ronke's smile tightens | Start: New image
@@ -296,19 +309,21 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:03: Ronke's smile tightens. No one speaks. AUNTY RONKE: very still face, a slow blink; her hands folded neatly at her waist.
-0:03-0:06: Her eyes go cold. No one speaks. AUNTY RONKE: the chin rising slightly, a thin smile starting at the corner of the mouth; she smooths the front of her dress.
-WHO IS WHO: AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.8 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Behind her, a young cook hides a laugh), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:03 | ACTION: Ronke's smile tightens | NO ONE TALKS: every mouth shut | AUNTY RONKE (cold) - FACE: very still face, a slow blink; BODY & HANDS: her hands folded neatly at her waist
+0:03-0:06 | ACTION: Her eyes go cold | NO ONE TALKS: every mouth shut | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; BODY & HANDS: she smooths the front of her dress
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Grand hall: Aunty Ronke stands on the LEFT with five cooks in white lined up behind her; Ireti stands on the RIGHT facing her, holding her bag. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ronke walks to the cabinet). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.9 | The locked cabinet | Start: New image
@@ -327,29 +342,31 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): AUNTY RONKE speaks English with a crisp Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 12.9 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+ACCENT (most important): AUNTY RONKE speaks English with a crisp Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: low, crisp, cold alto, clipped Yoruba-Nigerian accent, every word precise and controlled. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Her eyes go cold), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: AUNTY RONKE and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ronke walks to the cabinet. No one speaks. AUNTY RONKE: very still face, a slow blink; her hands folded at her waist. IRETI: relaxed face, natural breathing.
-0:01-0:03: She lists the duties and taps the cabinet. AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "Massage his legs every morning." IRETI silent, mouth shut. AUNTY RONKE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. IRETI: small natural nods.
-0:03-0:04: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "Make sure he eats." IRETI silent, mouth shut. AUNTY RONKE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. IRETI: small natural nods.
-0:04-0:05: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "And his medication…" IRETI silent, mouth shut. AUNTY RONKE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. IRETI: small natural nods.
-0:05-0:06: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "I handle the medication." IRETI silent, mouth shut. AUNTY RONKE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth. IRETI: small natural nods.
-0:06-0:09: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "You give him only what I give you." IRETI silent, mouth shut. AUNTY RONKE: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. IRETI: eyes steady.
-0:09-0:10: She looks at Ireti. No one speaks. AUNTY RONKE: a small cold smile, looking down at the other person; the hands settle naturally and stay still. IRETI: natural breathing, still looking at the other person.
-WHO IS WHO: AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ronke walks to the cabinet, done smoothly | NO ONE TALKS: every mouth shut | AUNTY RONKE (cold) - FACE: very still face, a slow blink; BODY & HANDS: her hands folded at her waist | IRETI (calm) - FACE: relaxed face, natural breathing; BODY & HANDS: hands stay on what they are holding or doing
+0:01-0:03 | ACTION: She lists the duties and taps the cabinet | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "Massage his legs every morning." | MOUTH SHUT: IRETI (in a faded yellow ankara blouse) - lips together, not talking, until AUNTY RONKE stops | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: hands stay on what they are holding or doing | IRETI (calm) - FACE: small natural nods; BODY & HANDS: hands stay on what they are holding or doing
+0:03-0:05 | ACTION: still she lists the duties and taps the cabinet | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "Make sure he eats." | MOUTH SHUT: IRETI (in a faded yellow ankara blouse) - lips together, not talking, until AUNTY RONKE stops | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: hands stay on what they are holding or doing | IRETI (calm) - FACE: small natural nods; BODY & HANDS: hands stay on what they are holding or doing
+0:05-0:06 | ACTION: still she lists the duties and taps the cabinet | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "And his medication…" | MOUTH SHUT: IRETI (in a faded yellow ankara blouse) - lips together, not talking, until AUNTY RONKE stops | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: hands stay on what they are holding or doing | IRETI (calm) - FACE: small natural nods; BODY & HANDS: hands stay on what they are holding or doing
+0:06-0:08 | ACTION: still she lists the duties and taps the cabinet | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "I handle the medication." | MOUTH SHUT: IRETI (in a faded yellow ankara blouse) - lips together, not talking, until AUNTY RONKE stops | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: hands stay on what they are holding or doing | IRETI (calm) - FACE: small natural nods; BODY & HANDS: hands stay on what they are holding or doing
+0:08-0:11 | ACTION: still she lists the duties and taps the cabinet | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "You give him only what I give you." | MOUTH SHUT: IRETI (in a faded yellow ankara blouse) - lips together, not talking, until AUNTY RONKE stops | AUNTY RONKE (cold) - FACE: eyes narrowing, leaning in slightly; VOICE: each word placed slowly like a blade; BODY & HANDS: hands stay on what they are holding or doing | IRETI (calm) - FACE: eyes steady; BODY & HANDS: hands stay on what they are holding or doing
+0:11-0:12 | ACTION: She looks at Ireti | NO ONE TALKS: every mouth shut | AUNTY RONKE (cold) - FACE: a small cold smile; BODY & HANDS: the hands settle naturally and stay still | IRETI (calm) - FACE: natural breathing; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Walking or running: natural steps, the arms swinging naturally, the body weight moving from foot to foot, the feet touching the ground properly.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Grand hall: Aunty Ronke stands on the LEFT with five cooks in white lined up behind her; Ireti stands on the RIGHT facing her, holding her bag. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Starts as a two-shot; slowly moves in to AUNTY RONKE's face while she speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
+CAMERA: Locked-off still camera, two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti nods). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.10 | "Understood, ma." | Start: New image
@@ -368,25 +385,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 12.10 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt; AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She looks at Ireti), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and AUNTY RONKE look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti nods. No one speaks. IRETI: one slow deep breath in, the chin lifting. AUNTY RONKE: very still face, a slow blink; her hands folded neatly at her waist.
-0:02-0:03: She answers. IRETI (in a faded yellow ankara blouse) says in her Nigerian accent: "Understood, ma." AUNTY RONKE silent, mouth shut. IRETI: voice: firm and final on these words; the jaw set, one small firm nod. AUNTY RONKE: eyes narrowing, leaning in slightly.
-0:03-0:10: She glances at the locked cabinet. No one speaks. IRETI: staying upright and still, holding the look. AUNTY RONKE: a small cold smile, looking down at the other person; the hands settle naturally and stay still.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt; AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Ireti nods, done smoothly | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: one slow deep breath in, the chin lifting; BODY & HANDS: hands stay on what they are holding or doing | AUNTY RONKE (cold) - FACE: very still face, a slow blink; BODY & HANDS: her hands folded neatly at her waist
+0:02-0:03 | ACTION: She answers, done smoothly | TALKING: IRETI (in a faded yellow ankara blouse) says in her Nigerian accent: "Understood, ma." | MOUTH SHUT: AUNTY RONKE (in a black housekeeper's dress) - lips together, not talking, until IRETI stops | IRETI (determined) - FACE: the jaw set, one small firm nod; VOICE: firm and final on these words; BODY & HANDS: hands stay on what they are holding or doing | AUNTY RONKE (cold) - FACE: eyes narrowing, leaning in slightly
+0:03-0:10 | ACTION: She glances at the locked cabinet | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: staying upright and still, holding the look; BODY & HANDS: hands stay on what they are holding or doing | AUNTY RONKE (cold) - FACE: a small cold smile; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Nodding: a slow, small, natural nod.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Grand hall: Aunty Ronke stands on the LEFT with five cooks in white lined up behind her; Ireti stands on the RIGHT facing her, holding her bag. Both standing. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti carries her small faded nylon bag in her hand.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ronke opens the door). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.11 | His back to the door | Start: New image
@@ -408,26 +427,28 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): AUNTY RONKE speaks English with a crisp Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 12.11 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+ACCENT (most important): AUNTY RONKE speaks English with a crisp Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: low, crisp, cold alto, clipped Yoruba-Nigerian accent, every word precise and controlled. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She glances at the locked cabinet), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: CHIEF ADENUGA and AUNTY RONKE and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ronke opens the door. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his fingers drumming slowly on the armrest. AUNTY RONKE: very still face, a slow blink. IRETI: soft eyes, the face relaxed and open.
-0:01-0:02: She announces Ireti. AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "Good afternoon, sir." CHIEF ADENUGA, IRETI silent, mouth shut. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; the fingers stop and his hand grips the armrest. AUNTY RONKE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; one finger lifts slightly to make her point. IRETI: leaning in a little, a small warm smile.
-0:02-0:05: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "Your new caretaker is here." CHIEF ADENUGA, IRETI silent, mouth shut. CHIEF ADENUGA: eyes narrowing, leaning in slightly. AUNTY RONKE: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. IRETI: eyes shining.
-0:05-0:10: No response; Chief stays still. Ireti waits. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests. AUNTY RONKE: a small cold smile, looking down at the other person; the hands settle naturally and stay still. IRETI: a small warm smile, holding the look.
-WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ronke opens the door, done smoothly | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (cold) - FACE: very still face, a slow blink; BODY & HANDS: his fingers drumming slowly on the armrest | AUNTY RONKE (cold) - FACE: very still face, a slow blink; BODY & HANDS: hands stay on what they are holding or doing | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: hands stay on what they are holding or doing
+0:01-0:02 | ACTION: She announces Ireti | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "Good afternoon, sir." | MOUTH SHUT: CHIEF ADENUGA (in a grey kaftan); IRETI (in a faded yellow ankara blouse) - lips together, not talking, until AUNTY RONKE stops | CHIEF ADENUGA (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; BODY & HANDS: the fingers stop and his hand grips the armrest | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: one finger lifts slightly to make her point | IRETI (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: hands stay on what they are holding or doing
+0:02-0:05 | ACTION: still she announces Ireti | TALKING: AUNTY RONKE (in a black housekeeper's dress) says in her Nigerian accent: "Your new caretaker is here." | MOUTH SHUT: CHIEF ADENUGA (in a grey kaftan); IRETI (in a faded yellow ankara blouse) - lips together, not talking, until AUNTY RONKE stops | CHIEF ADENUGA (cold) - FACE: eyes narrowing, leaning in slightly | AUNTY RONKE (cold) - FACE: eyes narrowing, leaning in slightly; VOICE: each word placed slowly like a blade | IRETI (tender) - FACE: eyes shining; BODY & HANDS: hands stay on what they are holding or doing
+0:05-0:10 | ACTION: No response; Chief stays still. Ireti waits | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (cold) - FACE: a small cold smile; BODY & HANDS: his hands settle back on the armrests | AUNTY RONKE (cold) - FACE: a small cold smile; BODY & HANDS: the hands settle naturally and stay still | IRETI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Doors: a hand on the handle, the door swings open, the person steps through, the door is closed behind them.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT by the tall mirror; Ronke and Ireti stand together in the doorway on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti holds her small nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief slowly turns the wheelchair to face her). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.12 | He turns | Start: New image
@@ -445,20 +466,22 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.12 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (No response; Chief stays still. Ireti waits), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
-ACTION, SECOND BY SECOND:
-0:00-0:03: Chief slowly turns the wheelchair to face her. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his fingers drumming slowly on the armrest. IRETI: soft eyes, the face relaxed and open.
-0:03-0:06: His face shows nothing; his eyes drop to her taped slippers. No one speaks. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; the fingers stop and his hand grips the armrest. IRETI: leaning in a little, a small warm smile.
-WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:03 | ACTION: Chief slowly turns the wheelchair to face her, done smoothly | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (cold) - FACE: very still face, a slow blink; BODY & HANDS: his fingers drumming slowly on the armrest | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: hands stay on what they are holding or doing
+0:03-0:06 | ACTION: His face shows nothing; his eyes drop to her taped slippers, done smoothly | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; BODY & HANDS: the fingers stop and his hand grips the armrest | IRETI (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT by the tall mirror; Ronke and Ireti stand together in the doorway on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti holds her small nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief looks at her slippers). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.13 | "The new one." | Start: New image
@@ -476,27 +499,29 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 12.13 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria; voice: very deep, slow, gravelly bass, strong Yoruba-Nigerian accent, long heavy pauses; booming only when angry. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (His face shows nothing; his eyes drop to her taped slippers), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: CHIEF ADENUGA and AUNTY RONKE look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Chief looks at her slippers. No one speaks. CHIEF ADENUGA: very still face, a slow blink; his hand rubbing his white beard slowly. AUNTY RONKE: very still face, a slow blink; her hands folded neatly at her waist.
-0:01-0:02: He speaks, cold and bored. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Oh." AUNTY RONKE silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the hand comes down from the beard and lifts a little with his words. AUNTY RONKE: the chin rising slightly, a thin smile starting at the corner of the mouth; she smooths the front of her dress.
-0:02-0:03: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "The new one." AUNTY RONKE silent, mouth shut. CHIEF ADENUGA: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the hand keeps moving gently with his words. AUNTY RONKE: the chin rising slightly, a thin smile starting at the corner of the mouth; the hand now resting quietly, no new gesture.
-0:03-0:07: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "It's only a matter of time before you leave." AUNTY RONKE silent, mouth shut. CHIEF ADENUGA: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly. AUNTY RONKE: eyes narrowing, leaning in slightly.
-0:07-0:10: He looks away. No one speaks. CHIEF ADENUGA: a small cold smile, looking down at the other person; his hands settle back on the armrests. AUNTY RONKE: a small cold smile, looking down at the other person; the hands settle naturally and stay still.
-WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Chief looks at her slippers | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (cold) - FACE: very still face, a slow blink; BODY & HANDS: his hand rubbing his white beard slowly | AUNTY RONKE (cold) - FACE: very still face, a slow blink; BODY & HANDS: her hands folded neatly at her waist
+0:01-0:02 | ACTION: He speaks, cold and bored | TALKING: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Oh." | MOUTH SHUT: AUNTY RONKE (in a black housekeeper's dress) - lips together, not talking, until CHIEF ADENUGA stops | CHIEF ADENUGA (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: the hand comes down from the beard and lifts a little with his words | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; BODY & HANDS: she smooths the front of her dress
+0:02-0:03 | ACTION: still he speaks, cold and bored | TALKING: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "The new one." | MOUTH SHUT: AUNTY RONKE (in a black housekeeper's dress) - lips together, not talking, until CHIEF ADENUGA stops | CHIEF ADENUGA (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: the hand keeps moving gently with his words | AUNTY RONKE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; BODY & HANDS: the hand now resting quietly, no new gesture
+0:03-0:07 | ACTION: still he speaks, cold and bored | TALKING: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "It's only a matter of time before you leave." | MOUTH SHUT: AUNTY RONKE (in a black housekeeper's dress) - lips together, not talking, until CHIEF ADENUGA stops | CHIEF ADENUGA (cold) - FACE: eyes narrowing, leaning in slightly; VOICE: each word placed slowly like a blade | AUNTY RONKE (cold) - FACE: eyes narrowing, leaning in slightly
+0:07-0:10 | ACTION: He looks away | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (cold) - FACE: a small cold smile; BODY & HANDS: his hands settle back on the armrests | AUNTY RONKE (cold) - FACE: a small cold smile; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT by the tall mirror; Ronke and Ireti stand together in the doorway on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti holds her small nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static over-the-shoulder shot. Smooth and steady.
+CAMERA: Locked-off still camera, over-the-shoulder shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (AUNTY RONKE hears the last words and takes them in, eyes on CHIEF ADENUGA). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.13r | Reaction: AUNTY RONKE | Start: New image
@@ -513,19 +538,21 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:02: AUNTY RONKE hears the last words and takes them in, eyes on CHIEF ADENUGA. No one speaks. AUNTY RONKE: a smile beginning in the eyes, shoulders relaxing.
-0:02-0:06: AUNTY RONKE's face and body react: a very still face, narrowed eyes, a small tight smile that never reaches the eyes, the chin slightly raised. No one speaks. AUNTY RONKE: a full smile that reaches the eyes, head tipping back.
-WHO IS WHO: AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.13r (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He looks away), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: AUNTY RONKE hears the last words and takes them in, eyes on CHIEF ADENUGA, done smoothly | NO ONE TALKS: every mouth shut | AUNTY RONKE (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: hands stay on what they are holding or doing
+0:02-0:06 | ACTION: AUNTY RONKE's face and body react: a very still face, narrowed eyes, a small tight smile that never reaches the eyes, the chin slightly raised, done smoothly | NO ONE TALKS: every mouth shut | AUNTY RONKE (happy) - FACE: a full smile that reaches the eyes, head tipping back; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT by the tall mirror; Ronke and Ireti stand together in the doorway on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti holds her small nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
-CAMERA: Static close-up. Smooth and steady.
+CAMERA: Static close-up. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti tilts her head). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.14 | "Why would you say that?" | Start: New image
@@ -542,26 +569,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 12.14 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (AUNTY RONKE's face and body react: a very still face, narrowed eyes, a small tight smile that never reaches the eyes, the chin slightly raised), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI looks straight at CHIEF ADENUGA, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti tilts her head. No one speaks. IRETI: soft eyes, the face relaxed and open.
-0:02-0:04: She asks softly. IRETI (in a faded yellow ankara blouse) says in her Nigerian accent: "Why would you say that, sir?" IRETI: voice: soft; leaning in a little, a small warm smile.
-0:04-0:05: She waits. Still finishing the same line (do not repeat it). IRETI: voice: almost a whisper on these words; eyes shining.
-0:05-0:10: No one speaks. IRETI: a small warm smile, holding the look.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Ireti tilts her head | NO ONE TALKS: every mouth shut | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: hands stay on what they are holding or doing
+0:02-0:05 | ACTION: She asks softly | TALKING: IRETI (in a faded yellow ankara blouse) says in her Nigerian accent: "Why would you say that, sir?" | IRETI (tender) - FACE: eyes shining; VOICE: almost a whisper on these words; BODY & HANDS: hands stay on what they are holding or doing
+0:05-0:12 | ACTION: She waits | NO ONE TALKS: every mouth shut | IRETI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT by the tall mirror; Ronke and Ireti stand together in the doorway on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti holds her small nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief turns the wheel). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.15 | "Leave my room at once." | Start: New image
@@ -579,26 +607,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 12.15 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria; voice: very deep, slow, gravelly bass, strong Yoruba-Nigerian accent, long heavy pauses; booming only when angry. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She waits), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: CHIEF ADENUGA and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Chief turns the wheel. No one speaks. CHIEF ADENUGA: jaw tight and working, eyes fixed hard on the other person. IRETI: soft eyes, the face relaxed and open.
-0:01-0:04: He speaks sharply. CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Don't ask me stupid questions." IRETI silent, mouth shut. CHIEF ADENUGA: voice: starts low and tight; leaning forward a little, brows pulling down; his right hand lifts a little with his words. IRETI: leaning in a little, a small warm smile.
-0:04-0:06: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Leave my room at once." IRETI silent, mouth shut. CHIEF ADENUGA: voice: bursts out loud and hard on these words; the veins on the neck and temples standing out, nostrils flaring. IRETI: eyes shining.
-0:06-0:10: He faces the mirror again. No one speaks. CHIEF ADENUGA: chest heaving, breathing hard through the nose; his hands settle back on the armrests. IRETI: a small warm smile, holding the look.
-WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Chief turns the wheel, done smoothly | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (angry) - FACE: jaw tight and working, eyes fixed hard on the other person; BODY & HANDS: hands stay on what they are holding or doing | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: hands stay on what they are holding or doing
+0:01-0:04 | ACTION: He speaks sharply | TALKING: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Don't ask me stupid questions." | MOUTH SHUT: IRETI (in a faded yellow ankara blouse) - lips together, not talking, until CHIEF ADENUGA stops | CHIEF ADENUGA (angry) - FACE: leaning forward a little, brows pulling down; VOICE: starts low and tight; BODY & HANDS: his right hand lifts a little with his words | IRETI (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: hands stay on what they are holding or doing
+0:04-0:06 | ACTION: still he speaks sharply | TALKING: CHIEF ADENUGA (in a grey kaftan) says in his Nigerian accent: "Leave my room at once." | MOUTH SHUT: IRETI (in a faded yellow ankara blouse) - lips together, not talking, until CHIEF ADENUGA stops | CHIEF ADENUGA (angry) - FACE: the veins on the neck and temples standing out, nostrils flaring; VOICE: bursts out loud and hard on these words | IRETI (tender) - FACE: eyes shining; BODY & HANDS: hands stay on what they are holding or doing
+0:06-0:10 | ACTION: He faces the mirror again | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (angry) - FACE: chest heaving, breathing hard through the nose; BODY & HANDS: his hands settle back on the armrests | IRETI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Chief's bedroom: Chief sits in his wheelchair on the RIGHT by the tall mirror; Ronke and Ireti stand together in the doorway on the LEFT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti holds her small nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti looks at Chief's back for a moment). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.15x | Ireti leaves the room | Start: New image
@@ -617,21 +647,23 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.15x (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He faces the mirror again), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti looks at Chief's back for a moment. No one speaks. IRETI: soft eyes, the face relaxed and open. CHIEF ADENUGA: very still face, a slow blink; his fingers drumming slowly on the armrest.
-0:02-0:04: She turns and walks out through the doorway, smoothly, without a word. No one speaks. IRETI: leaning in a little, a small warm smile. CHIEF ADENUGA: the chin rising slightly, a thin smile starting at the corner of the mouth; the fingers stop and his hand grips the armrest.
-0:04-0:06: She closes the door softly behind her; the room is dark again. No one speaks. IRETI: a small warm smile, holding the look. CHIEF ADENUGA: a small cold smile, looking down at the other person; the grip loosens and the hand rests on his knee.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Ireti looks at Chief's back for a moment | NO ONE TALKS: every mouth shut | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: hands stay on what they are holding or doing | CHIEF ADENUGA (cold) - FACE: very still face, a slow blink; BODY & HANDS: his fingers drumming slowly on the armrest
+0:02-0:04 | ACTION: She turns and walks out through the doorway, smoothly, without a word, done smoothly | NO ONE TALKS: every mouth shut | IRETI (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: hands stay on what they are holding or doing | CHIEF ADENUGA (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; BODY & HANDS: the fingers stop and his hand grips the armrest
+0:04-0:06 | ACTION: She closes the door softly behind her; the room is dark again, done smoothly | NO ONE TALKS: every mouth shut | IRETI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: hands stay on what they are holding or doing | CHIEF ADENUGA (cold) - FACE: a small cold smile; BODY & HANDS: the grip loosens and the hand rests on his knee
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Walking or running: natural steps, the arms swinging naturally, the body weight moving from foot to foot, the feet touching the ground properly. Doors: a hand on the handle, the door swings open, the person steps through, the door is closed behind them.
 POSITIONS: Ireti stands at the doorway on the LEFT, then walks out; Chief stays seated in his wheelchair on the RIGHT, his back to her, facing the mirror. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti holds her small faded nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti wipes a little dust off the frame). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.16 | The family photo | Start: New image
@@ -651,19 +683,21 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:03: Ireti wipes a little dust off the frame. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing.
-0:03-0:06: She studies the happy faces, then looks back at his door. No one speaks. IRETI: the smile spreading, leaning toward the other person.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.16 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a faded yellow ankara blouse and black skirt.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She closes the door softly behind her; the room is dark again), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:03 | ACTION: Ireti wipes a little dust off the frame, done smoothly | NO ONE TALKS: every mouth shut | IRETI (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: hands stay on what they are holding or doing
+0:03-0:06 | ACTION: She studies the happy faces, then looks back at his door | NO ONE TALKS: every mouth shut | IRETI (happy) - FACE: the smile spreading, leaning toward the other person; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Doors: a hand on the handle, the door swings open, the person steps through, the door is closed behind them. Wiping tears: the back of the hand or the fingers move gently across the cheek, then the hand comes down.
 POSITIONS: Upstairs hallway: Ireti stands alone at the family photo. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti holds her small nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief checks the phone screen). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.17 | No missed calls | Start: New image
@@ -681,20 +715,22 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Chief checks the phone screen. No one speaks. CHIEF ADENUGA: eyes lowering, a slow; his fingers drumming slowly on the armrest.
-0:02-0:04: No missed calls. No one speaks. CHIEF ADENUGA: eyes filling with tears, brows pulling up in the middle; the fingers stop and his hand grips the armrest.
-0:04-0:06: He puts it face down on the armrest and stares at the mirror. No one speaks. CHIEF ADENUGA: looking down, a shaky breath out; the grip loosens and the hand rests on his knee.
-WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.17 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She studies the happy faces, then looks back at his door), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Chief checks the phone screen | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: his fingers drumming slowly on the armrest
+0:02-0:04 | ACTION: No missed calls | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (sad) - FACE: eyes filling with tears, brows pulling up in the middle; BODY & HANDS: the fingers stop and his hand grips the armrest
+0:04-0:06 | ACTION: He puts it face down on the armrest and stares at the mirror, done smoothly | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (sad) - FACE: a shaky breath out; BODY & HANDS: the grip loosens and the hand rests on his knee
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Chief alone in his wheelchair at the mirror. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti holds her small nylon bag; Chief sits in his wheelchair with a wool blanket over his knees.
-CAMERA: Static, slow fade. Smooth and steady.
+CAMERA: Static, slow fade. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief's thumb slowly swipes the screen; the words "No missed calls" stay clear on the screen). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 12.17x | The phone screen: no missed calls | Start: New image
@@ -712,17 +748,19 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere except the exact words written in this prompt.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Chief's thumb slowly swipes the screen; the words "No missed calls" stay clear on the screen. No one speaks. CHIEF ADENUGA: eyes lowering, a slow.
-0:02-0:04: His hand stays still for a moment. No one speaks. CHIEF ADENUGA: eyes filling with tears, brows pulling up in the middle.
-0:04-0:06: He slowly turns the phone face down on the side table. No one speaks. CHIEF ADENUGA: looking down, a shaky breath out.
-WHO IS WHO: CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 12.17x (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He puts it face down on the armrest and stares at the mirror), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Chief's thumb slowly swipes the screen; the words "No missed calls" stay clear on the screen | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: hands stay on what they are holding or doing
+0:02-0:04 | ACTION: His hand stays still for a moment | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (sad) - FACE: eyes filling with tears, brows pulling up in the middle
+0:04-0:06 | ACTION: He slowly turns the phone face down on the side table, done smoothly | NO ONE TALKS: every mouth shut | CHIEF ADENUGA (sad) - FACE: a shaky breath out; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Only Chief's hand and the phone are in frame. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Chief holds his old phone.
-CAMERA: Static extreme close-up on the phone screen. Smooth and steady.
+CAMERA: Static extreme close-up on the phone screen. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Afternoon at the mansion, but the house is dark. Outside: bright sun and palm trees. Inside: gloomy, dusty, silent, thin blades of light through closed curtains, deep shadows, cold.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. It must look like one continuous film with the clips before and after it.

@@ -14,15 +14,16 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:06: Slow drone glide toward the glass tower; traffic moves on wide roads. No one speaks.
-CAMERA: Slow drone glide. Smooth and steady.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.1 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:06 | ACTION: Slow drone glide toward the glass tower; traffic moves on wide roads | NO ONE TALKS: every mouth shut
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
+CAMERA: Slow drone glide. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.1x | Ireti walks into Segun's office | Start: New image
@@ -42,21 +43,23 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.1x (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Slow drone glide toward the glass tower; traffic moves on wide roads), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and FEMI and SEGUN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Femi opens the door and Ireti walks in, nervous but upright. No one speaks. IRETI: a quick glance away, swallowing hard. FEMI: one slow deep breath in, the chin lifting. SEGUN: the head tilting slightly, eyes narrowing in thought; one hand rubbing his forehead.
-0:02-0:04: Segun looks up from his desk. No one speaks. IRETI: eyes darting, lips pressed tight; one hand tucks a loose braid behind her ear, then comes back down. FEMI: steady eyes that do not blink away; his right hand slides smoothly into his trouser pocket. SEGUN: brows lifting; the hand comes down and rests on the desk.
-0:04-0:06: Ireti sits down in the chair across the desk; Femi goes to stand by the window. No one speaks. IRETI: quick shallow breaths, glancing over the shoulder; her hands fold together again. FEMI: staying upright and still, holding the look; the hand comes back out of the pocket and rests at his side. SEGUN: waiting for the answer, the head still tilted; the hand stays flat on the desk.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Femi opens the door and Ireti walks in, nervous but upright, done smoothly | NO ONE TALKS: every mouth shut | IRETI (afraid) - FACE: swallowing hard; BODY & HANDS: hands stay on what they are holding or doing | FEMI (determined) - FACE: one slow deep breath in, the chin lifting; BODY & HANDS: hands stay on what they are holding or doing | SEGUN (curious) - FACE: the head tilting slightly, eyes narrowing in thought; BODY & HANDS: one hand rubbing his forehead
+0:02-0:04 | ACTION: Segun looks up from his desk | NO ONE TALKS: every mouth shut | IRETI (afraid) - FACE: lips pressed tight, shoulders rising; BODY & HANDS: one hand tucks a loose braid behind her ear, then comes back down | FEMI (determined) - FACE: steady eyes that do not blink away; BODY & HANDS: his right hand slides smoothly into his trouser pocket | SEGUN (curious) - FACE: brows lifting; BODY & HANDS: the hand comes down and rests on the desk
+0:04-0:06 | ACTION: Ireti sits down in the chair across the desk; Femi goes to stand by the window, done smoothly | NO ONE TALKS: every mouth shut | IRETI (afraid) - FACE: quick shallow breaths; BODY & HANDS: her hands fold together again | FEMI (determined) - FACE: staying upright and still, holding the look; BODY & HANDS: the hand comes back out of the pocket and rests at his side | SEGUN (curious) - FACE: waiting for the answer, the head still tilted; BODY & HANDS: the hand stays flat on the desk
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Standing up: the hands press down, the body leans forward, then rises smoothly to standing, steady on the feet. Sitting down: the knees bend, the body lowers slowly and settles onto the seat. Walking or running: natural steps, the arms swinging naturally, the body weight moving from foot to foot, the feet touching the ground properly. Doors: a hand on the handle, the door swings open, the person steps through, the door is closed behind them.
 POSITIONS: Femi opens the door on the LEFT and Ireti walks in; Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk; Femi stands by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
-CAMERA: Static wide. Smooth and steady.
+CAMERA: Static wide. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Segun checks his watch). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.2 | "Is he okay?" | Start: New image
@@ -78,27 +81,29 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 28.2 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
+ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: deep, hurried corporate baritone, polished Nigerian accent, always rushing. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Ireti sits down in the chair across the desk; Femi goes to stand by the window), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: SEGUN and IRETI and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Segun checks his watch. No one speaks. SEGUN: relaxed face, natural breathing; he adjusts his tie. IRETI: a quick glance away, swallowing hard; her hands folded in front of her. FEMI: one slow deep breath in, the chin lifting; his right hand resting on his chin, thinking.
-0:01-0:03: He asks, hurried. SEGUN (in a charcoal suit) says in his Nigerian accent: "Femi said this was urgent." IRETI, FEMI silent, mouth shut. SEGUN: voice: natural and clear; small natural nods; one hand moves with his words. IRETI: eyes darting, lips pressed tight; one hand tucks a loose braid behind her ear, then comes back down. FEMI: steady eyes that do not blink away; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:03-0:05: SEGUN (in a charcoal suit) says in his Nigerian accent: "You're Daddy's caretaker?" IRETI, FEMI silent, mouth shut. SEGUN: voice: natural and clear; small natural nods; still: one hand moves with his words. IRETI: eyes darting, lips pressed tight; the hand now resting quietly, no new gesture. FEMI: steady eyes that do not blink away; his hand stays calmly in his trouser pocket.
-0:05-0:06: SEGUN (in a charcoal suit) says in his Nigerian accent: "Is he okay?" IRETI, FEMI silent, mouth shut. SEGUN: voice: clear and sure on these words; one open hand gesture, eyes steady. IRETI: eyes wide, a small step back. FEMI: the jaw set, one small firm nod.
-0:06-0:10: He waits. No one speaks. SEGUN: natural breathing, still looking at the other person; his hands settle on the desk. IRETI: quick shallow breaths, glancing over the shoulder; the hands settle naturally and stay still. FEMI: staying upright and still, holding the look; the hands settle naturally and stay still.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Segun checks his watch | NO ONE TALKS: every mouth shut | SEGUN (calm) - FACE: relaxed face, natural breathing; BODY & HANDS: he adjusts his tie | IRETI (afraid) - FACE: swallowing hard; BODY & HANDS: her hands folded in front of her | FEMI (determined) - FACE: one slow deep breath in, the chin lifting; BODY & HANDS: his right hand resting on his chin, thinking
+0:01-0:03 | ACTION: He asks, hurried | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "Femi said this was urgent." | MOUTH SHUT: IRETI (in her one good dress); FEMI (in a slim charcoal pinstripe suit) - lips together, not talking, until SEGUN stops | SEGUN (calm) - FACE: small natural nods; VOICE: natural and clear; BODY & HANDS: one hand moves with his words | IRETI (afraid) - FACE: lips pressed tight, shoulders rising; BODY & HANDS: one hand tucks a loose braid behind her ear, then comes back down | FEMI (determined) - FACE: steady eyes that do not blink away; BODY & HANDS: the hand comes down from his chin and slides smoothly into his trouser pocket
+0:03-0:05 | ACTION: still he asks, hurried | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "You're Daddy's caretaker?" | MOUTH SHUT: IRETI (in her one good dress); FEMI (in a slim charcoal pinstripe suit) - lips together, not talking, until SEGUN stops | SEGUN (calm) - FACE: small natural nods; VOICE: natural and clear; BODY & HANDS: still: one hand moves with his words | IRETI (afraid) - FACE: lips pressed tight, shoulders rising; BODY & HANDS: the hand now resting quietly, no new gesture | FEMI (determined) - FACE: steady eyes that do not blink away; BODY & HANDS: his hand stays calmly in his trouser pocket
+0:05-0:06 | ACTION: still he asks, hurried | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "Is he okay?" | MOUTH SHUT: IRETI (in her one good dress); FEMI (in a slim charcoal pinstripe suit) - lips together, not talking, until SEGUN stops | SEGUN (calm) - FACE: one open hand gesture, eyes steady; VOICE: clear and sure on these words | IRETI (afraid) - FACE: eyes wide, a small step back | FEMI (determined) - FACE: the jaw set, one small firm nod
+0:06-0:10 | ACTION: He waits | NO ONE TALKS: every mouth shut | SEGUN (calm) - FACE: natural breathing; BODY & HANDS: his hands settle on the desk | IRETI (afraid) - FACE: quick shallow breaths; BODY & HANDS: the hands settle naturally and stay still | FEMI (determined) - FACE: staying upright and still, holding the look; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office: Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk on the LEFT; Femi stands by the window behind Ireti; the big wall screen with Kunle and Lola is on the wall behind Segun. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti looks at him). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.3 | "Not okay for ten years." | Start: New image
@@ -116,27 +121,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.3 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He waits), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and SEGUN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ireti looks at him. No one speaks. IRETI: one slow deep breath in, the chin lifting; her hands clasped at her waist. SEGUN: the head tilting slightly, eyes narrowing in thought; one hand rubbing his forehead.
-0:01-0:03: She says it calmly. IRETI (in her one good dress) says in her Nigerian accent: "He's not okay, sir." SEGUN silent, mouth shut. IRETI: voice: steady; steady eyes that do not blink away; one hand opens gently, palm up, as she speaks. SEGUN: brows lifting; the hand comes down and rests on the desk.
-0:03-0:05: IRETI (in her one good dress) says in her Nigerian accent: "He hasn't been okay for ten years." SEGUN silent, mouth shut. IRETI: voice: steady; steady eyes that do not blink away; the open hand keeps moving gently with her words. SEGUN: brows lifting; still: the hand comes down and rests on the desk.
-0:05-0:06: She holds his gaze. Still finishing the same line (do not repeat it). SEGUN silent, mouth shut. IRETI: voice: firm and final on these words; the jaw set, one small firm nod. SEGUN: leaning forward, the hand coming down from the chin.
-0:06-0:10: No one speaks. IRETI: staying upright and still, holding the look. SEGUN: waiting for the answer, the head still tilted; his hands settle on the desk.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ireti looks at him | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: one slow deep breath in, the chin lifting; BODY & HANDS: her hands clasped at her waist | SEGUN (curious) - FACE: the head tilting slightly, eyes narrowing in thought; BODY & HANDS: one hand rubbing his forehead
+0:01-0:03 | ACTION: She says it calmly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "He's not okay, sir." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (determined) - FACE: steady eyes that do not blink away; VOICE: steady; BODY & HANDS: one hand opens gently, palm up, as she speaks | SEGUN (curious) - FACE: brows lifting; BODY & HANDS: the hand comes down and rests on the desk
+0:03-0:06 | ACTION: still she says it calmly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "He hasn't been okay for ten years." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (determined) - FACE: the jaw set, one small firm nod; VOICE: firm and final on these words | SEGUN (curious) - FACE: leaning forward, the hand coming down from the chin
+0:06-0:12 | ACTION: She holds his gaze, done smoothly | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: staying upright and still, holding the look; BODY & HANDS: hands stay on what they are holding or doing | SEGUN (curious) - FACE: waiting for the answer, the head still tilted; BODY & HANDS: his hands settle on the desk
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office: Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk on the LEFT; Femi stands by the window behind Ireti; the big wall screen with Kunle and Lola is on the wall behind Segun. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (SEGUN hears the last words and takes them in, eyes on IRETI). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.3r | Reaction: SEGUN | Start: New image
@@ -153,19 +159,21 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:02: SEGUN hears the last words and takes them in, eyes on IRETI. No one speaks. SEGUN: a quick glance away, swallowing hard.
-0:02-0:06: SEGUN's face and body react: chin lifted, steady eyes that do not blink away, one slow deep breath, a still, upright posture. No one speaks. SEGUN: eyes wide, a small step back.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.3r (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She holds his gaze), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: SEGUN hears the last words and takes them in, eyes on IRETI, done smoothly | NO ONE TALKS: every mouth shut | SEGUN (afraid) - FACE: swallowing hard; BODY & HANDS: hands stay on what they are holding or doing
+0:02-0:06 | ACTION: SEGUN's face and body react: chin lifted, steady eyes that do not blink away, one slow deep breath, a still, upright posture, done smoothly | NO ONE TALKS: every mouth shut | SEGUN (afraid) - FACE: eyes wide, a small step back; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Segun's office: Segun sits behind his desk on the RIGHT; Ireti sits in the chair across the desk on the LEFT; Femi stands by the window behind Ireti; the big wall screen with Kunle and Lola is on the wall behind Segun. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
-CAMERA: Static close-up. Smooth and steady.
+CAMERA: Static close-up. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Kunle shrugs at the laptop). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.4 | Kunle: "He's just old." | Start: New image
@@ -185,29 +193,31 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): KUNLE speaks English with a Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 28.4 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): KUNLE = the bald man with dark rectangular glasses and a goatee, wearing a dark pinstripe suit and blue tie.
+ACCENT (most important): KUNLE speaks English with a Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: flat, low, monotone bass, Nigerian accent, slow banker's delivery. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (SEGUN's face and body react: chin lifted, steady eyes that do not blink away, one slow deep breath, a still, upright posture), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: KUNLE looks straight at IRETI, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Kunle shrugs at the laptop. No one speaks. KUNLE: very still face, a slow blink; the free hand resting at his side, the other hand holding the phone at the ear.
-0:01-0:02: He says it flatly. KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "Daddy's fine." KUNLE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; the free hand moving gently with his words, the other hand holding the phone at the ear.
-0:02-0:03: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "He's just…" KUNLE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; still: the free hand moving gently with his words, the other hand holding the phone at the ear.
-0:03-0:04: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "old." KUNLE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; still: the free hand moving gently with his words, the other hand holding the phone at the ear.
-0:04-0:05: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "He's grumpy." KUNLE: voice: quiet; the chin rising slightly, a thin smile starting at the corner of the mouth; still: the free hand moving gently with his words, the other hand holding the phone at the ear.
-0:05-0:06: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "He pushes everyone away." KUNLE: voice: each word placed slowly like a blade; eyes narrowing, leaning in slightly.
-0:06-0:10: He looks away from the screen. No one speaks. KUNLE: a small cold smile, looking down at the other person; the free hand settles back at his side, the other hand holding the phone at the ear.
-WHO IS WHO: KUNLE = the bald man with dark rectangular glasses and a goatee, wearing a dark pinstripe suit and blue tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Kunle shrugs at the laptop | NO ONE TALKS: every mouth shut | KUNLE (cold) - FACE: very still face, a slow blink; BODY & HANDS: the free hand resting at his side, the other hand holding the phone at the ear
+0:01-0:02 | ACTION: He says it flatly | TALKING: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "Daddy's fine." | KUNLE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: the free hand moving gently with his words, the other hand holding the phone at the ear
+0:02-0:03 | ACTION: still he says it flatly | TALKING: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "He's just…" | KUNLE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: still: the free hand moving gently with his words, the other hand holding the phone at the ear
+0:03-0:04 | ACTION: still he says it flatly | TALKING: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "old." | KUNLE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: still: the free hand moving gently with his words, the other hand holding the phone at the ear
+0:04-0:05 | ACTION: still he says it flatly | TALKING: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "He's grumpy." | KUNLE (cold) - FACE: the chin rising slightly, a thin smile starting at the corner of the mouth; VOICE: quiet; BODY & HANDS: still: the free hand moving gently with his words, the other hand holding the phone at the ear
+0:05-0:06 | ACTION: still he says it flatly | TALKING: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "He pushes everyone away." | KUNLE (cold) - FACE: eyes narrowing, leaning in slightly; VOICE: each word placed slowly like a blade
+0:06-0:10 | ACTION: He looks away from the screen | NO ONE TALKS: every mouth shut | KUNLE (cold) - FACE: a small cold smile; BODY & HANDS: the free hand settles back at his side, the other hand holding the phone at the ear
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Cut to Kunle alone at his desk in his Port Harcourt bank office, on a video call with his laptop. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti turns to the screen). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.5 | "He pushes you away first." | Start: New image
@@ -225,26 +235,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.5 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He looks away from the screen), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI looks straight at KUNLE, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ireti turns to the screen. No one speaks. IRETI: soft eyes, the face relaxed and open; her hands clasped at her waist.
-0:01-0:07: She says it gently. IRETI (in her one good dress) says in her Nigerian accent: "With respect, sir, he pushes you away first, so you won't be the one who leaves." IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks.
-0:07-0:08: Silence. Still finishing the same line (do not repeat it). IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining.
-0:08-0:10: No one speaks. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ireti turns to the screen, done smoothly | NO ONE TALKS: every mouth shut | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: her hands clasped at her waist
+0:01-0:08 | ACTION: She says it gently | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "With respect, sir, he pushes you away first, so you won't be the one who leaves." | IRETI (tender) - FACE: a slow gentle touch of the hand, eyes shining; VOICE: almost a whisper on these words
+0:08-0:12 | ACTION: Silence | NO ONE TALKS: every mouth shut | IRETI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window behind Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti breathes). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.6 | "Every Sunday for ten years" | Start: New image
@@ -262,26 +273,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.6 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Silence), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI looks straight at KUNLE, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ireti breathes. No one speaks. IRETI: eyes lowering, a slow; her hands clasped at her waist.
-0:01-0:08: She speaks with feeling. IRETI (in her one good dress) says in her Nigerian accent: "Every Sunday for ten years he wears his blue agbada and sits at the window, watching the gate." IRETI: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; one hand opens gently, palm up, as she speaks.
-0:08-0:09: She looks at each of them. IRETI (in her one good dress) says in her Nigerian accent: "Waiting for you." IRETI: voice: the voice cracks and breaks on these words; lips trembling, chin quivering.
-0:09-0:10: No one speaks. IRETI: looking down, a shaky breath out; the hands settle naturally and stay still.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ireti breathes | NO ONE TALKS: every mouth shut | IRETI (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: her hands clasped at her waist
+0:01-0:09 | ACTION: She speaks with feeling | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "Every Sunday for ten years he wears his blue agbada and sits at the window, watching the gate." | IRETI (sad) - FACE: eyes filling with tears, brows pulling up in the middle; VOICE: quiet and soft; BODY & HANDS: one hand opens gently, palm up, as she speaks
+0:09-0:10 | ACTION: still she speaks with feeling | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "Waiting for you." | IRETI (sad) - FACE: lips trembling, chin quivering; VOICE: the voice cracks and breaks on these words
+0:10-0:12 | ACTION: She looks at each of them | NO ONE TALKS: every mouth shut | IRETI (sad) - FACE: a shaky breath out; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window behind Ireti. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Very slow push-in. Smooth and steady.
+CAMERA: Very slow push-in.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Lola's hand goes slowly to her mouth). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.7 | Lola: "Every Sunday?" | Start: New image
@@ -301,25 +314,27 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): LOLA speaks English with a Nigerian accent softened by years in London, still clearly Nigerian, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.7 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): LOLA = the woman with big voluminous wavy hair and gold earrings, wearing a burgundy blazer.
+ACCENT (most important): LOLA speaks English with a Nigerian accent softened by years in London, still clearly Nigerian, exactly like a Nollywood actor from Nigeria; voice: soft, refined, British-Nigerian (London) accent, gentle. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She looks at each of them), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: LOLA looks straight at IRETI, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Lola's hand goes slowly to her mouth. No one speaks. LOLA: lips pressed together, tears welling up.
-0:02-0:03: She says it quietly. LOLA (in a burgundy blazer) says in her Nigerian accent: "Every Sunday?" LOLA: voice: breaking into a sob on these words; the face crumpling, shoulders shaking.
-0:03-0:06: Her eyes fill with tears. No one speaks. LOLA: a long shaky breath, eyes red and swollen; the free hand settles back at her side, the other hand holding the phone at the ear.
-WHO IS WHO: LOLA = the woman with big voluminous wavy hair and gold earrings, wearing a burgundy blazer.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Lola's hand goes slowly to her mouth | NO ONE TALKS: every mouth shut | LOLA (crying) - FACE: lips pressed together, tears welling up
+0:02-0:03 | ACTION: She says it quietly | TALKING: LOLA (in a burgundy blazer) says in her Nigerian accent: "Every Sunday?" | LOLA (crying) - FACE: the face crumpling, shoulders shaking; VOICE: breaking into a sob on these words
+0:03-0:06 | ACTION: Her eyes fill with tears | NO ONE TALKS: every mouth shut | LOLA (crying) - FACE: a long shaky breath, eyes red and swollen; BODY & HANDS: the free hand settles back at her side, the other hand holding the phone at the ear
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Hand to the face or head: the hand rises slowly and rests there, then later comes back down smoothly. Passing an object: it is held out, the other hand takes it, both hands visible; the object never appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Cut to Lola alone on her sofa in her London living room, on a video call with her laptop. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti nods). It must look like one continuous film with the clips before and after it.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: LOLA becomes crying]
 The same image as shot 28.7, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except LOLA's expression: eyes turning red and glistening, tears gathering but not falling. LOLA still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -327,19 +342,20 @@ The same image as shot 28.7, with everything exactly the same (the same people, 
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (the eyes turning red and glistening), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (5 seconds)]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.7 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): LOLA = the woman with big voluminous wavy hair and gold earrings, wearing a burgundy blazer.
 EYES: LOLA looks straight at IRETI, just off-camera, the whole time. Never into the camera.
-ACTION, SECOND BY SECOND:
-0:00-0:06: Her eyes fill with tears. No one speaks. LOLA: lips pressed together, tears welling up; the free hand resting at her side, the other hand holding the phone at the ear.
-WHO IS WHO: LOLA = the woman with big voluminous wavy hair and gold earrings, wearing a burgundy blazer.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:06 | ACTION: Her eyes fill with tears | NO ONE TALKS: every mouth shut | LOLA (crying) - FACE: lips pressed together, tears welling up; BODY & HANDS: the free hand resting at her side, the other hand holding the phone at the ear
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Cut to Lola alone on her sofa in her London living room, on a video call with her laptop. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.8 | "Every Sunday, nobody comes." | Start: New image
@@ -357,28 +373,29 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.8 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Her eyes fill with tears), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI looks straight at LOLA, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ireti nods. No one speaks. IRETI: eyes lowering, a slow; her hands clasped at her waist.
-0:01-0:02: She speaks steadily. IRETI (in her one good dress) says in her Nigerian accent: "Every Sunday, ma." IRETI: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; one hand opens gently, palm up, as she speaks.
-0:02-0:04: IRETI (in her one good dress) says in her Nigerian accent: "And every Sunday, nobody comes." IRETI: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the open hand keeps moving gently with her words.
-0:04-0:08: IRETI (in her one good dress) says in her Nigerian accent: "On his seventy-fifth birthday, he waited with a cake and one candle." IRETI: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the open hand keeps moving gently with her words.
-0:08-0:09: She turns to Segun. Still finishing the same line (do not repeat it). IRETI: voice: the voice cracks and breaks on these words; lips trembling, chin quivering.
-0:09-0:10: No one speaks. IRETI: looking down, a shaky breath out; the hands settle naturally and stay still.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ireti nods, done smoothly | NO ONE TALKS: every mouth shut | IRETI (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: her hands clasped at her waist
+0:01-0:02 | ACTION: She speaks steadily | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "Every Sunday, ma." | IRETI (sad) - FACE: eyes filling with tears, brows pulling up in the middle; VOICE: quiet and soft; BODY & HANDS: one hand opens gently, palm up, as she speaks
+0:02-0:05 | ACTION: still she speaks steadily | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "And every Sunday, nobody comes." | IRETI (sad) - FACE: eyes filling with tears, brows pulling up in the middle; VOICE: quiet and soft; BODY & HANDS: the open hand keeps moving gently with her words
+0:05-0:10 | ACTION: still she speaks steadily | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "On his seventy-fifth birthday, he waited with a cake and one candle." | IRETI (sad) - FACE: lips trembling, chin quivering; VOICE: the voice cracks and breaks on these words
+0:10-0:12 | ACTION: She turns to Segun, done smoothly | NO ONE TALKS: every mouth shut | IRETI (sad) - FACE: a shaky breath out; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Nodding: a slow, small, natural nod.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti looks at Segun). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.9 | "One minute and twelve seconds." | Start: New image
@@ -397,27 +414,29 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 28.9 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She turns to Segun), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and SEGUN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ireti looks at Segun. No one speaks. IRETI: eyes lowering, a slow; her hands clasped at her waist. SEGUN: a quick glance away, swallowing hard; one hand rubbing his forehead.
-0:01-0:02: She says it quietly. IRETI (in her one good dress) says in her Nigerian accent: "Then Mr." SEGUN silent, mouth shut. IRETI: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; one hand opens gently, palm up, as she speaks. SEGUN: eyes darting, lips pressed tight; the hand comes down and rests on the desk.
-0:02-0:05: IRETI (in her one good dress) says in her Nigerian accent: "Segun called for one minute and twelve seconds." SEGUN silent, mouth shut. IRETI: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; the open hand keeps moving gently with her words. SEGUN: eyes darting, lips pressed tight; still: the hand comes down and rests on the desk.
-0:05-0:08: IRETI (in her one good dress) says in her Nigerian accent: "That night, he fell down twenty-two steps." SEGUN silent, mouth shut. IRETI: voice: the voice cracks and breaks on these words; lips trembling, chin quivering. SEGUN: eyes wide, a small step back.
-0:08-0:10: She holds his eyes. No one speaks. IRETI: looking down, a shaky breath out. SEGUN: quick shallow breaths, glancing over the shoulder; his hands settle on the desk.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ireti looks at Segun | NO ONE TALKS: every mouth shut | IRETI (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: her hands clasped at her waist | SEGUN (afraid) - FACE: swallowing hard; BODY & HANDS: one hand rubbing his forehead
+0:01-0:02 | ACTION: She says it quietly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "Then Mr." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (sad) - FACE: eyes filling with tears, brows pulling up in the middle; VOICE: quiet and soft; BODY & HANDS: one hand opens gently, palm up, as she speaks | SEGUN (afraid) - FACE: lips pressed tight, shoulders rising; BODY & HANDS: the hand comes down and rests on the desk
+0:02-0:05 | ACTION: still she says it quietly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "Segun called for one minute and twelve seconds." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (sad) - FACE: eyes filling with tears, brows pulling up in the middle; VOICE: quiet and soft; BODY & HANDS: the open hand keeps moving gently with her words | SEGUN (afraid) - FACE: lips pressed tight, shoulders rising; BODY & HANDS: still: the hand comes down and rests on the desk
+0:05-0:08 | ACTION: still she says it quietly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "That night, he fell down twenty-two steps." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (sad) - FACE: lips trembling, chin quivering; VOICE: the voice cracks and breaks on these words | SEGUN (afraid) - FACE: eyes wide, a small step back
+0:08-0:10 | ACTION: She holds his eyes, done smoothly | NO ONE TALKS: every mouth shut | IRETI (sad) - FACE: a shaky breath out; BODY & HANDS: hands stay on what they are holding or doing | SEGUN (afraid) - FACE: quick shallow breaths; BODY & HANDS: his hands settle on the desk
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Starts as a two-shot; slowly moves in to IRETI's face while she speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
+CAMERA: Starts as a still two-shot; slowly moves in to IRETI's face while she speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Segun slowly sits back). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.10 | After-action: Segun sits back | Start: New image
@@ -435,19 +454,21 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:03: Segun slowly sits back. No one speaks. SEGUN: the body freezing, eyes widening; one hand rubbing his forehead.
-0:03-0:06: He looks at Femi; his face falls. No one speaks. SEGUN: the mouth falling slightly open, the colour leaving the face; the hand comes down and rests on the desk.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.10 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She holds his eyes), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:03 | ACTION: Segun slowly sits back, done smoothly | NO ONE TALKS: every mouth shut | SEGUN (shocked) - FACE: the body freezing, eyes widening; BODY & HANDS: one hand rubbing his forehead
+0:03-0:06 | ACTION: He looks at Femi; his face falls | NO ONE TALKS: every mouth shut | SEGUN (shocked) - FACE: the mouth falling slightly open, the colour leaving the face; BODY & HANDS: the hand comes down and rests on the desk
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Sitting down: the knees bend, the body lowers slowly and settles onto the seat.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Segun swallows). It must look like one continuous film with the clips before and after it.
 
 [IMAGE PROMPT 2 - THE CHANGE OF REACTION at 0:05: SEGUN becomes shocked]
 The same image as shot 28.10, with everything exactly the same (the same people, place, positions, clothes, light and camera angle), except SEGUN's expression: now shocked, eyes wide, lips parted. SEGUN still looks at the same person or thing as before. Photorealistic film still, soft muted film colour, natural skin texture.
@@ -455,18 +476,19 @@ The same image as shot 28.10, with everything exactly the same (the same people,
 HOW TO USE IMAGE 2: first make the clip above from image 1. If the change at 0:05 shows clearly (the face now frozen in shock), keep it and skip part B. If it does not, keep the clip above only up to 0:05, then make PART B below from image 2 and put it straight after in CapCut. The cut lands exactly on the change.
 
 [VIDEO PROMPT - Grok - PART B, from image 2 (5 seconds)]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:06: He looks at Femi; his face falls. No one speaks. SEGUN: the body freezing, eyes widening; one hand rubbing his forehead.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.10 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:06 | ACTION: He looks at Femi; his face falls | NO ONE TALKS: every mouth shut | SEGUN (shocked) - FACE: the body freezing, eyes widening; BODY & HANDS: one hand rubbing his forehead
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.11 | "We thought he was just old." | Start: New image
@@ -485,27 +507,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.11 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: deep, hurried corporate baritone, polished Nigerian accent, always rushing. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He looks at Femi; his face falls), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: SEGUN and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Segun swallows. No one speaks. SEGUN: eyes lowering, a slow; he adjusts his tie. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
-0:02-0:03: He says it, hoarse. SEGUN (in a charcoal suit) says in his Nigerian accent: "We thought…" IRETI silent, mouth shut. SEGUN: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; one hand moves with his words. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
-0:03-0:05: SEGUN (in a charcoal suit) says in his Nigerian accent: "we thought he was just old." IRETI silent, mouth shut. SEGUN: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; still: one hand moves with his words. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
-0:05-0:06: He looks down. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. SEGUN: voice: the voice cracks and breaks on these words; lips trembling, chin quivering. IRETI: a slow gentle touch of the hand, eyes shining.
-0:06-0:10: No one speaks. SEGUN: looking down, a shaky breath out; his hands settle on the desk. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Segun swallows | NO ONE TALKS: every mouth shut | SEGUN (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: he adjusts his tie | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: her hands folded in front of her
+0:02-0:03 | ACTION: He says it, hoarse | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "We thought…" | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until SEGUN stops | SEGUN (sad) - FACE: eyes filling with tears, brows pulling up in the middle; VOICE: quiet and soft; BODY & HANDS: one hand moves with his words | IRETI (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: one hand tucks a loose braid behind her ear, then comes back down
+0:03-0:06 | ACTION: still he says it, hoarse | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "we thought he was just old." | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until SEGUN stops | SEGUN (sad) - FACE: lips trembling, chin quivering; VOICE: the voice cracks and breaks on these words | IRETI (tender) - FACE: a slow gentle touch of the hand, eyes shining
+0:06-0:12 | ACTION: He looks down | NO ONE TALKS: every mouth shut | SEGUN (sad) - FACE: a shaky breath out; BODY & HANDS: his hands settle on the desk | IRETI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti looks at him). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.12 | "He's waiting." | Start: New image
@@ -524,26 +547,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.12 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He looks down), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and SEGUN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Ireti looks at him. No one speaks. IRETI: soft eyes, the face relaxed and open; her hands clasped at her waist. SEGUN: eyes lowering, a slow; one hand rubbing his forehead.
-0:02-0:04: She says it softly. IRETI (in her one good dress) says in her Nigerian accent: "He's not old, sir." SEGUN silent, mouth shut. IRETI: voice: soft; leaning in a little, a small warm smile; one hand opens gently, palm up, as she speaks. SEGUN: eyes filling with tears, brows pulling up in the middle; the hand comes down and rests on the desk.
-0:04-0:05: She waits. IRETI (in her one good dress) says in her Nigerian accent: "He's waiting." SEGUN silent, mouth shut. IRETI: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining. SEGUN: lips trembling, chin quivering.
-0:05-0:10: No one speaks. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still. SEGUN: looking down, a shaky breath out; his hands settle on the desk.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Ireti looks at him | NO ONE TALKS: every mouth shut | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: her hands clasped at her waist | SEGUN (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: one hand rubbing his forehead
+0:02-0:04 | ACTION: She says it softly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "He's not old, sir." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (tender) - FACE: leaning in a little, a small warm smile; VOICE: soft; BODY & HANDS: one hand opens gently, palm up, as she speaks | SEGUN (sad) - FACE: eyes filling with tears, brows pulling up in the middle; BODY & HANDS: the hand comes down and rests on the desk
+0:04-0:05 | ACTION: still she says it softly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "He's waiting." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (tender) - FACE: a slow gentle touch of the hand, eyes shining; VOICE: almost a whisper on these words | SEGUN (sad) - FACE: lips trembling, chin quivering
+0:05-0:12 | ACTION: She waits | NO ONE TALKS: every mouth shut | IRETI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: the hands settle naturally and stay still | SEGUN (sad) - FACE: a shaky breath out; BODY & HANDS: his hands settle on the desk
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static over-the-shoulder shot. Smooth and steady.
+CAMERA: Locked-off still camera, over-the-shoulder shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Segun stares). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.13 | "…Oh." | Start: New image
@@ -562,25 +587,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.13 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: deep, hurried corporate baritone, polished Nigerian accent, always rushing. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She waits), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: SEGUN and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Segun stares. No one speaks. SEGUN: eyes lowering, a slow; he adjusts his tie. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
-0:02-0:03: His voice cracks. His eyes fill. SEGUN (in a charcoal suit) says in his Nigerian accent: "…Oh." IRETI silent, mouth shut. SEGUN: voice: the voice cracks and breaks on these words; lips trembling, chin quivering. IRETI: a slow gentle touch of the hand, eyes shining.
-0:03-0:06: His eyes fill. No one speaks. SEGUN: looking down, a shaky breath out; his hands settle on the desk. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Segun stares | NO ONE TALKS: every mouth shut | SEGUN (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: he adjusts his tie | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: her hands folded in front of her
+0:02-0:03 | ACTION: His voice cracks. His eyes fill | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "…Oh." | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until SEGUN stops | SEGUN (sad) - FACE: lips trembling, chin quivering; VOICE: the voice cracks and breaks on these words | IRETI (tender) - FACE: a slow gentle touch of the hand, eyes shining
+0:03-0:06 | ACTION: His eyes fill | NO ONE TALKS: every mouth shut | SEGUN (sad) - FACE: a shaky breath out; BODY & HANDS: his hands settle on the desk | IRETI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti leans forward). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.14 | The plot | Start: New image
@@ -599,27 +626,29 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.14 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (His eyes fill), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and SEGUN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ireti leans forward. No one speaks. IRETI: one slow deep breath in, the chin lifting; her hands clasped at her waist. SEGUN: the body freezing, eyes widening; one hand rubbing his forehead.
-0:01-0:03: She says it clearly. IRETI (in her one good dress) says in her Nigerian accent: "And there's one more thing." SEGUN silent, mouth shut. IRETI: voice: steady; steady eyes that do not blink away; one hand opens gently, palm up, as she speaks. SEGUN: the mouth falling slightly open, the colour leaving the face; the hand comes down and rests on the desk.
-0:03-0:04: IRETI (in her one good dress) says in her Nigerian accent: "Mr." SEGUN silent, mouth shut. IRETI: voice: steady; steady eyes that do not blink away; the open hand keeps moving gently with her words. SEGUN: the mouth falling slightly open, the colour leaving the face; still: the hand comes down and rests on the desk.
-0:04-0:09: IRETI (in her one good dress) says in her Nigerian accent: "Lekan has been drugging your father to keep him weak until Thursday's AGM, to take control of his shares." SEGUN silent, mouth shut. IRETI: voice: firm and final on these words; the jaw set, one small firm nod. SEGUN: a hand rising slowly to the mouth or chest, the breath stopping.
-0:09-0:10: Silence. No one speaks. IRETI: staying upright and still, holding the look; the hands settle naturally and stay still. SEGUN: a slow breath out, still staring; his hands settle on the desk.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ireti leans forward, done smoothly | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: one slow deep breath in, the chin lifting; BODY & HANDS: her hands clasped at her waist | SEGUN (shocked) - FACE: the body freezing, eyes widening; BODY & HANDS: one hand rubbing his forehead
+0:01-0:03 | ACTION: She says it clearly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "And there's one more thing." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (determined) - FACE: steady eyes that do not blink away; VOICE: steady; BODY & HANDS: one hand opens gently, palm up, as she speaks | SEGUN (shocked) - FACE: the mouth falling slightly open, the colour leaving the face; BODY & HANDS: the hand comes down and rests on the desk
+0:03-0:04 | ACTION: still she says it clearly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "Mr." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (determined) - FACE: steady eyes that do not blink away; VOICE: steady; BODY & HANDS: the open hand keeps moving gently with her words | SEGUN (shocked) - FACE: the mouth falling slightly open, the colour leaving the face; BODY & HANDS: still: the hand comes down and rests on the desk
+0:04-0:11 | ACTION: still she says it clearly | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "Lekan has been drugging your father to keep him weak until Thursday's AGM, to take control of his shares." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until IRETI stops | IRETI (determined) - FACE: the jaw set, one small firm nod; VOICE: firm and final on these words | SEGUN (shocked) - FACE: a hand rising slowly to the mouth or chest, the breath stopping
+0:11-0:12 | ACTION: Silence | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: staying upright and still, holding the look; BODY & HANDS: the hands settle naturally and stay still | SEGUN (shocked) - FACE: a slow breath out, still staring; BODY & HANDS: his hands settle on the desk
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Starts as a two-shot; slowly moves in to IRETI's face while she speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
+CAMERA: Locked-off still camera, two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (SEGUN hears the last words and takes them in, eyes on IRETI). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.14r | Reaction: SEGUN | Start: New image
@@ -637,19 +666,21 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:02: SEGUN hears the last words and takes them in, eyes on IRETI. No one speaks. SEGUN: jaw tight and working, eyes fixed hard on the other person.
-0:02-0:06: SEGUN's face and body react: a visible change in the eyes, a breath, a small movement of the head. No one speaks. SEGUN: the veins on the neck and temples standing out, nostrils flaring.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.14r (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Silence), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: SEGUN hears the last words and takes them in, eyes on IRETI, done smoothly | NO ONE TALKS: every mouth shut | SEGUN (angry) - FACE: jaw tight and working, eyes fixed hard on the other person; BODY & HANDS: hands stay on what they are holding or doing
+0:02-0:06 | ACTION: SEGUN's face and body react: a visible change in the eyes, a breath, a small movement of the head | NO ONE TALKS: every mouth shut | SEGUN (angry) - FACE: the veins on the neck and temples standing out, nostrils flaring; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
-CAMERA: Static close-up. Smooth and steady.
+CAMERA: Static close-up. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Kunle sits up). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.15 | Kunle: "Proxy forms" | Start: New image
@@ -666,28 +697,30 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): KUNLE speaks English with a Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 28.15 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): KUNLE = the bald man with dark rectangular glasses and a goatee, wearing a dark pinstripe suit and blue tie.
+ACCENT (most important): KUNLE speaks English with a Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: flat, low, monotone bass, Nigerian accent, slow banker's delivery. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (SEGUN's face and body react: a visible change in the eyes, a breath, a small movement of the head), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: KUNLE looks straight at IRETI, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Kunle sits up. No one speaks. KUNLE: the body freezing, eyes widening; the free hand resting at his side, the other hand holding the phone at the ear.
-0:01-0:02: He speaks, slowly realising. KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "Lekan?" KUNLE: voice: the words come out in disbelief; a hand rising slowly to the mouth or chest, the breath stopping.
-0:02-0:03: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "Wait." KUNLE: voice: almost a whisper; the mouth falling slightly open, the colour leaving the face; the free hand settles back at his side, the other hand holding the phone at the ear.
-0:03-0:05: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "Lekan sent us proxy forms last month." KUNLE: voice: almost a whisper; the mouth falling slightly open, the colour leaving the face; the hands stay settled and still, the other hand holding the phone at the ear.
-0:05-0:07: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "He said it was routine paperwork…" KUNLE: voice: almost a whisper; the mouth falling slightly open, the colour leaving the face; the hands stay settled and still, the other hand holding the phone at the ear.
-0:07-0:10: He looks horrified. No one speaks. KUNLE: a slow breath out, still staring; the hands stay settled and still, the other hand holding the phone at the ear.
-WHO IS WHO: KUNLE = the bald man with dark rectangular glasses and a goatee, wearing a dark pinstripe suit and blue tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Kunle sits up, done smoothly | NO ONE TALKS: every mouth shut | KUNLE (shocked) - FACE: the body freezing, eyes widening; BODY & HANDS: the free hand resting at his side, the other hand holding the phone at the ear
+0:01-0:02 | ACTION: He speaks, slowly realising | TALKING: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "Lekan?" | KUNLE (shocked) - FACE: a hand rising slowly to the mouth or chest, the breath stopping; VOICE: the words come out in disbelief
+0:02-0:03 | ACTION: still he speaks, slowly realising | TALKING: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "Wait." | KUNLE (shocked) - FACE: the mouth falling slightly open, the colour leaving the face; VOICE: almost a whisper; BODY & HANDS: the free hand settles back at his side, the other hand holding the phone at the ear
+0:03-0:05 | ACTION: still he speaks, slowly realising | TALKING: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "Lekan sent us proxy forms last month." | KUNLE (shocked) - FACE: the mouth falling slightly open, the colour leaving the face; VOICE: almost a whisper; BODY & HANDS: the hands stay settled and still, the other hand holding the phone at the ear
+0:05-0:07 | ACTION: still he speaks, slowly realising | TALKING: KUNLE (in a dark pinstripe suit) says in his Nigerian accent: "He said it was routine paperwork…" | KUNLE (shocked) - FACE: the mouth falling slightly open, the colour leaving the face; VOICE: almost a whisper; BODY & HANDS: the hands stay settled and still, the other hand holding the phone at the ear
+0:07-0:10 | ACTION: He looks horrified | NO ONE TALKS: every mouth shut | KUNLE (shocked) - FACE: a slow breath out, still staring; BODY & HANDS: the hands stay settled and still, the other hand holding the phone at the ear
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Sitting down: the knees bend, the body lowers slowly and settles onto the seat.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Cut to Kunle alone at his desk in his bank office, on the video call. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Lola presses her fingers to her forehead). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.16 | Lola: "I signed it." | Start: New image
@@ -704,27 +737,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): LOLA speaks English with a Nigerian accent softened by years in London, still clearly Nigerian, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.16 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): LOLA = the woman with big voluminous wavy hair and gold earrings, wearing a burgundy blazer.
+ACCENT (most important): LOLA speaks English with a Nigerian accent softened by years in London, still clearly Nigerian, exactly like a Nollywood actor from Nigeria; voice: soft, refined, British-Nigerian (London) accent, gentle. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He looks horrified), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: LOLA looks straight at KUNLE, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Lola presses her fingers to her forehead. No one speaks. LOLA: eyes lowering, a slow.
-0:01-0:02: She admits it. LOLA (in a burgundy blazer) says in her Nigerian accent: "I signed it." LOLA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; one hand rises to her chest as she speaks, the other hand holding the phone at the ear.
-0:02-0:04: LOLA (in a burgundy blazer) says in her Nigerian accent: "I didn't even read it." LOLA: voice: quiet and soft; eyes filling with tears, brows pulling up in the middle; still: one hand rises to her chest as she speaks, the other hand holding the phone at the ear.
-0:04-0:05: She shakes her head, ashamed. Still finishing the same line (do not repeat it). LOLA: voice: the voice cracks and breaks on these words; lips trembling, chin quivering.
-0:05-0:10: No one speaks. LOLA: looking down, a shaky breath out; the free hand settles back at her side, the other hand holding the phone at the ear.
-WHO IS WHO: LOLA = the woman with big voluminous wavy hair and gold earrings, wearing a burgundy blazer.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Lola presses her fingers to her forehead, done smoothly | NO ONE TALKS: every mouth shut | LOLA (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: hands stay on what they are holding or doing
+0:01-0:02 | ACTION: She admits it | TALKING: LOLA (in a burgundy blazer) says in her Nigerian accent: "I signed it." | LOLA (sad) - FACE: eyes filling with tears, brows pulling up in the middle; VOICE: quiet and soft; BODY & HANDS: one hand rises to her chest as she speaks, the other hand holding the phone at the ear
+0:02-0:05 | ACTION: still she admits it | TALKING: LOLA (in a burgundy blazer) says in her Nigerian accent: "I didn't even read it." | LOLA (sad) - FACE: lips trembling, chin quivering; VOICE: the voice cracks and breaks on these words
+0:05-0:12 | ACTION: She shakes her head, ashamed, done smoothly | NO ONE TALKS: every mouth shut | LOLA (sad) - FACE: a shaky breath out; BODY & HANDS: the free hand settles back at her side, the other hand holding the phone at the ear
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Passing an object: it is held out, the other hand takes it, both hands visible; the object never appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Cut to Lola alone on her sofa in London, on the video call. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Segun closes his eyes). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.17 | "We all signed it." | Start: New image
@@ -742,25 +776,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 28.17 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: deep, hurried corporate baritone, polished Nigerian accent, always rushing. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (She shakes her head, ashamed), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: SEGUN looks straight at LOLA, just off-camera, the whole time. Never into the camera.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Segun closes his eyes. No one speaks. SEGUN: eyes lowering, a slow.
-0:02-0:04: He says it. SEGUN (in a charcoal suit) says in his Nigerian accent: "We all signed it." SEGUN: voice: the voice cracks and breaks on these words; lips trembling, chin quivering.
-0:04-0:10: He opens his eyes, ashamed. No one speaks. SEGUN: looking down, a shaky breath out.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Segun closes his eyes, done smoothly | NO ONE TALKS: every mouth shut | SEGUN (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: hands stay on what they are holding or doing
+0:02-0:04 | ACTION: He says it | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "We all signed it." | SEGUN (sad) - FACE: lips trembling, chin quivering; VOICE: the voice cracks and breaks on these words
+0:04-0:10 | ACTION: He opens his eyes, ashamed, done smoothly | NO ONE TALKS: every mouth shut | SEGUN (sad) - FACE: a shaky breath out; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static. Smooth and steady.
+CAMERA: Static. Locked-off: the camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Femi turns from the window). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.18 | "Sign the revocation." | Start: New image
@@ -779,27 +815,29 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 28.18 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria; voice: smooth, clear baritone, polished Lagos-Nigerian accent with a light British-educated touch, quick and precise. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He opens his eyes, ashamed), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: FEMI and SEGUN look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Femi turns from the window. No one speaks. FEMI: one slow deep breath in, the chin lifting; he pushes his glasses up with one finger. SEGUN: eyes lowering, a slow; one hand rubbing his forehead.
-0:01-0:03: He says it firmly. FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "Then sign the revocation." SEGUN silent, mouth shut. FEMI: voice: steady; steady eyes that do not blink away; the hand comes down and moves with his words, palm open. SEGUN: eyes filling with tears, brows pulling up in the middle; the hand comes down and rests on the desk.
-0:03-0:04: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "Tonight." SEGUN silent, mouth shut. FEMI: voice: steady; steady eyes that do not blink away; still: the hand comes down and moves with his words, palm open. SEGUN: eyes filling with tears, brows pulling up in the middle; still: the hand comes down and rests on the desk.
-0:04-0:05: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "Gabriel has the papers." SEGUN silent, mouth shut. FEMI: voice: firm and final on these words; the jaw set, one small firm nod. SEGUN: lips trembling, chin quivering.
-0:05-0:10: He waits. No one speaks. FEMI: staying upright and still, holding the look; the hands settle naturally and stay still. SEGUN: looking down, a shaky breath out; his hands settle on the desk.
-WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie; SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Femi turns from the window, done smoothly | NO ONE TALKS: every mouth shut | FEMI (determined) - FACE: one slow deep breath in, the chin lifting; BODY & HANDS: he pushes his glasses up with one finger | SEGUN (sad) - FACE: a slow heavy breath in, shoulders sinking; BODY & HANDS: one hand rubbing his forehead
+0:01-0:03 | ACTION: He says it firmly | TALKING: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "Then sign the revocation." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until FEMI stops | FEMI (determined) - FACE: steady eyes that do not blink away; VOICE: steady; BODY & HANDS: the hand comes down and moves with his words, palm open | SEGUN (sad) - FACE: eyes filling with tears, brows pulling up in the middle; BODY & HANDS: the hand comes down and rests on the desk
+0:03-0:04 | ACTION: still he says it firmly | TALKING: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "Tonight." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until FEMI stops | FEMI (determined) - FACE: steady eyes that do not blink away; VOICE: steady; BODY & HANDS: still: the hand comes down and moves with his words, palm open | SEGUN (sad) - FACE: eyes filling with tears, brows pulling up in the middle; BODY & HANDS: still: the hand comes down and rests on the desk
+0:04-0:05 | ACTION: still he says it firmly | TALKING: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "Gabriel has the papers." | MOUTH SHUT: SEGUN (in a charcoal suit) - lips together, not talking, until FEMI stops | FEMI (determined) - FACE: the jaw set, one small firm nod; VOICE: firm and final on these words | SEGUN (sad) - FACE: lips trembling, chin quivering
+0:05-0:10 | ACTION: He waits | NO ONE TALKS: every mouth shut | FEMI (determined) - FACE: staying upright and still, holding the look; BODY & HANDS: the hands settle naturally and stay still | SEGUN (sad) - FACE: a shaky breath out; BODY & HANDS: his hands settle on the desk
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun's office again: Segun behind his desk on the RIGHT; Ireti in the chair on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Segun stands). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.19 | "We'll sign." | Start: New image
@@ -818,25 +856,27 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 28.19 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
+ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: deep, hurried corporate baritone, polished Nigerian accent, always rushing. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He waits), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: SEGUN and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Segun stands. No one speaks. SEGUN: one slow deep breath in, the chin lifting; he adjusts his tie. FEMI: one slow deep breath in, the chin lifting; his right hand resting on his chin, thinking.
-0:02-0:03: He says it. SEGUN (in a charcoal suit) says in his Nigerian accent: "We'll sign." FEMI silent, mouth shut. SEGUN: voice: firm and final on these words; the jaw set, one small firm nod. FEMI: the jaw set, one small firm nod.
-0:03-0:10: He turns to Ireti. No one speaks. SEGUN: staying upright and still, holding the look; his hands settle on the desk. FEMI: staying upright and still, holding the look; the hands settle naturally and stay still.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Segun stands, done smoothly | NO ONE TALKS: every mouth shut | SEGUN (determined) - FACE: one slow deep breath in, the chin lifting; BODY & HANDS: he adjusts his tie | FEMI (determined) - FACE: one slow deep breath in, the chin lifting; BODY & HANDS: his right hand resting on his chin, thinking
+0:02-0:03 | ACTION: He says it | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "We'll sign." | MOUTH SHUT: FEMI (in a slim charcoal pinstripe suit) - lips together, not talking, until SEGUN stops | SEGUN (determined) - FACE: the jaw set, one small firm nod; VOICE: firm and final on these words | FEMI (determined) - FACE: the jaw set, one small firm nod
+0:03-0:10 | ACTION: He turns to Ireti, done smoothly | NO ONE TALKS: every mouth shut | SEGUN (determined) - FACE: staying upright and still, holding the look; BODY & HANDS: his hands settle on the desk | FEMI (determined) - FACE: staying upright and still, holding the look; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Standing up: the hands press down, the body leans forward, then rises smoothly to standing, steady on the feet.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun now stands up behind his desk on the RIGHT; Ireti still seated on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static over-the-shoulder shot. Smooth and steady.
+CAMERA: Locked-off still camera, over-the-shoulder shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Segun looks at Ireti). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.20 | "Let us come ourselves." | Start: New image
@@ -855,29 +895,30 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.20 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+ACCENT (most important): SEGUN speaks English with a polished Yoruba-Nigerian accent, exactly like a Nollywood actor from Nigeria; voice: deep, hurried corporate baritone, polished Nigerian accent, always rushing. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He turns to Ireti), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: SEGUN and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Segun looks at Ireti. No one speaks. SEGUN: soft eyes, the face relaxed and open; he adjusts his tie. IRETI: soft eyes, the face relaxed and open; her hands folded in front of her.
-0:01-0:02: He says it, his voice breaking. SEGUN (in a charcoal suit) says in his Nigerian accent: "And…" IRETI silent, mouth shut. SEGUN: voice: soft; leaning in a little, a small warm smile; one hand moves with his words. IRETI: leaning in a little, a small warm smile; one hand tucks a loose braid behind her ear, then comes back down.
-0:02-0:03: SEGUN (in a charcoal suit) says in his Nigerian accent: "don't tell Daddy." IRETI silent, mouth shut. SEGUN: voice: soft; leaning in a little, a small warm smile; still: one hand moves with his words. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
-0:03-0:05: SEGUN (in a charcoal suit) says in his Nigerian accent: "Let us come ourselves." IRETI silent, mouth shut. SEGUN: voice: soft; leaning in a little, a small warm smile; still: one hand moves with his words. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
-0:05-0:08: SEGUN (in a charcoal suit) says in his Nigerian accent: "For once, let us be the ones walking toward him." IRETI silent, mouth shut. SEGUN: voice: soft; leaning in a little, a small warm smile; still: one hand moves with his words. IRETI: leaning in a little, a small warm smile; the hand now resting quietly, no new gesture.
-0:08-0:09: Ireti nods. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. SEGUN: voice: almost a whisper on these words; a slow gentle touch of the hand, eyes shining. IRETI: a slow gentle touch of the hand, eyes shining.
-0:09-0:10: No one speaks. SEGUN: a small warm smile, holding the look; his hands settle on the desk. IRETI: a small warm smile, holding the look; the hands settle naturally and stay still.
-WHO IS WHO: SEGUN = the man with a grey-flecked full beard in a charcoal suit, wearing a charcoal suit and brown paisley tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Segun looks at Ireti | NO ONE TALKS: every mouth shut | SEGUN (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: he adjusts his tie | IRETI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: her hands folded in front of her
+0:01-0:02 | ACTION: He says it, his voice breaking | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "And…" | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until SEGUN stops | SEGUN (tender) - FACE: leaning in a little, a small warm smile; VOICE: soft; BODY & HANDS: one hand moves with his words | IRETI (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: one hand tucks a loose braid behind her ear, then comes back down
+0:02-0:03 | ACTION: still he says it, his voice breaking | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "don't tell Daddy." | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until SEGUN stops | SEGUN (tender) - FACE: leaning in a little, a small warm smile; VOICE: soft; BODY & HANDS: still: one hand moves with his words | IRETI (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: the hand now resting quietly, no new gesture
+0:03-0:05 | ACTION: still he says it, his voice breaking | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "Let us come ourselves." | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until SEGUN stops | SEGUN (tender) - FACE: leaning in a little, a small warm smile; VOICE: soft; BODY & HANDS: still: one hand moves with his words | IRETI (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: the hand now resting quietly, no new gesture
+0:05-0:10 | ACTION: still he says it, his voice breaking | TALKING: SEGUN (in a charcoal suit) says in his Nigerian accent: "For once, let us be the ones walking toward him." | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until SEGUN stops | SEGUN (tender) - FACE: a slow gentle touch of the hand, eyes shining; VOICE: almost a whisper on these words | IRETI (tender) - FACE: a slow gentle touch of the hand, eyes shining
+0:10-0:12 | ACTION: Ireti nods, done smoothly | NO ONE TALKS: every mouth shut | SEGUN (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: his hands settle on the desk | IRETI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself. Nodding: a slow, small, natural nod.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Segun now stands up behind his desk on the RIGHT; Ireti still seated on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (IRETI hears the last words and takes them in, eyes on SEGUN). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.20r | Reaction: IRETI | Start: New image
@@ -895,19 +936,21 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:02: IRETI hears the last words and takes them in, eyes on SEGUN. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing.
-0:02-0:06: IRETI's face and body react: a visible change in the eyes, a breath, a small movement of the head. No one speaks. IRETI: a full smile that reaches the eyes, head tipping back.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.20r (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Ireti nods), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: IRETI hears the last words and takes them in, eyes on SEGUN, done smoothly | NO ONE TALKS: every mouth shut | IRETI (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: hands stay on what they are holding or doing
+0:02-0:06 | ACTION: IRETI's face and body react: a visible change in the eyes, a breath, a small movement of the head | NO ONE TALKS: every mouth shut | IRETI (happy) - FACE: a full smile that reaches the eyes, head tipping back; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Segun now stands up behind his desk on the RIGHT; Ireti still seated on the LEFT; Femi by the window. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
-CAMERA: Static close-up. Smooth and steady.
+CAMERA: Static close-up. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Femi catches up with her). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.21 | Into the Abuja sun | Start: New image
@@ -928,28 +971,29 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 28.21 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria; voice: smooth, clear baritone, polished Lagos-Nigerian accent with a light British-educated touch, quick and precise. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (IRETI's face and body react: a visible change in the eyes, a breath, a small movement of the head), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: FEMI and IRETI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:02: Femi catches up with her. No one speaks. FEMI: the head tilting slightly, eyes narrowing in thought. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands folded in front of her.
-0:02-0:05: He says it, amazed. FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "You took a night bus to Abuja." IRETI silent, mouth shut. FEMI: voice: slower; brows lifting; one hand moves with his words, palm open. IRETI: the smile spreading, leaning toward the other person; one hand tucks a loose braid behind her ear, then comes back down.
-0:05-0:07: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "With your own money." IRETI silent, mouth shut. FEMI: voice: slower; brows lifting; the hand comes down and moves with his words, palm open. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
-0:07-0:08: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "For a family that's not yours." IRETI silent, mouth shut. FEMI: voice: slower; brows lifting; still: the hand comes down and moves with his words, palm open. IRETI: the smile spreading, leaning toward the other person; the hand now resting quietly, no new gesture.
-0:08-0:09: He waits. Still finishing the same line (do not repeat it). IRETI silent, mouth shut. FEMI: voice: lifting with the question; leaning forward, the hand coming down from the chin. IRETI: a full smile that reaches the eyes, head tipping back.
-0:09-0:10: No one speaks. FEMI: waiting for the answer, the head still tilted; the hands settle naturally and stay still. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still.
-WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie; IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: Femi catches up with her | NO ONE TALKS: every mouth shut | FEMI (curious) - FACE: the head tilting slightly, eyes narrowing in thought; BODY & HANDS: hands stay on what they are holding or doing | IRETI (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: her hands folded in front of her
+0:02-0:05 | ACTION: He says it, amazed | TALKING: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "You took a night bus to Abuja." | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until FEMI stops | FEMI (curious) - FACE: brows lifting; VOICE: slower; BODY & HANDS: one hand moves with his words, palm open | IRETI (happy) - FACE: the smile spreading, leaning toward the other person; BODY & HANDS: one hand tucks a loose braid behind her ear, then comes back down
+0:05-0:07 | ACTION: still he says it, amazed | TALKING: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "With your own money." | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until FEMI stops | FEMI (curious) - FACE: brows lifting; VOICE: slower; BODY & HANDS: the hand comes down and moves with his words, palm open | IRETI (happy) - FACE: the smile spreading, leaning toward the other person; BODY & HANDS: the hand now resting quietly, no new gesture
+0:07-0:10 | ACTION: still he says it, amazed | TALKING: FEMI (in a slim charcoal pinstripe suit) says in his Nigerian accent: "For a family that's not yours." | MOUTH SHUT: IRETI (in her one good dress) - lips together, not talking, until FEMI stops | FEMI (curious) - FACE: leaning forward, the hand coming down from the chin; VOICE: lifting with the question | IRETI (happy) - FACE: a full smile that reaches the eyes, head tipping back
+0:10-0:12 | ACTION: He waits | NO ONE TALKS: every mouth shut | FEMI (curious) - FACE: waiting for the answer, the head still tilted; BODY & HANDS: the hands settle naturally and stay still | IRETI (happy) - FACE: still smiling, shaking the head happily; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Outside the tower: Ireti and Femi walk side by side toward the camera, Ireti on the LEFT, Femi on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static wide two-shot, a very slow gentle push-in. Smooth and steady.
+CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti smiles). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.22 | "Every family needs one." | Start: New image
@@ -966,26 +1010,28 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria. NOT an American accent, NOT a British accent. Every word sounds Nigerian.
+SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 28.22 (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
+ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He waits), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and FEMI look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 DIALOGUE: every line below is spoken COMPLETELY, word for word, and finishes before the end of the clip. Nothing is cut off and nothing is added.
-ACTION, SECOND BY SECOND:
-0:00-0:01: Ireti smiles. No one speaks. IRETI: a smile beginning in the eyes, shoulders relaxing; her hands clasped at her waist. FEMI: soft eyes, the face relaxed and open; his right hand resting on his chin, thinking.
-0:01-0:03: She says it simply. IRETI (in her one good dress) says in her Nigerian accent: "He's a grandfather, sir." FEMI silent, mouth shut. IRETI: voice: bright; the smile spreading, leaning toward the other person; one hand opens gently, palm up, as she speaks. FEMI: leaning in a little, a small warm smile; the hand comes down from his chin and slides smoothly into his trouser pocket.
-0:03-0:05: IRETI (in her one good dress) says in her Nigerian accent: "Every family needs one." FEMI silent, mouth shut. IRETI: voice: a laugh bursting through these words; a full smile that reaches the eyes, head tipping back. FEMI: a slow gentle touch of the hand, eyes shining.
-0:05-0:10: Femi looks at her as if seeing the whole story for the first time. Slow fade. No one speaks. IRETI: still smiling, shaking the head happily; the hands settle naturally and stay still. FEMI: a small warm smile, holding the look; the hands settle naturally and stay still.
-WHO IS WHO: IRETI = the young woman with long black braids in a low ponytail, wearing her one good dress; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:01 | ACTION: Ireti smiles | NO ONE TALKS: every mouth shut | IRETI (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: her hands clasped at her waist | FEMI (tender) - FACE: soft eyes, the face relaxed and open; BODY & HANDS: his right hand resting on his chin, thinking
+0:01-0:03 | ACTION: She says it simply | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "He's a grandfather, sir." | MOUTH SHUT: FEMI (in a slim charcoal pinstripe suit) - lips together, not talking, until IRETI stops | IRETI (happy) - FACE: the smile spreading, leaning toward the other person; VOICE: bright; BODY & HANDS: one hand opens gently, palm up, as she speaks | FEMI (tender) - FACE: leaning in a little, a small warm smile; BODY & HANDS: the hand comes down from his chin and slides smoothly into his trouser pocket
+0:03-0:05 | ACTION: still she says it simply | TALKING: IRETI (in her one good dress) says in her Nigerian accent: "Every family needs one." | MOUTH SHUT: FEMI (in a slim charcoal pinstripe suit) - lips together, not talking, until IRETI stops | IRETI (happy) - FACE: a full smile that reaches the eyes, head tipping back; VOICE: a laugh bursting through these words | FEMI (tender) - FACE: a slow gentle touch of the hand, eyes shining
+0:05-0:10 | ACTION: Femi looks at her as if seeing the whole story for the first time. Slow fade | NO ONE TALKS: every mouth shut | IRETI (happy) - FACE: still smiling, shaking the head happily; BODY & HANDS: the hands settle naturally and stay still | FEMI (tender) - FACE: a small warm smile, holding the look; BODY & HANDS: the hands settle naturally and stay still
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 TALKING: only one person talks at a time, and only their lips move; everyone else keeps their mouth shut until they finish. Only the words in quotes are spoken, nothing added.
 POSITIONS: Outside the tower: Ireti and Femi walk side by side toward the camera, Ireti on the LEFT, Femi on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
-CAMERA: Static over-the-shoulder shot. Smooth and steady.
+CAMERA: Locked-off still camera, over-the-shoulder shot. The camera does not move.
 SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (FEMI hears the last words and takes them in, eyes on IRETI). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
 SHOT 28.22r | Reaction: FEMI | Start: New image
@@ -1002,16 +1048,18 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS.
-DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the uploaded image, no cuts, no fades. Nothing that is not written here may appear.
-ACTION, SECOND BY SECOND:
-0:00-0:02: FEMI hears the last words and takes them in, eyes on IRETI. No one speaks. FEMI: a smile beginning in the eyes, shoulders relaxing.
-0:02-0:06: FEMI's face and body react: a visible change in the eyes, a breath, a small movement of the head. No one speaks. FEMI: a full smile that reaches the eyes, head tipping back.
-WHO IS WHO: FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
+SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 28.22r (from the image file).
+DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
+WHO IS WHO (look at the clothes): FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a slim charcoal pinstripe suit with a white shirt and a burgundy tie.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Femi looks at her as if seeing the whole story for the first time. Slow fade), with the same clothes, props, light and feelings. No reset, no fresh pose.
+SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
+0:00-0:02 | ACTION: FEMI hears the last words and takes them in, eyes on IRETI, done smoothly | NO ONE TALKS: every mouth shut | FEMI (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: hands stay on what they are holding or doing
+0:02-0:06 | ACTION: FEMI's face and body react: a visible change in the eyes, a breath, a small movement of the head | NO ONE TALKS: every mouth shut | FEMI (happy) - FACE: a full smile that reaches the eyes, head tipping back; BODY & HANDS: hands stay on what they are holding or doing
+HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Outside the tower: Ireti and Femi walk side by side toward the camera, Ireti on the LEFT, Femi on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti wears her one good navy dress; Segun's watch is on his wrist.
-CAMERA: Static close-up. Smooth and steady.
+CAMERA: Static close-up. Locked-off: the camera does not move.
 SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
 MOOD & LIGHT: Bright day in Abuja. Cool, polished, powerful office, then deep guilt. Clean daylight through tall windows, a big glowing wall screen, sharp and clear.
 LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
-END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end.
+END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. It must look like one continuous film with the clips before and after it.
