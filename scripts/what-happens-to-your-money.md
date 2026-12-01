@@ -1,7 +1,7 @@
 # What Actually Happens to Your Money If the US Economy Collapses
 
-**Geoeconomics Explained · Video 1 · Documentary script (version 3)**
-Target length: about 15–16 minutes · about 2,150 spoken words (about 14.5 minutes at 150 words per minute) plus about 60–90 seconds of real clips
+**Geoeconomics Explained · Video 1 · Documentary script (version 4)**
+Target length: about 16 minutes · about 2,300 spoken words (about 15 minutes at 150 words per minute) plus about 60–90 seconds of real clips
 
 **How to read this script**
 - **Narration** is plain text. Read it as written, then adjust it to your own voice.
@@ -11,7 +11,7 @@ Target length: about 15–16 minutes · about 2,150 spoken words (about 14.5 min
 - **[QUOTE CARD]** is a real person's words from a news report, shown on screen with their name and the outlet. If you find video of them, use it instead.
 - **[RECEIPT]** is the recurring visual metaphor (see below).
 - **[R]** marks a re-hook: a moment built to stop viewers leaving.
-- **[VERIFY]** marks a fact to double-check before recording. Only three remain; see the list at the end.
+- **[VERIFY]** marks a fact to double-check before recording. Only one remains: the latest inflation figure on recording day.
 
 **The recurring image: the receipt**
 Every time you put money in a bank, you get a receipt. In this video, that receipt is the viewer's money. It comes back in every chapter: yellowed in 1931, torn when a bank vanishes, stamped by the FDIC, frozen over the SVB weekend, shrinking with inflation, reprinted in naira and cedis. In the final shot, the amount fades and is replaced by one word: PROMISE.
@@ -23,7 +23,7 @@ Every time you put money in a bank, you get a receipt. In this video, that recei
 [VISUAL: Black screen. White typewriter text: THURSDAY, 9 MARCH 2023.]
 [MUSIC/SFX: Low pulse. Phone notification pings, getting faster.]
 
-On a Thursday in March 2023, the boss of one of America's biggest banks got on a call with his most important customers.
+On a Thursday in March 2023, the boss of America's sixteenth-largest bank got on a call with his most important customers.
 
 And he asked them for one thing.
 
@@ -45,7 +45,7 @@ The next morning, the bank was gone. It was the biggest US bank failure since th
 
 [CLIP: News footage, 10 March 2023 — customers outside SVB's Santa Clara headquarters; notice on the door.]
 
-That collapse forced millions of people to ask a question they had never really thought about. If a bank that big can disappear in forty-eight hours… what would happen to *my* money if the whole US economy collapsed?
+That collapse forced millions of people to ask a question they had never really thought about. If a bank holding more than two hundred billion dollars can disappear in forty-eight hours… what would happen to *my* money if the whole US economy collapsed?
 
 [RECEIPT: A bank deposit receipt slides onto the screen. Amount: $10,000.]
 
@@ -223,7 +223,7 @@ All of their money. Not just the first two hundred and fifty thousand. Everythin
 
 The next morning, the President went on camera.
 
-[CLIP: President Biden, White House remarks, 13 March 2023 — the line telling Americans their deposits will be there when they need them. Use the official transcript wording.]
+[CLIP: President Biden, White House remarks, 13 March 2023 — "Americans can rest assured that our banking system is safe. Your deposits will be there when you need them."]
 
 So, would the FDIC save your money? Up to two hundred and fifty thousand dollars, yes. That's the law. And in a real emergency, the government has shown it can go much further.
 
@@ -331,6 +331,8 @@ In March 2024, Reuters visited Agodo market in Lagos. A tomato seller there, Far
 
 [QUOTE CARD: At Agodo market in Lagos, tomato seller Farouk Dalhatu had just served his first customer in eight hours. — Reuters, March 2024]
 
+[OPTIONAL PERSONAL LINE — say it only if it is true for you, in your own words:] I'm from Nigeria, and nobody here needed an economics lesson to understand this. We didn't read about a strong dollar in the news. We saw it at the market, in the price of rice, bread and fuel.
+
 [INTERVIEW SLOT (optional): a real street interview from Lagos, Nairobi, Cairo or Accra about prices and the dollar (BBC Africa, Al Jazeera, DW). Use their real words, credited.]
 
 And it isn't over. In October 2026, a report from Nigeria's Dangote Group warned that a strong dollar and heavy debts are straining African currencies.
@@ -366,6 +368,22 @@ And countries running short of dollars, like Nigeria, Egypt and Ghana that same 
 
 None of them tells you the exact day. But each one tells you the promise is under pressure.
 
+[VISUAL: Three simple cards appear, one at a time.]
+
+So what does all of this mean for you? Three things are worth knowing.
+
+[ON-SCREEN TEXT: 1. Is your bank FDIC-insured?]
+
+First, if you bank in America, check that your bank is insured. The FDIC has a free tool for it, called BankFind.
+
+[ON-SCREEN TEXT: 2. $250,000 per person, per bank, per account type]
+
+Second, the limit is per person, per bank, and per type of account. That's why people with large savings often spread them across more than one bank.
+
+[ON-SCREEN TEXT: 3. Insured ≠ protected from inflation]
+
+And third, remember the receipt. Insurance protects the number. It doesn't protect what the number can buy.
+
 [VISUAL: Return to the opening — black screen, typewriter text.]
 
 So, what actually happens to your money if the US economy collapses?
@@ -391,6 +409,11 @@ In the next video, we'll go to a country where that promise was broken completel
 ---
 
 # PRODUCTION NOTES
+
+## What changed in version 4
+1. **The last open facts are confirmed:** SVB was America's 16th-largest bank, with about $209 billion in assets (PBS, Fortune), and Biden's exact words come from the official White House transcript.
+2. **A practical takeaway** before the final reveal: three things viewers can actually use (FDIC BankFind, the per-person/per-bank/per-account-type limit, and insurance vs inflation). Useful videos get saved and shared.
+3. **An optional personal line** in Chapter 5, for you to say in your own words if it's true for you. A creator's real experience is something no other channel can copy.
 
 ## What changed in version 3
 1. **Facts verified:** about 9,000 US banks failed between 1930 and 1933 (FDIC); Credit Suisse founded in 1856 to finance Swiss railways; June 2022 inflation 9.1%, the highest since 1981; the Fed's fastest rate rises since the 1980s; 56.7% of reserves in dollars (IMF, Q2 2026); the 2008 flight into US government bonds; the "Migrant Mother" caption; SVB as the biggest US bank failure since 2008. Only three [VERIFY] items remain.
@@ -458,8 +481,9 @@ Use 3–8 seconds of any news clip, with your own commentary over it, and credit
 | The Queen's question at LSE, November 2008; economists' letter | ✅ Supported | LSE / British Academy; Observer report |
 | $10,000 buys about $9,200 after 9.1% inflation | ✅ Simple maths (10,000 ÷ 1.091 ≈ 9,166) | — |
 | September 2026 US inflation about 3.7% | **[VERIFY]** — newer data may be out by recording day | BLS CPI page |
-| Biden's exact wording, 13 March 2023 | **[VERIFY]** in the transcript | presidency.ucsb.edu |
-| SVB as "one of America's biggest banks" (often cited as the 16th-largest) | **[VERIFY]** if you want to state the rank | FDIC / Federal Reserve |
+| Biden: "Americans can rest assured that our banking system is safe. Your deposits will be there when you need them." | ✅ Supported (match the clip to the transcript when editing) | White House transcript, 13 March 2023; Washington Times; Axios |
+| SVB was America's 16th-largest bank, with about $209bn in assets | ✅ Supported | PBS NewsHour; Fortune, 10 March 2023 |
+| FDIC BankFind tool exists for checking whether a bank is insured | ✅ Supported | fdic.gov (BankFind Suite) |
 
 ## Two corrections to the research notes (already applied)
 1. **Money above $250,000 is not automatically lost.** It is uninsured: the depositor becomes a creditor of the failed bank and may get some or most of it back.
