@@ -1,228 +1,210 @@
 # What Actually Happens to Your Money If the US Economy Collapses
 
-## Intro
+## Opening
 
-Forty-two billion dollars.
+Right now, something strange is happening to the most powerful money on Earth.
 
-That's how much money customers tried to pull out of one American bank. Not in a year. Not in a month. In a single day.
+The world's central banks now hold more of their savings in gold than in US government debt. Gold. The metal people once buried in their gardens is outranking the promise of the United States.
 
-By the next morning, the bank was gone. America's sixteenth-largest bank, holding more than two hundred billion dollars, wiped out in about forty-eight hours.
+At the start of this century, more than seventy percent of the world's reserves were held in dollars. Today, it's below fifty-seven. And in a survey this year, almost three out of four central banks said they expect to hold even fewer dollars within the next five years.
 
-And just one day before it all started, its boss had got on a call with his biggest customers and asked them for one thing. Stay calm. He told them the bank had plenty of cash. Then he said a sentence that, looking back, predicted exactly how his bank would die: "If everybody is telling each other that SVB is in trouble, that will be a challenge."
+Across the Atlantic, France, one of the richest countries on Earth, is paying more to borrow money than at any time in more than twenty years.
 
-They did. It was.
+None of this means America is about to collapse. But it means a question the world stopped asking a long time ago is being asked again.
 
-But here's the part that almost nobody talks about. Three days later, every single customer of that bank got every single dollar back. Even the ones the law said were not protected. Even the companies with hundreds of millions of dollars sitting there.
+What if it did?
 
-So who paid for that? Because it wasn't the bank. And according to the US government, it wasn't the taxpayer either.
+Not a bad year on the stock market. A real collapse, of the economy that prints the money the whole world runs on.
 
-And if that's what happens when just one bank collapses, it raises a much bigger question. What would actually happen to your money if the entire US economy collapsed?
+What happens to the money in your bank? In New York? In London? In Lagos?
 
-Most people think they know the answer. The money just disappears. But that isn't what happens. What actually happens is stranger, it has already been tested, and it doesn't stop at America's border. Whether you live in Texas, London, Lagos or Cairo, your money is tied to the US dollar in ways most people never see.
+We don't have to guess. Because pieces of it have already happened. In 1933, America closed every bank in the country. In 2023, a bank holding two hundred billion dollars vanished in forty-eight hours. And in 2024, in a market in Lagos, a tomato seller waited eight hours for his first customer.
 
-So in this video, we're going to find out three things. What really happens to the money in your bank. Who actually protects it. And the hidden way you can lose it, even when you're fully protected.
+So today, we're going to follow a single dollar, your dollar, through the collapse of the world's biggest economy.
+
+And by the end, you'll see that money doesn't disappear when an economy breaks.
+
+It does something far stranger.
 
 This video is for education, not financial advice.
 
-And to understand any of it, we have to go back to the moment America found out what a bank receipt is really worth.
+## Chapter 1: The Run
 
-## Chapter 1: Before the Promise
+Our dollar's story starts the moment you hand it to a bank.
 
-First, the honest answer. America's economy has never completely collapsed. But it came terrifyingly close once.
+You'd think it goes into a vault, with your name on it. It doesn't. The bank keeps a small part ready as cash, and sends the rest out to work. It's lent to home buyers and businesses, or invested.
 
-In 1929, the stock market crashed. By 1932, one in four American workers had no job.
+So the number you see in your banking app isn't a pile of money. It's a promise. The bank is promising to hand your dollar back whenever you ask. And that promise works perfectly, right up until everyone asks at the same time.
 
-In 1936, the photographer Dorothea Lange met a woman in a camp of pea pickers in California. Her name was Florence Owens Thompson. A mother of seven. Thirty-two years old. Her photograph became the face of that entire decade.
+In March 2023, that's exactly what happened.
 
-And the stock market didn't get back to its 1929 peak until 1954. Twenty-five years. A whole generation.
+Silicon Valley Bank was America's sixteenth-largest bank. It was the bank of the tech world, holding the money of startups, investors and technology companies. During the tech boom, deposits flooded in, and the bank put a big part of them into something that sounds completely safe: US government bonds.
 
-But for ordinary families, the worst part wasn't the stock market. It was the bank.
+But there was a trap hidden inside that safety. When interest rates rise, old bonds lose value. And in 2022, the Federal Reserve raised interest rates at the fastest pace since the 1980s.
 
-Imagine it's 1931, and you're holding your bank receipt. There's no government guarantee behind it. If your bank fails, that piece of paper can become worthless overnight.
+SVB's safe investments quietly lost billions.
 
-And banks were failing everywhere. Between 1930 and 1933, about nine thousand American banks shut their doors.
+On Wednesday, March 8th, 2023, the bank admitted it had sold some of those bonds at a loss of about one point eight billion dollars, and that it needed to raise new money.
 
-It always started the same way. A rumour. People rushed to withdraw their money. And the rush itself destroyed banks that might otherwise have survived.
+To its customers, that sentence meant only one thing. The bank is in trouble.
 
-In March 1933, the new president, Franklin Roosevelt, did something extraordinary. He closed every bank in the country. Then he went on the radio and told the nation: "We do not want and will not have another epidemic of bank failures."
+On Thursday morning, the bank's boss, Greg Becker, got on a call with his biggest customers and asked them for one thing. Stay calm. He told them the bank had plenty of cash. And then he said a sentence that, looking back, explains everything that happened next.
 
-That June, Congress created the Federal Deposit Insurance Corporation. The FDIC. A promise from the government itself: if your bank fails, we will pay you back.
+"If everybody is telling each other that SVB is in trouble, that will be a challenge."
 
-When that promise began in 1934, it covered just two thousand five hundred dollars.
+Everybody was.
 
-Today, it covers up to two hundred and fifty thousand dollars. That's per person, per bank, for each type of account.
-
-So if a bank fails today, your money is safe?
-
-Mostly. But to see the crack in that promise, you need to know where your money actually is, right now.
-
-## Chapter 2: Your Money Isn't in the Bank
-
-When you deposit money, the bank doesn't put it in a vault with your name on it.
-
-It keeps a small part ready as cash. The rest goes to work. It's lent to home buyers and businesses, or invested.
-
-So the number in your banking app isn't a pile of cash. It's a promise. The bank promises to give you your money whenever you ask for it. And that promise works perfectly, as long as everyone doesn't ask at the same time.
-
-Which brings us back to Silicon Valley Bank.
-
-SVB was the bank of the tech world. Startups, investors, technology companies. During the tech boom, money poured in.
-
-And the bank did something that sounds completely safe. It put a big part of that money into US government bonds.
-
-But there was a catch. When interest rates go up, old bonds lose value. And in 2022, the Federal Reserve raised interest rates at the fastest pace since the 1980s.
-
-So SVB's "safe" investments quietly lost billions.
-
-On March 8th, 2023, the bank admitted it had sold some of those bonds at a loss of about one point eight billion dollars, and that it needed to raise new money.
-
-To its customers, that only meant one thing. The bank is in trouble.
-
-And SVB had a weakness that almost no other bank had. About ninety-four percent of its deposits were above the insurance limit. These weren't small savers with a few thousand dollars. They were companies holding millions to pay their staff. And almost none of it was guaranteed.
-
-So investors started telling the startups they had funded: get your money out. Now.
-
-Remember the boss's sentence? "If everybody is telling each other that SVB is in trouble, that will be a challenge."
+Investors started telling the startups they had funded to get their money out. The message spread through group chats and phone calls. And at this bank, the fear had a lot to work with, because about ninety-four percent of its deposits were above the government's insurance limit. These weren't savers with a few thousand dollars. They were companies holding millions to pay their staff, and almost none of it was guaranteed.
 
 By the end of that Thursday, customers had tried to pull out about forty-two billion dollars.
 
-In 1931, a bank run was a queue outside a building. In 2023, it was a group chat and a banking app. What took weeks during the Depression took hours.
+In one day.
+
+In the past, a bank run meant a queue outside a building. This one happened on phones. What used to take weeks took hours.
 
 On Friday morning, March 10th, regulators shut Silicon Valley Bank down. It was the biggest American bank failure since the 2008 financial crisis.
 
-Weeks later, the Federal Reserve's top banking regulator, Michael Barr, called it "a textbook case of mismanagement."
+Weeks later, the Federal Reserve's top banking regulator, Michael Barr, called it "a textbook case of mismanagement." And then came a detail that made people furious. Less than two weeks before the collapse, Becker had sold about three point six million dollars of the bank's shares, under a trading plan he had filed in January.
 
-And then came a detail that made people furious. Less than two weeks before the collapse, the bank's boss had sold about three point six million dollars of the bank's shares, under a trading plan he had filed in January.
+The bank was gone. And billions of dollars, far above the insurance limit, were trapped inside.
 
-So the bank was gone. And billions of dollars, far above the insurance limit, were trapped inside.
+So where was our dollar now?
 
-That weekend, America was about to find out whether the promise would hold.
+## Chapter 2: The Rescue
 
-## Chapter 3: The Weekend America Held Its Breath
+That Friday, people gathered outside SVB's headquarters in Santa Clara, California, looking for answers. One of them, Reuters reported, was Dean Nelson, who ran a small tech company. His first worry wasn't the economy. It was payday.
 
-That Friday, outside SVB's headquarters in Santa Clara, California, people stood in line hoping for answers. One of them, Reuters reported, was Dean Nelson, who ran a small tech company. Like thousands of others, his first worry wasn't the economy. It was payday. How would he pay his staff?
+That was the question everywhere. As one investor, Ryan Gilbert, told CNBC: "The number one question is, 'How do you make payroll in the next couple days?'"
 
-That was the question everywhere. As one venture investor, Ryan Gilbert, told CNBC: "The number one question is, 'How do you make payroll in the next couple days?'"
+It wasn't only small companies. The streaming giant Roku said about a quarter of all its cash was stuck inside the bank, and it didn't know how much it would ever get back.
 
-Even big companies were caught. The streaming company Roku said about a quarter of all its cash was stuck at SVB, and it didn't know how much it would get back.
+Here's what the rules said should happen next. Every customer was covered up to two hundred and fifty thousand dollars. Anything above that wasn't gone, but it wasn't guaranteed either. Those customers would join a queue of everyone the bank owed money to, and wait, maybe for months, to see what its leftover assets were worth.
 
-So what normally happens when an American bank fails?
+At SVB, that queue would have held thousands of companies and their workers.
 
-Everyone is covered up to two hundred and fifty thousand dollars. Above that, your money isn't automatically gone. But it isn't guaranteed either. You join a queue of people the bank owes money to, and you wait to see what its leftover assets are worth. You might get most of it back. You might not.
+Then, on Sunday evening, March 12th, the US Treasury, the Federal Reserve and the deposit insurer, the FDIC, made a joint announcement. Depositors, they said, "will have access to all of their money starting Monday, March 13."
 
-At SVB, that queue would have held thousands of companies.
+All of their money. Not just the first two hundred and fifty thousand dollars. Every single dollar.
 
-Then, on Sunday evening, March 12th, the US Treasury, the Federal Reserve and the FDIC made a joint announcement. Depositors, they said, "will have access to all of their money starting Monday, March 13."
+The next morning, President Biden spoke to the country: "Americans can rest assured that our banking system is safe. Your deposits will be there when you need them."
 
-All of their money. Not just the first two hundred and fifty thousand dollars. Everything.
+Our dollar had been caught.
 
-The next morning, President Biden went on camera and told the country: "Americans can rest assured that our banking system is safe. Your deposits will be there when you need them."
+But buried in that same announcement was a sentence that raised a much bigger question. "No losses will be borne by the taxpayer."
 
-So, would the FDIC save your money? Up to two hundred and fifty thousand dollars, yes. That's the law. And in a real emergency, the government has shown it can go much further.
+If the bank couldn't pay, and the taxpayer wasn't paying, then who was?
 
-But that same announcement contained a sentence worth reading twice. "No losses will be borne by the taxpayer."
+Hold on to that question. Because before anyone could answer it, the fear had already started to travel.
 
-So if the taxpayer isn't paying for this rescue, then who is? Keep that question in mind. We'll come back to it.
+## Chapter 3: The Contagion
 
-Because the panic didn't stay in America.
+Silicon Valley Bank had a branch in Britain, with about three and a half thousand customers. On Monday morning, March 13th, it was sold to the bank HSBC.
 
-In Britain, SVB had a UK arm with about three and a half thousand customers. On Monday morning, March 13th, it was sold to HSBC. The price? One pound. A whole bank, for the price of a chocolate bar.
+The price was one pound.
 
-Then the fear reached Switzerland. Credit Suisse had been founded in 1856 to pay for Switzerland's first railways. It had survived world wars and financial crashes for a hundred and sixty-seven years.
+A whole bank, for the price of a chocolate bar.
 
-It didn't survive March 2023.
+Then the fear crossed into Switzerland, home of the world's most famous banking system. Credit Suisse had been founded in 1856 to pay for Switzerland's first railways. It had survived world wars and financial crashes for a hundred and sixty-seven years.
 
-On March 19th, the Swiss government pushed through a deal for its rival, UBS, to take it over for far less than it had been worth just days earlier. And investors holding about seventeen billion dollars of its riskiest bonds were wiped out completely.
+It did not survive March 2023.
+
+Within days, investors were running from it too. On Sunday, March 19th, the Swiss government pushed through a deal for its rival, UBS, to take it over for far less than it had been worth just days earlier. And investors holding about seventeen billion dollars of its riskiest bonds were wiped out completely.
 
 Three countries. Ten days. And one idea spreading faster than any bank could stop it: the promise might not be kept.
 
-But everything so far has been about banks failing. There's another way to lose your money that doesn't need a single bank to fail. And Americans have already lived through it.
+But here's the twist. Bank collapses are the way most people imagine losing their money. They're loud, sudden and terrifying. And yet, if the US economy really broke, they probably wouldn't be what got your dollar.
 
-## Chapter 4: The Collapse You Can't See
+What gets it is much quieter.
 
-Here's what most people miss. The FDIC protects the number in your account. It doesn't protect what that number can buy.
+## Chapter 4: The Quiet Thief
 
-In June 2022, prices in America were rising at nine point one percent a year. The fastest in more than forty years.
+The government can protect the number in your account. What it can't protect is what that number buys.
 
-Imagine you had ten thousand dollars in a perfectly safe, fully insured account. After a year of prices rising that fast, your ten thousand dollars buys roughly what nine thousand two hundred used to.
+In June 2022, prices in America were rising at nine point one percent a year, the fastest in more than forty years.
 
-No dollar was taken. No bank failed. And you're still poorer.
+If you had ten thousand dollars in a perfectly safe, fully insured bank account that year, nothing happened to it. No bank failed. No one took a cent. And yet, a year later, your ten thousand dollars bought roughly what nine thousand two hundred used to.
 
-That's inflation. And it's the most likely way an American economic crisis would reach your savings. A country that prints its own currency rarely has to freeze your bank account. It doesn't need to.
+Our dollar survived. It just got smaller.
 
-And it hasn't gone away. In September 2026, prices in America were still rising at about three point seven percent a year.
+That's inflation. And it's the most likely way an American crisis would reach your money. A country that prints its own currency almost never needs to freeze your account. It doesn't have to. It can let the value leak out slowly instead.
 
-So who wins when prices rise? Anyone who owes money. Inflation makes old debts smaller. And the biggest borrower in America is the government itself.
+And it hasn't stopped. In September 2026, prices in America were still rising at about three point seven percent a year.
 
-So even here, the money doesn't vanish. It moves, quietly, from people who save to people who owe.
+So where does the lost value go? To anyone who owes money. Inflation makes old debts smaller. And the biggest borrower in America is the government itself.
 
-Now, remember the question from the SVB rescue? If the taxpayer didn't pay, who did?
+The money doesn't vanish. It moves, quietly, from the people who save to the people who owe.
 
-The FDIC sent the bill to the banks. A special fee of about sixteen billion dollars, paid by more than a hundred banks, almost all of it by the biggest ones. Small banks paid nothing.
+Which brings us back to that question from the rescue. If the taxpayer didn't pay to save SVB's customers, who did?
 
-So the rescue wasn't free. It was paid for by the rest of the banking system. Even in America's biggest bank rescue in years, the money didn't disappear. It just moved from one place to another.
+The answer is the rest of the banks. The FDIC sent them a bill: a special fee of about sixteen billion dollars, paid by more than a hundred banks, almost all of it by the biggest ones. Small banks paid nothing.
 
-And that pattern, money moving instead of vanishing, is exactly how an American crisis spreads to the rest of the world.
+So even America's biggest bank rescue in years wasn't free. The money didn't disappear. It just moved from one place to another.
 
-## Chapter 5: The Shock Doesn't Stop at the Border
+And that is exactly how an American crisis escapes America.
+
+## Chapter 5: The Flood
 
 Almost fifty-seven percent of the money the world's central banks keep in reserve is in US dollars. Oil, loans, imports. So much of world trade runs on the dollar.
 
-So here's the twist. When panic starts in America, money usually doesn't run away from the dollar.
+So you might expect that when America panics, the world would run away from the dollar.
 
-It runs into it.
+It does the opposite.
 
-In 2008, the crisis began in America. And yet investors all over the world rushed to buy US government bonds, because they still saw them as the safest place on Earth.
+In 2008, the financial crisis began in America. And yet investors all over the world rushed to buy US government bonds, because even then they saw them as the safest place on Earth. Frightened money doesn't flee the dollar. It floods into it.
 
-For countries that borrow and import in dollars, that hurts. When the dollar gets stronger, their own currencies get weaker. And everything they buy from abroad gets more expensive.
+And when money floods into the dollar, it drains out of everywhere else.
 
-We've seen it happen. In 2022, as the dollar surged, Ghana's cedi and Egypt's pound were among the worst-performing currencies in the world. Nigeria, Kenya, Egypt and Ghana all ran short of dollars.
+For countries that borrow and buy in dollars, that's brutal. Their own currencies weaken, and everything they import, from fuel to medicine to food, gets more expensive.
 
-In Nigeria, the naira lost more than seventy percent of its value against the dollar after it was allowed to float in 2023.
+We've watched it happen. In 2022, as the dollar surged, Ghana's cedi and Egypt's pound became two of the worst-performing currencies in the world. Nigeria, Kenya, Egypt and Ghana all ran short of dollars.
+
+In Nigeria, after the naira was allowed to float in 2023, it lost more than seventy percent of its value against the dollar.
 
 In March 2024, Reuters visited Agodo market in Lagos. A tomato seller there, Farouk Dalhatu, had just served his first customer in eight hours.
 
 I'm from Nigeria, and nobody here needed an economics lesson to understand this. We didn't read about a strong dollar in the news. We saw it at the market, in the price of rice, bread and fuel.
 
-And it isn't over. In October 2026, a report from Nigeria's Dangote Group warned that a strong dollar and heavy debts are still straining African currencies.
+And it hasn't ended. In October 2026, a report from Nigeria's Dangote Group warned that a strong dollar and heavy debts are still straining African currencies.
 
-So a crisis in America doesn't stay in America. A family in Lagos, Nairobi, Cairo or Accra can feel it in the price of bread and fuel, just as hard as Americans do, and sometimes harder.
+So if America's economy collapsed, our dollar might be safe in New York. But the shock would land in Lagos, Nairobi, Cairo and Accra, sometimes even harder than in America itself.
 
-## Chapter 6: Would You See It Coming?
+Everything we've seen so far, the runs, the rescues, the inflation, America survived. But there was one time the promise didn't hold.
 
-So, would you see it coming?
+## Chapter 6: The Last Time America Broke
 
-In November 2008, weeks after the global financial system nearly broke, Queen Elizabeth visited the London School of Economics. And she asked the experts a simple question: "Why did nobody notice it?"
+In October 1929, the American stock market crashed.
 
-Months later, a group of Britain's leading economists wrote her a letter, explaining how so many experts had missed the bigger picture.
+What followed was the closest the United States has ever come to a total collapse. By 1932, one in four American workers had no job.
 
-Collapses don't announce themselves. But look back at every story in this video, and the clues were there.
+In 1936, the photographer Dorothea Lange met a woman in a camp of pea pickers in California. Florence Owens Thompson. A mother of seven. Thirty-two years old. Her photograph became the face of the whole decade.
 
-A bank selling its "safe" investments at a loss, the way SVB did on March 8th, 2023.
+But for millions of families, the deepest wound wasn't losing a job. It was losing their savings.
 
-Rumours moving faster than facts, from the bank queues of 1931 to the group chats of 2023.
+Because back then, there was no government promise behind your bank. If your bank failed, your money could simply be gone.
 
-Prices rising faster than pay, like America in 2022.
+And banks were failing everywhere. Between 1930 and 1933, about nine thousand American banks shut their doors. It always began the same way. A rumour. A rush to withdraw. And the rush itself destroyed banks that might otherwise have survived. The same fear that brought down Silicon Valley Bank in a day took months back then, but it ended the same way.
 
-And countries running short of dollars, like Nigeria, Egypt and Ghana that same year.
+By March 1933, the country was on the edge. The new president, Franklin Roosevelt, did something no president had done before. He closed every bank in America.
 
-None of them tells you the exact day. But each one tells you the promise is under pressure.
+Then he went on the radio and spoke to the nation: "We do not want and will not have another epidemic of bank failures."
 
-So what does all of this mean for you? Three things are worth knowing.
+That June, Congress created the FDIC, the government's promise that if your bank fails, you'll be paid back. When it began in 1934, it covered just two thousand five hundred dollars. Today, it covers up to two hundred and fifty thousand.
 
-First, if you bank in America, check that your bank is insured. The FDIC has a free tool for it, called BankFind.
+Every rescue you've seen in this video exists because of what happened in those four years.
 
-Second, the limit is per person, per bank, and per type of account. That's why people with large savings often spread them across more than one bank.
+And the stock market? It didn't get back to its 1929 peak until 1954. Twenty-five years. A whole generation.
 
-And third, remember the receipt. Insurance protects the number. It doesn't protect what the number can buy.
-
-## Conclusion
+## Ending
 
 So, what actually happens to your money if the US economy collapses?
 
-If your bank fails, the law protects you up to two hundred and fifty thousand dollars. And history shows the government will fight hard to protect much more. In America, your money is unlikely to be frozen, and unlikely to vanish.
+In 2008, after the last great crash, Queen Elizabeth visited the London School of Economics and asked the experts a simple question: "Why did nobody notice it?"
 
-What's far more likely is quieter. Your money survives, and buys less. And outside America, the shock arrives through the dollar.
+Collapses don't announce themselves. But if the next one came, here's where our dollar would most likely end up.
+
+If your bank failed, the law would protect you up to two hundred and fifty thousand dollars, and history shows the government would fight hard to protect much more. Your dollar probably wouldn't be frozen. It probably wouldn't vanish.
+
+What's far more likely is quieter. Your dollar would survive, and buy less. The value it lost would move, to borrowers, to governments, to whoever got out first. And outside America, the shock wouldn't arrive through the banks at all. It would arrive through the dollar itself, in the price of everything people buy.
 
 Because the money in your account was never really a pile of cash.
 
