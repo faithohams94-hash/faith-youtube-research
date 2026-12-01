@@ -16,9 +16,9 @@ What if it did?
 
 Not a bad year on the stock market. A real collapse, of the economy that prints the money the whole world runs on.
 
-What happens to the money in your bank? In New York? In London? In Lagos?
+What happens to the money in your bank? In New York? In London? In Cairo?
 
-We don't have to guess. Because pieces of it have already happened. In 1933, America closed every bank in the country. In 2023, a bank holding two hundred billion dollars vanished in forty-eight hours. And in 2024, in a market in Lagos, a tomato seller waited eight hours for his first customer.
+We don't have to guess. Because pieces of it have already happened. In 1933, America closed every bank in the country. In 2023, a bank holding two hundred billion dollars vanished in forty-eight hours. And that same month, a Swiss bank that had survived for a hundred and sixty-seven years was gone in ten days.
 
 So today, we're going to follow a single dollar, your dollar, through the collapse of the world's biggest economy.
 
@@ -156,17 +156,13 @@ And when money floods into the dollar, it drains out of everywhere else.
 
 For countries that borrow and buy in dollars, that's brutal. Their own currencies weaken, and everything they import, from fuel to medicine to food, gets more expensive.
 
-We've watched it happen. In 2022, as the dollar surged, Ghana's cedi and Egypt's pound became two of the worst-performing currencies in the world. Nigeria, Kenya, Egypt and Ghana all ran short of dollars.
+We've watched it happen. In 2022, as the dollar surged, even the world's richest countries felt it. In July, the euro fell to the same value as one dollar for the first time in twenty years. In September, the British pound hit its lowest level ever against the dollar. And in October, the Japanese yen sank to its weakest point in decades.
 
-In Nigeria, after the naira was allowed to float in 2023, it lost more than seventy percent of its value against the dollar.
+For poorer countries, it was far worse. Ghana's cedi and Egypt's pound became two of the worst-performing currencies in the world. Kenya, Egypt and Ghana all ran short of dollars.
 
-In March 2024, Reuters visited Agodo market in Lagos. A tomato seller there, Farouk Dalhatu, had just served his first customer in eight hours.
+And for a family in Cairo or Accra, that isn't a line on a chart. It's the price of bread and fuel climbing every month, while their wages stay exactly the same.
 
-I'm from Nigeria, and nobody here needed an economics lesson to understand this. We didn't read about a strong dollar in the news. We saw it at the market, in the price of rice, bread and fuel.
-
-And it hasn't ended. In October 2026, a report from Nigeria's Dangote Group warned that a strong dollar and heavy debts are still straining African currencies.
-
-So if America's economy collapsed, our dollar might be safe in New York. But the shock would land in Lagos, Nairobi, Cairo and Accra, sometimes even harder than in America itself.
+So if America's economy collapsed, our dollar might be safe in New York. But the shock would land in London, Tokyo, Cairo and Accra, sometimes even harder than in America itself.
 
 Everything we've seen so far, the runs, the rescues, the inflation, America survived. But there was one time the promise didn't hold.
 
