@@ -41,9 +41,10 @@ SCENES 17-32: THE NEW, LOCKED FORMAT
 
 UPDATE - AT MOST TWO PICTURES PER CLIP
 =====================================================================
-To keep the work manageable for a one-hour film, every clip now has at most TWO pictures:
+FROM SCENE 17: to keep the work manageable for a one-hour film, every clip has at most TWO pictures
+(Scenes 12-16 keep their earlier picture prompts, because you have already made those images):
   PICTURE 1 / IMAGE 1 = the start picture of the clip (always needed).
   PICTURE 2 / IMAGE 2 = only the single most important change in that clip, chosen in this order:
     emotion change (red eyes, tears, shock, a laugh) > big body movement > the listener's reaction during the line
     > the close-up of the speaker > the strongest moment > the reaction just after.
-Many clips have only PICTURE 1. Total for Scenes 12-32: 821 pictures (was 1,282). The video prompts are unchanged.
+Many clips have only PICTURE 1. The video prompts are unchanged.

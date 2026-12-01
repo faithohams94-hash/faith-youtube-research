@@ -1,4 +1,7 @@
 VIDEO PROMPTS ONLY - Scenes 14-32 (Grok)
+
+NOTE: Scene_14_VIDEO.txt and Scene_15_VIDEO.txt are the EARLIER video prompts that match the images you already
+made for Scenes 14 and 15. Scene 16 onward uses the format described below.
 =====================================================================
 These files contain ONLY video prompts. The image prompts are in Images_12_to_32.zip.
 

@@ -2027,6 +2027,11 @@ def main():
             (write_image_files_v2 if int(scn) >= 17 else write_image_files)(imgdir, scn, shots, start_images)
         total += len(shots)
         print(f"scene {scn}: {len(shots)} shots")
+    # scenes the user has already generated stay exactly as they were (frozen copies win over new output)
+    import shutil
+    for f in (HERE / "frozen").rglob("*.txt"):
+        dest = HERE / f.relative_to(HERE / "frozen")
+        dest.parent.mkdir(exist_ok=True); shutil.copyfile(f, dest)
     print("TOTAL", total)
 
 if __name__ == "__main__":
