@@ -1,7 +1,7 @@
 SCENE 24: The lab result | Mansion garden and gazebo · hot afternoon - IMAGE PROMPTS ONLY (ChatGPT)
 No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
 The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
-Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
+Each clip has at most TWO pictures: PICTURE 1 = the start picture of the clip; PICTURE 2 (when there is one) = the single most important change (an emotion change, a big body movement, the listener's reaction or the close-up).
 
 ======================================================================
 SHOT 24.1 | Monday chases a butterfly
@@ -71,26 +71,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 24.2b - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
-  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat
-  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN phone call: LEFT half Ireti standing behind the gazebo in the garden; RIGHT half Dr. Hassan sitting at his desk in his hospital office.
-  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - IRETI: shocked, just after: a slow breath out, still staring. Ireti holds her phone. Mouth closed.
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 24.3 | Dr. Hassan: "And he'll fall."
 ======================================================================
@@ -131,26 +111,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - STRONGEST MOMENT - 0:02-0:05]
-(Upload the master picture of this place - shot 24.2b - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo. The grand hall inside: bright, curtains open, marble floor, the staircase and the portrait.
-  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat
-  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN phone call: LEFT half Ireti standing behind the gazebo in the garden; RIGHT half Dr. Hassan sitting at his desk in his hospital office.
-  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, at its strongest moment.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: shocked, at the strongest moment: the breath stopping. Ireti holds her phone. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - BODY CHANGE - 0:02: IRETI's face and body react: eyes widening, the breath stopping, the mouth falling slightly open, a hand rising to the mouth or chest, the whole body going still]
+[PICTURE 2 - BODY CHANGE - 0:02: IRETI's face and body react: eyes widening, the breath stopping, the mouth falling slightly open, a hand rising to the mouth or chest, the whole body going still]
 (Upload the master picture of this place - shot 24.2b - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -256,23 +217,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: shocked, at the strongest moment: the breath stopping. Ireti holds her phone, lowered at her side. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:06-0:10]
-(Upload the master picture of this place - shot 24.6 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: A hot afternoon at the mansion. The green lawn, a butterfly, the fountain flowing, the vine-covered gazebo.
-  - LIGHT: A hot afternoon. Bright and still outside, then shock. Strong sun, heat haze, deep shade behind the gazebo; inside, the bright grand hall suddenly cold. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - PROPS AND LOOK CARRIED OVER: Ireti holds her phone, lowered at her side.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: shocked, just after: a slow breath out, still staring. Ireti holds her phone, lowered at her side. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 

@@ -38,3 +38,12 @@ SCENES 17-32: THE NEW, LOCKED FORMAT
    - DETAIL SHOT: the phone filling the frame, the caller's name or message clearly readable
    - ENTERING THE SCENE / LEAVING THE SCENE                 - ESTABLISHING SHOT: the place before the action
 5. Every face in Scenes 15-32 was checked by hand against the script.
+
+UPDATE - AT MOST TWO PICTURES PER CLIP
+=====================================================================
+To keep the work manageable for a one-hour film, every clip now has at most TWO pictures:
+  PICTURE 1 / IMAGE 1 = the start picture of the clip (always needed).
+  PICTURE 2 / IMAGE 2 = only the single most important change in that clip, chosen in this order:
+    emotion change (red eyes, tears, shock, a laugh) > big body movement > the listener's reaction during the line
+    > the close-up of the speaker > the strongest moment > the reaction just after.
+Many clips have only PICTURE 1. Total for Scenes 12-32: 821 pictures (was 1,282). The video prompts are unchanged.

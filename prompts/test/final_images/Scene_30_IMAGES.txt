@@ -1,7 +1,7 @@
 SCENE 30: The AGM | Adenuga Crest Tower boardroom, 40th floor · day - IMAGE PROMPTS ONLY (ChatGPT)
 No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
 The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
-Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
+Each clip has at most TWO pictures: PICTURE 1 = the start picture of the clip; PICTURE 2 (when there is one) = the single most important change (an emotion change, a big body movement, the listener's reaction or the close-up).
 
 ======================================================================
 SHOT 30.1 | Reporters at the tower
@@ -52,26 +52,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - MR. LEKAN speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: close shot on MR. LEKAN's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: a false sad smile. Lekan holds the remote and three proxy forms. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:05]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:05]
 (Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -87,26 +68,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: angry, at the strongest moment: nostrils flaring, eyes blazing, a finger pointing or a fist tightening, chest rising. Femi sits. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MR. LEKAN, FEMI.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: cold, just after: a small cold smile, looking down at the other person. Lekan holds the remote and three proxy forms. Mouth closed.
-  - FEMI: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Femi sits. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -133,26 +94,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - MR. LEKAN speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: close shot on MR. LEKAN's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: a false sad smile. Lekan holds the remote and three proxy forms. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:06]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:06]
 (Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -168,26 +110,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: angry, at the strongest moment: nostrils flaring, eyes blazing, a finger pointing or a fist tightening, chest rising. Femi sits. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MR. LEKAN, FEMI.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: cold, just after: a small cold smile, looking down at the other person. Lekan holds the remote and three proxy forms. Mouth closed.
-  - FEMI: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Femi sits. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -214,26 +136,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - FEMI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: close shot on FEMI's face and shoulders while he speaks, face in three-quarter view, eyes on MR. LEKAN just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: angry. Femi sits. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - MR. LEKAN at 0:01]
+[PICTURE 2 - REACTION DURING THE LINE - MR. LEKAN at 0:01]
 (Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -249,26 +152,6 @@ THIS PICTURE:
   - IN THE PICTURE: MR. LEKAN.
   - FACES, BODIES AND HANDS:
   - MR. LEKAN: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Lekan holds the remote and three proxy forms. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:03-0:10]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI, MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - FEMI: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Femi sits. Mouth closed.
-  - MR. LEKAN: cold, just after: a small cold smile, looking down at the other person. Lekan holds the remote and three proxy forms. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -295,26 +178,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - MR. LEKAN speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: close shot on MR. LEKAN's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: calm and smug. Lekan holds the remote and three proxy forms. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:02]
 (Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -330,26 +194,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: angry, at the strongest moment: nostrils flaring, eyes blazing, a finger pointing or a fist tightening, chest rising. Femi sits. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MR. LEKAN, FEMI.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: cold, just after: a small cold smile, looking down at the other person. Lekan holds the remote and three proxy forms. Mouth closed.
-  - FEMI: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Femi sits. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -376,26 +220,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - MR. LEKAN speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: close shot on MR. LEKAN's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: confident and smug. Lekan holds the remote and three proxy forms. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:07]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:07]
 (Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -411,26 +236,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: angry, at the strongest moment: nostrils flaring, eyes blazing, a finger pointing or a fist tightening, chest rising. Femi sits. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MR. LEKAN, FEMI.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: cold, just after: a small cold smile, looking down at the other person. Lekan holds the remote and three proxy forms. Mouth closed.
-  - FEMI: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Femi sits. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -457,26 +262,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - MR. LEKAN speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: close shot on MR. LEKAN's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: a false gentle smile. Lekan holds the remote and three proxy forms. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:08]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:08]
 (Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -492,26 +278,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Femi sits. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 30.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): Boardroom: the long table runs across the room; Lekan stands at the head of the table on the RIGHT end; Femi sits at the far LEFT end; board members seated along both sides; the wooden double doors are behind Femi at the LEFT end.
-  - PROPS AND LOOK CARRIED OVER: Lekan holds the remote and three proxy forms; Femi sits.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MR. LEKAN, FEMI.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: cold, just after: a small cold smile, looking down at the other person. Lekan holds the remote and three proxy forms. Mouth closed.
-  - FEMI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Femi sits. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -623,34 +389,6 @@ THIS PICTURE:
   - GABRIEL: determined, at the strongest moment: the jaw set, one small firm nod, eyes not moving from the other person. Mouth closed.
   - DR. HASSAN BELLO: determined, at the strongest moment: the jaw set, one small firm nod, eyes not moving from the other person. Mouth closed.
   - AUNTY RONKE: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Ronke is escorted between two police officers. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI, GABRIEL, DR. HASSAN BELLO, AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: determined, just after: staying upright and still, holding the look. Chief holds his ivory cane. Mouth closed.
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-  - GABRIEL: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - AUNTY RONKE: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Ronke is escorted between two police officers. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -807,30 +545,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 30.13 | "About my legs?"
 ======================================================================
@@ -859,31 +573,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on MR. LEKAN just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: calm and cold. Chief holds his ivory cane. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - MR. LEKAN at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - MR. LEKAN at 0:04]
 (Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -904,31 +594,6 @@ THIS PICTURE:
   - IN THE PICTURE: MR. LEKAN.
   - FACES, BODIES AND HANDS:
   - MR. LEKAN: shocked, at the strongest moment: the breath stopping. Lekan holds the proxy forms. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:06-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold, just after: a small cold smile, looking down at the other person. Chief holds his ivory cane. Mouth closed.
-  - MR. LEKAN: shocked, just after: a slow breath out, still staring. Lekan holds the proxy forms. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -983,30 +648,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: cold, just after: a small cold smile. Lekan holds the proxy forms. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 30.15 | "Putting me to sleep."
 ======================================================================
@@ -1035,31 +676,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on MR. LEKAN just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold and determined. Chief holds his ivory cane. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - MR. LEKAN at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - MR. LEKAN at 0:04]
 (Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1080,31 +697,6 @@ THIS PICTURE:
   - IN THE PICTURE: MR. LEKAN.
   - FACES, BODIES AND HANDS:
   - MR. LEKAN: afraid, at the strongest moment: eyes wide, a small step back. Lekan holds the proxy forms. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold, just after: a small cold smile, looking down at the other person. Chief holds his ivory cane. Mouth closed.
-  - MR. LEKAN: afraid, just after: quick shallow breaths, glancing over the shoulder. Lekan holds the proxy forms. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1210,30 +802,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: GABRIEL.
-  - FACES, BODIES AND HANDS:
-  - GABRIEL: determined, just after: staying upright and still, holding the look. Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 30.17 | The recording
 ======================================================================
@@ -1313,31 +881,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - DR. HASSAN BELLO speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: close shot on DR. HASSAN BELLO's face and shoulders while he speaks, face in three-quarter view, eyes on GABRIEL just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: calm and serious. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - GABRIEL at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - GABRIEL at 0:03]
 (Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1358,31 +902,6 @@ THIS PICTURE:
   - IN THE PICTURE: GABRIEL.
   - FACES, BODIES AND HANDS:
   - GABRIEL: determined, at the strongest moment: the jaw set, one small firm nod. Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: DR. HASSAN BELLO, GABRIEL.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - GABRIEL: determined, just after: staying upright and still, holding the look. Gabriel's proxy revocation papers lie on the table; Gabriel holds his phone. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1488,30 +1007,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: desperate, just after: hands dropping slowly, waiting, eyes still searching. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 30.20 | "A waitress picked me up."
 ======================================================================
@@ -1540,80 +1035,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on MR. LEKAN just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: calm and steady, cold. Chief holds his cane. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - MR. LEKAN at 0:05]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: close shot on MR. LEKAN's face and shoulders, three-quarter view, reacting while CHIEF ADENUGA speaks; the background is the same, just softer.
-  - IN THE PICTURE: MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - MR. LEKAN: desperate, at the strongest moment: eyes wide and wet. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, MR. LEKAN.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold, just after: a small cold smile, looking down at the other person. Chief holds his cane. Mouth closed.
-  - MR. LEKAN: desperate, just after: hands dropping slowly, waiting, eyes still searching. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 5 - BODY CHANGE - 0:08: He turns away]
+[PICTURE 2 - BODY CHANGE - 0:08: He turns away]
 (Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1740,30 +1162,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 30.23 | Applause
 ======================================================================
@@ -1804,31 +1202,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - FEMI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: close shot on FEMI's face and shoulders while he speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: crying with joy. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:04]
 (Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1849,31 +1223,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: tender, at the strongest moment: eyes shining. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - FEMI: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Mouth closed.
-  - CHIEF ADENUGA: tender, just after: a small warm smile, holding the look, a gentle breath out. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1905,80 +1254,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: moved, gentle, a warm smile. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:04]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while CHIEF ADENUGA speaks; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Morning at the gold tower: reporters with cameras gathering outside the lobby. The boardroom on the 40th floor: a long dark table, twelve board members in suits, tall windows over Lagos, a big screen on the wall, heavy wooden double doors, a polished marble floor at the entrance.
-  - LIGHT: A big corporate morning. Cold, tense, powerful, then triumphant. Clean cool daylight through tall boardroom windows, polished dark wood and marble, sharp and grand. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada, leaning on his ivory-handled cane, standing
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a simple neat navy dress
-  - GABRIEL: an adult man with short curly hair, a full beard and clear aviator glasses, wearing a sharp navy suit with a crisp white shirt and no tie, holding papers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a dark suit with a white shirt
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black dress, escorted by police, with two police officers
-  - MR. LEKAN: a heavy-set older man with gold-rimmed glasses and a thin moustache, wearing a black agbada with silver embroidery, holding a remote and three forms
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a navy three-piece suit
-  - WHERE EVERYONE IS (left stays left, right stays right): The double doors at the LEFT end open: Chief stands in the doorway with Ireti on his LEFT arm; Gabriel, Dr. Hassan, two police officers and Ronke escorted by two police officers behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds his ivory cane; Ronke is escorted between two police officers; Lekan holds the proxy forms.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 5 - EMOTION CHANGE - 0:05: IRETI becomes crying]
+[PICTURE 2 - EMOTION CHANGE - 0:05: IRETI becomes crying]
 (Upload the master picture of this place - shot 30.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:

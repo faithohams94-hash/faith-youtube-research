@@ -1,7 +1,7 @@
 SCENE 19: "You can walk again." | Chief's bedroom · day - IMAGE PROMPTS ONLY (ChatGPT)
 No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
 The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
-Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
+Each clip has at most TWO pictures: PICTURE 1 = the start picture of the clip; PICTURE 2 (when there is one) = the single most important change (an emotion change, a big body movement, the listener's reaction or the close-up).
 
 ======================================================================
 SHOT 19.1 | The medical van
@@ -56,28 +56,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - DR. HASSAN BELLO speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: close shot on DR. HASSAN BELLO's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: calm and hopeful. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:05]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:05]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -95,30 +74,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: curious, at the strongest moment: leaning forward, the hand coming down from the chin. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:06-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: DR. HASSAN BELLO, FEMI, IRETI, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - FEMI: curious, just after: waiting for the answer, the head still tilted. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-  - IRETI: curious, just after: waiting for the answer, the head still tilted. The blue tablet is still hidden in Ireti's scrubs pocket. Mouth closed.
-  - CHIEF ADENUGA: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -147,28 +102,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - DR. HASSAN BELLO speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: close shot on DR. HASSAN BELLO's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: calm and hopeful. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:05]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:05]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -186,28 +120,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: angry, at the strongest moment: nostrils flaring, eyes blazing, a finger pointing or a fist tightening, chest rising. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:06-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: DR. HASSAN BELLO, FEMI.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - FEMI: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -236,28 +148,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - DR. HASSAN BELLO speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: close shot on DR. HASSAN BELLO's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: hopeful but careful. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:01]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:01]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -275,28 +166,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: curious, at the strongest moment: leaning forward, the hand coming down from the chin. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: DR. HASSAN BELLO, FEMI.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: curious, just after: waiting for the answer, the head still tilted. Mouth closed.
-  - FEMI: curious, just after: waiting for the answer, the head still tilted. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -345,27 +214,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 19.6 | "You could walk again."
 ======================================================================
@@ -391,28 +239,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - DR. HASSAN BELLO speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: close shot on DR. HASSAN BELLO's face and shoulders while he speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: gentle, a small smile. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:05]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:05]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -430,28 +257,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: DR. HASSAN BELLO, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-  - CHIEF ADENUGA: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -526,53 +331,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - STRONGEST MOMENT - 0:05-0:08]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, at its strongest moment.
-  - IN THE PICTURE: FEMI, DR. HASSAN BELLO, IRETI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-  - DR. HASSAN BELLO: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-  - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. The blue tablet is still hidden in Ireti's scrubs pocket. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI, DR. HASSAN BELLO, IRETI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: happy, just after: still smiling, shaking the head happily, a happy breath out. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-  - DR. HASSAN BELLO: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. The blue tablet is still hidden in Ireti's scrubs pocket. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - BODY CHANGE - 0:05: Ireti covers her mouth, eyes shining]
+[PICTURE 2 - BODY CHANGE - 0:05: Ireti covers her mouth, eyes shining]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -637,27 +396,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold, just after: a small cold smile, hands folding calmly. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -755,27 +493,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 19.11 | "No surgery."
 ======================================================================
@@ -801,28 +518,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold and determined. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:02]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -840,28 +536,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
-  - FEMI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -910,27 +584,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: desperate, just after: hands dropping slowly, waiting, eyes still searching. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 19.13 | "Walk to where?"
 ======================================================================
@@ -956,28 +609,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold and bitter. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:04]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -995,28 +627,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Mouth closed.
-  - FEMI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1045,28 +655,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold and sad, quiet. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:06]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:06]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1084,28 +673,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
-  - FEMI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1134,28 +701,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold and sad. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:03]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1173,28 +719,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: desperate, at the strongest moment: eyes wide and wet. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
-  - FEMI: desperate, just after: hands dropping slowly, waiting, eyes still searching. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1243,27 +767,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: desperate, just after: hands dropping slowly, waiting, eyes still searching. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 19.17 | "OUT!"
 ======================================================================
@@ -1289,28 +792,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: angry, roaring. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:01]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:01]
 (Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1328,28 +810,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:02-0:10]
-(Upload the master picture of this place - shot 19.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Chief's bedroom: curtains open a few inches, daylight, a lightbox on a stand with spine scans, the tall mirror.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket on his knees, in his wheelchair, arms folded
-  - WHERE EVERYONE IS (left stays left, right stays right): Chief's bedroom: the scan lightbox stands on the LEFT with Dr. Hassan beside it and Femi next to him (both standing); Chief sits in his wheelchair on the RIGHT facing them, arms folded; Ireti stands by the far wall in the background between them.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Mouth closed.
-  - FEMI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1409,24 +869,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 19.18 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Upstairs corridor and the top of the staircase.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a light grey shirt with the sleeves rolled up to the elbows and charcoal trousers (his jacket is off)
-  - WHERE EVERYONE IS (left stays left, right stays right): Upstairs corridor: Femi alone.
-  - PROPS AND LOOK CARRIED OVER: Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows; the blue tablet is still hidden in Ireti's scrubs pocket.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Femi's jacket is off and his light grey shirt sleeves are rolled up to the elbows. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 19.19 | "Test this."
 ======================================================================
@@ -1449,26 +891,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.19 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Upstairs corridor and the top of the staircase.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - WHERE EVERYONE IS (left stays left, right stays right): Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing.
-  - PROPS AND LOOK CARRIED OVER: Femi's sleeves are rolled up; Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on DR. HASSAN BELLO just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: worried and serious. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - DR. HASSAN BELLO at 0:06]
+[PICTURE 2 - REACTION DURING THE LINE - DR. HASSAN BELLO at 0:06]
 (Upload the master picture of this place - shot 19.19 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1484,26 +907,6 @@ THIS PICTURE:
   - IN THE PICTURE: DR. HASSAN BELLO.
   - FACES, BODIES AND HANDS:
   - DR. HASSAN BELLO: determined, at the strongest moment: the jaw set, one small firm nod. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 19.19 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Upstairs corridor and the top of the staircase.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - WHERE EVERYONE IS (left stays left, right stays right): Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing.
-  - PROPS AND LOOK CARRIED OVER: Femi's sleeves are rolled up; Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Mouth closed.
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1530,26 +933,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - DR. HASSAN BELLO speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.19 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Upstairs corridor and the top of the staircase.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - WHERE EVERYONE IS (left stays left, right stays right): Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing.
-  - PROPS AND LOOK CARRIED OVER: Femi's sleeves are rolled up; Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
-THIS PICTURE:
-  - CAMERA: close shot on DR. HASSAN BELLO's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: grave and serious. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:02]
 (Upload the master picture of this place - shot 19.19 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1565,26 +949,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: afraid, at the strongest moment: eyes wide, a small step back, a trembling hand pressing to the chest. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 19.19 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Upstairs corridor and the top of the staircase.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - WHERE EVERYONE IS (left stays left, right stays right): Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing.
-  - PROPS AND LOOK CARRIED OVER: Femi's sleeves are rolled up; Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: DR. HASSAN BELLO, IRETI.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Mouth closed.
-  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1611,26 +975,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 19.19 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Upstairs corridor and the top of the staircase.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - WHERE EVERYONE IS (left stays left, right stays right): Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing.
-  - PROPS AND LOOK CARRIED OVER: Femi's sleeves are rolled up; Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on DR. HASSAN BELLO just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: worried and serious. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - DR. HASSAN BELLO at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - DR. HASSAN BELLO at 0:04]
 (Upload the master picture of this place - shot 19.19 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1646,26 +991,6 @@ THIS PICTURE:
   - IN THE PICTURE: DR. HASSAN BELLO.
   - FACES, BODIES AND HANDS:
   - DR. HASSAN BELLO: determined, at the strongest moment: the jaw set, one small firm nod. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:06-0:10]
-(Upload the master picture of this place - shot 19.19 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The mansion in daytime. Upstairs corridor and the top of the staircase.
-  - LIGHT: Daytime in Chief's bedroom, curtains open a few inches. Hope, then a crushing refusal. Soft daylight across the room, the cool glow of the scan lightbox, natural and real. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a clean white doctor's coat over a light blue shirt, stethoscope
-  - WHERE EVERYONE IS (left stays left, right stays right): Top of the staircase: Ireti stands on the LEFT; Dr. Hassan stands on the RIGHT facing her, holding his bag. Both standing.
-  - PROPS AND LOOK CARRIED OVER: Femi's sleeves are rolled up; Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - IRETI: afraid, just after: quick shallow breaths, glancing over the shoulder. Ireti presses the small blue tablet into Dr. Hassan's palm and from then on he holds it closed in his hand. Mouth closed.
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 

@@ -1,7 +1,7 @@
 SCENE 25: The necklace | Mansion grand hall · day - IMAGE PROMPTS ONLY (ChatGPT)
 No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
 The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
-Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
+Each clip has at most TWO pictures: PICTURE 1 = the start picture of the clip; PICTURE 2 (when there is one) = the single most important change (an emotion change, a big body movement, the listener's reaction or the close-up).
 
 ======================================================================
 SHOT 25.1 | The empty velvet box
@@ -39,28 +39,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - AUNTY RONKE speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: close shot on AUNTY RONKE's face and shoulders while she speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: cold and accusing, loud. Ronke holds the sparkling diamond necklace up in her hand. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:04]
 (Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -78,29 +57,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:06-0:10]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: AUNTY RONKE, FEMI, IRETI.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: cold, just after: a small cold smile, looking down at the other person. Ronke holds the sparkling diamond necklace up in her hand. Mouth closed.
-  - FEMI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Mouth closed.
-  - IRETI: shocked, just after: a slow breath out, still staring, the hand slowly coming down. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -174,28 +130,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: shocked, stunned. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - AUNTY RONKE at 0:02]
 (Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -213,28 +148,6 @@ THIS PICTURE:
   - IN THE PICTURE: AUNTY RONKE.
   - FACES, BODIES AND HANDS:
   - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Ronke holds the sparkling diamond necklace up in her hand. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - IRETI: shocked, just after: a slow breath out, still staring, the hand slowly coming down. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it. Mouth closed.
-  - AUNTY RONKE: cold, just after: a small cold smile, looking down at the other person. Ronke holds the sparkling diamond necklace up in her hand. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -263,28 +176,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - AUNTY RONKE speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: close shot on AUNTY RONKE's face and shoulders while she speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: cold, a thin smile, contempt in her eyes. Ronke holds the sparkling diamond necklace up in her hand. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:02]
 (Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -302,28 +194,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: AUNTY RONKE, FEMI.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: cold, just after: a small cold smile, looking down at the other person. Ronke holds the sparkling diamond necklace up in her hand. Mouth closed.
-  - FEMI: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -352,28 +222,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - FEMI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: close shot on FEMI's face and shoulders while he speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: cold and hurt. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - AUNTY RONKE at 0:02]
 (Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -391,28 +240,6 @@ THIS PICTURE:
   - IN THE PICTURE: AUNTY RONKE.
   - FACES, BODIES AND HANDS:
   - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Ronke holds the sparkling diamond necklace up in her hand. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:06-0:10]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI, AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - FEMI: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
-  - AUNTY RONKE: cold, just after: a small cold smile, looking down at the other person. Ronke holds the sparkling diamond necklace up in her hand. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -486,28 +313,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: desperate, pleading. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:07]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:07]
 (Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -525,28 +331,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, FEMI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: desperate, just after: hands dropping slowly, waiting, eyes still searching. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it. Mouth closed.
-  - FEMI: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -620,28 +404,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - AUNTY RONKE speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: close shot on AUNTY RONKE's face and shoulders while she speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: angry and loud. Ronke holds the sparkling diamond necklace up in her hand. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:05]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:05]
 (Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -659,28 +422,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: shocked, at the strongest moment: a hand rising slowly to the mouth or chest, the breath stopping. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: AUNTY RONKE, IRETI.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: angry, just after: chest heaving, breathing hard through the nose, eyes still hard. Ronke holds the sparkling diamond necklace up in her hand. Mouth closed.
-  - IRETI: shocked, just after: a slow breath out, still staring, the hand slowly coming down. Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -770,28 +511,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - FEMI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: close shot on FEMI's face and shoulders while he speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: worried and stressed. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - AUNTY RONKE at 0:03]
 (Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -809,28 +529,6 @@ THIS PICTURE:
   - IN THE PICTURE: AUNTY RONKE.
   - FACES, BODIES AND HANDS:
   - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Ronke holds the sparkling diamond necklace up in her hand. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 25.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - WHERE EVERYONE IS (left stays left, right stays right): The grand hall: Femi, Ronke and two security men stand on the RIGHT around the open bag; Ireti stands in the doorway on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the sparkling diamond necklace up in her hand; Ireti's faded nylon bag lies open on the marble floor with the empty velvet box beside it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI, AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - FEMI: afraid, just after: quick shallow breaths, glancing over the shoulder. Mouth closed.
-  - AUNTY RONKE: cold, just after: a small cold smile, looking down at the other person. Ronke holds the sparkling diamond necklace up in her hand. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -903,28 +601,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy and sweaty, then the smile fading. Chief is sweaty from rehab with the brown puppy on his lap. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:02]
 (Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -942,28 +619,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: afraid, at the strongest moment: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Chief is sweaty from rehab with the brown puppy on his lap. Mouth closed.
-  - FEMI: afraid, just after: quick shallow breaths, glancing over the shoulder. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -991,49 +646,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - STRONGEST MOMENT - 0:02-0:07]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, at its strongest moment.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Ronke holds the necklace. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: cold, just after: a small cold smile. Ronke holds the necklace. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - BODY CHANGE - 0:09: She steps back]
+[PICTURE 2 - BODY CHANGE - 0:09: She steps back]
 (Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1099,27 +712,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Chief is sweaty from rehab with the brown puppy on his lap. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 25.12 | "You KNOW me."
 ======================================================================
@@ -1145,28 +737,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: crying, pleading. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:04]
 (Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1184,28 +755,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: sad, at the strongest moment: lips trembling, chin quivering, a tear falling down the cheek. Chief is sweaty from rehab with the brown puppy on his lap. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - IRETI: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Mouth closed.
-  - CHIEF ADENUGA: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Chief is sweaty from rehab with the brown puppy on his lap. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1326,71 +875,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - FEMI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: close shot on FEMI's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: cold and hurt. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:03]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders, three-quarter view, reacting while FEMI speaks; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: crying, at the strongest moment: the face crumpling, shoulders shaking, a hand covering the mouth. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI, IRETI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. Mouth closed.
-  - IRETI: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 5 - BODY CHANGE - 0:05: He turns away]
+[PICTURE 2 - BODY CHANGE - 0:05: He turns away]
 (Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1482,71 +967,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: sad and gentle, tears on her cheeks. Ireti holds her nylon bag. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:05]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders, three-quarter view, reacting while IRETI speaks; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:06-0:10]
-(Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a red-and-black ankara shirt, sweaty from rehab, in his wheelchair with the brown puppy on his lap
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a tailored black suit with a light blue shirt and a dark blue tie
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - WHERE EVERYONE IS (left stays left, right stays right): The lift opens on the far RIGHT: Chief rolls out in his wheelchair and stays on the RIGHT near Femi; Ireti still on the LEFT.
-  - PROPS AND LOOK CARRIED OVER: Ronke holds the necklace; the bag lies open on the floor; Chief is sweaty from rehab with the brown puppy on his lap.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - IRETI: sad, just after: looking down, a shaky breath out. Ireti holds her nylon bag. Mouth closed.
-  - CHIEF ADENUGA: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 5 - BODY CHANGE - 0:06: Her phone rings; she answers as she walks out]
+[PICTURE 2 - BODY CHANGE - 0:06: Her phone rings; she answers as she walks out]
 (Upload the master picture of this place - shot 25.9 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1682,26 +1103,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: shocked, at the strongest moment: a hand rising slowly to the mouth or chest, the breath stopping. Ireti's nylon bag has dropped onto the steps beside her feet. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 25.18b - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: The grand hall in bright daytime, curtains open, polished marble floor, the curved staircase and the huge portrait of the smiling woman in the gold gele and a diamond necklace. On the floor: Ireti's faded nylon bag lying open with a sparkling diamond necklace on top, an empty open velvet jewellery box beside it. A lift door at the side.
-  - LIGHT: Bright day in the grand hall, but the mood turns cold and cruel. Clear daylight from tall windows on white marble, sharp shadows, tense and painful. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers, brown slippers
-  - DAYO: a slim young man with a low haircut, wearing a green school shirt
-  - WHERE EVERYONE IS (left stays left, right stays right): SPLIT SCREEN phone call: LEFT half Ireti standing on the mansion's front steps; RIGHT half Dayo standing in a hospital emergency corridor.
-  - PROPS AND LOOK CARRIED OVER: Ireti's nylon bag has dropped onto the steps beside her feet.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, DAYO.
-  - FACES, BODIES AND HANDS:
-  - IRETI: shocked, just after: a slow breath out, still staring, the hand slowly coming down. Ireti's nylon bag has dropped onto the steps beside her feet. Mouth closed.
-  - DAYO: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 

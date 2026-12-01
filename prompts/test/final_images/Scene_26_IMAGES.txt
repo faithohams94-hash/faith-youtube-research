@@ -1,7 +1,7 @@
 SCENE 26: "Swallow it." | Chief's bedroom · night - IMAGE PROMPTS ONLY (ChatGPT)
 No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
 The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
-Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
+Each clip has at most TWO pictures: PICTURE 1 = the start picture of the clip; PICTURE 2 (when there is one) = the single most important change (an emotion change, a big body movement, the listener's reaction or the close-up).
 
 ======================================================================
 SHOT 26.1 | The curtains close again
@@ -39,29 +39,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - AUNTY RONKE speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on AUNTY RONKE's face and shoulders while she speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: cold and calm. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:01]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:01]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -80,29 +58,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: curious, at the strongest moment: leaning forward. Chief holds the small blue tablet on his flat palm and keeps holding it. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:03-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: AUNTY RONKE, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: cold, just after: a small cold smile, looking down at the other person. Mouth closed.
-  - CHIEF ADENUGA: curious, just after: waiting for the answer, the head still tilted. Chief holds the small blue tablet on his flat palm and keeps holding it. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -179,29 +134,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - MALLAM AUDU speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on MALLAM AUDU's face and shoulders while he speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: MALLAM AUDU.
-  - FACES, BODIES AND HANDS:
-  - MALLAM AUDU: humble and determined. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - AUNTY RONKE at 0:04]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -220,29 +153,6 @@ THIS PICTURE:
   - IN THE PICTURE: AUNTY RONKE.
   - FACES, BODIES AND HANDS:
   - AUNTY RONKE: angry, at the strongest moment: nostrils flaring, eyes blazing, a finger pointing or a fist tightening, chest rising. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MALLAM AUDU, AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - MALLAM AUDU: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - AUNTY RONKE: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -272,29 +182,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - AUNTY RONKE speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on AUNTY RONKE's face and shoulders while she speaks, face in three-quarter view, eyes on MALLAM AUDU just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: angry, sharp. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - MALLAM AUDU at 0:01]
+[PICTURE 2 - REACTION DURING THE LINE - MALLAM AUDU at 0:01]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -313,29 +201,6 @@ THIS PICTURE:
   - IN THE PICTURE: MALLAM AUDU.
   - FACES, BODIES AND HANDS:
   - MALLAM AUDU: determined, at the strongest moment: the jaw set, one small firm nod. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:03-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: AUNTY RONKE, MALLAM AUDU.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. Mouth closed.
-  - MALLAM AUDU: determined, just after: staying upright and still, holding the look. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -365,29 +230,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - MALLAM AUDU speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on MALLAM AUDU's face and shoulders while he speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: MALLAM AUDU.
-  - FACES, BODIES AND HANDS:
-  - MALLAM AUDU: calm and determined. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:06]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:06]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -406,29 +249,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: shocked, at the strongest moment: the breath stopping. Chief holds the small blue tablet on his flat palm and keeps holding it. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MALLAM AUDU, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - MALLAM AUDU: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - CHIEF ADENUGA: shocked, just after: a slow breath out, still staring. Chief holds the small blue tablet on his flat palm and keeps holding it. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -458,29 +278,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - MALLAM AUDU speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on MALLAM AUDU's face and shoulders while he speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: MALLAM AUDU.
-  - FACES, BODIES AND HANDS:
-  - MALLAM AUDU: calm and serious. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - AUNTY RONKE at 0:03]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -499,29 +297,6 @@ THIS PICTURE:
   - IN THE PICTURE: AUNTY RONKE.
   - FACES, BODIES AND HANDS:
   - AUNTY RONKE: shocked, at the strongest moment: a hand rising slowly to the mouth or chest, the breath stopping. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MALLAM AUDU, AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - MALLAM AUDU: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - AUNTY RONKE: shocked, just after: a slow breath out, still staring, the hand slowly coming down. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -598,29 +373,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - DR. HASSAN BELLO speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on DR. HASSAN BELLO's face and shoulders while he speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: grave and serious. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:02]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -639,29 +392,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: shocked, at the strongest moment: the breath stopping. Chief holds the blue tablet in one hand and the opened lab report envelope in the other. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:06-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: DR. HASSAN BELLO, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - CHIEF ADENUGA: shocked, just after: a slow breath out, still staring. Chief holds the blue tablet in one hand and the opened lab report envelope in the other. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -691,29 +421,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - DR. HASSAN BELLO speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on DR. HASSAN BELLO's face and shoulders while he speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: DR. HASSAN BELLO.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: grave and serious. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:08]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:08]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -732,29 +440,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: shocked, at the strongest moment: the breath stopping. Chief holds the blue tablet in one hand and the opened lab report envelope in the other. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: DR. HASSAN BELLO, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - DR. HASSAN BELLO: determined, just after: staying upright and still, holding the look. Mouth closed.
-  - CHIEF ADENUGA: shocked, just after: a slow breath out, still staring. Chief holds the blue tablet in one hand and the opened lab report envelope in the other. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -831,29 +516,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold and angry, very still. Chief holds the blue tablet in one hand and the opened lab report envelope in the other. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - AUNTY RONKE at 0:03]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -872,29 +535,6 @@ THIS PICTURE:
   - IN THE PICTURE: AUNTY RONKE.
   - FACES, BODIES AND HANDS:
   - AUNTY RONKE: afraid, at the strongest moment: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: angry, just after: chest heaving, breathing hard through the nose, eyes still hard. Chief holds the blue tablet in one hand and the opened lab report envelope in the other. Mouth closed.
-  - AUNTY RONKE: afraid, just after: quick shallow breaths, glancing over the shoulder. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -945,28 +585,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:03-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: afraid, just after: quick shallow breaths, glancing over the shoulder. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 26.14 | "Swallow one."
 ======================================================================
@@ -993,29 +611,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold and angry. Chief holds the blue tablet in one hand and the opened lab report envelope in the other. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - AUNTY RONKE at 0:04]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1034,29 +630,6 @@ THIS PICTURE:
   - IN THE PICTURE: AUNTY RONKE.
   - FACES, BODIES AND HANDS:
   - AUNTY RONKE: afraid, at the strongest moment: eyes wide, a small step back, a trembling hand pressing to the chest. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: angry, just after: chest heaving, breathing hard through the nose, eyes still hard. Chief holds the blue tablet in one hand and the opened lab report envelope in the other. Mouth closed.
-  - AUNTY RONKE: afraid, just after: quick shallow breaths, glancing over the shoulder. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1107,28 +680,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Ronke is on her knees. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 26.16 | "A house in Lekki"
 ======================================================================
@@ -1154,51 +705,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - STRONGEST MOMENT - 0:01-0:04]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, at its strongest moment.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: sad, at the strongest moment: lips trembling, chin quivering, a tear falling down the cheek. Ronke is on her knees. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Ronke is on her knees. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - BODY CHANGE - 0:04: She covers her face]
+[PICTURE 2 - BODY CHANGE - 0:04: She covers her face]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1246,29 +753,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - FEMI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on FEMI's face and shoulders while he speaks, face in three-quarter view, eyes on AUNTY RONKE just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: shocked, going pale. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - AUNTY RONKE at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - AUNTY RONKE at 0:03]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1287,29 +772,6 @@ THIS PICTURE:
   - IN THE PICTURE: AUNTY RONKE.
   - FACES, BODIES AND HANDS:
   - AUNTY RONKE: crying, at the strongest moment: the face crumpling, shoulders shaking, a hand covering the mouth. Ronke is on her knees. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI, AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - FEMI: shocked, just after: a slow breath out, still staring, the hand slowly coming down. Mouth closed.
-  - AUNTY RONKE: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Ronke is on her knees. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1339,29 +801,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold and calm, determined. Chief still holds the blue tablet. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:03]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1380,29 +820,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: shocked, at the strongest moment: a hand rising slowly to the mouth or chest, the breath stopping. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold, just after: a small cold smile, looking down at the other person. Chief still holds the blue tablet. Mouth closed.
-  - FEMI: shocked, just after: a slow breath out, still staring, the hand slowly coming down. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1432,29 +849,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: gentle, worried. Chief still holds the blue tablet. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:03]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1473,29 +868,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: afraid, just after: quick shallow breaths, glancing over the shoulder. Chief still holds the blue tablet. Mouth closed.
-  - FEMI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1543,28 +915,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1641,29 +991,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: determined. Chief still holds the blue tablet. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:03]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1682,29 +1010,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: curious, at the strongest moment: leaning forward, the hand coming down from the chin. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: determined, just after: staying upright and still, holding the look. Chief still holds the blue tablet. Mouth closed.
-  - FEMI: curious, just after: waiting for the answer, the head still tilted. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1755,28 +1060,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: FEMI.
-  - FACES, BODIES AND HANDS:
-  - FEMI: curious, just after: waiting for the answer, the head still tilted. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 26.24 | "Time I went to find her."
 ======================================================================
@@ -1803,29 +1086,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: calm and determined. Chief still holds the blue tablet. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:01]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:01]
 (Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1844,29 +1105,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: determined, at the strongest moment: the jaw set, one small firm nod. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 26.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. Chief's bedroom dark again: curtains closed, one lamp, the tall mirror, the easel covered with a sheet, the puppy whining at the door. The bedroom doorway opens onto the dark corridor.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - DR. HASSAN BELLO: a middle-aged doctor with short greying hair and a salt-and-pepper beard, wearing a white coat over a light blue shirt, holding a sealed envelope
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing the same tailored black suit and light blue shirt, his dark blue tie pulled loose and the top button open
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair CENTRE-RIGHT; Ronke stands on the LEFT holding the silver tray.
-  - PROPS AND LOOK CARRIED OVER: Chief holds the small blue tablet on his flat palm and keeps holding it.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: determined, just after: staying upright and still, holding the look. Chief still holds the blue tablet. Mouth closed.
-  - FEMI: determined, just after: staying upright and still, holding the look. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1925,25 +1163,5 @@ THIS PICTURE:
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: determined, at the strongest moment: the jaw set, one small firm nod, eyes not moving from the other person. Chief's hands are empty. Mouth closed.
   - MALLAM AUDU: determined, at the strongest moment: the jaw set, one small firm nod, eyes not moving from the other person. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 26.25 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night. An en-suite toilet visible through a side door.
-  - LIGHT: Night. The house dark again. One lamp, deep shadows, cold tension that turns to fire. Faces lit from the side, eyes catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, in his wheelchair
-  - MALLAM AUDU: an older man with a grey-white beard and a white embroidered cap, wearing a white kaftan, cap held in his hands
-  - WHERE EVERYONE IS (left stays left, right stays right): En-suite bathroom: Chief alone at the toilet; Audu in the doorway.
-  - PROPS AND LOOK CARRIED OVER: The blue tablet is flushed away; Chief's hands are empty.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, MALLAM AUDU.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: determined, just after: staying upright and still, holding the look. Chief's hands are empty. Mouth closed.
-  - MALLAM AUDU: determined, just after: staying upright and still, holding the look. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.

@@ -1,7 +1,7 @@
 SCENE 20: "What's the point?" | Chief's bedroom · night - IMAGE PROMPTS ONLY (ChatGPT)
 No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
 The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
-Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
+Each clip has at most TWO pictures: PICTURE 1 = the start picture of the clip; PICTURE 2 (when there is one) = the single most important change (an emotion change, a big body movement, the listener's reaction or the close-up).
 
 ======================================================================
 SHOT 20.1 | Moon over the lagoon
@@ -53,27 +53,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: cold and sad. A cup of tea sits on the small table beside Chief's wheelchair. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:03]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -90,27 +70,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: tender, at the strongest moment: eyes shining. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - IRETI: tender, just after: a small warm smile, holding the look, a gentle breath out. Ireti sits on the floor. Mouth closed.
-  - CHIEF ADENUGA: cold, just after: a small cold smile, hands folding calmly, looking down at the other person. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -157,26 +116,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: tender, just after: a small warm smile, holding the look, a gentle breath out. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 20.4 | "I learned."
 ======================================================================
@@ -201,27 +140,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad, remembering. A cup of tea sits on the small table beside Chief's wheelchair. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:08]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:08]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -238,27 +157,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: tender, at the strongest moment: eyes shining. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-  - IRETI: tender, just after: a small warm smile, holding the look, a gentle breath out. Ireti sits on the floor. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -286,27 +184,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad, his voice breaking. A cup of tea sits on the small table beside Chief's wheelchair. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:04]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -323,27 +201,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-  - IRETI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Ireti sits on the floor. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -371,27 +228,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad and bitter, eyes glistening. A cup of tea sits on the small table beside Chief's wheelchair. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:07]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:07]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -408,27 +245,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: angry, just after: chest heaving, breathing hard through the nose, the pointing hand slowly coming back down, eyes still hard. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-  - IRETI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Ireti sits on the floor. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -456,27 +272,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad and broken. A cup of tea sits on the small table beside Chief's wheelchair. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:06]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:06]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -493,27 +289,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: sad, at the strongest moment: lips trembling, chin quivering, eyes glistening with tears. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-  - IRETI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Ireti sits on the floor. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -603,26 +378,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:07-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 20.10 | "Thirty-eight million."
 ======================================================================
@@ -666,26 +421,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 20.11 | "But I stay for you."
 ======================================================================
@@ -710,27 +445,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: a small brave smile through tears. Ireti sits on the floor. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:07]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:07]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -747,27 +462,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: tender, at the strongest moment: eyes shining. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Ireti sits on the floor. Mouth closed.
-  - CHIEF ADENUGA: tender, just after: a small warm smile, holding the look, a gentle breath out. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -838,27 +532,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: moved, sad. A cup of tea sits on the small table beside Chief's wheelchair. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:06]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:06]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -875,27 +549,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: tender, at the strongest moment: eyes shining. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: sad, just after: looking down, wiping the tear away with the back of the hand, a shaky breath out. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-  - IRETI: tender, just after: a small warm smile, holding the look, a gentle breath out. Ireti sits on the floor. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -923,27 +576,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: gentle and warm. Ireti sits on the floor. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:07]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:07]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -960,27 +593,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: tender, at the strongest moment: eyes shining. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - IRETI: tender, just after: a small warm smile, holding the look, a gentle breath out. Ireti sits on the floor. Mouth closed.
-  - CHIEF ADENUGA: tender, just after: a small warm smile, holding the look, a gentle breath out. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1051,27 +663,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: determined. A cup of tea sits on the small table beside Chief's wheelchair. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:04]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:04]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1088,27 +680,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: curious, at the strongest moment: leaning forward, the hand coming down from the chin. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: determined, just after: staying upright and still, holding the look. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-  - IRETI: curious, just after: waiting for the answer, the head still tilted. Ireti sits on the floor. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1155,26 +726,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:08-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: determined, just after: staying upright and still, holding the look. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 20.18 | "Let me earn it."
 ======================================================================
@@ -1218,26 +769,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 20.19 | "Fine. I'll do the surgery."
 ======================================================================
@@ -1262,27 +793,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: moved, gentle. A cup of tea sits on the small table beside Chief's wheelchair. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:05]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:05]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1299,27 +810,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: curious, at the strongest moment: leaning forward, the hand coming down from the chin. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: tender, just after: a small warm smile, holding the look, a gentle breath out. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-  - IRETI: curious, just after: waiting for the answer, the head still tilted. Ireti sits on the floor. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1366,26 +856,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 20.21 | "I'll take the risk."
 ======================================================================
@@ -1410,27 +880,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: a small warm smile. A cup of tea sits on the small table beside Chief's wheelchair. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:02]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1447,27 +897,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Ireti sits on the floor. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. A cup of tea sits on the small table beside Chief's wheelchair. Mouth closed.
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Ireti sits on the floor. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -1539,27 +968,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - STRONGEST MOMENT - 0:05-0:10]
-(Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Night at the mansion: the moon over the lagoon, one lamp on in Chief's dark bedroom, the tall mirror, a cup of tea on a small table, Chief in his wheelchair facing the mirror. A dark corridor outside the bedroom door.
-  - LIGHT: Night. The most intimate scene of the film. One warm lamp in a dark bedroom, moonlight at the window, deep shadows, faces softly lit, tears catching the light. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a light-blue scrubs top and white trousers
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a grey kaftan, wool blanket over his knees, in his wheelchair
-  - AUNTY RONKE: a middle-aged woman with a tight black head wrap and neat make-up, wearing a black housekeeper's dress with white collar
-  - WHERE EVERYONE IS (left stays left, right stays right): Night, Chief's bedroom: Chief sits in his wheelchair on the RIGHT facing the tall mirror; Ireti sits on the floor at his LEFT side, looking up at him. Both stay where they are for the whole scene.
-  - PROPS AND LOOK CARRIED OVER: A cup of tea sits on the small table beside Chief's wheelchair; Ireti sits on the floor.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, at its strongest moment.
-  - IN THE PICTURE: AUNTY RONKE.
-  - FACES, BODIES AND HANDS:
-  - AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - BODY CHANGE - 0:05: She straightens and walks away fast, already dialling her phone. Slow fade]
+[PICTURE 2 - BODY CHANGE - 0:05: She straightens and walks away fast, already dialling her phone. Slow fade]
 (Upload the master picture of this place - shot 20.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:

@@ -1,7 +1,7 @@
 SCENE 32: Hope is a person | New house in Lekki and the mansion garden · months later - IMAGE PROMPTS ONLY (ChatGPT)
 No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.
 The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.
-Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.
+Each clip has at most TWO pictures: PICTURE 1 = the start picture of the clip; PICTURE 2 (when there is one) = the single most important change (an emotion change, a big body movement, the listener's reaction or the close-up).
 
 ======================================================================
 SHOT 32.1 | The new house
@@ -40,29 +40,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on MAMA FUNMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: warm, smiling. Chief holds a set of house keys out to Mama Funmi. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - MAMA FUNMI at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - MAMA FUNMI at 0:03]
 (Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -81,30 +59,6 @@ THIS PICTURE:
   - IN THE PICTURE: MAMA FUNMI.
   - FACES, BODIES AND HANDS:
   - MAMA FUNMI: shocked, at the strongest moment: a hand rising slowly to the mouth or chest, the breath stopping. Chief holds a set of house keys out to Mama Funmi. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, MAMA FUNMI, DAYO.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Chief holds a set of house keys out to Mama Funmi. Mouth closed.
-  - MAMA FUNMI: shocked, just after: a slow breath out, still staring, the hand slowly coming down. Mouth closed.
-  - DAYO: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -133,51 +87,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - STRONGEST MOMENT - 0:01-0:04]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, at its strongest moment.
-  - IN THE PICTURE: MAMA FUNMI.
-  - FACES, BODIES AND HANDS:
-  - MAMA FUNMI: crying, at the strongest moment: the face crumpling, shoulders shaking, a hand covering the mouth. Chief holds a set of house keys out to Mama Funmi. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: MAMA FUNMI.
-  - FACES, BODIES AND HANDS:
-  - MAMA FUNMI: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Chief holds a set of house keys out to Mama Funmi. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - BODY CHANGE - 0:04: She covers her mouth]
+[PICTURE 2 - BODY CHANGE - 0:04: She covers her mouth]
 (Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -225,29 +135,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on MAMA FUNMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: gentle, smiling. Chief holds a set of house keys out to Mama Funmi. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - MAMA FUNMI at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - MAMA FUNMI at 0:03]
 (Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -266,29 +154,6 @@ THIS PICTURE:
   - IN THE PICTURE: MAMA FUNMI.
   - FACES, BODIES AND HANDS:
   - MAMA FUNMI: crying, at the strongest moment: the face crumpling, shoulders shaking, a hand covering the mouth. Chief holds a set of house keys out to Mama Funmi. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, MAMA FUNMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Chief holds a set of house keys out to Mama Funmi. Mouth closed.
-  - MAMA FUNMI: crying, just after: the hand wiping both cheeks, a long shaky breath, eyes red and swollen. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -318,53 +183,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - STRONGEST MOMENT - 0:06-0:10]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, at its strongest moment.
-  - IN THE PICTURE: CHIEF ADENUGA, MAMA FUNMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Chief holds a small old notebook and a pen. Mouth closed.
-  - MAMA FUNMI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - BODY CHANGE - 0:06: He shows it to her; Mama Funmi laughs through tears and hugs him]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: wide enough to show the whole body movement clearly (He shows it to her; Mama Funmi laughs through tears and hugs him).
-  - IN THE PICTURE: CHIEF ADENUGA, MAMA FUNMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: smiling warmly. Chief holds a small old notebook and a pen.
-  - MAMA FUNMI: laughing through tears.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - EMOTION CHANGE - 0:06: MAMA FUNMI becomes crying]
+[PICTURE 2 - EMOTION CHANGE - 0:06: MAMA FUNMI becomes crying]
 (Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -411,51 +230,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - STRONGEST MOMENT - 0:03-0:05]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, at its strongest moment.
-  - IN THE PICTURE: DAYO.
-  - FACES, BODIES AND HANDS:
-  - DAYO: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Dayo holds his admission letter. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:05-0:10]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: DAYO.
-  - FACES, BODIES AND HANDS:
-  - DAYO: happy, just after: still smiling, shaking the head happily, a happy breath out. Dayo holds his admission letter. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - BODY CHANGE - 0:05: He jumps]
+[PICTURE 2 - BODY CHANGE - 0:05: He jumps]
 (Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -503,29 +278,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on DAYO just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: surprised, a suspicious smile. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - DAYO at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - DAYO at 0:02]
 (Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -544,29 +297,6 @@ THIS PICTURE:
   - IN THE PICTURE: DAYO.
   - FACES, BODIES AND HANDS:
   - DAYO: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Dayo holds his admission letter. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, DAYO.
-  - FACES, BODIES AND HANDS:
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-  - DAYO: happy, just after: still smiling, shaking the head happily, a happy breath out. Dayo holds his admission letter. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -596,29 +326,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on FEMI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: innocent, a playful smile. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - FEMI at 0:03]
+[PICTURE 2 - REACTION DURING THE LINE - FEMI at 0:03]
 (Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -637,29 +345,6 @@ THIS PICTURE:
   - IN THE PICTURE: FEMI.
   - FACES, BODIES AND HANDS:
   - FEMI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 32.2 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. A beautiful new white bungalow in Lekki with a red-tiled roof, a garden and a ribbon tied across the gate, a black car outside. A university gate.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - MAMA FUNMI: a middle-aged woman with a wine-coloured head wrap, wearing a cream lace iro and buba, healthy and glowing
-  - DAYO: a slim young man with a low haircut, wearing a brand-new university T-shirt
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - FEMI: an adult man with a short low-cut fade, a neat short black beard and rimless gold glasses, wearing a white linen shirt with the sleeves rolled up and dark trousers
-  - WHERE EVERYONE IS (left stays left, right stays right): The new house gate: Chief stands at the gate on the RIGHT holding out keys; Mama Funmi and Dayo stand by the black car on the LEFT; Ireti beside her mother; Femi leans on the car behind them.
-  - PROPS AND LOOK CARRIED OVER: Chief holds a set of house keys out to Mama Funmi.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, FEMI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
-  - FEMI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -797,26 +482,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - IRETI speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. The mansion garden at sunset with the fountain flowing.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - WHERE EVERYONE IS (left stays left, right stays right): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea.
-  - PROPS AND LOOK CARRIED OVER: Ireti and Chief each hold a cup of tea.
-THIS PICTURE:
-  - CAMERA: close shot on IRETI's face and shoulders while she speaks, face in three-quarter view, eyes on CHIEF ADENUGA just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: calm and curious, a small smile. Ireti and Chief each hold a cup of tea. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - CHIEF ADENUGA at 0:02]
 (Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -832,26 +498,6 @@ THIS PICTURE:
   - IN THE PICTURE: CHIEF ADENUGA.
   - FACES, BODIES AND HANDS:
   - CHIEF ADENUGA: tender, at the strongest moment: eyes shining. Ireti and Chief each hold a cup of tea. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. The mansion garden at sunset with the fountain flowing.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - WHERE EVERYONE IS (left stays left, right stays right): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea.
-  - PROPS AND LOOK CARRIED OVER: Ireti and Chief each hold a cup of tea.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI, CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Ireti and Chief each hold a cup of tea. Mouth closed.
-  - CHIEF ADENUGA: tender, just after: a small warm smile, holding the look, a gentle breath out. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -878,26 +524,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. The mansion garden at sunset with the fountain flowing.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - WHERE EVERYONE IS (left stays left, right stays right): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea.
-  - PROPS AND LOOK CARRIED OVER: Ireti and Chief each hold a cup of tea.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: smiling warmly. Ireti and Chief each hold a cup of tea. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:02]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:02]
 (Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -913,26 +540,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: happy, at the strongest moment: a full smile that reaches the eyes, head tipping back. Ireti and Chief each hold a cup of tea. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:03-0:10]
-(Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. The mansion garden at sunset with the fountain flowing.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - WHERE EVERYONE IS (left stays left, right stays right): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea.
-  - PROPS AND LOOK CARRIED OVER: Ireti and Chief each hold a cup of tea.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Ireti and Chief each hold a cup of tea. Mouth closed.
-  - IRETI: happy, just after: still smiling, shaking the head happily, a happy breath out. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
@@ -977,25 +584,6 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 3 - POST-ACTION REACTION - after the words, 0:04-0:10]
-(Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. The mansion garden at sunset with the fountain flowing.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - WHERE EVERYONE IS (left stays left, right stays right): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea.
-  - PROPS AND LOOK CARRIED OVER: Ireti and Chief each hold a cup of tea.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: IRETI.
-  - FACES, BODIES AND HANDS:
-  - IRETI: tender, just after: a small warm smile, holding the look, a gentle breath out. Ireti and Chief each hold a cup of tea. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
 ======================================================================
 SHOT 32.15 | "Hope is a person."
 ======================================================================
@@ -1019,26 +607,7 @@ THIS PICTURE:
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 
-[PICTURE 2 - CLOSE SHOT - CHIEF ADENUGA speaking (for the close-up clip)]
-(Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. The mansion garden at sunset with the fountain flowing.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - WHERE EVERYONE IS (left stays left, right stays right): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea.
-  - PROPS AND LOOK CARRIED OVER: Ireti and Chief each hold a cup of tea.
-THIS PICTURE:
-  - CAMERA: close shot on CHIEF ADENUGA's face and shoulders while he speaks, face in three-quarter view, eyes on IRETI just out of frame; the background is the same, just softer.
-  - IN THE PICTURE: CHIEF ADENUGA.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: gentle and wise, smiling. Ireti and Chief each hold a cup of tea. Mouth open mid-word, speaking.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 3 - REACTION DURING THE LINE - IRETI at 0:07]
+[PICTURE 2 - REACTION DURING THE LINE - IRETI at 0:07]
 (Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
 Edit the master picture into this new picture. 
 THE SAME SCENE - copy this exactly in every picture of this place, never change it:
@@ -1054,26 +623,6 @@ THIS PICTURE:
   - IN THE PICTURE: IRETI.
   - FACES, BODIES AND HANDS:
   - IRETI: tender, at the strongest moment: eyes shining. Ireti and Chief each hold a cup of tea. Mouth closed.
-Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
-LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
-
-[PICTURE 4 - POST-ACTION REACTION - after the words, 0:09-0:10]
-(Upload the master picture of this place - shot 32.12 - and the character sheets, then paste this.)
-Edit the master picture into this new picture. 
-THE SAME SCENE - copy this exactly in every picture of this place, never change it:
-  - PLACE: Months later, bright sunny day. The mansion garden at sunset with the fountain flowing.
-  - LIGHT: Months later. Bright, warm, golden and hopeful, ending in a glowing sunset. Clean sunlight, soft warm colours, then deep gold and orange at the fountain. The faces are always bright and clearly lit.
-  - PEOPLE (the same faces as my character sheets, the same clothes in every picture):
-  - IRETI: an adult woman with long black box braids tied back in a low ponytail and small silver stud earrings, wearing a cream lace iro and buba with a gold gele at the house, a crisp white nursing-school uniform at the university, a simple dress at sunset
-  - CHIEF ADENUGA: an elderly man with short snow-white hair and a full white beard, wearing a cream agbada with his ivory cane (standing), later without the cane
-  - WHERE EVERYONE IS (left stays left, right stays right): Sunset at the fountain: Ireti sits on the LEFT on the edge of the fountain; Chief sits on the RIGHT beside her, both with tea.
-  - PROPS AND LOOK CARRIED OVER: Ireti and Chief each hold a cup of tea.
-THIS PICTURE:
-  - CAMERA: the same framing as the shot, a moment later, everyone still in place.
-  - IN THE PICTURE: CHIEF ADENUGA, IRETI.
-  - FACES, BODIES AND HANDS:
-  - CHIEF ADENUGA: happy, just after: still smiling, shaking the head happily, a happy breath out. Ireti and Chief each hold a cup of tea. Mouth closed.
-  - IRETI: tender, just after: a small warm smile, holding the look, a gentle breath out. Mouth closed.
 Keep everything from THE SAME SCENE exactly as it is. Change only the camera, faces, bodies and hands written under THIS PICTURE.
 LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.
 

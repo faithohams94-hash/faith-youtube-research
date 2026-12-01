@@ -1747,19 +1747,21 @@ def _safe(t):
 def write_image_files(out_dir, scn, shots, start_images):
     lines = [f"SCENE {scn}: {SCENES[scn]['title']} - IMAGE PROMPTS ONLY (ChatGPT)",
              "No video prompts in this file. Use one ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.",
-             "For each shot: make IMAGE 1 (the start picture), then the extra EDIT images for the moments when the face, body or hands change.",
+             "For each shot: make IMAGE 1 (the start picture of the clip). IMAGE 2, when there is one, is the single most important change in that clip.",
              "Each image can be the first frame of its own clip in Grok later. Save each with its name, e.g. '16.8 image 2'.\n"]
     for s in shots:
         lines.append("=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70)
         lines.append(f"[IMAGE 1 - start picture]\n{start_images[s['id']]}\n")
-        n = 2
-        for a, b, ph, spk, doing, words in keyframes(scn, s):
-            lab = "a reaction" if any(v == "PEAK" for k, v in ph.items() if k not in spk) else ("the strongest moment" if "PEAK" in ph.values() else "just after")
-            lines.append(f"[IMAGE {n} - {_ts(a)}-{_ts(b)}: {lab}]\n{keyframe_edit(scn, s, a, b, ph, spk, doing, words, 'IMAGE 1')}\n")
-            n += 1
         ch = s.get("_change")
-        if ch:
-            lines.append(f"[IMAGE {n} - {_ts(ch['at'])}: change of reaction, {name(ch['who'])} becomes {ch['kind'].lower()}]\n(Upload IMAGE 1 of this shot, then paste this.)\n{change_image_flow(scn, s, ch)}\n")
+        if ch:                                              # only ONE extra picture per clip: the most important change
+            lines.append(f"[IMAGE 2 - {_ts(ch['at'])}: change of reaction, {name(ch['who'])} becomes {ch['kind'].lower()}]\n(Upload IMAGE 1 of this shot, then paste this.)\n{change_image_flow(scn, s, ch)}\n")
+        else:
+            kfs = keyframes(scn, s)
+            pick = next((k_ for k_ in kfs if any(v == "PEAK" for kk, v in k_[2].items() if kk not in k_[3])), None) or (kfs[0] if kfs else None)
+            if pick:
+                a, b, ph, spk, doing, words = pick
+                lab = "a reaction" if any(v == "PEAK" for k, v in ph.items() if k not in spk) else ("the strongest moment" if "PEAK" in ph.values() else "just after")
+                lines.append(f"[IMAGE 2 - {_ts(a)}-{_ts(b)}: {lab}]\n{keyframe_edit(scn, s, a, b, ph, spk, doing, words, 'IMAGE 1')}\n")
     (out_dir / f"Scene_{int(scn):02d}_IMAGES.txt").write_text(_kids_ok(_safe("\n".join(lines))))
 
 # IMAGE FILES v2 (Scenes 17-32): a LOCK block from each place's master is repeated in EVERY picture of that place,
@@ -1848,7 +1850,7 @@ def write_image_files_v2(out_dir, scn, shots, start_images):
     lines = [f"SCENE {scn}: {SCENES[scn]['title']} - IMAGE PROMPTS ONLY (ChatGPT)",
              "No video prompts in this file. One ChatGPT chat for the whole scene. Upload the character sheets first, and again every 10 pictures.",
              "The MASTER of each place is made first. Every other picture of that place repeats THE SAME SCENE block from the master, so nothing changes.",
-             "Each picture is labelled with its kind of shot. Each can be the first frame of its own clip in Grok.\n"]
+             "Each clip has at most TWO pictures: PICTURE 1 = the start picture of the clip; PICTURE 2 (when there is one) = the single most important change (an emotion change, a big body movement, the listener's reaction or the close-up).\n"]
     masters, groups, last_key, key_of = {}, {}, None, {}
     for s in shots:                                          # group shots by place
         key = loc_key(s)
@@ -1859,14 +1861,26 @@ def write_image_files_v2(out_dir, scn, shots, start_images):
             groups.setdefault(key, []).append(s); masters.setdefault(key, s)
         last_key = key or last_key
     locks = {k: _lock_block(scn, g, masters[k]) for k, g in groups.items()}
+    ORDER = ["EMOTION CHANGE", "BODY CHANGE", "REACTION DURING", "CLOSE SHOT", "WIDE SHOT", "STRONGEST", "POST-ACTION"]
+    pending = {"head": None, "pics": []}
+    def flush():
+        if pending["head"] is None: return
+        lines.append(pending["head"])
+        pics = pending["pics"]
+        keep = pics[:1]
+        if pics[1:]:                                        # only ONE extra picture per clip: the most important one
+            rank = lambda t: next((i for i, k in enumerate(ORDER) if t.startswith("[" + k)), len(ORDER))
+            keep.append(sorted(pics[1:], key=rank)[0])
+        for i, t in enumerate(keep, 1):
+            lines.append(t.replace("[", f"[PICTURE {i} - ", 1))
+        pending["head"], pending["pics"] = None, []
     for s in shots:
         key = key_of[s["id"]]
-        lines.append("=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70)
+        flush()
+        pending["head"] = "=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70
         kind = _shot_kind(s)
-        n = 1
         def add(txt):
-            nonlocal n
-            lines.append(txt.replace("[", f"[PICTURE {n} - ", 1)); n += 1
+            pending["pics"].append(txt)
         if not key:                                          # a picture on its own
             body = start_images[s["id"]]
             if kind.startswith("DETAIL"):
@@ -1927,6 +1941,7 @@ def write_image_files_v2(out_dir, scn, shots, start_images):
             face = change_image_flow(scn, s, ch).split("expression: ", 1)[-1].split(".")[0]
             add(_picture(scn, s, lock, master, f"close shot on {name(k)}'s face and shoulders, three-quarter view; the background is the same, just softer.",
                          [k], f"  - {name(k)}: {face}. The change is clearly visible in the eyes and face.", f"EMOTION CHANGE - {_ts(ch['at'])}: {name(k)} becomes {ch['kind'].lower()}"))
+    flush()
     (out_dir / f"Scene_{int(scn):02d}_IMAGES.txt").write_text(_kids_ok(_safe("\n".join(lines))))
 
 def main():
