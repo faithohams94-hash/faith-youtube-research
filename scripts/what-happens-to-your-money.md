@@ -1,7 +1,7 @@
 # What Actually Happens to Your Money If the US Economy Collapses
 
 **Geoeconomics Explained · Video 1 · Documentary script (version 3)**
-Target length: about 15:00 · about 2,000 spoken words (about 13.5 minutes at 150 words per minute) plus about 90 seconds of real clips and interviews
+Target length: about 15–16 minutes · about 2,150 spoken words (about 14.5 minutes at 150 words per minute) plus about 60–90 seconds of real clips
 
 **How to read this script**
 - **Narration** is plain text. Read it as written, then adjust it to your own voice.
