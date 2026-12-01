@@ -1,6 +1,6 @@
 # What Actually Happens to Your Money If the US Economy Collapses
 
-**Geoeconomics Explained · Video 1 · Documentary script (version 2)**
+**Geoeconomics Explained · Video 1 · Documentary script (version 3)**
 Target length: about 15:00 · about 2,000 spoken words (about 13.5 minutes at 150 words per minute) plus about 90 seconds of real clips and interviews
 
 **How to read this script**
@@ -8,12 +8,13 @@ Target length: about 15:00 · about 2,000 spoken words (about 13.5 minutes at 15
 - **[VISUAL]** is what's on screen. Each one becomes a video prompt or a clip to find.
 - **[CLIP]** is real archive or news footage (see the clip list at the end). Use 3–8 seconds, credited on screen.
 - **[ON-SCREEN TEXT]** is text shown large on screen.
+- **[QUOTE CARD]** is a real person's words from a news report, shown on screen with their name and the outlet. If you find video of them, use it instead.
 - **[RECEIPT]** is the recurring visual metaphor (see below).
 - **[R]** marks a re-hook: a moment built to stop viewers leaving.
-- **[VERIFY]** marks a fact to double-check before recording. The full list is at the end.
+- **[VERIFY]** marks a fact to double-check before recording. Only three remain; see the list at the end.
 
 **The recurring image: the receipt**
-Every time you put money in a bank, you get a receipt. In this video, that receipt is the viewer's money. It comes back in every chapter: yellowed in 1929, torn when a bank vanishes, stamped by the FDIC, frozen over the SVB weekend, shrinking with inflation, printed in naira and cedis. In the final shot, the amount on the receipt fades and is replaced by one word: PROMISE.
+Every time you put money in a bank, you get a receipt. In this video, that receipt is the viewer's money. It comes back in every chapter: yellowed in 1931, torn when a bank vanishes, stamped by the FDIC, frozen over the SVB weekend, shrinking with inflation, reprinted in naira and cedis. In the final shot, the amount fades and is replaced by one word: PROMISE.
 
 ---
 
@@ -40,9 +41,9 @@ That same day, his customers tried to pull out about forty-two billion dollars.
 
 In one day.
 
-The next morning, the bank was gone.
+The next morning, the bank was gone. It was the biggest US bank failure since the 2008 crisis.
 
-[CLIP: News footage, 10 March 2023 — customers outside an SVB branch; notice on the door.]
+[CLIP: News footage, 10 March 2023 — customers outside SVB's Santa Clara headquarters; notice on the door.]
 
 That collapse forced millions of people to ask a question they had never really thought about. If a bank that big can disappear in forty-eight hours… what would happen to *my* money if the whole US economy collapsed?
 
@@ -75,7 +76,7 @@ In 1929, the stock market crashed. By 1932, one in four American workers had no 
 
 [VISUAL: Slow zoom into the "Migrant Mother" photograph, 1936.]
 
-This is Florence Owens Thompson, photographed by Dorothea Lange in 1936 in a camp of pea pickers in California. [VERIFY caption details at the Library of Congress] Her face became the face of that decade.
+In 1936, the photographer Dorothea Lange met this woman in a camp of pea pickers in California. Florence Owens Thompson. A mother of seven. Thirty-two years old. Her face became the face of that decade.
 
 [ON-SCREEN TEXT: 1929 → 1954]
 
@@ -89,7 +90,7 @@ Imagine it's 1931, and this is your receipt. There's no government guarantee beh
 
 [CLIP: Archive footage — crowds outside a bank in the early 1930s.]
 
-And banks were failing everywhere. In the three years before 1933, more than five thousand American banks went under. [VERIFY]
+And banks were failing everywhere. Between 1930 and 1933, about nine thousand American banks shut their doors.
 
 [RECEIPT: The receipt tears in half.]
 
@@ -132,7 +133,7 @@ Which brings us back to Silicon Valley Bank.
 
 [VISUAL: Map zooming into Santa Clara, California. SVB logo.]
 
-SVB was the bank of the tech world: startups, investors, technology companies. During the tech boom, money poured in. [VERIFY deposit growth figure in the Federal Reserve's SVB review]
+SVB was the bank of the tech world: startups, investors, technology companies. During the tech boom, money poured in.
 
 And the bank did something that sounds completely safe. It put a big part of that money into US government bonds.
 
@@ -140,7 +141,7 @@ But there was a catch.
 
 [VISUAL: A seesaw. One side: INTEREST RATES. The other: VALUE OF OLD BONDS.]
 
-When interest rates go up, old bonds lose value. And in 2022, the Federal Reserve raised rates faster than it had in decades. [VERIFY wording]
+When interest rates go up, old bonds lose value. And in 2022, the Federal Reserve raised rates at the fastest pace since the 1980s.
 
 So SVB's "safe" investments quietly lost billions.
 
@@ -190,17 +191,19 @@ That weekend, the whole system was about to find out whether the promise would h
 [VISUAL: Clock text — FRIDAY 10 MARCH → SUNDAY 12 MARCH. A countdown ticking.]
 [RECEIPT: The receipt freezes over with ice.]
 
-Over that weekend, thousands of companies didn't know if they could pay their staff on Monday.
+That Friday, outside SVB's headquarters in Santa Clara, people were standing in line, hoping for answers.
+
+[QUOTE CARD: Dean Nelson, CEO of Cato Digital, waiting outside SVB's headquarters, worried about how his company would pay its staff. — Reuters, 10 March 2023]
+
+One of them was Dean Nelson, who ran a small tech company. Like thousands of others, his first worry wasn't the economy. It was payday.
+
+[VISUAL: Headline — San Francisco Standard, 10 March 2023: "Payroll is on Monday".]
+
+[QUOTE CARD: "The number one question is, 'How do you make payroll in the next couple days?'" — Ryan Gilbert, founder, Launchpad Capital, to CNBC]
 
 [VISUAL: Roku logo next to a pie chart — a quarter of the pie highlighted.]
 
-The streaming company Roku said about a quarter of all its cash was stuck at SVB. It didn't know how much it would get back.
-
-[VISUAL: USDC price chart dipping below $1.00.]
-
-Circle, the company behind a digital dollar called USDC, had over three billion dollars trapped there. Its coin is designed to always be worth exactly one dollar. That weekend, it fell below a dollar.
-
-[INTERVIEW SLOT: 1–2 real news interviews with startup founders worried about payroll, 10–12 March 2023. See the clip list. Use their real words, credited.]
+Even big companies were caught. The streaming company Roku said about a quarter of all its cash was stuck at SVB, and it didn't know how much it would get back.
 
 So what normally happens when a US bank fails?
 
@@ -232,21 +235,29 @@ If the taxpayer isn't paying for this rescue… then who is? Keep that question 
 
 Because the panic didn't stay in America.
 
-[VISUAL: Map. Arcs fly from California to London, then to Zurich.]
+[VISUAL: Map. An arc flies from California to London.]
 
-In Britain, SVB had a UK arm with about three and a half thousand customers. On Monday, March 13th, the bank HSBC bought it.
+In Britain, SVB had a UK arm with about three and a half thousand customers. On Monday morning, March 13th, it was sold to HSBC.
 
 [ON-SCREEN TEXT: £1]
 
-For one pound.
+The price was one pound. A whole bank, for the price of a chocolate bar.
 
-In Switzerland, nervous investors turned on Credit Suisse, a bank more than a hundred and fifty years old. [VERIFY founding year: 1856] Within a week it was over. On March 19th, the Swiss government pushed through a deal for its rival, UBS, to take it over for far less than it had been worth just days earlier. And investors holding about seventeen billion dollars of its riskiest bonds were wiped out completely.
+[VISUAL: The arc continues from London to Zurich. Archive image of 19th-century Swiss railways.]
+
+Then the fear reached Switzerland. Credit Suisse had been founded in 1856 to pay for Switzerland's first railways. It had survived world wars and financial crashes for a hundred and sixty-seven years.
+
+It didn't survive March 2023.
+
+[CLIP: UBS / Swiss government press conference, 19 March 2023.]
+
+On March 19th, the Swiss government pushed through a deal for its rival, UBS, to take it over for far less than it had been worth just days earlier. And investors holding about seventeen billion dollars of its riskiest bonds were wiped out completely.
 
 [VISUAL: Three flags — US, UK, Switzerland. Text: 10 DAYS.]
 
 Three countries. Ten days. And one idea spreading faster than any bank could stop it: the promise might not be kept.
 
-And remember, the dollar connects far more countries than these three. We'll come back to that.
+And the dollar connects far more countries than these three. We'll come back to that.
 
 But first, everything so far has been about banks failing. There's another way to lose money that doesn't need a single bank to fail. And Americans have already lived through it. [R]
 
@@ -259,7 +270,7 @@ But first, everything so far has been about banks failing. There's another way t
 
 Here's what most people miss. The FDIC protects the number on your receipt. It doesn't protect what that number can buy.
 
-In June 2022, prices in America were rising at about nine percent a year, the fastest in around four decades. [VERIFY exact figure at the US Bureau of Labor Statistics]
+In June 2022, prices in America were rising at nine point one percent a year. The fastest in more than forty years.
 
 [VISUAL: The basket empties item by item while the receipt still says exactly $10,000.]
 
@@ -296,7 +307,7 @@ And that pattern — money moving, not vanishing — is exactly how an American 
 
 [VISUAL: World map. The US glows. Lines to Nigeria, Egypt, Kenya, Ghana and South Africa.]
 
-Around fifty-seven percent of the money that the world's central banks keep in reserve is in US dollars. [VERIFY: latest IMF figure] Oil, loans, imports — so much of world trade runs on the dollar.
+Almost fifty-seven percent of the money the world's central banks keep in reserve is in US dollars. Oil, loans, imports — so much of world trade runs on the dollar.
 
 So here's the twist. When panic starts in America, money usually doesn't run away from the dollar.
 
@@ -304,7 +315,7 @@ It runs into it.
 
 [VISUAL: Arrows from every continent flowing into a US Treasury building.]
 
-In 2008, a crisis that began in America sent investors around the world rushing to buy US government bonds. [VERIFY]
+In 2008, the crisis began in America. And yet investors all over the world rushed to buy US government bonds, because they still saw them as the safest place on Earth.
 
 For countries that borrow and import in dollars, that hurts. When the dollar gets stronger, their own currencies get weaker. And everything they buy from abroad gets more expensive.
 
@@ -312,7 +323,15 @@ For countries that borrow and import in dollars, that hurts. When the dollar get
 
 We've seen it happen. In 2022, as the dollar surged, Ghana's cedi and Egypt's pound were among the world's worst-performing currencies. Nigeria, Kenya, Egypt and Ghana all ran short of dollars.
 
-[INTERVIEW SLOT: 1–2 real street interviews from Lagos, Nairobi, Cairo or Accra about rising prices and the dollar (BBC Africa, Al Jazeera, DW). Use their real words, credited.]
+In Nigeria, the naira lost more than seventy percent of its value against the dollar after it was allowed to float in 2023.
+
+[VISUAL: Reuters photo — Agodo market, Lagos, March 2024.]
+
+In March 2024, Reuters visited Agodo market in Lagos. A tomato seller there, Farouk Dalhatu, had just served his first customer in eight hours.
+
+[QUOTE CARD: At Agodo market in Lagos, tomato seller Farouk Dalhatu had just served his first customer in eight hours. — Reuters, March 2024]
+
+[INTERVIEW SLOT (optional): a real street interview from Lagos, Nairobi, Cairo or Accra about prices and the dollar (BBC Africa, Al Jazeera, DW). Use their real words, credited.]
 
 And it isn't over. In October 2026, a report from Nigeria's Dangote Group warned that a strong dollar and heavy debts are straining African currencies.
 
@@ -333,11 +352,19 @@ In November 2008, weeks after the global financial system nearly broke, Queen El
 
 Months later, a group of Britain's leading economists wrote her a letter, explaining how so many experts had missed the bigger picture.
 
-Collapses don't announce themselves. But they leave clues.
+Collapses don't announce themselves. But look back at every story in this video, and the clues were there.
 
-[VISUAL: Four signs appear one at a time, each with a small icon.]
+[VISUAL: Four quick flashbacks, one per sign, each with its date.]
 
-Prices rising faster than wages. Debts piling up. Banks chasing bigger risks. And people starting to whisper that the promise might not hold.
+A bank selling its "safe" investments at a loss, the way SVB did on March 8th, 2023.
+
+Rumours moving faster than facts — from the bank queues of 1931 to the group chats of 2023.
+
+Prices rising faster than pay, like America in 2022.
+
+And countries running short of dollars, like Nigeria, Egypt and Ghana that same year.
+
+None of them tells you the exact day. But each one tells you the promise is under pressure.
 
 [VISUAL: Return to the opening — black screen, typewriter text.]
 
@@ -365,12 +392,11 @@ In the next video, we'll go to a country where that promise was broken completel
 
 # PRODUCTION NOTES
 
-## What changed in version 2
-1. **History cut from about 4 minutes to about 2 minutes** (Chapters 1 and 2 merged), and tied to the viewer: "imagine it's 1931 and this is your receipt."
-2. **Fewer numbers in a row.** Each point keeps its most important number. Others are said simply ("a quarter of all its cash", "over three billion dollars", "far less than it had been worth").
-3. **A recurring visual metaphor: the receipt**, which appears in every chapter and turns into the word PROMISE at the end.
-4. **The global thread runs through the whole video**: planted in the cold open, mentioned again at the end of Chapter 3, paid off in Chapter 5, with a real street interview slot. "Hits hardest" is changed to "just as hard, and sometimes harder."
-5. **The "who pays?" twist is now verified:** the FDIC's special assessment of about $16 billion, paid by banks, mostly the biggest ones.
+## What changed in version 3
+1. **Facts verified:** about 9,000 US banks failed between 1930 and 1933 (FDIC); Credit Suisse founded in 1856 to finance Swiss railways; June 2022 inflation 9.1%, the highest since 1981; the Fed's fastest rate rises since the 1980s; 56.7% of reserves in dollars (IMF, Q2 2026); the 2008 flight into US government bonds; the "Migrant Mother" caption; SVB as the biggest US bank failure since 2008. Only three [VERIFY] items remain.
+2. **Real people instead of empty slots:** Dean Nelson outside SVB's headquarters (Reuters), Ryan Gilbert on payroll (CNBC), and Farouk Dalhatu at Agodo market in Lagos (Reuters), shown as quote cards. A video clip can replace any card.
+3. **Chapter 3 is lighter:** the Circle/USDC story is cut, so the £1 sale and Credit Suisse have room. Credit Suisse now has a short, human backstory (railways, 167 years).
+4. **Specific warning signs:** the ending now lists four signs, each taken from a story earlier in the video, so it works as a callback.
 
 ## Clips and real voices to source
 Use 3–8 seconds of any news clip, with your own commentary over it, and credit the source on screen. US government footage and 1930s archive footage are generally public domain; check each one.
@@ -378,53 +404,62 @@ Use 3–8 seconds of any news clip, with your own commentary over it, and credit
 | Where | What to find | Search terms / source |
 |---|---|---|
 | Ch. 1 | Wall Street crowds, 1929 | Archive.org Prelinger Archives; US National Archives: `1929 stock market crash newsreel` |
-| Ch. 1 | "Migrant Mother", Dorothea Lange, 1936 | Library of Congress: `Migrant Mother Dorothea Lange` (check the caption and rights) |
+| Ch. 1 | "Migrant Mother", Dorothea Lange, 1936 | Library of Congress exhibition page and catalogue (check the rights) |
 | Ch. 1 | 1930s bank-run footage | `1930s bank run newsreel` on Archive.org / National Archives |
 | Ch. 1 | FDR first fireside chat audio, 12 March 1933 | FDR Presidential Library; transcript at presidency.ucsb.edu |
 | Cold open, Ch. 2 | Customers outside SVB, 10 March 2023 | Reuters, AP, CNBC YouTube: `Silicon Valley Bank customers line up` |
 | Ch. 2 | Michael Barr testimony, 28 March 2023 | Senate Banking Committee video; federalreserve.gov testimony page |
 | Ch. 2 | Greg Becker stock-sale headline | Fortune, 10 March 2023 |
-| Ch. 3 | Founders worried about payroll | `SVB startup founder payroll interview CNBC`, `SVB founder "make payroll" interview` |
+| Ch. 3 | Dean Nelson outside SVB headquarters | Reuters, 10 March 2023: `Reuters SVB Santa Clara Dean Nelson` |
+| Ch. 3 | Ryan Gilbert on payroll | CNBC, 10 March 2023: "Silicon Valley Bank customers scramble to meet payroll" |
+| Ch. 3 | "Payroll is on Monday" headline | San Francisco Standard, 10 March 2023 |
 | Ch. 3 | Joint statement, 12 March 2023 | home.treasury.gov press release jy1337 (show the text on screen) |
 | Ch. 3 | Biden remarks, 13 March 2023 | White House YouTube; transcript at presidency.ucsb.edu |
 | Ch. 3 | HSBC buys SVB UK for £1 | HSBC press release, 13 March 2023; BBC News footage |
 | Ch. 3 | Credit Suisse / UBS, 19 March 2023 | UBS / Swiss government press conference footage (Reuters, Bloomberg YouTube) |
-| Ch. 5 | Street interviews on prices and the dollar | `Lagos market prices dollar interview`, `Nairobi shilling dollar street interview`, `Cairo dollar shortage interview` (BBC Africa, Al Jazeera, DW) |
+| Ch. 5 | Agodo market, Lagos | Reuters, March 2024 (also syndicated by Daily Sabah): `Reuters Agodo market Lagos Farouk Dalhatu` |
+| Ch. 5 | Optional street interviews on prices and the dollar | `Lagos market prices dollar interview`, `Nairobi shilling dollar street interview`, `Cairo dollar shortage interview` (BBC Africa, Al Jazeera, DW) |
 | Ending | The Queen at LSE, November 2008 | `Queen LSE 2008 credit crunch` news footage |
 
-**Never invent a quote or an interview.** If you can't find a real one for an interview slot, cut the slot.
+**Never invent a quote or an interview.** Check every quote card against the full original article before using it, and keep the wording exact.
 
-## Fact-check list (confirm each before recording)
-| Claim | Status | Where to check |
+## Fact-check list
+| Claim | Status | Source |
 |---|---|---|
-| SVB: about $42 billion withdrawal attempts on 9 March 2023 | Supported | California regulators via Bloomberg; Fox Business citing Barr |
-| SVB: about 94% of deposits uninsured | Supported (sources say 93–94%) | Davis Polk; Fox Business |
-| SVB sold about $21B of securities at about a $1.8B after-tax loss (announced 8 March 2023) | Supported | American Banker; CNBC, 9 March 2023 |
-| Becker quote: "If everybody is telling each other that SVB is in trouble, that will be a challenge." | Supported | TechCrunch, 9 March 2023 |
-| Becker sold about $3.6M of shares on 27 Feb 2023 under a plan filed 26 Jan | Supported | Fortune, 10 March 2023 |
-| Barr: "a textbook case of mismanagement" | Supported | Fox Business; Barr testimony |
-| Joint statement wording, 12 March 2023 | Supported | Treasury press release jy1337 |
-| Roku: about $487M, around a quarter (26%) of its cash, at SVB | Supported | CNBC; Roku SEC filing |
-| Circle: $3.3B at SVB; USDC lost its $1 peg | Supported | Fortune; Axios |
-| HSBC bought SVB UK for £1; about 3,500 customers | Supported | HSBC; TechCrunch |
-| UBS takeover of Credit Suisse, 19 March 2023, about CHF 3bn (about 60% below its value on 17 March); CHF 16bn (~$17bn) of AT1 bonds written to zero | Supported | Fortune; Morningstar; Wealth Management |
-| Credit Suisse founded 1856 | **[VERIFY]** | Credit Suisse / UBS company history |
-| FDIC special assessment of about $16.3bn (later about $16.7bn), paid by 114 banking organisations, over 95% by banks with assets above $50bn; none under $5bn | Supported | FDIC final rule fact sheet, Nov 2023; FDIC 2025 update |
-| FDR quote: "We do not want and will not have another epidemic of bank failures." | Supported | Miller Center; presidency.ucsb.edu |
-| More than 5,000 banks failed in the three years before 1933 | **[VERIFY]** | FDIC "Brief History of Deposit Insurance" |
-| FDIC created June 1933; coverage began 1 Jan 1934 at $2,500 | Supported | FDIC Brief History of Deposit Insurance |
-| FDIC covers $250,000 per depositor, per insured bank, per ownership category | Supported | fdic.gov "Understanding Deposit Insurance" |
-| 1 in 4 jobless by 1932; Dow back to its 1929 level only in 1954 | Supported (The Balance; check its footnotes) | Britannica; The Balance footnotes |
-| SVB deposit growth during the boom | **[VERIFY]** | Federal Reserve SVB review (April 2023) |
-| 2022 rate rises "the fastest in decades" | **[VERIFY wording]** | Federal Reserve history of rate decisions |
-| June 2022 US inflation about 9% (reported 9.1%), highest in about 40 years | **[VERIFY]** | US Bureau of Labor Statistics CPI release, July 2022 |
+| SVB: about $42 billion withdrawal attempts on 9 March 2023 | ✅ Supported | California regulators via Bloomberg; Fox Business citing Barr |
+| SVB: the biggest US bank failure since 2008 | ✅ Supported | San Francisco Standard, 10 March 2023 ("biggest bank crash since 2008") |
+| SVB: about 94% of deposits uninsured | ✅ Supported (sources say 93–94%) | Davis Polk; Fox Business |
+| SVB sold about $21B of securities at about a $1.8B after-tax loss (announced 8 March 2023) | ✅ Supported | American Banker; CNBC |
+| Becker quote: "If everybody is telling each other that SVB is in trouble, that will be a challenge." | ✅ Supported | TechCrunch, 9 March 2023 |
+| Becker sold about $3.6M of shares on 27 Feb 2023 under a plan filed 26 Jan | ✅ Supported | Fortune, 10 March 2023 |
+| Barr: "a textbook case of mismanagement" | ✅ Supported | Fox Business; Barr testimony |
+| Dean Nelson (Cato Digital) waiting outside SVB HQ, worried about payroll | ✅ Supported (paraphrase; check the full Reuters article) | Reuters, 10 March 2023 |
+| Ryan Gilbert quote on payroll | ✅ Supported (check exact wording in the full article) | CNBC, 10 March 2023 |
+| Roku: about $487M, around a quarter (26%) of its cash, at SVB | ✅ Supported | CNBC; Roku SEC filing |
+| Joint statement wording, 12 March 2023 | ✅ Supported | Treasury press release jy1337 |
+| HSBC bought SVB UK for £1; about 3,500 customers | ✅ Supported | HSBC; TechCrunch |
+| Credit Suisse founded in July 1856 by Alfred Escher, to finance Swiss railways | ✅ Supported | Credit Suisse company history |
+| UBS takeover, 19 March 2023, well below its recent value; about $17bn (CHF 16bn) of AT1 bonds written to zero | ✅ Supported | Fortune; Morningstar |
+| FDIC special assessment of about $16.3bn (later about $16.7bn), paid by 114 banking organisations, over 95% by the biggest; none under $5bn | ✅ Supported | FDIC final rule fact sheet, Nov 2023 |
+| FDR quote: "We do not want and will not have another epidemic of bank failures." | ✅ Supported | Miller Center; presidency.ucsb.edu |
+| About 9,000 US banks suspended operations, 1930–1933 | ✅ Supported | FDIC "Brief History of Deposit Insurance" |
+| FDIC created June 1933; coverage began 1934 at $2,500 | ✅ Supported | FDIC Brief History of Deposit Insurance |
+| FDIC covers $250,000 per depositor, per insured bank, per ownership category | ✅ Supported | fdic.gov "Understanding Deposit Insurance" |
+| "Migrant Mother": Florence Owens Thompson, mother of seven, aged 32, pea pickers' camp, 1936 | ✅ Supported | Library of Congress exhibition page |
+| 1 in 4 jobless by 1932; Dow back to its 1929 level only in 1954 | ✅ Supported (The Balance; check its footnotes) | Britannica; The Balance |
+| Fed's 2022 rate rises the fastest since the 1980s | ✅ Supported | AP (described as the fastest since the late 1980s) |
+| June 2022 inflation 9.1%, the highest since 1981 | ✅ Supported | NBC News; PBS; Al Jazeera (BLS data) |
+| 2008: investors still rushed into US government bonds | ✅ Supported | St. Louis Fed, "Flight to Safety and U.S. Treasury Securities" (2010) |
+| Dollar share of reserves 56.7% (Q2 2026) | ✅ Supported | IMF data brief, 30 Sept 2026 |
+| 2022: Ghana's cedi and Egypt's pound among worst performers; dollar shortages in Nigeria, Kenya, Egypt, Ghana | ✅ Supported | The Conversation (Nov 2022); Nation Africa |
+| Naira lost more than 70% of its value against the dollar after the 2023 float | ✅ Supported | Semafor, Dec 2024; Chatham House |
+| Farouk Dalhatu, Agodo market, first customer in eight hours | ✅ Supported (check the full Reuters article) | Reuters via Daily Sabah, March 2024 |
+| Dangote Group report, Oct 2026 | ✅ Supported | Nairametrics, 10 Oct 2026 |
+| The Queen's question at LSE, November 2008; economists' letter | ✅ Supported | LSE / British Academy; Observer report |
+| $10,000 buys about $9,200 after 9.1% inflation | ✅ Simple maths (10,000 ÷ 1.091 ≈ 9,166) | — |
 | September 2026 US inflation about 3.7% | **[VERIFY]** — newer data may be out by recording day | BLS CPI page |
-| About 57% of central bank reserves in dollars | **[VERIFY]** | IMF COFER data (latest quarter) |
-| 2008: investors rushed into US government bonds | **[VERIFY]** | BIS or Federal Reserve research on the 2008 "flight to safety" |
-| 2022: Ghana's cedi and Egypt's pound among worst performers; dollar shortages in Nigeria, Kenya, Egypt, Ghana | Supported | The Conversation (Nov 2022); Nation Africa |
-| Dangote Group report, Oct 2026: a strong dollar and debt straining African currencies | Supported | Nairametrics, 10 Oct 2026 |
-| The Queen asked LSE economists "Why did nobody notice it?", November 2008; economists later wrote to her | Supported | LSE / British Academy; Observer report |
-| "Migrant Mother" caption details | **[VERIFY]** | Library of Congress catalogue record |
+| Biden's exact wording, 13 March 2023 | **[VERIFY]** in the transcript | presidency.ucsb.edu |
+| SVB as "one of America's biggest banks" (often cited as the 16th-largest) | **[VERIFY]** if you want to state the rank | FDIC / Federal Reserve |
 
 ## Two corrections to the research notes (already applied)
 1. **Money above $250,000 is not automatically lost.** It is uninsured: the depositor becomes a creditor of the failed bank and may get some or most of it back.
