@@ -1,7 +1,8 @@
 VIDEO PROMPTS ONLY - Scenes 14-32 (Grok)
 
-NOTE: Scene_14_VIDEO.txt and Scene_15_VIDEO.txt are the EARLIER video prompts that match the images you already
-made for Scenes 14 and 15. Scene 16 onward uses the format described below.
+NOTE: Scenes 14 and 15 use the images you ALREADY MADE as start images. Scene 16 is kept exactly as you are using it.
+From Scene 14 (except the locked Scene 16) every prompt also has: SOUND (strict) - only the spoken words, total silence
+otherwise; FACE LOCK - the same faces as the start image in every frame; EYE LOCK - natural, aligned human eyes.
 =====================================================================
 These files contain ONLY video prompts. The image prompts are in Images_12_to_32.zip.
 

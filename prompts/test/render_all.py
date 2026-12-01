@@ -691,6 +691,16 @@ def split_line(line, a, b):
         out.append((t, e, p)); t = e
     return out
 
+DESOUND = [(r"\b(a )?distant thunder\b;?\s*", "dark clouds move across the sky; "), (r"\bthunder (rumbles|rolls|cracks)( softly)?\b", "dark clouds roll across the sky"),
+           (r"\bthunder\b", "dark clouds"), (r"\bfootsteps leave\b", "the others walk out"), (r"\b(soft )?footsteps\b", "someone walking"),
+           (r"\bthe puppy barks( wildly)?\b", "the puppy jumps about"), (r"\bbarks?\b", "jumps"), (r"\b(phone|it) rings\b", "the phone screen lights up"),
+           (r"\bringing\b", "lit up"), (r"\bknocks? (twice|softly)?\b", "taps lightly on the door"), (r"\bthe door creaks\b", "the door moves"),
+           (r"\b(applause|clapping)\b", "people applauding"), (r"\bthe music\b", "the band playing")]
+def desound(t):
+    for a_, b_ in DESOUND:
+        t = re.sub(a_, b_, t, flags=re.I)
+    return re.sub(r";\s*;", ";", t).strip()
+
 def short_tag(scn, k):
     """A few words that tell who is who: the name and the main clothing."""
     idt = ident(scn, k)
@@ -746,6 +756,8 @@ def second_by_second(scn, s, _sec, compact=False):
         words = [txt for x, y, txt, _ in say if x <= a and y >= b]
         spk = [k for x, y, _, k in say if x <= a and y >= b and k]
         doing = [txt for x, y, txt in acts if x <= a and y >= b]
+        if compact and int(scn) >= 14:
+            doing = [desound(d_) for d_ in doing]
         cell = []
         if compact:
             cells = []
@@ -893,7 +905,9 @@ def video_short(scn, s):
     def _sec(x):
         m, sec = x.split(":"); return int(m) * 60 + int(sec)
     dur = s.get("dur", 10)
-    L = [f"SET GROK TO {dur} SECONDS. START IMAGE: the first picture of shot {s['id'].replace('-B', '')} (from the image file).",
+    start_txt = (f"the image you ALREADY MADE for shot {s['id'].replace('-B', '')}" if s.get("_scn") in ("14", "15")
+                 else f"the first picture of shot {s['id'].replace('-B', '')} (from the image file)")
+    L = [f"SET GROK TO {dur} SECONDS. START IMAGE: {start_txt}.",
          "DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds."]
     if who:
         L.append("WHO IS WHO (look at the clothes): " + "; ".join(f"{name(k)} = {ident(scn, k)}" for k in who) + ".")
@@ -903,7 +917,7 @@ def video_short(scn, s):
                  + " NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.")
     prev = s.get("_prev")
     if who and prev and prev.get("timeline") and not s["id"].endswith("-B"):
-        L.append(f"CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended ({prev['timeline'][-1][1].rstrip('.')}), with the same clothes, props, light and feelings. No reset, no fresh pose.")
+        L.append(f"CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended ({desound(prev['timeline'][-1][1]).rstrip('.')}), with the same clothes, props, light and feelings. No reset, no fresh pose.")
     if len(who) >= 2 and not s.get("split"):
         L.append("EYES: " + " and ".join(name(k) for k in who) + " look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.")
     elif len(who) == 1 and (s.get("_partner") or s.get("_speaker")):
@@ -945,12 +959,14 @@ def video_short(scn, s):
     elif not moving:
         cam = cam.rstrip(".") + ". Locked-off: the camera does not move."
     L.append(f"CAMERA: {cam}")
-    L.append("SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else."
-             if s["dialogue"] else "SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.")
+    L.append("SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence."
+             if s["dialogue"] else "SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.")
     L.append(f"MOOD & LIGHT: {s.get('mood') or MOODS[scn]}")
-    L.append("LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.")
+    L.append("FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.")
+    L.append("EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.")
+    L.append("LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.")
     nxt = s.get("_next")
-    flow = f" The last moment leads straight into the next clip ({nxt['timeline'][0][1].rstrip('.')})." if nxt and nxt.get("timeline") and who and not s["id"].endswith("-B") else ""
+    flow = f" The last moment leads straight into the next clip ({desound(nxt['timeline'][0][1]).rstrip('.')})." if nxt and nxt.get("timeline") and who and not s["id"].endswith("-B") else ""
     L.append(f"END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly {dur} seconds; the last spoken word is finished before the end.{flow} It must look like one continuous film with the clips before and after it.")
     return "\n".join(L)
 

@@ -14,16 +14,18 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.1 (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.1.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
 0:00-0:03 | ACTION: Wind moves the vines | NO ONE TALKS: every mouth shut
-0:03-0:06 | ACTION: Distant thunder; the camera finds the closed windows of the house, done smoothly | NO ONE TALKS: every mouth shut
+0:03-0:06 | ACTION: dark clouds move across the sky; the camera finds the closed windows of the house, done smoothly | NO ONE TALKS: every mouth shut
 HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 CAMERA: Slow pan.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -45,10 +47,10 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.2 (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.2.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
-CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Distant thunder; the camera finds the closed windows of the house), with the same clothes, props, light and feelings. No reset, no fresh pose.
+CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (dark clouds move across the sky; the camera finds the closed windows of the house), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
 0:00-0:02 | ACTION: Ireti pulls the curtain open one inch, done smoothly | NO ONE TALKS: every mouth shut | IRETI (happy) - FACE: a smile beginning in the eyes, shoulders relaxing; BODY & HANDS: hands stay on what they are holding or doing | CHIEF ADENUGA (angry) - FACE: jaw tight and working, eyes fixed hard on the other person; BODY & HANDS: his fingers drumming slowly on the armrest
@@ -58,9 +60,11 @@ HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a c
 POSITIONS: Chief's bedroom: Ireti stands at the window on the LEFT holding the curtain; Chief sits in his wheelchair on the RIGHT. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
 CAMERA: Static. Locked-off: the camera does not move.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief shields his eyes). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -78,7 +82,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.3 (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.3.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top.
 ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria; voice: very deep, slow, gravelly bass, strong Yoruba-Nigerian accent, long heavy pauses; booming only when angry. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -95,9 +99,11 @@ POSITIONS: Chief's bedroom: Ireti stands at the window on the LEFT holding the c
 KEEP FROM EARLIER CLIPS: Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti keeps her hand on the curtain). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -115,7 +121,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 14.4 (from the image file).
+SET GROK TO 10 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.4.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -134,9 +140,11 @@ POSITIONS: Chief's bedroom: Ireti stands at the window on the LEFT holding the c
 KEEP FROM EARLIER CLIPS: Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, over-the-shoulder shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief narrows his eyes). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -154,7 +162,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 14.5 (from the image file).
+SET GROK TO 10 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.5.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top.
 ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria; voice: very deep, slow, gravelly bass, strong Yoruba-Nigerian accent, long heavy pauses; booming only when angry. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -171,9 +179,11 @@ POSITIONS: Chief's bedroom: Ireti stands at the window on the LEFT holding the c
 KEEP FROM EARLIER CLIPS: Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti smiles). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -191,7 +201,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 14.6 (from the image file).
+SET GROK TO 10 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.6.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top.
 ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -208,9 +218,11 @@ POSITIONS: Chief's bedroom: Ireti stands at the window on the LEFT holding the c
 KEEP FROM EARLIER CLIPS: Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Static. Locked-off: the camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti starts pushing). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -229,7 +241,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 14.7 (from the image file).
+SET GROK TO 12 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.7.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top.
 ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria; voice: very deep, slow, gravelly bass, strong Yoruba-Nigerian accent, long heavy pauses; booming only when angry. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -247,9 +259,11 @@ POSITIONS: Ireti stands behind Chief's wheelchair, both hands on the handles, pu
 KEEP FROM EARLIER CLIPS: Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Starts as a still two-shot; slowly moves in to CHIEF ADENUGA's face while he speaks, then slowly back out to the two-shot after the last word. Smooth and steady.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti keeps pushing). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -268,7 +282,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 14.8 (from the image file).
+SET GROK TO 12 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.8.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -287,9 +301,11 @@ POSITIONS: Ireti stands behind Chief's wheelchair, both hands on the handles, pu
 KEEP FROM EARLIER CLIPS: Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (The wheelchair rolls slowly down the ramp). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -311,22 +327,24 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.9 (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.9.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (They roll out through the door), with the same clothes, props, light and feelings. No reset, no fresh pose.
 EYES: IRETI and CHIEF ADENUGA look straight into each other's eyes the whole time, while talking AND while listening. Nobody looks ahead, away or into the camera unless a row below says so.
 SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
 0:00-0:03 | ACTION: The wheelchair rolls slowly down the ramp, done smoothly | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: one slow deep breath in, the chin lifting; BODY & HANDS: her hands folded in front of her | CHIEF ADENUGA (afraid) - FACE: swallowing hard; BODY & HANDS: hands stay on what they are holding or doing
-0:03-0:05 | ACTION: Thunder rumbles | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: steady eyes that do not blink away; BODY & HANDS: one hand tucks a loose braid behind her ear, then comes back down | CHIEF ADENUGA (afraid) - FACE: lips pressed tight, shoulders rising; BODY & HANDS: hands stay on what they are holding or doing
+0:03-0:05 | ACTION: dark clouds roll across the sky, done smoothly | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: steady eyes that do not blink away; BODY & HANDS: one hand tucks a loose braid behind her ear, then comes back down | CHIEF ADENUGA (afraid) - FACE: lips pressed tight, shoulders rising; BODY & HANDS: hands stay on what they are holding or doing
 0:05-0:06 | ACTION: The first raindrops start to fall | NO ONE TALKS: every mouth shut | IRETI (determined) - FACE: staying upright and still, holding the look; BODY & HANDS: her hands fold together again | CHIEF ADENUGA (afraid) - FACE: quick shallow breaths; BODY & HANDS: hands stay on what they are holding or doing
 HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a clear start, middle and finish, at a natural human speed, with real weight; hands have five fingers and hold things properly; nothing appears or vanishes by itself.
 POSITIONS: Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT side, then holds the small umbrella over him. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti's scrubs are clean and dry; Chief has a wool blanket over his knees.
 CAMERA: Static wide. Locked-off: the camera does not move.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Rain falls harder; Ireti opens the umbrella over him). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -344,7 +362,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 14.10 (from the image file).
+SET GROK TO 10 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.10.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria; voice: very deep, slow, gravelly bass, strong Yoruba-Nigerian accent, long heavy pauses; booming only when angry. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -362,9 +380,11 @@ POSITIONS: Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LE
 KEEP FROM EARLIER CLIPS: It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, over-the-shoulder shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti breathes in deeply). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -382,7 +402,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 12 SECONDS. START IMAGE: the first picture of shot 14.11 (from the image file).
+SET GROK TO 12 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.11.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 ACCENT (most important): IRETI speaks English with a pure Yoruba-Nigerian accent of a young Lagos woman, exactly like a Nollywood actor from Nigeria; voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -401,9 +421,11 @@ POSITIONS: Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LE
 KEEP FROM EARLIER CLIPS: It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, two-shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 12 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief glares). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -421,7 +443,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 14.12 (from the image file).
+SET GROK TO 10 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.12.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top.
 ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria; voice: very deep, slow, gravelly bass, strong Yoruba-Nigerian accent, long heavy pauses; booming only when angry. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -438,9 +460,11 @@ POSITIONS: Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LE
 KEEP FROM EARLIER CLIPS: It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Rain runs down her face and braids). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -458,7 +482,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.13 (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.13.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top.
 CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He turns his face away), with the same clothes, props, light and feelings. No reset, no fresh pose.
@@ -469,9 +493,11 @@ HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a c
 POSITIONS: Garden: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT side, then holds the small umbrella over him. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: It is raining: Ireti's braids, face and the back of her scrubs are soaked and stay soaked; Chief stays dry under the small umbrella Ireti holds over him.
 CAMERA: Static. Locked-off: the camera does not move.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Femi runs through the rain). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -492,7 +518,7 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 14.14 (from the image file).
+SET GROK TO 10 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.14.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers.
 ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria; voice: smooth, clear baritone, polished Lagos-Nigerian accent with a light British-educated touch, quick and precise. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -510,9 +536,11 @@ POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stan
 KEEP FROM EARLIER CLIPS: Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Slow pan following him.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief looks at Femi). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -531,7 +559,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.15 (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.15.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers.
 ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria; voice: very deep, slow, gravelly bass, strong Yoruba-Nigerian accent, long heavy pauses; booming only when angry. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -549,9 +577,11 @@ POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stan
 KEEP FROM EARLIER CLIPS: Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Femi looks at Ireti). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -571,7 +601,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 14.16 (from the image file).
+SET GROK TO 10 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.16.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria; voice: smooth, clear baritone, polished Lagos-Nigerian accent with a light British-educated touch, quick and precise. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -590,9 +620,11 @@ POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stan
 KEEP FROM EARLIER CLIPS: Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (IRETI hears the last words and takes them in, eyes on FEMI). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -610,7 +642,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.16r (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.16r.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top.
 CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He looks back at his grandfather), with the same clothes, props, light and feelings. No reset, no fresh pose.
@@ -621,9 +653,11 @@ HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a c
 POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
 CAMERA: Static close-up. Locked-off: the camera does not move.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief stares at Femi). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -642,7 +676,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 14.17 (from the image file).
+SET GROK TO 10 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.17.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers.
 ACCENT (most important): CHIEF ADENUGA speaks English with a pure, heavy Yoruba-Nigerian accent of an elderly Lagos chief, exactly like a Nollywood actor from Nigeria; voice: very deep, slow, gravelly bass, strong Yoruba-Nigerian accent, long heavy pauses; booming only when angry. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -659,9 +693,11 @@ POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stan
 KEEP FROM EARLIER CLIPS: Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, wide two-shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Femi softens). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -680,7 +716,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 10 SECONDS. START IMAGE: the first picture of shot 14.18 (from the image file).
+SET GROK TO 10 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.18.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 ACCENT (most important): FEMI speaks English with an educated Lagos Nigerian accent (clearly Nigerian, not American or British), exactly like a Nollywood actor from Nigeria; voice: smooth, clear baritone, polished Lagos-Nigerian accent with a light British-educated touch, quick and precise. NOT an American accent, NOT a British accent. Every word sounds Nigerian, and each character's voice is their own, different from everyone else's.
@@ -699,9 +735,11 @@ POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stan
 KEEP FROM EARLIER CLIPS: Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
 VOICES: each character keeps exactly the same Nigerian voice and accent in every clip.
 CAMERA: Locked-off still camera, over-the-shoulder shot. The camera does not move.
-SOUND: ONLY the spoken words, clear and close. No background sound, no ambience, no music, no sound effects, nothing else.
+SOUND (strict): the ONLY sound in this clip is the spoken words in quotes. Absolutely NO other sound: no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no birds, no traffic, no breathing noise, no sound effects. Between the words: total silence.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 10 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief turns his face away). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -719,7 +757,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.19 (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.19.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (He waits), with the same clothes, props, light and feelings. No reset, no fresh pose.
@@ -730,9 +768,11 @@ HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a c
 POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
 CAMERA: Static. Locked-off: the camera does not move.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Ireti pushes the wheelchair up the ramp, keeping the umbrella over Chief). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -753,7 +793,7 @@ Nobody looks into the camera; people look at each other or at what they are doin
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.19x (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.19x.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; FEMI = the man with a low fade, short black beard and rimless gold glasses, wearing a white long-sleeved shirt with no tie and charcoal-grey suit trousers.
 CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Rain keeps falling; he doesn't say no), with the same clothes, props, light and feelings. No reset, no fresh pose.
@@ -766,9 +806,11 @@ HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a c
 POSITIONS: Ireti walks behind the wheelchair, pushing it; Chief sits in it under the umbrella; Femi walks on the RIGHT beside them and holds the door. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti is soaked; Chief is dry under the umbrella Ireti holds over him; Femi's charcoal suit jacket is held over his head and his shoulders and trousers are wet with rain.
 CAMERA: Static wide. Locked-off: the camera does not move.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Drops fall from the palm leaves onto the wet driveway). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -784,7 +826,7 @@ A scenery shot of the place itself, full of real detail and atmosphere; any peop
 LOOK: natural light from real sources only, a soft, slightly muted film colour grade, gentle film grain, natural skin texture with no glossy or airbrushed look, realistic hands and posture. All people shown are adults. No text, logos or watermarks anywhere.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.19s (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.19s.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 SECOND BY SECOND (dialogue, faces, body language and hands, exactly at these times):
 0:00-0:03 | ACTION: Drops fall from the palm leaves onto the wet driveway, done smoothly | NO ONE TALKS: every mouth shut
@@ -793,9 +835,11 @@ HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a c
 POSITIONS: Garden in the rain: Chief in his wheelchair in the CENTRE; Ireti stands on his LEFT holding the umbrella over him, soaked; Femi arrives from the RIGHT and stands on Chief's RIGHT side. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Ireti is soaked; Chief is dry under the umbrella; Femi wears only his white shirt and charcoal trousers, holding his charcoal suit jacket up over his head, his shirt shoulders and trousers wet with rain.
 CAMERA: Slow, smooth crane down from the palm trees to the house.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Day. Inside: dark bedroom, then a blade of sunlight. Outside: an overgrown garden under gathering grey clouds, then rain. Natural, real, emotional. Evening: lamps, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -817,7 +861,7 @@ LOOK: natural light from real sources only, a soft, slightly muted film colour g
 Keep everyone's face, hair, clothes and body build exactly as in my uploaded character images.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.20 (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.20.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): AUNTY RONKE = the woman in a tight black head wrap and white collar, wearing a black housekeeper's dress with white collar; CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan.
 CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (One by one, the lamps come on in the windows), with the same clothes, props, light and feelings. No reset, no fresh pose.
@@ -830,9 +874,11 @@ HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a c
 POSITIONS: Evening, Chief's bedroom: Chief in his wheelchair on the RIGHT; Ronke stands on the LEFT holding the silver tray; Ireti stands far back in the doorway. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Evening: Ireti has changed into clean, dry scrubs; Chief is dry, the blanket over his knees.
 CAMERA: Static. Locked-off: the camera does not move.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Evening: lamps, curtains closed, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. The last moment leads straight into the next clip (Chief's head droops; his eyes go glassy and heavy). It must look like one continuous film with the clips before and after it.
 
 ======================================================================
@@ -851,7 +897,7 @@ Change only:
 Nobody looks into the camera. Do not change, add or remove anything else. Photorealistic film still, same muted film colour and grain as the original.
 
 [VIDEO PROMPT - Grok]
-SET GROK TO 6 SECONDS. START IMAGE: the first picture of shot 14.21 (from the image file).
+SET GROK TO 6 SECONDS. START IMAGE: the image you ALREADY MADE for shot 14.21.
 DO ONLY THIS, EXACTLY AS WRITTEN, WITH NO MISTAKES. One continuous shot from the start image, no cuts, no fades. Nothing that is not written here may appear: no extra words, faces, gestures, movements, people or sounds.
 WHO IS WHO (look at the clothes): CHIEF ADENUGA = the elderly man with snow-white hair and a full white beard, wearing a grey kaftan; IRETI = the young woman with long black braids in a low ponytail, wearing a light-blue scrubs top.
 CONTINUES FROM THE LAST CLIP: at 0:00 everyone is exactly where the last clip ended (Ronke takes the tray back and leaves), with the same clothes, props, light and feelings. No reset, no fresh pose.
@@ -864,7 +910,9 @@ HOW TO PERFORM THE MOVEMENTS (real, smooth, no glitches): every movement has a c
 POSITIONS: Evening, Chief's bedroom: Chief in his wheelchair on the RIGHT; Ronke stands on the LEFT holding the silver tray; Ireti stands far back in the doorway. Nobody swaps sides; nobody looks into the camera.
 KEEP FROM EARLIER CLIPS: Evening: Ireti has changed into clean, dry scrubs; Chief is dry, the blanket over his knees.
 CAMERA: Static. Locked-off: the camera does not move.
-SOUND: complete silence. No sound at all: no voices, no background, no music, no effects.
+SOUND (strict): this clip is COMPLETELY SILENT. No voices, no music, no ambience, no rain, no wind, no thunder, no footsteps, no doors, no sound effects at all. Total silence from the first frame to the last.
 MOOD & LIGHT: Evening: lamps, curtains closed, heavy and drowsy.
-LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. Faces stay exactly the same people as in the image. No text on screen.
+FACE LOCK: every person keeps EXACTLY the face in the start image in every frame: the same face shape, eyes, nose, lips, skin tone, hairline, hair, beard and age. No face morphing, no new or different people, no face changing when they turn, talk or move.
+EYE LOCK: real, natural human eyes: both eyes the same size and shape, pupils centred and aligned, both eyes looking in the same direction, the same eye colour in every frame, natural blinking every few seconds. No crossed eyes, no wandering or drifting pupils, no bulging, staring, glassy or glowing eyes, no rolling eyes.
+LOOK: photorealistic 35mm feature film, muted natural colour, soft film grain, matte natural skin, no shine. No flicker, no ghosting, no warping. No text on screen.
 END: everyone keeps moving and breathing naturally to the very last moment; no freeze, no still last frame. Exactly 6 seconds; the last spoken word is finished before the end. It must look like one continuous film with the clips before and after it.
