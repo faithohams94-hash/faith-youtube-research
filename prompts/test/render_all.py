@@ -691,7 +691,8 @@ def split_line(line, a, b):
         out.append((t, e, p)); t = e
     return out
 
-DESOUND = [(r"\b(a )?distant thunder\b;?\s*", "dark clouds move across the sky; "), (r"\bthunder (rumbles|rolls|cracks)( softly)?\b", "dark clouds roll across the sky"),
+DESOUND = [(r"\b(soft )?(hausa )?music plays from the radio\b", "the old radio sits quietly on the table"), (r"\bmusic plays\b", "the radio sits quietly"),
+           (r"\broars\b", "raises his voice"), (r"\bshouts\b", "calls out"), (r"\b(a )?distant thunder\b;?\s*", "dark clouds move across the sky; "), (r"\bthunder (rumbles|rolls|cracks)( softly)?\b", "dark clouds roll across the sky"),
            (r"\bthunder\b", "dark clouds"), (r"\bfootsteps leave\b", "the others walk out"), (r"\b(soft )?footsteps\b", "someone walking"),
            (r"\bthe puppy barks( wildly)?\b", "the puppy jumps about"), (r"\bbarks?\b", "jumps"), (r"\b(phone|it) rings\b", "the phone screen lights up"),
            (r"\bringing\b", "lit up"), (r"\bknocks? (twice|softly)?\b", "taps lightly on the door"), (r"\bthe door creaks\b", "the door moves"),
