@@ -4,6 +4,7 @@
 Scenes 1-17 are untouched."""
 import re, shutil, sys
 from pathlib import Path
+ARGS = sys.argv[1:]
 sys.argv = ["x"]
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
@@ -66,12 +67,12 @@ def clean_action(a):
 def cap(t):
     return t[:1].upper() + t[1:] if t else t
 
-def video_v15(scn, s):
+def video_v15(scn, s, made=False):
     """Compact Grok Imagine 1.5 prompt: timeline first, one camera move, explicit Sound block, subtle acting."""
     s = r.fit_length(s)
     dur = s.get("dur", 10)
     who = s["who"]
-    lines = [f"SET GROK TO {dur} SECONDS. Start image: picture 1 of shot {s['id']}."]
+    lines = [f"SET GROK TO {dur} SECONDS. Start image: " + (f"the image you already made for shot {s['id']}." if made else f"picture 1 of shot {s['id']}.")]
     events = []
     for t, a in s["timeline"]:
         a2 = clean_action(r.desound(a))
@@ -79,6 +80,17 @@ def video_v15(scn, s):
             events.append((sec(t.split("-")[0]), 1, t, "act", a2))
     for t, o, l in s["dialogue"]:
         events.append((sec(t.split("-")[0]), 0, t, "say", (o, l)))
+    spans_ = [(sec(t.split("-")[0]), sec(t.split("-")[1])) for _, _, t, kd, _ in events if kd == "say"]
+    fixed = []
+    for st, pr, t, kind, val in events:                     # an action that starts mid-line waits for the line to finish
+        if kind == "act":
+            a0, b0 = sec(t.split("-")[0]), sec(t.split("-")[1])
+            for x, y in spans_:
+                if x < a0 < y and b0 > y:
+                    a0 = y
+            t = f"{a0 // 60}:{a0 % 60:02d}-{b0 // 60}:{b0 % 60:02d}"; st = a0
+        fixed.append((st, pr, t, kind, val))
+    events = fixed
     beats = []
     for st, _, t, kind, val in sorted(events):
         t2 = t.replace(":", "")[1:].replace("-", "-")
@@ -193,5 +205,28 @@ def build():
         print(f"Scene {new}: {title} - {n} shots")
     print("TOTAL new shots:", sum(n for _, _, n in summary))
 
+def build_existing(scenes=("14", "15", "16", "17")):
+    """New Grok 1.5 video prompts for scenes whose images are already made (same shots, same ids)."""
+    out = HERE / "final_v15"
+    out.mkdir(exist_ok=True)
+    for scn in scenes:
+        shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.ALL[scn]], scn)
+        shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.add_reactions(shots, scn)], scn)
+        for i, s in enumerate(shots):
+            s["_next"] = shots[i + 1] if i + 1 < len(shots) else None
+            s["_change"] = r.find_change(scn, s)
+            if s["_change"] and s["_change"]["kind"] == "CRYING" and i + 1 < len(shots) and s["_change"]["who"] in shots[i + 1]["who"]:
+                shots[i + 1]["_red_eyes"] = s["_change"]["who"]
+        txt = [f"SCENE {scn}: {r.SCENES[scn]['title']} - VIDEO PROMPTS ONLY (Grok Imagine 1.5)",
+               "For each shot: upload the image you ALREADY MADE for it, set the length on the first line, paste the prompt.\n"]
+        for s in shots:
+            txt.append("=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70 + "\n" + video_v15(scn, s, made=True) + "\n")
+            if r.voice_only(scn, s):
+                txt.append("(The voice in this shot is added in CapCut:)\n" + r.capcut_voice(scn, s) + "\n")
+        (out / f"Scene_{scn}_VIDEO.txt").write_text("\n".join(txt))
+        print(f"Scene {scn}: {len(shots)} shots")
+
 if __name__ == "__main__":
+    if ARGS and ARGS[0] == "existing":
+        build_existing(); sys.exit()
     build()
