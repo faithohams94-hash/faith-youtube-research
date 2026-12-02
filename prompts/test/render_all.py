@@ -396,7 +396,7 @@ def _match(src):
     return [e for e in EMOTION_LOCK if any(re.search(r"\b" + re.escape(x), src) for x in e[1])]
 
 def emotions_of(s, k):
-    hand = FACES.get((s["id"].replace("-B", ""), k))
+    hand = FACES.get((s.get("_oid", s["id"]).replace("-B", ""), k))
     if hand:                                                # hand-checked face (Scenes 15-24) always wins
         found = _match(hand.lower())
         if re.search(r"false|forced|thin smile", hand):
@@ -1501,8 +1501,8 @@ def _flow_clean(t):
     return re.sub(r"\s{2,}", " ", t).strip()
 
 def _flow_face(s, k):
-    if (s["id"], k) in FACES:
-        return FACES[(s["id"], k)]
+    if (s.get("_oid", s["id"]), k) in FACES:
+        return FACES[(s.get("_oid", s["id"]), k)]
     mine = " ".join(cl for cl in re.split(r"[;:.]", s["frame"].lower()) if re.search(r"\b" + re.escape(_short(k)) + r"\b", cl))
     if re.search(r"\b(asleep|sleeping)\b", mine):
         return "asleep, eyes closed, a troubled frown" + (", restless" if re.search(r"twist|toss|dream", mine) else "")
@@ -1827,7 +1827,11 @@ def _shot_kind(s):
 def _people_rows(scn, s, who, phase=None, spk=(), doing=""):
     rows, used = [], set()
     for k in who:
-        if phase:
+        if phase and globals().get("SUBTLE"):            # natural, never exaggerated (new Scenes 18-27)
+            ph_ = phase.get(k, "BUILD")
+            face = _flow_face(s, k) + {"START": "", "BUILD": ", the feeling growing a little", "PEAK": ", the feeling at its clearest but still subtle and natural",
+                                       "AFTER": ", settling, a quiet breath"}[ph_]
+        elif phase:
             nm = arc_name(s, k)
             parts = [p_ for p_ in _flow_clean(EMOTION_ARC[nm][phase.get(k, 'BUILD')][1]).split(", ") if p_ and not re.search(r"veins?", p_)]
             if len(who) == 1: parts = [p_ for p_ in parts if not re.search(r"other person|touch", p_)]
