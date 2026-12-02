@@ -126,11 +126,11 @@ def video_v15(scn, s, made=False):
     if faces:
         lines.append("Acting: " + "; ".join(faces) + ". Every expression and movement is subtle, natural and realistic, never exaggerated.")
     if not s["dialogue"] and who:
-        lines.append("Eyes: a natural gaze that follows the action, with natural blinks.")
+        lines.append("Eyes: a natural gaze that follows the action; both eyes natural and human, the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze with soft natural blinks every few seconds.")
     elif len(who) >= 2 and not s.get("split"):
-        lines.append("Eyes: they look at each other while talking and listening, with natural blinks.")
+        lines.append("Eyes: they look at each other while talking and listening; both eyes natural and human, the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze with soft natural blinks every few seconds.")
     elif len(who) == 1:
-        lines.append("Eyes: the gaze stays on the other person just off-camera or on the action, with natural blinks.")
+        lines.append("Eyes: the gaze stays on the other person just off-camera or on the action; both eyes natural and human, the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze with soft natural blinks every few seconds.")
     if s.get("split") and len(who) >= 2:
         lines.append(f"Split screen: {r.name(who[0]).title()} stays in the left half and {r.name(who[1]).title()} in the right half, each holding a phone; each speaks only in their own half.")
     cam = "Camera: locked, static."
@@ -146,7 +146,7 @@ def video_v15(scn, s, made=False):
                      + ". Near-total silence between the words. No background music, no sound effects.")
     else:
         lines.append("Sound: near-total silence. No dialogue, no background music, no sound effects.")
-    keep = "Keep every face, hairstyle, outfit and prop exactly as in the start image; realistic hands with five fingers; sharp focus."
+    keep = "Keep every face, hairstyle, outfit and prop exactly as in the start image; realistic hands with five fingers. Quality: highest quality, 1080p, 16:9, sharp focus on the faces and eyes."
     if s.get("_state"):
         keep += " " + r._flow_clean(s["_state"])
     lines.append(keep)

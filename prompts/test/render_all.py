@@ -1784,7 +1784,7 @@ def write_image_files(out_dir, scn, shots, start_images):
 # and every kind of shot gets its own labelled picture (wide talk, close talk, reaction, post-action reaction,
 # emotion change, body change, phone detail, entering, leaving).
 LOOK_V2 = ("LOOK: a photorealistic still from a high-budget cinematic Nigerian feature film, wide 16:9, 35mm cinema lens, shallow depth of field. "
-           "Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Natural light from real sources, "
+           "Faces bright, clearly lit and well exposed, every face sharp, accurate and exactly like my character sheets. Eyes natural and human: both eyes the same size and shape, clear irises, pupils centred and aligned, both looking the same way, with a natural catchlight. Natural light from real sources, "
            "softly muted film colour, gentle film grain, natural skin texture, no glossy or airbrushed look, realistic hands with five fingers. "
            "All people shown are adults. No text, logos or watermarks unless this prompt gives the exact words. Nobody looks into the camera.")
 BODY_RE = re.compile(r"\b(stands? up|rises|rising|jumps?|slams?|hands? (?:on|to) (?:his|her) head|drops? to (?:his|her) knees|falls? to (?:his|her) knees|kneels|collapses|recoils|steps? back|punch\w*|throws?|hugs?|hugging|turns? away|spins?|storms?|lunges?|grabs?|clutch\w*|covers? (?:his|her) (?:mouth|face)|hand flies|hands fly|buries (?:his|her) face|walks? out|walks? in|walks? away)\b", re.I)
