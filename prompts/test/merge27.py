@@ -9,7 +9,7 @@ sys.argv = ["x"]
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 import render_all as r
-import pro, pro2
+import pro, pro2, pro3
 
 MERGE = [
  ("18", "The blue tablet", [("18", "18.1x 18.2 18.3 18.4 18.5 18.6 18.7 18.8 18.9 18.9x 18.10 18.10x 18.11 18.12")]),
@@ -245,7 +245,29 @@ def build_existing(scenes=("14", "15", "16", "17")):
         write_pro(scn, r.SCENES[scn]["title"].split("|")[0].strip(), blocks)
         print(f"Scene {scn}: {len(shots)} shots")
 
+def build_v3(scenes):
+    """PRO v3 (short, action-first Grok prompts). Same shots, ids, order and lengths as before."""
+    out = HERE / "final_pro_v3"; out.mkdir(exist_ok=True)
+    for scn in scenes:
+        shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.ALL[scn]], scn)
+        shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.add_reactions(shots, scn)], scn)
+        for i, s in enumerate(shots):
+            s["_next"] = shots[i + 1] if i + 1 < len(shots) else None
+            s["_change"] = r.find_change(scn, s)
+        blocks = []
+        for s in shots:
+            b = "=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70 + "\n" + pro3.video_pro3(
+                scn, s, f"the image you already made for shot {s['id']}", lambda sc, s_, k: pro2.shot_tag(sc, s_, k, who_tag), clean_action) + "\n"
+            if r.voice_only(scn, s):
+                b += "(The voice in this shot is added in CapCut:)\n" + r.capcut_voice(scn, s) + "\n"
+            blocks.append(b)
+        (out / f"Scene_{scn}_VIDEO.txt").write_text(f"SCENE {scn}: {r.SCENES[scn]['title'].split('|')[0].strip()} - VIDEO PROMPTS (Grok) - PRO v3\n"
+            "For each shot: upload the image you already made, set the length on the first line, paste the prompt.\n\n" + "\n".join(blocks))
+        print(f"Scene {scn}: {len(shots)} shots")
+
 if __name__ == "__main__":
+    if ARGS and ARGS[0] == "v3":
+        build_v3(ARGS[1:] or ["14"]); sys.exit()
     if ARGS and ARGS[0] == "existing":
         build_existing(); sys.exit()
     build()
