@@ -5,354 +5,360 @@ Upload the shot's start image, set Grok to the length and quality on the first l
 SHOT 18.1x | Into the dark kitchen
 ======================================================================
 SET GROK TO 6 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.1x (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ireti quietly sneaks into the kitchen at night.
-2. FOCUS: Ireti.
-2B. EYES: the gaze follows the person or action they are with; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Ireti: nervous and careful (a quick glance, a swallow, shallow breathing).
-2D. STAGING: Ireti walks in alone from the doorway on the LEFT to the sink on the RIGHT. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Ireti: keeps holding what she is holding.
-2G. KEEP FROM EARLIER: Ireti holds the hospital discharge papers.
-3. DIALOGUE: none. Every mouth stays closed.
-4. TIMESTAMPS: 0:00-0:02 Ireti steps in quietly, glancing over her shoulder. 0:02-0:05 She walks carefully across the dark kitchen to the light over the sink. 0:05-0:06 She stops under the light and unfolds the papers.
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-9. SOUND: near-total silence. No dialogue, no background music, no sound effects.
-10. DURATION: exactly 6 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ireti quietly sneaks into the kitchen at night.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: IRETI = the young woman in a light-blue scrubs top.
+PLACES: Ireti walks in alone from the doorway on the LEFT to the sink on the RIGHT. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+KEEP: Ireti holds the hospital discharge papers.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:02  ACTION: Ireti steps in quietly, glancing over her shoulder.  Ireti: EMOTION afraid | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE nervous and careful; brows drawn together, eyes alert, a small swallow.
+  0:02-0:05  ACTION: Ireti walks carefully across the dark kitchen to the light over the sink.  Ireti: doing the action, still afraid, same face.
+  0:05-0:06  ACTION: Ireti stops under the light and unfolds the papers.  Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE nervous and careful; brows drawn together, eyes alert, a small swallow.
+DIALOGUE: none. Every mouth stays closed.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so; Ireti keeps holding what she is holding. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: silence. No dialogue, no music, no sound effects.
+DURATION: exactly 6 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.2 | The prescription list
 ======================================================================
 SET GROK TO 6 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.2 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ireti checks his prescriptions.
-2. FOCUS: Ireti.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She stops under the light and unfolds the papers): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: the gaze follows the person or action they are with; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Ireti: worried, a small frown (a quick glance, a swallow, shallow breathing).
-2D. STAGING: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Ireti: keeps holding what she is holding.
-2G. KEEP FROM EARLIER: Ireti holds the hospital discharge papers.
-3. DIALOGUE: none. Every mouth stays closed.
-4. TIMESTAMPS: 0:00-0:03 Ireti runs her finger down the list. 0:03-0:05 She stops and frowns: no blue tablet. 0:05-0:06 She looks up at the locked medicine cabinet.
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-9. SOUND: near-total silence. No dialogue, no background music, no sound effects.
-10. DURATION: exactly 6 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ireti checks his prescriptions.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: IRETI = the young woman in a light-blue scrubs top.
+PLACES: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She stops under the light and unfolds the papers).
+KEEP: Ireti holds the hospital discharge papers.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:03  ACTION: Ireti runs her finger down the list.  Ireti: EMOTION afraid | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE worried, a small frown; brows drawn together, eyes alert, a small swallow.
+  0:03-0:05  ACTION: Ireti stops and frowns: no blue tablet.  Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE worried, a small frown; brows drawn together, eyes alert, a small swallow.
+  0:05-0:06  ACTION: Ireti looks up at the locked medicine cabinet.  Ireti: doing the action, still afraid, same face.
+DIALOGUE: none. Every mouth stays closed.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so; Ireti keeps holding what she is holding. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: silence. No dialogue, no music, no sound effects.
+DURATION: exactly 6 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.3 | The key on the nail
 ======================================================================
 SET GROK TO 6 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.3 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ireti finds the key.
-2. FOCUS: Ireti.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She looks up at the locked medicine cabinet): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: the gaze follows the person or action they are with; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Ireti: nervous and careful (a quick glance, a swallow, shallow breathing).
-2D. STAGING: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Ireti: keeps holding what she is holding.
-2G. KEEP FROM EARLIER: Ireti holds the hospital discharge papers.
-3. DIALOGUE: none. Every mouth stays closed.
-4. TIMESTAMPS: 0:00-0:02 Ireti lifts the key off the nail. 0:02-0:04 She glances behind her. 0:04-0:06 She unlocks the cabinet slowly.
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-9. SOUND: near-total silence. No dialogue, no background music, no sound effects.
-10. DURATION: exactly 6 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ireti finds the key.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: IRETI = the young woman in a light-blue scrubs top.
+PLACES: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She looks up at the locked medicine cabinet).
+KEEP: Ireti holds the hospital discharge papers.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:02  ACTION: Ireti lifts the key off the nail.  Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE nervous and careful; brows drawn together, eyes alert, a small swallow.
+  0:02-0:04  ACTION: Ireti glances behind her.  Ireti: doing the action, still afraid, same face.
+  0:04-0:06  ACTION: Ireti unlocks the cabinet slowly.  Ireti: doing the action, still afraid, same face.
+DIALOGUE: none. Every mouth stays closed.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so; Ireti keeps holding what she is holding. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: silence. No dialogue, no music, no sound effects.
+DURATION: exactly 6 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.4 | The brown bottle
 ======================================================================
 SET GROK TO 6 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.4 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ireti takes one tablet as evidence.
-2. FOCUS: Ireti.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She unlocks the cabinet slowly): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: the gaze follows the person or action they are with; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Ireti: nervous and focused (a quick glance, a swallow, shallow breathing).
-2D. STAGING: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly.
-2G. KEEP FROM EARLIER: One small blue tablet is now hidden in the pocket of Ireti's scrubs; the medicine cabinet stands open.
-3. DIALOGUE: none. Every mouth stays closed.
-4. TIMESTAMPS: 0:00-0:03 Ireti opens the bottle and takes out one blue tablet. 0:03-0:06 She slips it into her scrubs pocket and closes the bottle.
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-9. SOUND: near-total silence. No dialogue, no background music, no sound effects.
-10. DURATION: exactly 6 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ireti takes one tablet as evidence.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: IRETI = the young woman in a light-blue scrubs top.
+PLACES: The dark kitchen: Ireti alone at the medicine cabinet and pantry. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She unlocks the cabinet slowly).
+KEEP: One small blue tablet is now hidden in the pocket of Ireti's scrubs; the medicine cabinet stands open.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:03  ACTION: Ireti opens the bottle and takes out one blue tablet.  Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE nervous and focused; brows drawn together, eyes alert, a small swallow.
+  0:03-0:06  ACTION: Ireti slips it into her scrubs pocket and closes the bottle.  Ireti: doing the action, still afraid, same face.
+DIALOGUE: none. Every mouth stays closed.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: silence. No dialogue, no music, no sound effects.
+DURATION: exactly 6 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.5 | "What are you looking for?"
 ======================================================================
 SET GROK TO 10 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.5 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ronke catches her.
-2. FOCUS: both Aunty Ronke and Ireti in the frame; Aunty Ronke is speaking.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She slips it into her scrubs pocket and closes the bottle): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: they look at each other while talking and listening; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Aunty Ronke: cold and suspicious (a still face, the eyes slightly narrowed, a small thin smile); Ireti: startled and nervous (a quick glance, a swallow, shallow breathing).
-2D. STAGING: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Aunty Ronke: her hands folded at her waist; Ireti: her hands folded in front of her.
-2G. KEEP FROM EARLIER: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
-3. DIALOGUE (exact words, word for word):
-   0:01-0:03: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN says, "What are you looking for?" - quiet and flat, in a crisp Yoruba-Nigerian accent. The young woman in a light-blue scrubs top keeps lips closed.
-   Only these words are spoken, each line complete and finished before the clip ends. One person speaks at a time; only the speaker's lips move.
-4. TIMESTAMPS: 0:00-0:01 Ronke steps out of the dark. 0:03-0:10 Ireti spins around (silent).
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-8. LIP-SYNC: the lips match every word exactly, with natural jaw movement and breaths; before and after the words the mouth rests closed. Expressions stay natural, never exaggerated.
-9. SOUND: only the spoken words, clear and close, in natural Nigerian voices. Near-total silence otherwise. No background music, no sound effects.
-10. DURATION: exactly 10 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ronke catches her.
+FACE LOCK: every face stays exactly as in the start image (shape, eyes, nose, lips, skin tone, hair, age) in every frame; solid and sharp, no melting, morphing or warping.
+EYE LOCK: real eyes that never change: same size and shape, pupils centred and aligned, clear and sharp, no drifting or crossing; natural blinks every 3 to 5 seconds; nobody looks into the lens.
+WHO IS WHO: AUNTY RONKE = the woman in the black head wrap in a long dark nightgown; IRETI = the young woman in a light-blue scrubs top.
+PLACES: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She slips it into her scrubs pocket and closes the bottle).
+KEEP: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:01  ACTION: Ronke steps out of the dark.  Aunty Ronke: EMOTION cold | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE cold and suspicious; still face, eyes slightly narrowed || Ireti: EMOTION afraid | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE startled and nervous; brows drawn together, eyes alert, a small swallow.
+  0:01-0:03  SPEAKS: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN (Aunty Ronke) says "What are you looking for?" - quiet and flat, a crisp Yoruba-Nigerian accent; everyone else keeps lips closed.  Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold and suspicious; still face, eyes slightly narrowed || Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE startled and nervous; brows drawn together, eyes alert, a small swallow.
+  0:03-0:10  ACTION: Ireti spins around.  Aunty Ronke: still cold, same face, breathing naturally || Ireti: doing the action, still afraid, same face.
+DIALOGUE RULES: only these words, word for word, each line finished before the clip ends. One person speaks at a time; only the speaker's lips move, matching every word with natural jaw movement; every other mouth stays closed. Unique natural Nigerian accents, no American or British accent.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: only the spoken words, clear and close, in natural Nigerian voices; silence otherwise. No music, no sound effects.
+DURATION: exactly 10 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.6 | "Cotton wool."
 ======================================================================
 SET GROK TO 10 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.6 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ireti covers.
-2. FOCUS: Ireti's face while speaking, the mouth clearly visible.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (Ireti spins around): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: they look at each other while talking and listening; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Ireti: calm on the outside, nervous underneath (a quick glance, a swallow, shallow breathing); Aunty Ronke: cold and suspicious (a still face, the eyes slightly narrowed, a small thin smile).
-2D. STAGING: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Ireti: her hands clasped at her waist; Aunty Ronke: her hands folded neatly at her waist.
-2G. KEEP FROM EARLIER: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
-3. DIALOGUE (exact words, word for word):
-   0:01-0:04: THE YOUNG WOMAN IN A LIGHT-BLUE SCRUBS TOP says, "Cotton wool, ma. Chief's ear is itching." - quietly, a little shaky, in a young Yoruba-Nigerian accent. The woman in the black head wrap in a long dark nightgown keeps lips closed.
-   Only these words are spoken, each line complete and finished before the clip ends. One person speaks at a time; only the speaker's lips move.
-4. TIMESTAMPS: 0:00-0:01 Ireti composes herself. 0:04-0:10 She holds still (silent).
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-8. LIP-SYNC: the lips match every word exactly, with natural jaw movement and breaths; before and after the words the mouth rests closed. Expressions stay natural, never exaggerated.
-9. SOUND: only the spoken words, clear and close, in natural Nigerian voices. Near-total silence otherwise. No background music, no sound effects.
-10. DURATION: exactly 10 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ireti covers.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: IRETI = the young woman in a light-blue scrubs top; AUNTY RONKE = the woman in the black head wrap in a long dark nightgown.
+PLACES: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (Ireti spins around).
+KEEP: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:01  ACTION: Ireti composes herself.  Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE calm on the outside, nervous underneath; brows drawn together, eyes alert, a small swallow || Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold and suspicious; still face, eyes slightly narrowed.
+  0:01-0:04  SPEAKS: THE YOUNG WOMAN IN A LIGHT-BLUE SCRUBS TOP (Ireti) says "Cotton wool, ma. Chief's ear is itching." - quietly, a little shaky, a young Yoruba-Nigerian accent; everyone else keeps lips closed.  Ireti: speaking, still afraid, same face, natural small head and jaw movement with the words || Aunty Ronke: listening, still cold, eyes on Ireti, lips closed, natural blinks.
+  0:04-0:10  ACTION: Ireti holds still.  Ireti: doing the action, still afraid, same face || Aunty Ronke: still cold, same face, breathing naturally.
+DIALOGUE RULES: only these words, word for word, each line finished before the clip ends. One person speaks at a time; only the speaker's lips move, matching every word with natural jaw movement; every other mouth stays closed. Unique natural Nigerian accents, no American or British accent.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: only the spoken words, clear and close, in natural Nigerian voices; silence otherwise. No music, no sound effects.
+DURATION: exactly 10 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.7 | "Not in my cabinet."
 ======================================================================
 SET GROK TO 10 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.7 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ronke doesn't believe her.
-2. FOCUS: both Aunty Ronke and Ireti in the frame; Aunty Ronke is speaking.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She holds still): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: they look at each other while talking and listening; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Aunty Ronke: cold and suspicious (a still face, the eyes slightly narrowed, a small thin smile); Ireti: nervous (a quick glance, a swallow, shallow breathing).
-2D. STAGING: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Aunty Ronke: her hands folded at her waist; Ireti: her hands folded in front of her.
-2G. KEEP FROM EARLIER: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
-3. DIALOGUE (exact words, word for word):
-   0:01-0:05: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN says, "Cotton wool is in the bathroom. Not in my cabinet." - quiet and flat, in a crisp Yoruba-Nigerian accent. The young woman in a light-blue scrubs top keeps lips closed.
-   Only these words are spoken, each line complete and finished before the clip ends. One person speaks at a time; only the speaker's lips move.
-4. TIMESTAMPS: 0:00-0:01 Ronke steps closer. 0:05-0:10 She stares at the cabinet (silent).
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-8. LIP-SYNC: the lips match every word exactly, with natural jaw movement and breaths; before and after the words the mouth rests closed. Expressions stay natural, never exaggerated.
-9. SOUND: only the spoken words, clear and close, in natural Nigerian voices. Near-total silence otherwise. No background music, no sound effects.
-10. DURATION: exactly 10 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ronke doesn't believe her.
+FACE LOCK: every face stays exactly as in the start image (shape, eyes, nose, lips, skin tone, hair, age) in every frame; solid and sharp, no melting, morphing or warping.
+EYE LOCK: real eyes that never change: same size and shape, pupils centred and aligned, clear and sharp, no drifting or crossing; natural blinks every 3 to 5 seconds; nobody looks into the lens.
+WHO IS WHO: AUNTY RONKE = the woman in the black head wrap in a long dark nightgown; IRETI = the young woman in a light-blue scrubs top.
+PLACES: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She holds still).
+KEEP: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:01  ACTION: Ronke steps closer.  Aunty Ronke: EMOTION cold | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE cold and suspicious; still face, eyes slightly narrowed || Ireti: EMOTION afraid | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE nervous; brows drawn together, eyes alert, a small swallow.
+  0:01-0:05  SPEAKS: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN (Aunty Ronke) says "Cotton wool is in the bathroom. Not in my cabinet." - quiet and flat, a crisp Yoruba-Nigerian accent; everyone else keeps lips closed.  Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold and suspicious; still face, eyes slightly narrowed || Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE nervous; brows drawn together, eyes alert, a small swallow.
+  0:05-0:10  ACTION: Aunty Ronke stares at the cabinet.  Aunty Ronke: doing the action, still cold, same face || Ireti: still afraid, same face, breathing naturally.
+DIALOGUE RULES: only these words, word for word, each line finished before the clip ends. One person speaks at a time; only the speaker's lips move, matching every word with natural jaw movement; every other mouth stays closed. Unique natural Nigerian accents, no American or British accent.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: only the spoken words, clear and close, in natural Nigerian voices; silence otherwise. No music, no sound effects.
+DURATION: exactly 10 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.8 | "Still learning the house."
 ======================================================================
 SET GROK TO 10 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.8 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ireti apologises.
-2. FOCUS: Ireti's face while speaking, the mouth clearly visible.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She stares at the cabinet): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: they look at each other while talking and listening; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Ireti: polite, nervous, eyes lowered (a quick glance, a swallow, shallow breathing); Aunty Ronke: cold (a still face, the eyes slightly narrowed, a small thin smile).
-2D. STAGING: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Ireti: her hands clasped at her waist; Aunty Ronke: her hands folded neatly at her waist.
-2G. KEEP FROM EARLIER: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
-3. DIALOGUE (exact words, word for word):
-   0:01-0:04: THE YOUNG WOMAN IN A LIGHT-BLUE SCRUBS TOP says, "Sorry, ma. I'm still learning the house." - quietly, a little shaky, in a young Yoruba-Nigerian accent. The woman in the black head wrap in a long dark nightgown keeps lips closed.
-   Only these words are spoken, each line complete and finished before the clip ends. One person speaks at a time; only the speaker's lips move.
-4. TIMESTAMPS: 0:00-0:01 Ireti lowers her eyes. 0:01-0:04 She apologises. 0:04-0:10 She waits (silent).
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-8. LIP-SYNC: the lips match every word exactly, with natural jaw movement and breaths; before and after the words the mouth rests closed. Expressions stay natural, never exaggerated.
-9. SOUND: only the spoken words, clear and close, in natural Nigerian voices. Near-total silence otherwise. No background music, no sound effects.
-10. DURATION: exactly 10 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ireti apologises.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: IRETI = the young woman in a light-blue scrubs top; AUNTY RONKE = the woman in the black head wrap in a long dark nightgown.
+PLACES: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She stares at the cabinet).
+KEEP: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:01  ACTION: Ireti lowers her eyes.  Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE polite, nervous, eyes lowered; brows drawn together, eyes alert, a small swallow || Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold; still face, eyes slightly narrowed.
+  0:01-0:04  SPEAKS: THE YOUNG WOMAN IN A LIGHT-BLUE SCRUBS TOP (Ireti) says "Sorry, ma. I'm still learning the house." - quietly, a little shaky, a young Yoruba-Nigerian accent; everyone else keeps lips closed. ACTION: Ireti apologises.  Ireti: speaking, still afraid, same face, natural small head and jaw movement with the words || Aunty Ronke: listening, still cold, eyes on Ireti, lips closed, natural blinks.
+  0:04-0:10  ACTION: Ireti waits.  Ireti: doing the action, still afraid, same face || Aunty Ronke: still cold, same face, breathing naturally.
+DIALOGUE RULES: only these words, word for word, each line finished before the clip ends. One person speaks at a time; only the speaker's lips move, matching every word with natural jaw movement; every other mouth stays closed. Unique natural Nigerian accents, no American or British accent.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: only the spoken words, clear and close, in natural Nigerian voices; silence otherwise. No music, no sound effects.
+DURATION: exactly 10 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.9 | "Learn faster."
 ======================================================================
 SET GROK TO 10 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.9 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ronke threatens her.
-2. FOCUS: both Aunty Ronke and Ireti in the frame; Aunty Ronke is speaking.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She waits): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: they look at each other while talking and listening; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Aunty Ronke: cold, a thin smile (a still face, the eyes slightly narrowed, a small thin smile); Ireti: nervous (a quick glance, a swallow, shallow breathing).
-2D. STAGING: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Aunty Ronke: her hands folded at her waist; Ireti: her hands folded in front of her.
-2G. KEEP FROM EARLIER: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
-3. DIALOGUE (exact words, word for word):
-   0:02-0:03: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN says, "Learn faster." - quiet and flat, in a crisp Yoruba-Nigerian accent. The young woman in a light-blue scrubs top keeps lips closed.
-   Only these words are spoken, each line complete and finished before the clip ends. One person speaks at a time; only the speaker's lips move.
-4. TIMESTAMPS: 0:00-0:02 Ronke smiles thinly. 0:03-0:10 She watches Ireti leave (silent).
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-8. LIP-SYNC: the lips match every word exactly, with natural jaw movement and breaths; before and after the words the mouth rests closed. Expressions stay natural, never exaggerated.
-9. SOUND: only the spoken words, clear and close, in natural Nigerian voices. Near-total silence otherwise. No background music, no sound effects.
-10. DURATION: exactly 10 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ronke threatens her.
+FACE LOCK: every face stays exactly as in the start image (shape, eyes, nose, lips, skin tone, hair, age) in every frame; solid and sharp, no melting, morphing or warping.
+EYE LOCK: real eyes that never change: same size and shape, pupils centred and aligned, clear and sharp, no drifting or crossing; natural blinks every 3 to 5 seconds; nobody looks into the lens.
+WHO IS WHO: AUNTY RONKE = the woman in the black head wrap in a long dark nightgown; IRETI = the young woman in a light-blue scrubs top.
+PLACES: Ireti stands at the open cabinet on the LEFT; Ronke stands in the dark doorway on the RIGHT, then steps closer. Both standing. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She waits).
+KEEP: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind her.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:02  ACTION: Ronke smiles thinly.  Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold, a thin smile; still face, eyes slightly narrowed || Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE nervous; brows drawn together, eyes alert, a small swallow.
+  0:02-0:03  SPEAKS: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN (Aunty Ronke) says "Learn faster." - quiet and flat, a crisp Yoruba-Nigerian accent; everyone else keeps lips closed.  Aunty Ronke: speaking, still cold, same face, natural small head and jaw movement with the words || Ireti: listening, still afraid, eyes on Aunty Ronke, lips closed, natural blinks.
+  0:03-0:10  ACTION: Aunty Ronke watches Ireti leave.  Aunty Ronke: EMOTION cold | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE cold, a thin smile; still face, eyes slightly narrowed || Ireti: EMOTION afraid | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE nervous; brows drawn together, eyes alert, a small swallow.
+DIALOGUE RULES: only these words, word for word, each line finished before the clip ends. One person speaks at a time; only the speaker's lips move, matching every word with natural jaw movement; every other mouth stays closed. Unique natural Nigerian accents, no American or British accent.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: only the spoken words, clear and close, in natural Nigerian voices; silence otherwise. No music, no sound effects.
+DURATION: exactly 10 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.10x | Ireti walks past Ronke
 ======================================================================
 SET GROK TO 6 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.10x (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ireti leaves the kitchen calmly while Ronke watches her.
-2. FOCUS: Ireti, Aunty Ronke.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She watches Ireti leave): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: the gaze follows the person or action they are with; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Ireti: calm on the outside, nervous underneath (a quick glance, a swallow, shallow breathing); Aunty Ronke: cold and suspicious (a still face, the eyes slightly narrowed, a small thin smile).
-2D. STAGING: Ireti walks out through the doorway on the LEFT; Ronke stays on the RIGHT by the cabinet. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Ireti: her hands folded in front of her; Aunty Ronke: her hands folded neatly at her waist.
-2G. KEEP FROM EARLIER: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind Ronke.
-3. DIALOGUE: none. Every mouth stays closed.
-4. TIMESTAMPS: 0:00-0:02 Ireti gives Ronke a small polite nod. 0:02-0:04 She walks past her and out through the doorway, calm on the outside. 0:04-0:06 Ronke stares after her, then turns slowly toward the open medicine cabinet.
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-9. SOUND: near-total silence. No dialogue, no background music, no sound effects.
-10. DURATION: exactly 6 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ireti leaves the kitchen calmly while Ronke watches her.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: IRETI = the young woman in a light-blue scrubs top; AUNTY RONKE = the woman in the black head wrap in a long dark nightgown.
+PLACES: Ireti walks out through the doorway on the LEFT; Ronke stays on the RIGHT by the cabinet. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She watches Ireti leave).
+KEEP: The blue tablet stays hidden in Ireti's scrubs pocket; the medicine cabinet stands open behind Ronke.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:02  ACTION: Ireti gives Ronke a small polite nod.  Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE calm on the outside, nervous underneath; brows drawn together, eyes alert, a small swallow || Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold and suspicious; still face, eyes slightly narrowed.
+  0:02-0:04  ACTION: She walks past her and out through the doorway, calm on the outside.  Ireti: EMOTION afraid | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE calm on the outside, nervous underneath; brows drawn together, eyes alert, a small swallow || Aunty Ronke: EMOTION cold | BODY moves smoothly and naturally with the action, the feeling shown in the face | FACE cold and suspicious; still face, eyes slightly narrowed.
+  0:04-0:06  ACTION: Ronke stares after her, then turns slowly toward the open medicine cabinet.  Ireti: EMOTION afraid | BODY slightly drawn back, shallow breathing | FACE calm on the outside, nervous underneath; brows drawn together, eyes alert, a small swallow || Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold and suspicious; still face, eyes slightly narrowed.
+DIALOGUE: none. Every mouth stays closed.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: silence. No dialogue, no music, no sound effects.
+DURATION: exactly 6 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.11 | One is missing
 ======================================================================
 SET GROK TO 6 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.11 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ronke discovers one is missing.
-2. FOCUS: Aunty Ronke.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (Ronke stares after her, then turns slowly toward the open medicine cabinet): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: the gaze follows the person or action they are with; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Aunty Ronke: cold, then worried (a still face, the eyes slightly narrowed, a small thin smile).
-2D. STAGING: Ronke alone at the cabinet, then in the dark pantry on the phone. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Aunty Ronke: keeps holding what she is holding.
-2G. KEEP FROM EARLIER: The medicine cabinet is locked again; Ronke holds the brown bottle of blue tablets.
-3. DIALOGUE: none. Every mouth stays closed.
-4. TIMESTAMPS: 0:00-0:03 Ronke counts the tablets with her finger. 0:03-0:04 She stops and counts again. 0:04-0:06 Her face changes: one is missing. She locks the cabinet.
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-9. SOUND: near-total silence. No dialogue, no background music, no sound effects.
-10. DURATION: exactly 6 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ronke discovers one is missing.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: AUNTY RONKE = the woman in the black head wrap in a long dark nightgown.
+PLACES: Ronke alone at the cabinet, then in the dark pantry on the phone. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (Ronke stares after her, then turns slowly toward the open medicine cabinet).
+KEEP: The medicine cabinet is locked again; Ronke holds the brown bottle of blue tablets.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:03  ACTION: Ronke counts the tablets with her finger.  Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold, then worried; still face, eyes slightly narrowed.
+  0:03-0:04  ACTION: Aunty Ronke stops and counts again.  Aunty Ronke: doing the action, still cold, same face.
+  0:04-0:06  ACTION: Her face changes: one is missing. She locks the cabinet.  Aunty Ronke: still cold, same face, breathing naturally.
+DIALOGUE: none. Every mouth stays closed.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so; Aunty Ronke keeps holding what she is holding. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: silence. No dialogue, no music, no sound effects.
+DURATION: exactly 6 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.12x | The phone screen: "LEKAN B."
 ======================================================================
 SET GROK TO 6 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.12x (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ronke calls the man she secretly works for.
-2. FOCUS: Aunty Ronke.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (Her face changes: one is missing. She locks the cabinet): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: the gaze follows the person or action they are with; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Aunty Ronke: cold and secretive (a still face, the eyes slightly narrowed, a small thin smile).
-2D. STAGING: Only Ronke's hand and the phone are in frame, in the dim pantry. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Aunty Ronke: keeps holding what she is holding.
-2G. KEEP FROM EARLIER: Ronke holds her phone; the medicine cabinet is locked again.
-3. DIALOGUE: none. Every mouth stays closed.
-4. TIMESTAMPS: 0:00-0:02 Ronke's thumb scrolls and stops on the name "LEKAN B.". 0:02-0:04 She presses call; the screen shows it calling. 0:04-0:06 She lifts the phone toward her ear.
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-9. SOUND: near-total silence. No dialogue, no background music, no sound effects.
-10. DURATION: exactly 6 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ronke calls the man she secretly works for.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: AUNTY RONKE = the woman in the black head wrap in a long dark nightgown.
+PLACES: Only Ronke's hand and the phone are in frame, in the dim pantry. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (Her face changes: one is missing. She locks the cabinet).
+KEEP: Ronke holds her phone; the medicine cabinet is locked again.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:02  ACTION: Ronke's thumb scrolls and stops on the name "LEKAN B.".  Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold and secretive; still face, eyes slightly narrowed.
+  0:02-0:04  ACTION: Aunty Ronke presses call; the screen shows it calling.  Aunty Ronke: doing the action, still cold, same face.
+  0:04-0:06  ACTION: Aunty Ronke lifts the phone toward her ear.  Aunty Ronke: doing the action, still cold, same face.
+DIALOGUE: none. Every mouth stays closed.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so; Aunty Ronke keeps holding what she is holding. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: silence. No dialogue, no music, no sound effects.
+DURATION: exactly 6 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.13 | The call to "LEKAN B."
 ======================================================================
 SET GROK TO 10 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.13 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ronke reports to Lekan.
-2. FOCUS: Aunty Ronke.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She lifts the phone toward her ear): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: the gaze follows the person or action they are with; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Aunty Ronke: worried and secretive (a still face, the eyes slightly narrowed, a small thin smile).
-2D. STAGING: Ronke alone at the cabinet, then in the dark pantry on the phone. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Aunty Ronke: keeps holding what she is holding.
-2G. KEEP FROM EARLIER: The medicine cabinet is locked again; Ronke holds the brown bottle of blue tablets.
-3. DIALOGUE (exact words, word for word):
-   0:01-0:09: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN says, "Sir… the new girl is asking questions. About the tablets. He's smiling now. He went to a concert." - quiet and flat, in a crisp Yoruba-Nigerian accent.
-   Only these words are spoken, each line complete and finished before the clip ends. One person speaks at a time; only the speaker's lips move.
-4. TIMESTAMPS: 0:00-0:01 Ronke presses the phone to her ear. 0:09-0:10 She listens (silent).
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-8. LIP-SYNC: the lips match every word exactly, with natural jaw movement and breaths; before and after the words the mouth rests closed. Expressions stay natural, never exaggerated.
-9. SOUND: only the spoken words, clear and close, in natural Nigerian voices. Near-total silence otherwise. No background music, no sound effects.
-10. DURATION: exactly 10 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ronke reports to Lekan.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: AUNTY RONKE = the woman in the black head wrap in a long dark nightgown.
+PLACES: Ronke alone at the cabinet, then in the dark pantry on the phone. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She lifts the phone toward her ear).
+KEEP: The medicine cabinet is locked again; Ronke holds the brown bottle of blue tablets.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:01  ACTION: Ronke presses the phone to her ear.  Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE worried and secretive; still face, eyes slightly narrowed.
+  0:01-0:09  SPEAKS: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN (Aunty Ronke) says "Sir… the new girl is asking questions. About the tablets. He's smiling now. He went to a concert." - quiet and flat, a crisp Yoruba-Nigerian accent; mouth closed after the line.  Aunty Ronke: speaking, still cold, same face, natural small head and jaw movement with the words.
+  0:09-0:10  ACTION: Aunty Ronke listens.  Aunty Ronke: doing the action, still cold, same face.
+DIALOGUE RULES: only these words, word for word, each line finished before the clip ends. One person speaks at a time; only the speaker's lips move, matching every word with natural jaw movement; every other mouth stays closed. Unique natural Nigerian accents, no American or British accent.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so; Aunty Ronke keeps holding what she is holding. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: only the spoken words, clear and close, in natural Nigerian voices; silence otherwise. No music, no sound effects.
+DURATION: exactly 10 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.
 
 ======================================================================
 SHOT 18.14 | "I'll handle her."
 ======================================================================
 SET GROK TO 12 SECONDS, HIGHEST QUALITY (1080p). START IMAGE: picture 1 of shot 18.14 (from Scene_18_IMAGES.txt).
-ORDER TO GROK: make this video with every item below, exactly as written: the exact words and nothing more, every action at its time, everyone in their places, natural eye contact and real, subtle emotion. Do not add, leave out or change anything.
-1. SCENE: Ronke promises to deal with Ireti.
-2. FOCUS: Aunty Ronke.
-2A. CONTINUITY: at 0:00 everyone is exactly as the last clip ended (She listens): same positions, eyelines, feelings, clothes and props. No reset.
-2B. EYES: the gaze follows the person or action they are with; nobody looks into the lens. Natural human eyes: both the same size and shape, pupils centred and aligned, both looking the same way, a steady gaze, soft natural blinks every few seconds.
-2C. EMOTION AND BODY LANGUAGE (subtle, natural, never exaggerated): Aunty Ronke: cold (a still face, the eyes slightly narrowed, a small thin smile).
-2D. STAGING: Ronke alone at the cabinet, then in the dark pantry on the phone. Nobody changes side, sitting people stay sitting unless an action says otherwise.
-2E. REACTIONS: listeners react quietly and truthfully with the eyes, breath and small head movements, lips closed.
-2F. MOVEMENT: every movement is smooth, unhurried and complete, at a natural human speed; real hands with five fingers holding things properly. Hands: Aunty Ronke: keeps holding what she is holding.
-2G. KEEP FROM EARLIER: The medicine cabinet is locked again; Ronke holds the brown bottle of blue tablets.
-3. DIALOGUE (exact words, word for word):
-   0:01-0:08: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN says, "No, sir, I won't let it spoil anything before the AGM. Yes, sir. I'll handle her." - quiet and flat, in a crisp Yoruba-Nigerian accent.
-   Only these words are spoken, each line complete and finished before the clip ends. One person speaks at a time; only the speaker's lips move.
-4. TIMESTAMPS: 0:00-0:01 Ronke listens. 0:08-0:12 She hangs up and looks up toward Chief's room (silent).
-4A. ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
-5. CAMERA: locked, static; one continuous shot, no cuts.
-6. LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
-7. LOOK: photorealistic 35mm feature film, 1080p, sharp focus on faces and eyes, natural colour, soft film grain, natural skin texture. Every face, hairstyle and outfit stays exactly as in the start image in every frame.
-8. LIP-SYNC: the lips match every word exactly, with natural jaw movement and breaths; before and after the words the mouth rests closed. Expressions stay natural, never exaggerated.
-9. SOUND: only the spoken words, clear and close, in natural Nigerian voices. Near-total silence otherwise. No background music, no sound effects.
-10. DURATION: exactly 12 seconds.
-FINAL CHECK: exact words only, from the right person; listeners' lips closed; natural eyes and blinks; subtle, true emotion; smooth movement; same faces; only the spoken words in the sound.
+ORDER TO GROK: follow every line below exactly. Same faces, same eyes, every action done fully at its time, the exact words from the right person, real and subtle emotion. Add nothing, leave nothing out.
+SCENE: Ronke promises to deal with Ireti.
+FACE LOCK: every face stays exactly the face in the start image in every frame: the same face shape, eyes, nose, lips, jawline, skin tone, hairline and age. Faces stay solid, sharp and real while talking, turning or moving; no melting, morphing, warping, stretching, blurring or smearing; no change of identity.
+EYE LOCK: real human eyes that never change: both the same size and shape, clear whites, round irises, pupils centred and aligned, small natural catchlights, sharp focus. The eyes do not drift, cross, wander, roll, bulge or change colour. Natural quick blinks every 3 to 5 seconds. Each person looks at the person or thing they are with, never into the lens.
+WHO IS WHO: AUNTY RONKE = the woman in the black head wrap in a long dark nightgown.
+PLACES: Ronke alone at the cabinet, then in the dark pantry on the phone. Nobody swaps sides; seated people stay seated unless an action says otherwise.
+CONTINUITY: 0:00 starts exactly where the last clip ended (She listens).
+KEEP: The medicine cabinet is locked again; Ronke holds the brown bottle of blue tablets.
+SECOND BY SECOND (do each line at exactly its time):
+  0:00-0:01  ACTION: Ronke listens.  Aunty Ronke: EMOTION cold | BODY upright and still, chin slightly raised | FACE cold; still face, eyes slightly narrowed.
+  0:01-0:08  SPEAKS: THE WOMAN IN THE BLACK HEAD WRAP IN A LONG DARK NIGHTGOWN (Aunty Ronke) says "No, sir, I won't let it spoil anything before the AGM. Yes, sir. I'll handle her." - calls out firmly and clearly, strong but not screaming, a crisp Yoruba-Nigerian accent; mouth closed after the line.  Aunty Ronke: speaking, still cold, same face, natural small head and jaw movement with the words.
+  0:08-0:12  ACTION: Aunty Ronke hangs up and looks up toward Chief's room.  Aunty Ronke: doing the action, still cold, same face.
+DIALOGUE RULES: only these words, word for word, each line finished before the clip ends. One person speaks at a time; only the speaker's lips move, matching every word with natural jaw movement; every other mouth stays closed. Unique natural Nigerian accents, no American or British accent.
+ACTION RULES: each action starts at its time and is finished completely, smoothly and at a real human speed, never rushed or skipped. Bodies stay solid and in proportion; real hands with five fingers; hands rest naturally and only move when an action says so; Aunty Ronke keeps holding what she is holding. Emotions are subtle and real, never exaggerated. No new people appear; nothing appears or disappears.
+ENDING: everyone keeps breathing and moving naturally to the last frame; no freeze, no fade.
+CAMERA: locked, static (a steady camera keeps the faces stable); one continuous shot, no cuts.
+LIGHT: After midnight in the kitchen. Tense, secret, thriller. One small light over the sink, everything else in deep shadow, the hum of the fridge.
+LOOK: photorealistic 35mm feature film, 1080p, tack-sharp focus on faces and eyes, natural colour, natural skin texture, soft film grain. Faces, hair, clothes and props stay exactly as in the start image.
+SOUND: only the spoken words, clear and close, in natural Nigerian voices; silence otherwise. No music, no sound effects.
+DURATION: exactly 12 seconds.
+FINAL CHECK: same faces, no melting; same real eyes, no drifting; exact words from the right person; every action done fully at its time; subtle emotion.

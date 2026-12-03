@@ -1,20 +1,26 @@
-VIDEO PROMPTS - PRO VERSION - SCENES 14 TO 20 (Grok)
+VIDEO PROMPTS - PRO v2 - SCENES 14 TO 20 (Grok)
 =====================================================================
-Built on the numbered structure that gave you great results in Scenes 1-12, tightened so every prompt stays
-under 4,000 characters (Grok may ignore text after about 4,096 characters), plus everything learned since:
-  - SET GROK TO 6/10/12 SECONDS, HIGHEST QUALITY (1080p): the length is chosen so every line is spoken completely.
-  - 2B EYES: eye contact while talking and listening + natural human eyes (aligned pupils, soft blinks).
-  - 2C EMOTION AND BODY LANGUAGE: each character's hand-checked feeling, played subtly, never exaggerated.
-  - 2D STAGING, 2E REACTIONS, 2F MOVEMENT (smooth, complete, real hands; who holds what), 2G props carried over.
-  - 3 DIALOGUE: the exact words, the speaker named by clothes, the tone, their own Nigerian accent, the listener's
-    lips closed; one person speaks at a time.
-  - 4 TIMESTAMPS: actions never start in the middle of a line; actions after the words are silent.
-  - 4A ENDING: no freeze, no fade.  5 CAMERA: one camera instruction.  7 LOOK: same faces as the start image.
-  - 8 LIP-SYNC, 9 SOUND: only the spoken words, near-total silence otherwise, no music, no sound effects.
-START IMAGES
-  - Scenes 14-17: the images you ALREADY MADE.
-  - Scenes 18-20: picture 1 of each shot from Scene_18/19/20_IMAGES.txt (in Scenes_18_to_27_NEW.zip).
-TIPS FOR FIRST-TIME SUCCESS
-  - Check the eyes and faces in the start image first: Grok copies the picture.
-  - Set Grok to the exact length on the first line; a shorter length cuts the dialogue.
-  - Choose the highest resolution Grok offers (1080p if your plan has it); otherwise upscale in CapCut.
+Every prompt stays under 4,000 characters (Grok ignores text after about 4,096).
+
+WHAT IS NEW IN v2
+  - FACE LOCK at the top of every prompt: the same face as the start image in every frame, with no melting, morphing or warping.
+  - EYE LOCK: real eyes that never change. Both eyes stay the same size, pupils stay centred and aligned, the eyes never drift or cross, and blinks look natural.
+    If a character is asleep, their eyes are locked closed, so no rule contradicts the start image.
+  - WHO IS WHO: each person is named by the clothes they wear IN THAT SHOT (for example, the concert agbada, not the bedroom kaftan).
+  - SECOND BY SECOND: every time slot gives
+        the ACTION or the spoken line (SPEAKS: the speaker, described by clothes, with the exact words, tone and Nigerian accent; everyone else keeps their lips closed)
+        and, for each person, their EMOTION, BODY language and FACE expression at that moment.
+    If an emotion changes during the clip (for example, tears welling up), the change is written at the exact second it starts.
+  - ACTION RULES: each action starts at its time and is finished fully and smoothly. Hands only move when an action says so,
+    because random hand movement is the main cause of glitches.
+  - The camera is locked in most shots, because a steady camera keeps faces and eyes stable.
+  - SOUND: only the spoken words. No music, no sound effects.
+
+HOW TO USE
+  1. Upload the shot's start image:
+       Scenes 14-17: the images you ALREADY MADE.
+       Scenes 18-20: picture 1 of each shot from Scene_18/19/20_IMAGES.txt.
+  2. Set Grok to the length on the first line (6, 10 or 12 seconds) and the highest quality (1080p).
+  3. Paste the WHOLE prompt.
+
+TIP: Grok copies the start image. If the eyes or face in the picture are slightly off, fix the picture first.

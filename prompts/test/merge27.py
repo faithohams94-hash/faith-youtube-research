@@ -9,7 +9,7 @@ sys.argv = ["x"]
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 import render_all as r
-import pro
+import pro, pro2
 
 MERGE = [
  ("18", "The blue tablet", [("18", "18.1x 18.2 18.3 18.4 18.5 18.6 18.7 18.8 18.9 18.9x 18.10 18.10x 18.11 18.12")]),
@@ -206,7 +206,7 @@ def build():
                 vid_txt.append("=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70 + "\n" + video_v15(oscn, s) + "\n")
                 if new in ("18", "19", "20"):
                     PRO.setdefault(new, []).append("=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70 + "\n"
-                                                   + pro.video_pro(oscn, s, f"picture 1 of shot {s['id']} (from Scene_{new}_IMAGES.txt)", SHORT_ACCENT, who_tag, clean_action) + "\n")
+                                                   + pro2.video_pro2(oscn, s, f"picture 1 of shot {s['id']} (from Scene_{new}_IMAGES.txt)", SHORT_ACCENT, who_tag, clean_action) + "\n")
         (out / "images" / f"Scene_{new}_IMAGES.txt").write_text("\n".join(img_txt))
         (out / "videos" / f"Scene_{new}_VIDEO.txt").write_text("\n".join(vid_txt))
         summary.append((new, title, n))
@@ -238,7 +238,7 @@ def build_existing(scenes=("14", "15", "16", "17")):
         (out / f"Scene_{scn}_VIDEO.txt").write_text("\n".join(txt))
         blocks = []
         for s in shots:
-            b = "=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70 + "\n" + pro.video_pro(scn, s, f"the image you already made for shot {s['id']}", SHORT_ACCENT, who_tag, clean_action) + "\n"
+            b = "=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70 + "\n" + pro2.video_pro2(scn, s, f"the image you already made for shot {s['id']}", SHORT_ACCENT, who_tag, clean_action) + "\n"
             if r.voice_only(scn, s):
                 b += "(The voice in this shot is added in CapCut:)\n" + r.capcut_voice(scn, s) + "\n"
             blocks.append(b)
