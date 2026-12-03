@@ -127,11 +127,11 @@ def video_pro3(scn, s, start_text, shot_tag, clean_action):
         a2 = a2.rstrip(".")
         person = re.match(r"^(he|she|they|both)\b", a2.lower()) or any(re.match(r"^(the )?" + re.escape(r._short(k).lower()) + r"\b", a2.lower()) for k in who)
         if who and person and min(y0, dur) - x0 >= 3 and "breath" not in a2.lower() and not any(x0 <= x < y0 for x, _, _, _ in say):
-            a2 += ", breathing naturally, small natural blinks, lips closed"
+            a2 += ", breathing naturally, small natural blinks"
         acts.append((x0, min(y0, dur), a2))
     ev = sorted([(x, 1, y, ("act", a)) for x, y, a in acts] + [(x, 0, y, ("say", (o, line))) for x, y, o, line in say])
 
-    beats = []
+    beats, top, audio = [], [], []
     # opening: starting expressions of everyone in frame (image-to-video: only what moves / feels)
     if who:
         start = []
@@ -161,21 +161,26 @@ def video_pro3(scn, s, start_text, shot_tag, clean_action):
             if asleep(k):
                 face = "eyes closed, still asleep, frowning in the dream"
             voice = tone_of(k, e, line)
-            b = (f"{stamp} {cap(desc(k))}, {face}, says in {VOICE_OF.get(k, 'a voice with a Nigerian accent')}, {voice}: \"{line}\" "
-                 f"{cap(his(k))} lips move clearly with every word.")
+            b = (f"{stamp} {cap(desc(k))} speaks out loud, {face}: \"{line}\" - {voice}, in {VOICE_OF.get(k, 'a voice with a Nigerian accent')}. "
+                 f"{cap(his(k))} mouth opens and moves in sync with every word.")
+            top.append(f"{cap(shot_tag(scn, s, k))} speaks out loud to {L}, saying: \"{line}\"")
+            audio.append(f"{shorts[k]} says \"{line}\" ({VOICE_OF.get(k, 'a Nigerian accent')}, {voice.split(',')[0]})")
             for q in others:
-                b += f" {cap(desc(q))} listens, {LISTEN[emo(q, x)]}, lips closed."
+                b += f" {cap(desc(q))} listens quietly, {LISTEN[emo(q, x)]}."
             beats.append(b)
         elif kd == "x":
-            beats.append(f"{stamp} {k} ({look}) says: \"{line}\"")
+            beats.append(f"{stamp} {k} ({look}) speaks out loud: \"{line}\"")
+            top.append(f"{k} speaks out loud, saying: \"{line}\"")
+            audio.append(f"{k} says \"{line}\"")
         else:
             src = "from the phone" if kd == "phone" else "from off-screen"
-            beats.append(f"{stamp} A voice {src} says: \"{line}\" Everyone in the frame keeps their lips closed and listens.")
+            beats.append(f"{stamp} A voice {src} says out loud: \"{line}\" The people in the frame listen quietly.")
+            audio.append(f"a voice {src} says \"{line}\"")
     if ch and not ch_done and ch["who"] in who:
         beats.append(f"{ch['at']}s: {cap(desc(ch['who']))}'s face changes slowly: {ch['face']}.")
     last = max([y for _, _, y, _ in ev] or [0])
     if who and last < dur:
-        beats.append(f"{last}-{dur}s: they hold the moment, breathing naturally, small natural blinks, lips closed.")
+        beats.append(f"{last}-{dur}s: they hold the moment, breathing naturally, small natural blinks.")
     if s.get("split") and len(who) >= 2:
         beats.insert(0, f"Split screen: {shorts[who[0]]} on the left, {shorts[who[1]]} on the right, each on a phone.")
 
@@ -186,14 +191,14 @@ def video_pro3(scn, s, start_text, shot_tag, clean_action):
         voices = "; ".join(f"{shorts[k]}: {VOICE_OF.get(k, 'a Nigerian accent')}, "
                            + tone_of(k, r.arc_name(s, k), " ".join(l for _, o, l in s["dialogue"] if r.parse_owner(o)[1] == k)).split(',')[0]
                            for k in talkers)
-        sound = ("Sound: clear, close dialogue in Nigerian English, like a Nollywood film" + (f" - {voices}" if voices else "")
-                 + ". One person speaks at a time. Quiet room tone. No music, no sound effects.")
+        sound = ("Audio: spoken dialogue, loud and clearly audible: " + "; then ".join(audio)
+                 + ". Nigerian English, like a Nollywood film. One person speaks at a time. No music, no sound effects.")
     else:
         sound = "Sound: near silence, soft room tone only. No dialogue, no music, no sound effects."
 
     keep = ("Camera locked, static, one continuous shot. Keep every face, eye, hairstyle and outfit exactly as in the image: "
             "real, steady eyes with natural blinks, faces solid and sharp. Subtle, natural acting; smooth, complete movements at real speed. "
             f"{dur} seconds, 16:9, 1080p.") if who else f"Camera {('locked, static' if not re.search(r'dolly|track|crane|pan', s['camera'].lower()) else s['camera'].rstrip('.').lower() + ('' if 'slow' in s['camera'].lower() else ', slow and smooth'))}. Photorealistic. {dur} seconds, 16:9, 1080p."
-    prompt = "\n".join(beats + [sound, keep])
+    prompt = "\n".join(([" ".join(top)] if top else []) + beats + [sound, keep])
     return (f"SET GROK TO {dur} SECONDS, 1080p. START IMAGE: {start_text}.\n"
             f"PASTE THIS PROMPT:\n{prompt}")
