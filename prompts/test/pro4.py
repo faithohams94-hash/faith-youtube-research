@@ -95,7 +95,8 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
                 if len(nm_) > 2:
                     var.setdefault(nm_, label(k))
         pat = re.compile(r"\b(" + "|".join(re.escape(v) for v in sorted(var, key=len, reverse=True)) + r")\b(?!\))")
-        return pat.sub(lambda m: var[m.group(1)], t)
+        parts = re.split(r'("[^"]*")', t)   # never change names inside quotes (screen text, spoken words)
+        return "".join(p_ if p_.startswith('"') else pat.sub(lambda m: var[m.group(1)], p_) for p_ in parts)
 
     busy = {k: r.hands_busy_all_shot(scn, s, k) for k in who}
 
@@ -150,7 +151,8 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
             e = emo(k, x)
             others = [q for q in who if q != k]
             pk = s.get("_partner") if s.get("_partner") and s.get("_partner") != k else None
-            L = label(others[0]) if others else (label(pk) if pk else "the other person")
+            on_phone = bool(re.search(r"\bphone\b", frame_txt + " " + s.get("scene", ""))) and pk not in s.get("_who_all", who)
+            L = label(others[0]) if others else ("a fixed point ahead, the phone at the ear" if on_phone else label(pk) if pk else "the other person")
             shout = re.search(r"\b[A-Z]{3,}\b", line) or line.count("!") >= 2
             tone = "calling out loud and sharp, but not screaming" if shout else TONE[e]
             g = GEST[e]

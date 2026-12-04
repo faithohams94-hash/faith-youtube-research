@@ -42,3 +42,7 @@ SCENE 17
   Upload the picture named in the clip's heading. A spoken line always goes in the clip whose picture shows that person talking.
   "REACTION" clips are cutaways: in CapCut lay them over clip 1 at the time given, keep clip 1's sound, mute the cutaway.
 - Scene_17_VIDEO.txt: one prompt per shot (same lengths as before), now describing PICTURE 1 and listing PICTURE 2 as a moment.
+
+SCENE 18
+- Scene_18_VIDEO_one_clip_per_picture.txt: one Grok clip for every picture in your Scene 18 image file (26 clips).
+  The shot numbers are the ones in YOUR image file (18.1, 18.1x ... 18.9x, 18.10, 18.10x, 18.11, 18.12), so they match your pictures.

@@ -114,6 +114,8 @@ def clips_for(scn, s, imgs):
         if not tl and not dl:
             tl = [("0:00-0:02", "Everyone holds the moment, breathing naturally.")]
         frame = (im["frame"] or base["frame"] or "") if im["n"] > 1 else (base["frame"] or "")
+        if im["n"] > 1 and frame.lower().startswith("the same framing as the shot") and base["frame"]:
+            frame = base["frame"].rstrip(".") + " (the same framing as the first picture, a moment later)."
         who2 = [k for k in s["who"] if not im["inpic"] or pro4.label(k) in im["inpic"]] or s["who"]
         if im["n"] > 1:
             ex = "; ".join(f"{nm}: {e.rstrip('. ')}" for nm, e in im["expr"])
@@ -123,8 +125,11 @@ def clips_for(scn, s, imgs):
         ends = [_s(*t.split("-")[1].split(":")) for t, _ in tl] + [_s(*t.split("-")[1].split(":")) for t, _, _ in dl]
         need = max(ends + [1]) + (1 if dl else 0)
         dur = 6 if need <= 6 else 10 if need <= 10 else 12
-        s2 = dict(s, who=who2, timeline=tl, dialogue=dl, _change=None, _prev=None, _nofit=True, dur=dur,
-                  _pic={"frame": frame.strip(), "pos": base["pos"]})
+        pos = base["pos"]
+        if pos and im["inpic"] and not all(pro4.label(k) in pos.upper() or r.name(k).upper() in pos.upper() or r._short(k).upper() in pos.upper() for k in who2):
+            pos = None   # the image file's place line talks about someone else
+        s2 = dict(s, who=who2, _who_all=s["who"], timeline=tl, dialogue=dl, _change=None, _prev=None, _nofit=True, dur=dur,
+                  _pic={"frame": frame.strip(), "pos": pos})
         out.append((im, alts.get(im["n"], []), b - a, s2))
     return out
 
