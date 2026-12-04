@@ -192,6 +192,30 @@ def _lock_block(scn, group, master):
 r._lock_block = _lock_block
 
 
+# Chief and Mallam Audu are both older bearded men: ChatGPT keeps giving Audu Chief's face.
+# Describe them as clearly different men, and say it out loud in every picture that has both.
+AUDU_OLD = "an older man with a grey-white beard and a white embroidered cap"
+AUDU_NEW = ("a lean, thin-faced northern man in his early sixties, a narrow face with high cheekbones, a SHORT neat grey-white beard "
+            "trimmed close to the jaw, bright kind eyes, a white embroidered cap")
+CHIEF_OLD = "an elderly man with short snow-white hair and a full white beard"
+CHIEF_NEW = ("a very old, broad-framed man of seventy-five, a wide heavy face with deep wrinkles, heavy-lidded tired eyes, "
+             "short snow-white hair (no cap), a FULL thick snow-white beard")
+TWO_MEN = ("TWO DIFFERENT MEN - NEVER THE SAME FACE: CHIEF ADENUGA and MALLAM AUDU are two different people with two different faces. "
+           "Copy CHIEF ADENUGA's face ONLY from Chief's character sheet and MALLAM AUDU's face ONLY from Mallam Audu's character sheet. "
+           "Chief: wide heavy face, deep wrinkles, heavy-lidded eyes, bare snow-white hair, full thick white beard. "
+           "Mallam Audu: lean narrow face, high cheekbones, short trimmed grey-white beard, bright eyes, a white embroidered cap (on his head or in his hand). "
+           "Do not copy Chief's face onto Mallam Audu.")
+
+
+def _two_men(txt, who=("chief", "audu")):
+    txt = txt.replace(AUDU_OLD, AUDU_NEW)                 # Audu always gets his own, clearly different face
+    if "chief" in who and "audu" in who and "MALLAM AUDU" in txt and "CHIEF ADENUGA" in txt:
+        txt = txt.replace(AUDU_OLD, AUDU_NEW).replace(CHIEF_OLD, CHIEF_NEW)
+        if TWO_MEN not in txt:
+            txt = re.sub(r"(?m)^(THIS PICTURE:)", TWO_MEN + "\n\\1", txt, count=1) if "THIS PICTURE:" in txt else txt + "\n" + TWO_MEN
+    return txt
+
+
 def shots_of(scn):
     shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.ALL[scn]], scn)
     shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in shots], scn)
@@ -241,6 +265,8 @@ def main():
     for scn in NEW:
         shots = shots_of(scn)
         r.write_image_files_v2(OUT, scn, shots, start_images(scn, shots))
+        f = OUT / f"Scene_{scn}_IMAGES.txt"
+        f.write_text("".join(_two_men(part) for part in re.split(r"(?m)(?=^\[PICTURE )", f.read_text())))
         title = r.SCENES[scn]["title"].split("|")[0].strip()
         pics = merge27.pic_info(scn)
         blocks = []
