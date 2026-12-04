@@ -30,8 +30,9 @@ HOW TO USE
   - Paste only the text under "PASTE THIS PROMPT".
   - Grok gives a different performance each time. If a take is not right, generate it again and keep the best.
 
-SCENE 16 - ONE CLIP PER PICTURE (matches your Scene 16 image file)
-- Every shot has IMAGE 1, IMAGE 2, IMAGE 3 (sometimes IMAGE 4). Each picture now has its own Grok clip.
-- The header tells you which picture: "SHOT 16.3 | ... | CLIP 2 of 3 - from IMAGE 2". Upload that picture as the start image.
-- A spoken line is always kept whole inside one clip (the clip whose picture shows that person talking), so lip-sync never breaks.
-- In CapCut put clip 1, clip 2, clip 3 of a shot one after another and trim as the "IN CAPCUT" line says.
+SCENE 16
+- Scene_16_VIDEO.txt: one prompt per shot, like Scenes 14 and 15. Upload IMAGE 1 of the shot as the start image.
+  Each prompt runs on the same 10-second clock your Scene 16 image file uses, and lists IMAGE 2 / IMAGE 3 / IMAGE 4
+  as the moments the video must pass through (same faces, same timing).
+- Scene_16_VIDEO_one_clip_per_picture.txt (optional): a separate Grok clip for every picture (IMAGE 1, 2, 3, 4).
+  Use it if a shot's single clip doesn't match your pictures well enough.

@@ -191,6 +191,9 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
         if pic:
             P.append(f"   THE PICTURE AT 0:00 (start exactly like this and keep this framing): {labels(pic['frame'])}"
                      + (" Only the hands are in the frame; no faces appear and the camera does not move up to the faces." if hands_only else ""))
+        if pic.get("moments"):
+            P.append("   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): "
+                     + labels("; ".join(pic["moments"])) + ".")
         if pos and not hands_only:
             P.append(f"   Where they are: {labels(r._flow_clean(pos))} Nobody moves to a different place unless the clock says so.")
         talkers = list(dict.fromkeys(r.parse_owner(o)[1] for _, o, _ in s["dialogue"]

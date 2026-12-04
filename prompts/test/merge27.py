@@ -232,6 +232,36 @@ def pic_info(scn):
             out[parts[i]] = {"frame": (fr or po).group(1).strip(), "pos": po.group(1).strip() if po else None}
     return out
 
+TIMED_FROM_IMAGES = ("16",)
+
+
+def _short_expr(nm, e):
+    e = re.sub(r",? (at the strongest moment|just after)\.?", "", e)
+    e = re.sub(r"HANDS: still holding what they were holding\.?|FACE AND BODY: ", "", e)
+    e = re.sub(r"HANDS: ", "", e)
+    e = re.sub(r"^(\w+)\s+", r"\1, ", e.strip(), count=1) if "," not in e.split(" ")[0] and e.split(" ")[0] not in ("now", "still") else e
+    return f"{nm} is {re.sub(r'[. ]+$', '', re.sub(r'\.\s*', ', ', e)).strip(', ')}"
+
+
+def timed_from_images(scn, s):
+    """Keep the shot on the same 10-second clock the images were made on, and list IMAGE 2/3/4 as moments."""
+    import multiclip
+    imgs = multiclip.parse_images(scn).get(s["id"], [])
+    mom = []
+    for im in imgs[1:]:
+        t = re.match(r"\d+:\d+(?:-\d+:\d+)?", im["head"]).group(0)
+        bits = [_short_expr(nm, e) + (", talking" if nm in im["speaking"] else "") for nm, e in im["expr"]]
+        if bits:
+            mom.append(f"at {t} (IMAGE {im['n']}): " + " and ".join(bits))
+    if s.get("_pic") is not None and mom:
+        s["_pic"] = dict(s["_pic"], moments=mom)
+    ends = [r.sec(t.split("-")[1]) if hasattr(r, "sec") else int(t.split("-")[1].split(":")[1]) for t, _ in s["timeline"]]
+    ends += [int(t.split("-")[1].split(":")[0]) * 60 + int(t.split("-")[1].split(":")[1]) for t, _, _ in s["dialogue"]]
+    need = max(ends + [6])
+    s["_nofit"] = True
+    s["dur"] = 6 if need <= 6 else 10 if need <= 10 else 12
+
+
 def build_existing(scenes=("14", "15", "16", "17")):
     """New Grok 1.5 video prompts for scenes whose images are already made (same shots, same ids)."""
     out = HERE / "final_v15"
@@ -255,6 +285,8 @@ def build_existing(scenes=("14", "15", "16", "17")):
         blocks = []
         for s in shots:
             s["_pic"] = pics.get(s["id"])
+            if scn in TIMED_FROM_IMAGES:
+                timed_from_images(scn, s)
             b = "=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70 + "\n" + pro4.video_pro4(scn, s, f"the image you already made for shot {s['id']}", lambda sc, s_, k: pro2.shot_tag(sc, s_, k, who_tag), clean_action) + "\n"
             if r.voice_only(scn, s):
                 b += "(The voice in this shot is added in CapCut:)\n" + r.capcut_voice(scn, s) + "\n"
@@ -289,7 +321,7 @@ def build_per_picture(scn):
     shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.add_reactions(shots, scn)], scn)
     blocks = multiclip.build(scn, shots, lambda sc, s_, k: pro2.shot_tag(sc, s_, k, who_tag), clean_action)
     title = r.SCENES[scn]["title"].split("|")[0].strip()
-    (HERE / "final_pro_v4" / f"Scene_{scn}_VIDEO.txt").write_text(
+    (HERE / "final_pro_v4" / f"Scene_{scn}_VIDEO_one_clip_per_picture.txt").write_text(
         f"SCENE {scn}: {title} - VIDEO PROMPTS (Grok) - ONE CLIP PER PICTURE\n"
         "Every shot has IMAGE 1, IMAGE 2, IMAGE 3 (as in your image file). Each picture is the start of its own clip.\n"
         "For each clip: upload the picture named on its first line, set the seconds, sound ON, paste the prompt.\n"
