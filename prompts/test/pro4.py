@@ -154,6 +154,9 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
             pk = s.get("_partner") if s.get("_partner") and s.get("_partner") != k else None
             on_phone = bool(re.search(r"\bphone\b", frame_txt + " " + s.get("scene", ""))) and pk not in s.get("_who_all", who)
             L = label(others[0]) if others else ("a fixed point ahead, the phone at the ear" if on_phone else label(pk) if pk else "the other person")
+            vc = re.search(r"(\w+) hold(?:s|ing) [\w' ]*phone up in a video call", frame_txt + " " + (s.get("_state") or ""))
+            if vc and vc.group(1).lower() == r.name(k).split()[0].lower():
+                L = f"the face on the phone screen in {his(k)} hand"   # a video call: eyes on the screen, not on the person beside
             shout = re.search(r"\b[A-Z]{3,}\b", line) or line.count("!") >= 2
             tone = "calling out loud and sharp, but not screaming" if shout else TONE[e]
             g = GEST[e]
@@ -176,8 +179,15 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
         elif kd == "x":
             rows.append(f"   {ts(x, y)}  {k} ({look}) SAYS: \"{line}\"")
         else:
-            src = "from the phone" if kd == "phone" else "from off-screen"
-            rows.append(f"   {ts(x, y)}  A VOICE {src} SAYS: \"{line}\". Everyone in the picture only listens, mouths closed.")
+            acc = re.search(r"(?:[\w-]+ )?[\w-]*Nigerian accent", voice(k)) if k in r.C else None
+            acc = f", in {his(k)} {acc.group(0)}" if acc else ""
+            if kd == "phone" and k in r.C:
+                rows.append(f"   {ts(x, y)}  {label(k)}'s VOICE from the phone (a little thin, like a real phone line{acc}) SAYS: \"{line}\" Everyone in the picture only listens, mouths closed.")
+            elif kd == "memory" and k in r.C:
+                rows.append(f"   {ts(x, y)}  {label(k)}'s VOICE, soft and echoing like a memory in the head (nobody in the room says it{acc}): \"{line}\" Every mouth stays closed.")
+            else:
+                src = "from the phone" if kd == "phone" else "from off-screen"
+                rows.append(f"   {ts(x, y)}  A VOICE {src} SAYS: \"{line}\" Everyone in the picture only listens, mouths closed.")
     if ch and ch["who"] in who:
         rows.append(f"   At 0:{ch['at']:02d} {label(ch['who'])}'s face changes slowly and naturally: {ch['face']}.")
     last = max([y for _, _, y, _ in ev] or [0])
@@ -245,6 +255,10 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
         lambda t: re.sub(r"\nCHECK BEFORE YOU FINISH[^\n]*", "", t),
         lambda t: t.replace("GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.",
                             "GROK, MAKE EXACTLY THIS VIDEO. Do only what is written. Add nothing."),
+        lambda t: re.sub(r"(\n   \d:\d\d-\d:\d\d  ACTION: [^\n]*?) FACES: [^\n]*", r"\1", t),
+        lambda t: re.sub(r"\n6\. FACES AND EYES: [^\n]*", "\n6. FACES AND EYES: the same faces as in the picture, sharp and solid, no melting or morphing; real eyes, same size, steady, looking at the right person, never into the camera; normal blinks.", t),
+        lambda t: re.sub(r"\n   THE OTHER PICTURES OF THIS SHOT[^\n]*", "", t),
+        lambda t: re.sub(r"\n      [A-Z][A-Z .']+ only listens, mouth closed: [^\n]*", "", t),
     ]
     for f in trims:
         if len(out) <= 3950:

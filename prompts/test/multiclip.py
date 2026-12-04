@@ -16,6 +16,7 @@ import render_all as r
 import pro4
 
 HERE = Path(__file__).parent
+IMG_DIR = HERE / "frozen" / "final_images"   # where the image files the user used are read from
 
 
 def _s(m, s_):
@@ -24,7 +25,7 @@ def _s(m, s_):
 
 def parse_images(scn):
     """Read IMAGE n (Scenes 12-16 layout) or PICTURE n (Scene 17+ layout) blocks for every shot."""
-    f = HERE / "frozen" / "final_images" / f"Scene_{scn}_IMAGES.txt"
+    f = IMG_DIR / f"Scene_{scn}_IMAGES.txt"
     if not f.exists():
         return {}
     out = {}
@@ -69,10 +70,15 @@ def clips_for(scn, s, imgs):
     """Split one shot into one sub-shot per picture."""
     base = imgs[0]
     # pictures at the same second: keep the first, mention the other as an alternative
-    uniq, alts = [], {}
+    uniq, alts, other_angles = [], {}, []
     for im in sorted(imgs, key=lambda x: (x["start"], x["n"])):
-        if uniq and im["start"] == uniq[-1]["start"]:
+        if uniq and im["start"] == uniq[-1]["start"] and not (im["frame"] and im["frame"] != uniq[-1]["frame"]
+                                                            and not im["frame"].lower().startswith("the same framing")):
             alts.setdefault(uniq[-1]["n"], []).append(im["n"])
+            continue
+        if uniq and im["start"] == uniq[-1]["start"]:
+            im = dict(im, other_angle=uniq[-1]["n"], start=uniq[-1]["start"])
+            other_angles.append(im)
             continue
         uniq.append(im)
     end = max([_s(*t.split("-")[1].split(":")) for t, _ in s["timeline"]] + [10])
@@ -100,9 +106,7 @@ def clips_for(scn, s, imgs):
             owner[(x, l)] = min(shows_any, key=lambda i: abs(i - home))
         else:
             owner[(x, l)] = home
-    out = []
-    for i, (im, a, b) in enumerate(wins):
-        my_lines = [(x, y, o, l) for x, y, o, l in lines if owner[(x, l)] == i]
+    def make(im, a, b, my_lines):
         shift = min([a] + [x for x, _, _, _ in my_lines])
         tl = []
         for t, act in s["timeline"]:
@@ -133,7 +137,14 @@ def clips_for(scn, s, imgs):
             pos = None   # the image file's place line talks about someone else
         s2 = dict(s, who=who2, _who_all=s["who"], timeline=tl, dialogue=dl, _change=None, _prev=None, _nofit=True, dur=dur,
                   _pic={"frame": frame.strip(), "pos": pos})
-        out.append((im, alts.get(im["n"], []), b - a, s2))
+        return (im, alts.get(im["n"], []), b - a, s2)
+    out = []
+    for i, (im, a, b) in enumerate(wins):
+        out.append(make(im, a, b, [(x, y, o, l) for x, y, o, l in lines if owner[(x, l)] == i]))
+        for oa in [o for o in other_angles if o["other_angle"] == im["n"]]:
+            mine = [(x, y, o, l) for x, y, o, l in lines if owner[(x, l)] == i]
+            shown = [q for q in mine if not oa["inpic"] or (r.parse_owner(q[2])[1] in r.C and pro4.label(r.parse_owner(q[2])[1]) in oa["inpic"])]
+            out.append(make(oa, a, b, shown))
     return out
 
 
@@ -147,11 +158,15 @@ def build(scn, shots, shot_tag, clean_action):
         parts = clips_for(scn, s, imgs)
         for (im, alts, keep, s2) in parts:
             hdr = (f"SHOT {s['id']} | {s['title']} | CLIP {parts.index((im, alts, keep, s2)) + 1} of {len(parts)}"
-                   f" - from {im['word']} {im['n']}" + (f" (or {im['word']} {', '.join(map(str, alts))})" if alts else ""))
+                   f" - from {im['word']} {im['n']}" + (f" (or {im['word']} {', '.join(map(str, alts))})" if alts else "")
+                   + (f" - ANOTHER CAMERA ANGLE of the same moment as {im['word']} {im['other_angle']}: use one of the two" if im.get("other_angle") else ""))
             body = pro4.video_pro4(scn, s2, f"{im['word']} {im['n']} of shot {s['id']}" + (f" (or {im['word']} {alts[0]})" if alts else ""),
                                    shot_tag, clean_action)
             tip = f"IN CAPCUT: this moment is about {keep} second{'s' if keep != 1 else ''} of the shot; keep the best {max(keep, 2)}-{max(keep, 2) + 2} seconds."
-            if "REACTION DURING" in im["head"] and not s2["dialogue"]:
+            if im.get("other_angle"):
+                tip = (f"IN CAPCUT: this is the same moment as {im['word']} {im['other_angle']}'s clip, from another camera angle. "
+                       "Use whichever looks better, or cut between the two on the same line.")
+            elif "REACTION DURING" in im["head"] and not s2["dialogue"]:
                 tip = (f"IN CAPCUT: a reaction cutaway. Lay it over clip 1 at about {_ts(im['start'])}, while the other person is still talking; "
                        "keep clip 1's sound and mute this clip.")
             elif s2["dialogue"]:
