@@ -36,3 +36,9 @@ SCENE 16
   IMAGE 2 / IMAGE 3 / IMAGE 4 as the moments the video must pass through (same faces, same timing).
 - Scene_16_VIDEO_one_clip_per_picture.txt (optional): a separate Grok clip for every picture (IMAGE 1, 2, 3, 4).
   Use it if a shot's single clip doesn't match your pictures well enough.
+
+SCENE 17
+- Scene_17_VIDEO_one_clip_per_picture.txt: one Grok clip for every picture in your Scene 17 image file (PICTURE 1 and PICTURE 2 of each shot, 57 clips).
+  Upload the picture named in the clip's heading. A spoken line always goes in the clip whose picture shows that person talking.
+  "REACTION" clips are cutaways: in CapCut lay them over clip 1 at the time given, keep clip 1's sound, mute the cutaway.
+- Scene_17_VIDEO.txt: one prompt per shot (same lengths as before), now describing PICTURE 1 and listing PICTURE 2 as a moment.

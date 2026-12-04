@@ -1,5 +1,5 @@
 SCENE 16: Every Sunday - VIDEO PROMPTS (Grok) - ONE CLIP PER PICTURE
-Every shot has IMAGE 1, IMAGE 2, IMAGE 3 (as in your image file). Each picture is the start of its own clip.
+Every shot has its pictures (IMAGE/PICTURE 1, 2, 3...) as in your image file. Each picture is the start of its own clip.
 For each clip: upload the picture named on its first line, set the seconds, sound ON, paste the prompt.
 In CapCut put the clips of a shot one after another (clip 1, clip 2, clip 3) and trim as the IN CAPCUT line says.
 

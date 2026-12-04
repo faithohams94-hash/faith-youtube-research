@@ -23,27 +23,35 @@ def _s(m, s_):
 
 
 def parse_images(scn):
+    """Read IMAGE n (Scenes 12-16 layout) or PICTURE n (Scene 17+ layout) blocks for every shot."""
     f = HERE / "frozen" / "final_images" / f"Scene_{scn}_IMAGES.txt"
+    if not f.exists():
+        return {}
     out = {}
     parts = re.split(r"={70}\nSHOT (\S+) \|[^\n]*\n={70}\n", f.read_text())
     for i in range(1, len(parts), 2):
         sid, body = parts[i], parts[i + 1]
-        blocks = re.split(r"^\[IMAGE (\d+) - ([^\]]*)\]\n", body, flags=re.M)
+        blocks = re.split(r"^\[(IMAGE|PICTURE) (\d+) - ([^\]]*)\]\n", body, flags=re.M)
         imgs = []
-        for j in range(1, len(blocks), 3):
-            n, head, txt = int(blocks[j]), blocks[j + 1], blocks[j + 2]
-            m = re.match(r"(\d+):(\d+)(?:-(\d+):(\d+))?", head)
-            start = _s(m.group(1), m.group(2)) if m else 0
-            fr = re.search(r"^(?:- CAMERA|FRAMING): (.+)$", txt, re.M)
-            po = re.search(r"^-? ?POSITIONS: (.+)$", txt, re.M)
+        for j in range(1, len(blocks), 4):
+            word, n, head, txt = blocks[j], int(blocks[j + 1]), blocks[j + 2], blocks[j + 3]
+            m = re.search(r"(\d+):(\d+)", head)
+            start = _s(m.group(1), m.group(2)) if (m and n > 1) else 0
+            fr = re.search(r"^\s*(?:- CAMERA|FRAMING): (.+)$", txt, re.M)
+            po = re.search(r"^\s*-? ?(?:POSITIONS|WHERE EVERYONE IS[^:]*): (.+)$", txt, re.M)
             mom = re.search(r"in this moment \(([^)]*)\)", txt)
-            expr = re.findall(r"^\s+- ([A-Z][A-Z .']+): (.+)$", txt, re.M)
+            inpic = re.search(r"IN THE PICTURE: (.+)$", txt, re.M)
+            ftxt = txt.split("FACES, BODIES AND HANDS:")[1] if "FACES, BODIES AND HANDS:" in txt else txt
+            ftxt = ftxt.split("Keep everything from THE SAME SCENE")[0]
+            expr = re.findall(r"^\s+- ([A-Z][A-Z .']+): (.+)$", ftxt, re.M)
+            expr = [(nm, e) for nm, e in expr if not e.startswith("an adult") and not e.startswith("an elderly") and nm.strip() not in ("PLACE", "LIGHT", "CAMERA", "IN THE PICTURE")]
             alt = re.search(r"except ([A-Z][A-Z .']+)'s expression: ([^.]+)\.", txt)
             if alt:
                 expr = [(alt.group(1), alt.group(2))]
             speaking = [nm.strip() for nm, e in expr if "Mouth open" in e]
-            imgs.append({"n": n, "start": start, "head": head, "frame": fr.group(1).strip() if fr else None,
+            imgs.append({"n": n, "word": word, "start": start, "head": head, "frame": fr.group(1).strip() if fr else None,
                          "pos": po.group(1).strip() if po else None, "moment": mom.group(1) if mom else None,
+                         "inpic": [x.strip() for x in inpic.group(1).rstrip(".").split(",")] if inpic else None,
                          "expr": [(nm.strip(), re.sub(r"\s*Mouth (closed|open mid-word, speaking)\.?", "", e).strip()) for nm, e in expr],
                          "speaking": speaking})
         out[sid] = imgs
@@ -74,7 +82,21 @@ def clips_for(scn, s, imgs):
         lab = pro4.label(k) if k in r.C else None
         home = next((i for i, (im, a, b) in enumerate(wins) if a <= x < b), 0)
         talk = [i for i, (im, a, b) in enumerate(wins) if lab and lab in im["speaking"] and a < y and b > x]
-        owner[(x, l)] = talk[0] if talk else home
+        shows = [i for i, (im, a, b) in enumerate(wins) if lab and (not im["inpic"] or lab in im["inpic"]) and a < y and b > x]
+        shows_any = [i for i, (im, a, b) in enumerate(wins) if lab and im["inpic"] and lab in im["inpic"]]
+        talk_any = [i for i, (im, a, b) in enumerate(wins) if lab and lab in im["speaking"]]
+        if talk:
+            owner[(x, l)] = talk[0]
+        elif home in shows or not wins[home][0]["inpic"] or (lab and lab in (wins[home][0]["inpic"] or [])):
+            owner[(x, l)] = home
+        elif shows:
+            owner[(x, l)] = shows[0]
+        elif talk_any:
+            owner[(x, l)] = min(talk_any, key=lambda i: abs(i - home))
+        elif shows_any:
+            owner[(x, l)] = min(shows_any, key=lambda i: abs(i - home))
+        else:
+            owner[(x, l)] = home
     out = []
     for i, (im, a, b) in enumerate(wins):
         my_lines = [(x, y, o, l) for x, y, o, l in lines if owner[(x, l)] == i]
@@ -91,7 +113,8 @@ def clips_for(scn, s, imgs):
             tl = [(t, re.sub(r"^(She|He) listens\.?$", lambda m: f"{m.group(1)} looks at {'him' if m.group(1) == 'She' else 'her'} quietly, thinking about what was said", act)) for t, act in tl]
         if not tl and not dl:
             tl = [("0:00-0:02", "Everyone holds the moment, breathing naturally.")]
-        frame = base["frame"] or ""
+        frame = (im["frame"] or base["frame"] or "") if im["n"] > 1 else (base["frame"] or "")
+        who2 = [k for k in s["who"] if not im["inpic"] or pro4.label(k) in im["inpic"]] or s["who"]
         if im["n"] > 1:
             ex = "; ".join(f"{nm}: {e.rstrip('. ')}" for nm, e in im["expr"])
             frame = (frame + " " if frame else "") + (f"In this picture: {ex}." if ex else "")
@@ -100,7 +123,7 @@ def clips_for(scn, s, imgs):
         ends = [_s(*t.split("-")[1].split(":")) for t, _ in tl] + [_s(*t.split("-")[1].split(":")) for t, _, _ in dl]
         need = max(ends + [1]) + (1 if dl else 0)
         dur = 6 if need <= 6 else 10 if need <= 10 else 12
-        s2 = dict(s, timeline=tl, dialogue=dl, _change=None, _prev=None, _nofit=True, dur=dur,
+        s2 = dict(s, who=who2, timeline=tl, dialogue=dl, _change=None, _prev=None, _nofit=True, dur=dur,
                   _pic={"frame": frame.strip(), "pos": base["pos"]})
         out.append((im, alts.get(im["n"], []), b - a, s2))
     return out
@@ -116,11 +139,14 @@ def build(scn, shots, shot_tag, clean_action):
         parts = clips_for(scn, s, imgs)
         for (im, alts, keep, s2) in parts:
             hdr = (f"SHOT {s['id']} | {s['title']} | CLIP {parts.index((im, alts, keep, s2)) + 1} of {len(parts)}"
-                   f" - from IMAGE {im['n']}" + (f" (or IMAGE {', '.join(map(str, alts))})" if alts else ""))
-            body = pro4.video_pro4(scn, s2, f"IMAGE {im['n']} of shot {s['id']}" + (f" (or IMAGE {alts[0]})" if alts else ""),
+                   f" - from {im['word']} {im['n']}" + (f" (or {im['word']} {', '.join(map(str, alts))})" if alts else ""))
+            body = pro4.video_pro4(scn, s2, f"{im['word']} {im['n']} of shot {s['id']}" + (f" (or {im['word']} {alts[0]})" if alts else ""),
                                    shot_tag, clean_action)
             tip = f"IN CAPCUT: this moment is about {keep} second{'s' if keep != 1 else ''} of the shot; keep the best {max(keep, 2)}-{max(keep, 2) + 2} seconds."
-            if s2["dialogue"]:
+            if "REACTION DURING" in im["head"] and not s2["dialogue"]:
+                tip = (f"IN CAPCUT: a reaction cutaway. Lay it over clip 1 at about {_ts(im['start'])}, while the other person is still talking; "
+                       "keep clip 1's sound and mute this clip.")
+            elif s2["dialogue"]:
                 tip = "IN CAPCUT: keep the whole spoken line; trim the silent part after it."
             blocks.append("=" * 70 + f"\n{hdr}\n" + "=" * 70 + f"\n{tip}\n{body}\n")
     return blocks

@@ -218,21 +218,16 @@ def build():
     print("TOTAL new shots:", sum(n for _, _, n in summary))
 
 def pic_info(scn):
-    """What the start picture shows, read from the (frozen) image file the user already used."""
-    f = HERE / "frozen" / "final_images" / f"Scene_{scn}_IMAGES.txt"
-    if not f.exists():
-        return {}
+    """What the start picture (IMAGE 1 / PICTURE 1) shows, read from the image file the user already used."""
+    import multiclip
     out = {}
-    parts = re.split(r"={70}\nSHOT (\S+) \|[^\n]*\n={70}\n", f.read_text())
-    for i in range(1, len(parts), 2):
-        img1 = parts[i + 1].split("[IMAGE 2")[0]
-        fr = re.search(r"^(?:- CAMERA|FRAMING): (.+)$", img1, re.M)
-        po = re.search(r"^-? ?POSITIONS: (.+)$", img1, re.M)
-        if fr or po:
-            out[parts[i]] = {"frame": (fr or po).group(1).strip(), "pos": po.group(1).strip() if po else None}
+    for sid, imgs in multiclip.parse_images(scn).items():
+        p1 = imgs[0] if imgs else None
+        if p1 and (p1["frame"] or p1["pos"]):
+            out[sid] = {"frame": p1["frame"] or p1["pos"], "pos": p1["pos"]}
     return out
 
-TIMED_FROM_IMAGES = ("16",)
+TIMED_FROM_IMAGES = ("16", "17")
 
 
 def _short_expr(nm, e):
@@ -254,11 +249,13 @@ def timed_from_images(scn, s):
     ts = lambda x: f"0:{min(round(x * f), new):02d}"
     mom = []
     for im in imgs[1:]:
-        m = re.match(r"(\d+:\d+)(?:-(\d+:\d+))?", im["head"])
+        m = re.search(r"(\d+:\d+)(?:-(\d+:\d+))?", im["head"])
+        if not m:
+            continue
         t = ts(sec_(m.group(1))) + (f"-{ts(sec_(m.group(2)))}" if m.group(2) else "")
         bits = [_short_expr(nm, e) + (", talking" if nm in im["speaking"] else "") for nm, e in im["expr"]]
         if bits:
-            mom.append(f"at {t} (IMAGE {im['n']}): " + " and ".join(bits))
+            mom.append(f"at {t} ({im['word']} {im['n']}): " + " and ".join(bits))
     if s.get("_pic") is not None and mom:
         s["_pic"] = dict(s["_pic"], moments=mom)
 
@@ -324,7 +321,7 @@ def build_per_picture(scn):
     title = r.SCENES[scn]["title"].split("|")[0].strip()
     (HERE / "final_pro_v4" / f"Scene_{scn}_VIDEO_one_clip_per_picture.txt").write_text(
         f"SCENE {scn}: {title} - VIDEO PROMPTS (Grok) - ONE CLIP PER PICTURE\n"
-        "Every shot has IMAGE 1, IMAGE 2, IMAGE 3 (as in your image file). Each picture is the start of its own clip.\n"
+        "Every shot has its pictures (IMAGE/PICTURE 1, 2, 3...) as in your image file. Each picture is the start of its own clip.\n"
         "For each clip: upload the picture named on its first line, set the seconds, sound ON, paste the prompt.\n"
         "In CapCut put the clips of a shot one after another (clip 1, clip 2, clip 3) and trim as the IN CAPCUT line says.\n\n"
         + "\n".join(blocks))
