@@ -46,3 +46,7 @@ SCENE 17
 SCENE 18
 - Scene_18_VIDEO_one_clip_per_picture.txt: one Grok clip for every picture in your Scene 18 image file (26 clips).
   The shot numbers are the ones in YOUR image file (18.1, 18.1x ... 18.9x, 18.10, 18.10x, 18.11, 18.12), so they match your pictures.
+
+SCENE 19
+- Scene_19_VIDEO_one_clip_per_picture.txt: one Grok clip for every picture in your Scene 19 image file (46 clips),
+  with the shot numbers from YOUR image file (19.1 ... 19.6r ... 19.21x).

@@ -96,7 +96,8 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
                     var.setdefault(nm_, label(k))
         pat = re.compile(r"\b(" + "|".join(re.escape(v) for v in sorted(var, key=len, reverse=True)) + r")\b(?!\))")
         parts = re.split(r'("[^"]*")', t)   # never change names inside quotes (screen text, spoken words)
-        return "".join(p_ if p_.startswith('"') else pat.sub(lambda m: var[m.group(1)], p_) for p_ in parts)
+        out_ = "".join(p_ if p_.startswith('"') else pat.sub(lambda m: var[m.group(1)], p_) for p_ in parts)
+        return re.sub(r"\b(?:Dr|DR)\.? (DR\. )", r"\1", out_)
 
     busy = {k: r.hands_busy_all_shot(scn, s, k) for k in who}
 
