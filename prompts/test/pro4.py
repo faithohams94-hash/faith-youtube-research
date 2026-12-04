@@ -89,12 +89,13 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
         return e
 
     def labels(t):
-        ks = sorted(set(who) | set(k for k in r.C), key=lambda k: -len(r.name(k)))
-        for k in ks:
-            for nm_ in dict.fromkeys([r.name(k), r.name(k).title(), r.name(k).upper(), r._short(k).upper(), r._short(k).title()]):
+        var = {}
+        for k in r.C:
+            for nm_ in (r.name(k), r.name(k).title(), r.name(k).upper(), label(k), r._short(k).upper(), r._short(k).title()):
                 if len(nm_) > 2:
-                    t = re.sub(r"\b" + re.escape(nm_) + r"\b(?!\))", label(k), t)
-        return re.sub(r"\b(" + "|".join(re.escape(label(k)) for k in r.C) + r")( \1)+\b", r"\1", t)
+                    var.setdefault(nm_, label(k))
+        pat = re.compile(r"\b(" + "|".join(re.escape(v) for v in sorted(var, key=len, reverse=True)) + r")\b(?!\))")
+        return pat.sub(lambda m: var[m.group(1)], t)
 
     busy = {k: r.hands_busy_all_shot(scn, s, k) for k in who}
 
@@ -112,6 +113,14 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
         if any(x <= x0 and y0 <= y for x, y, _, _ in say) and re.search(r"\b(voice|says?|shouts?|yells?|calls?|asks?)\b", a2.lower()):
             continue
         acts.append((x0, y0, labels(a2.rstrip("."))))
+    pic = s.get("_pic") or {}
+    frame_txt = (pic.get("frame") or "").lower()
+    hands_only = bool(re.search(r"close-up of [^.]*hand", frame_txt)) and "face" not in frame_txt
+    if acts and re.search(r"\bsit(s|ting)\b", frame_txt):
+        x0, y0, a0 = acts[0]
+        if re.search(r"\b(sits? down|and sits|pulls? (up )?a stool|takes? a seat)\b", a0.lower()):
+            k0 = next((k for k in who if label(k) in a0), who[0] if who else None)
+            acts[0] = (x0, y0, f"{label(k0)} is ALREADY sitting, exactly as in the picture. {cap(he(k0))} stays seated, settles a little and does not stand up or sit down again")
     ev = sorted([(x, 1, y, ("act", a)) for x, y, a in acts] + [(x, 0, y, ("say", (o, line))) for x, y, o, line in say])
 
     def ts(a, b):
@@ -128,7 +137,8 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
                     faces.append(f"{label(k)}: eyes closed, asleep")
                 else:
                     faces.append(f"{label(k)}: {SILENT[emo(k, x)]}")
-            row += " FACES: " + "; ".join(faces) + "."
+            if not hands_only:
+                row += " FACES: " + "; ".join(faces) + "."
             rows.append(row)
             continue
         o, line = val
@@ -174,8 +184,11 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
     if who:
         ppl = [f"   - {label(k)} = {shot_tag(scn, s, k)}." for k in who]
         P.append("2. THE PEOPLE (exactly as in the picture):\n" + "\n".join(ppl))
-        pos = r._positions_only(s.get("_block"))
-        if pos:
+        pos = (pic.get("pos") or (None if "close-up" in frame_txt else r._positions_only(s.get("_block")))) if pic else r._positions_only(s.get("_block"))
+        if pic:
+            P.append(f"   THE PICTURE AT 0:00 (start exactly like this and keep this framing): {labels(pic['frame'])}"
+                     + (" Only the hands are in the frame; no faces appear and the camera does not move up to the faces." if hands_only else ""))
+        if pos and not hands_only:
             P.append(f"   Where they are: {labels(r._flow_clean(pos))} Nobody moves to a different place unless the clock says so.")
         talkers = list(dict.fromkeys(r.parse_owner(o)[1] for _, o, _ in s["dialogue"]
                                      if r.parse_owner(o)[0] == "on" and r.parse_owner(o)[1] in who))
@@ -186,7 +199,8 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
         for k in who:
             if k not in talkers:
                 tl.append(f"   - {label(k)} does NOT talk. {cap(his(k))} mouth stays closed the whole time; {he(k)} only reacts with the face and eyes.")
-        P.append("3. WHO TALKS AND HOW THEY SOUND:\n" + "\n".join(tl))
+        if not hands_only:
+            P.append("3. WHO TALKS AND HOW THEY SOUND:\n" + "\n".join(tl))
     P.append("4. SECOND BY SECOND (follow the clock exactly):\n" + "\n".join(rows))
     if s["dialogue"]:
         P.append("5. TALKING RULES: say ONLY the words in quotes, word for word, every word finished before the end. One person talks at a time. "
@@ -194,7 +208,7 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
                  "Each person keeps their own Nigerian accent. No American or British voice.")
     else:
         P.append("5. TALKING: nobody talks in this clip. All mouths stay closed.")
-    if who:
+    if who and not hands_only:
         P.append("6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. "
                  "Faces stay sharp and solid. No melting, no stretching, no morphing. "
                  + ("Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds."

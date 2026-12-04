@@ -217,6 +217,21 @@ def build():
         print(f"Scene {new}: {title} - {n} shots")
     print("TOTAL new shots:", sum(n for _, _, n in summary))
 
+def pic_info(scn):
+    """What the start picture shows, read from the (frozen) image file the user already used."""
+    f = HERE / "frozen" / "final_images" / f"Scene_{scn}_IMAGES.txt"
+    if not f.exists():
+        return {}
+    out = {}
+    parts = re.split(r"={70}\nSHOT (\S+) \|[^\n]*\n={70}\n", f.read_text())
+    for i in range(1, len(parts), 2):
+        img1 = parts[i + 1].split("[IMAGE 2")[0]
+        fr = re.search(r"^(?:- CAMERA|FRAMING): (.+)$", img1, re.M)
+        po = re.search(r"^-? ?POSITIONS: (.+)$", img1, re.M)
+        if fr or po:
+            out[parts[i]] = {"frame": (fr or po).group(1).strip(), "pos": po.group(1).strip() if po else None}
+    return out
+
 def build_existing(scenes=("14", "15", "16", "17")):
     """New Grok 1.5 video prompts for scenes whose images are already made (same shots, same ids)."""
     out = HERE / "final_v15"
@@ -224,6 +239,7 @@ def build_existing(scenes=("14", "15", "16", "17")):
     for scn in scenes:
         shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.ALL[scn]], scn)
         shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.add_reactions(shots, scn)], scn)
+        pics = pic_info(scn)
         for i, s in enumerate(shots):
             s["_next"] = shots[i + 1] if i + 1 < len(shots) else None
             s["_change"] = r.find_change(scn, s)
@@ -238,6 +254,7 @@ def build_existing(scenes=("14", "15", "16", "17")):
         (out / f"Scene_{scn}_VIDEO.txt").write_text("\n".join(txt))
         blocks = []
         for s in shots:
+            s["_pic"] = pics.get(s["id"])
             b = "=" * 70 + f"\nSHOT {s['id']} | {s['title']}\n" + "=" * 70 + "\n" + pro4.video_pro4(scn, s, f"the image you already made for shot {s['id']}", lambda sc, s_, k: pro2.shot_tag(sc, s_, k, who_tag), clean_action) + "\n"
             if r.voice_only(scn, s):
                 b += "(The voice in this shot is added in CapCut:)\n" + r.capcut_voice(scn, s) + "\n"
