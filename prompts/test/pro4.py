@@ -73,7 +73,7 @@ def voice(k):
 
 
 def video_pro4(scn, s, start_text, shot_tag, clean_action):
-    s = r.fit_length(s)
+    s = s if s.get("_nofit") else r.fit_length(s)
     dur, who = s.get("dur", 10), s["who"]
     he = lambda k: "she" if k in r.FEM else "he"
     his = lambda k: "her" if k in r.FEM else "his"
@@ -137,7 +137,10 @@ def video_pro4(scn, s, start_text, shot_tag, clean_action):
                     faces.append(f"{label(k)}: eyes closed, asleep")
                 else:
                     faces.append(f"{label(k)}: {SILENT[emo(k, x)]}")
-            if not hands_only:
+            if any(sx <= x and y <= sy for sx, sy, _, _ in say) and re.search(
+                    r"\b(remembers?|listens?|waits?|lowers? (his|her) voice)\b|^\w+( \w+)? (smiles|laughs gently|nods|sighs)$", val.lower()):
+                continue  # already shown by the talking/listening rows
+            if not hands_only and faces:
                 row += " FACES: " + "; ".join(faces) + "."
             rows.append(row)
             continue

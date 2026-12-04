@@ -29,3 +29,9 @@ HOW TO USE
   - Set Grok to the seconds shown, at 1080p, and make sure SOUND/AUDIO IS ON.
   - Paste only the text under "PASTE THIS PROMPT".
   - Grok gives a different performance each time. If a take is not right, generate it again and keep the best.
+
+SCENE 16 - ONE CLIP PER PICTURE (matches your Scene 16 image file)
+- Every shot has IMAGE 1, IMAGE 2, IMAGE 3 (sometimes IMAGE 4). Each picture now has its own Grok clip.
+- The header tells you which picture: "SHOT 16.3 | ... | CLIP 2 of 3 - from IMAGE 2". Upload that picture as the start image.
+- A spoken line is always kept whole inside one clip (the clip whose picture shows that person talking), so lip-sync never breaks.
+- In CapCut put clip 1, clip 2, clip 3 of a shot one after another and trim as the "IN CAPCUT" line says.

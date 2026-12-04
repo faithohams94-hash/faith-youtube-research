@@ -9,8 +9,8 @@ PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: Old concert footage plays on the TV.
 4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:03  ACTION: The old footage plays, slightly flickering like old film. FACES: .
-   0:03-0:06  ACTION: The camera slowly pulls back to reveal the room. FACES: .
+   0:00-0:03  ACTION: The old footage plays, slightly flickering like old film.
+   0:03-0:06  ACTION: The camera slowly pulls back to reveal the room.
 5. TALKING: nobody talks in this clip. All mouths stay closed.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: Night.
@@ -316,8 +316,8 @@ PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: Establishing the concert night.
 4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:03  ACTION: The crowd arrives, laughing and greeting. FACES: .
-   0:03-0:06  ACTION: Muffled band music from inside. FACES: .
+   0:00-0:03  ACTION: The crowd arrives, laughing and greeting.
+   0:03-0:06  ACTION: Muffled band music from inside.
 5. TALKING: nobody talks in this clip. All mouths stay closed.
 8. CAMERA: slow pan. One continuous shot, no cuts.
 9. LIGHT: Night: warm neon and street lights, festive.

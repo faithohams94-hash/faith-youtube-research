@@ -282,7 +282,26 @@ def build_v3(scenes):
             "For each shot: upload the image you already made, set the length on the first line, paste the prompt.\n\n" + "\n".join(blocks))
         print(f"Scene {scn}: {len(shots)} shots")
 
+def build_per_picture(scn):
+    """One Grok clip per picture (IMAGE 1, 2, 3...) for scenes made from the frozen image files."""
+    import multiclip
+    shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.ALL[scn]], scn)
+    shots = r.plan_continuity([dict(x, who=list(x["who"])) for x in r.add_reactions(shots, scn)], scn)
+    blocks = multiclip.build(scn, shots, lambda sc, s_, k: pro2.shot_tag(sc, s_, k, who_tag), clean_action)
+    title = r.SCENES[scn]["title"].split("|")[0].strip()
+    (HERE / "final_pro_v4" / f"Scene_{scn}_VIDEO.txt").write_text(
+        f"SCENE {scn}: {title} - VIDEO PROMPTS (Grok) - ONE CLIP PER PICTURE\n"
+        "Every shot has IMAGE 1, IMAGE 2, IMAGE 3 (as in your image file). Each picture is the start of its own clip.\n"
+        "For each clip: upload the picture named on its first line, set the seconds, sound ON, paste the prompt.\n"
+        "In CapCut put the clips of a shot one after another (clip 1, clip 2, clip 3) and trim as the IN CAPCUT line says.\n\n"
+        + "\n".join(blocks))
+    print(f"Scene {scn}: {len(blocks)} clips")
+
 if __name__ == "__main__":
+    if ARGS and ARGS[0] == "perpic":
+        for x in ARGS[1:] or ["16"]:
+            build_per_picture(x)
+        sys.exit()
     if ARGS and ARGS[0] == "v3":
         build_v3(ARGS[1:] or ["14"]); sys.exit()
     if ARGS and ARGS[0] == "existing":
