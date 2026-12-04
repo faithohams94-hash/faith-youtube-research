@@ -50,3 +50,7 @@ SCENE 18
 SCENE 19
 - Scene_19_VIDEO_one_clip_per_picture.txt: one Grok clip for every picture in your Scene 19 image file (46 clips),
   with the shot numbers from YOUR image file (19.1 ... 19.6r ... 19.21x).
+
+SCENE 20
+- Scene_20_VIDEO_one_clip_per_picture.txt: one Grok clip for every picture in your Scene 20 image file (46 clips),
+  with the shot numbers from YOUR image file (20.1 ... 20.23).

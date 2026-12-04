@@ -49,6 +49,9 @@ def parse_images(scn):
             if alt:
                 expr = [(alt.group(1), alt.group(2))]
             speaking = [nm.strip() for nm, e in expr if "Mouth open" in e]
+            hs = re.search(r"- ([A-Z][A-Z .']+?) speaking", head)   # e.g. 'CLOSE SHOT - IRETI speaking'
+            if hs and hs.group(1).strip() not in speaking:
+                speaking.append(hs.group(1).strip())
             imgs.append({"n": n, "word": word, "start": start, "head": head, "frame": fr.group(1).strip() if fr else None,
                          "pos": po.group(1).strip() if po else None, "moment": mom.group(1) if mom else None,
                          "inpic": [x.strip() for x in inpic.group(1).rstrip(".").split(",")] if inpic else None,

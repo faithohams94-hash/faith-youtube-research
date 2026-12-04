@@ -606,7 +606,7 @@ CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes,
 ======================================================================
 SHOT 18.11 | The call to "LEKAN B." | CLIP 1 of 2 - from PICTURE 1
 ======================================================================
-IN CAPCUT: this moment is about 7 seconds of the shot; keep the best 7-9 seconds.
+IN CAPCUT: keep the whole spoken line; trim the silent part after it.
 SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: PICTURE 1 of shot 18.11.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
@@ -616,39 +616,14 @@ GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written h
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): In the dim pantry among sacks of rice: AUNTY RONKE whispering into her phone.
    Where they are: AUNTY RONKE alone at the cabinet, then in the dark pantry on the phone. Nobody moves to a different place unless the clock says so.
 3. WHO TALKS AND HOW THEY SOUND:
-   - AUNTY RONKE does NOT talk. Her mouth stays closed the whole time; she only reacts with the face and eyes.
-4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:01  ACTION: AUNTY RONKE presses the phone to her ear. FACES: AUNTY RONKE: face still, eyes narrowed.
-   0:01-0:10  Everyone holds the moment: breathing, blinking, small natural movements, mouths closed.
-5. TALKING: nobody talks in this clip. All mouths stay closed.
-6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
-7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
-8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
-9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
-10. SOUND: silence. No talking, no music, no sound effects.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
-CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person; every action done at its time.
-
-======================================================================
-SHOT 18.11 | The call to "LEKAN B." | CLIP 2 of 2 - from PICTURE 2
-======================================================================
-IN CAPCUT: keep the whole spoken line; trim the silent part after it.
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: PICTURE 2 of shot 18.11.
-PASTE THIS PROMPT:
-GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
-1. WHAT HAPPENS: Ronke reports to Lekan.
-2. THE PEOPLE (exactly as in the picture):
-   - AUNTY RONKE = the woman in the black head wrap in a long dark nightgown.
-   THE PICTURE AT 0:00 (start exactly like this and keep this framing): In the dim pantry among sacks of rice: AUNTY RONKE whispering into her phone (the same framing as the first picture, a moment later). In this picture: AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. AUNTY RONKE holds the brown bottle of blue tablets. (AUNTY RONKE is caught mid-word, about to speak.)
-   Where they are: AUNTY RONKE alone at the cabinet, then in the dark pantry on the phone. Nobody moves to a different place unless the clock says so.
-3. WHO TALKS AND HOW THEY SOUND:
    - AUNTY RONKE TALKS. Her voice: low, crisp, cold alto, clipped Yoruba-Nigerian accent, every word precise and controlled. She shows the feeling clearly in the face, voice and body, real and not over the top.
 4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:08  AUNTY RONKE (the woman in the black head wrap in a long dark nightgown) SAYS: "Sir… the new girl is asking questions. About the tablets. He's smiling now. He went to a concert."
+   0:00-0:01  ACTION: AUNTY RONKE presses the phone to her ear. FACES: AUNTY RONKE: face still, eyes narrowed.
+   0:01-0:09  AUNTY RONKE (the woman in the black head wrap in a long dark nightgown) SAYS: "Sir… the new girl is asking questions. About the tablets. He's smiling now. He went to a concert."
       Voice: cold: quiet, slow and flat, every word sharp, in her clipped Yoruba-Nigerian accent. Her mouth opens and the lips match every word.
-      0:00-0:04 face: face still, eyes narrowed on a fixed point ahead, the phone at the ear | body: keeps holding what she is holding; only the head and shoulders move.
-      0:04-0:08 face: a small thin smile at one corner of the mouth | body: keeps holding what she is holding; only the head and shoulders move.
-   0:08-0:10  Everyone holds the moment: breathing, blinking, small natural movements, mouths closed.
+      0:01-0:05 face: face still, eyes narrowed on a fixed point ahead, the phone at the ear | body: keeps holding what she is holding; only the head and shoulders move.
+      0:05-0:09 face: a small thin smile at one corner of the mouth | body: keeps holding what she is holding; only the head and shoulders move.
+   0:09-0:10  Everyone holds the moment: breathing, blinking, small natural movements, mouths closed.
 5. TALKING RULES: say ONLY the words in quotes, word for word, every word finished before the end. One person talks at a time. The person talking moves their lips to match every word, with natural breaths. Every other mouth stays closed. Each person keeps their own Nigerian accent. No American or British voice.
 6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
 7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
@@ -657,6 +632,32 @@ GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written h
 10. SOUND: ONLY the spoken words above, loud and clear, in the people's Nigerian voices. No music. No sound effects. No background noise.
 11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
 CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person with feeling and the right accent; every action done at its time.
+
+======================================================================
+SHOT 18.11 | The call to "LEKAN B." | CLIP 2 of 2 - from PICTURE 2
+======================================================================
+IN CAPCUT: this moment is about 3 seconds of the shot; keep the best 3-5 seconds.
+SET GROK TO 6 SECONDS, 1080p, WITH SOUND ON. START IMAGE: PICTURE 2 of shot 18.11.
+PASTE THIS PROMPT:
+GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
+1. WHAT HAPPENS: Ronke reports to Lekan.
+2. THE PEOPLE (exactly as in the picture):
+   - AUNTY RONKE = the woman in the black head wrap in a long dark nightgown.
+   THE PICTURE AT 0:00 (start exactly like this and keep this framing): In the dim pantry among sacks of rice: AUNTY RONKE whispering into her phone (the same framing as the first picture, a moment later). In this picture: AUNTY RONKE: cold, at the strongest moment: eyes narrowing, leaning in slightly, the thin smile never reaching the eyes. AUNTY RONKE holds the brown bottle of blue tablets. (AUNTY RONKE is caught mid-word, about to speak.)
+   Where they are: AUNTY RONKE alone at the cabinet, then in the dark pantry on the phone. Nobody moves to a different place unless the clock says so.
+3. WHO TALKS AND HOW THEY SOUND:
+   - AUNTY RONKE does NOT talk. Her mouth stays closed the whole time; she only reacts with the face and eyes.
+4. SECOND BY SECOND (follow the clock exactly):
+   0:02-0:03  ACTION: She looks at him quietly, thinking about what was said. FACES: AUNTY RONKE: face still, eyes narrowed.
+   0:03-0:06  Everyone holds the moment: breathing, blinking, small natural movements, mouths closed.
+5. TALKING: nobody talks in this clip. All mouths stay closed.
+6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
+7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
+8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
+9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
+10. SOUND: silence. No talking, no music, no sound effects.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 6 seconds.
+CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person; every action done at its time.
 
 ======================================================================
 SHOT 18.12 | "I'll handle her." | CLIP 1 of 2 - from PICTURE 1
