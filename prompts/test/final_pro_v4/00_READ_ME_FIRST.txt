@@ -32,7 +32,7 @@ HOW TO USE
 
 SCENE 16
 - Scene_16_VIDEO.txt: one prompt per shot, like Scenes 14 and 15. Upload IMAGE 1 of the shot as the start image.
-  Each prompt runs on the same 10-second clock your Scene 16 image file uses, and lists IMAGE 2 / IMAGE 3 / IMAGE 4
-  as the moments the video must pass through (same faces, same timing).
+  Same shots, same lengths (6/10/12 s) and same timing as your Scene 16 video file. Each prompt also lists
+  IMAGE 2 / IMAGE 3 / IMAGE 4 as the moments the video must pass through (same faces, same timing).
 - Scene_16_VIDEO_one_clip_per_picture.txt (optional): a separate Grok clip for every picture (IMAGE 1, 2, 3, 4).
   Use it if a shot's single clip doesn't match your pictures well enough.

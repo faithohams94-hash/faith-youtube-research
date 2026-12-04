@@ -4,23 +4,23 @@ Upload the shot's start image, set Grok to the length and quality on the first l
 ======================================================================
 SHOT 16.1 | The gatehouse at sunset
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.1.
+SET GROK TO 6 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.1.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: Establishing a quiet Sunday sunset at the gate.
 4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:05  ACTION: Steam rises from the tea.
-   0:05-0:10  ACTION: the old radio sits quietly on the table; the camera pushes toward the bench.
+   0:00-0:03  ACTION: Steam rises from the tea.
+   0:03-0:06  ACTION: the old radio sits quietly on the table; the camera pushes toward the bench.
 5. TALKING: nobody talks in this clip. All mouths stay closed.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: Sunday sunset.
 10. SOUND: silence. No talking, no music, no sound effects.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 6 seconds.
 
 ======================================================================
 SHOT 16.1x | Ireti joins Mallam Audu
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.1x.
+SET GROK TO 6 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.1x.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: At sunset, Ireti walks down to the gatehouse to sit with Mallam Audu.
@@ -28,28 +28,28 @@ GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written h
    - IRETI = the young woman in a light-blue scrubs top.
    - MALLAM AUDU = the old man with the white cap in a light brown kaftan.
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): The gatehouse at sunset: IRETI walking down the driveway toward the gatehouse; MALLAM AUDU sitting on the wooden bench, two cups of tea beside him.
-   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:05-0:08 (IMAGE 2): IRETI is happy, a full smile that reaches the eyes, head tipping back and MALLAM AUDU is happy, a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm; at 0:08-0:10 (IMAGE 3): IRETI is happy, still smiling, shaking the head happily, a happy breath out and MALLAM AUDU is happy, still smiling, shaking the head happily, a happy breath out, his hands settle back together in front of him.
+   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:03-0:05 (IMAGE 2): IRETI is happy, a full smile that reaches the eyes, head tipping back and MALLAM AUDU is happy, a full smile that reaches the eyes, head tipping back, a hand clapping or touching the other person's arm; at 0:05-0:06 (IMAGE 3): IRETI is happy, still smiling, shaking the head happily, a happy breath out and MALLAM AUDU is happy, still smiling, shaking the head happily, a happy breath out, his hands settle back together in front of him.
    Where they are: IRETI walks in from the LEFT down the driveway; MALLAM AUDU sits on the bench on the RIGHT, then IRETI sits beside him on his left. Both warm and relaxed. Nobody moves to a different place unless the clock says so.
 3. WHO TALKS AND HOW THEY SOUND:
    - IRETI does NOT talk. Her mouth stays closed the whole time; she only reacts with the face and eyes.
    - MALLAM AUDU does NOT talk. His mouth stays closed the whole time; he only reacts with the face and eyes.
 4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:05  ACTION: IRETI walks down the driveway toward the gatehouse. FACES: IRETI: a warm real smile; MALLAM AUDU: a warm real smile.
-   0:05-0:08  ACTION: MALLAM AUDU smiles and holds out a cup of tea to her. FACES: IRETI: a warm real smile; MALLAM AUDU: a warm real smile.
-   0:08-0:10  ACTION: She takes it and sits down on the bench beside him. FACES: IRETI: a warm real smile; MALLAM AUDU: a warm real smile.
+   0:00-0:03  ACTION: IRETI walks down the driveway toward the gatehouse. FACES: IRETI: a warm real smile; MALLAM AUDU: a warm real smile.
+   0:03-0:05  ACTION: MALLAM AUDU smiles and holds out a cup of tea to her. FACES: IRETI: a warm real smile; MALLAM AUDU: a warm real smile.
+   0:05-0:06  ACTION: She takes it and sits down on the bench beside him. FACES: IRETI: a warm real smile; MALLAM AUDU: a warm real smile.
 5. TALKING: nobody talks in this clip. All mouths stay closed.
 6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
 7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
 10. SOUND: silence. No talking, no music, no sound effects.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 6 seconds.
 CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person; every action done at its time.
 
 ======================================================================
 SHOT 16.2 | "Was he always so hard?"
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.2.
+SET GROK TO 12 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.2.
 PASTE THIS PROMPT:
 GROK, MAKE EXACTLY THIS VIDEO. Do only what is written. Add nothing.
 1. WHAT HAPPENS: Ireti asks the gateman about Chief.
@@ -57,18 +57,18 @@ GROK, MAKE EXACTLY THIS VIDEO. Do only what is written. Add nothing.
    - IRETI = the young woman in a light-blue scrubs top.
    - MALLAM AUDU = the old man with the white cap in a light brown kaftan.
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): A wide two-shot showing IRETI and MALLAM AUDU in their places, both faces clearly visible in three-quarter view, looking at each other; IRETI is speaking. Moment: IRETI on the bench with her tea; MALLAM AUDU beside her in three-quarter view.
-   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:04-0:05 (IMAGE 2): IRETI is curious, leaning forward, eyes fixed on the other person, talking and MALLAM AUDU is happy, a full smile that reaches the eyes, head tipping back; at 0:05-0:10 (IMAGE 3): IRETI is curious, waiting for the answer, the head still tilted and MALLAM AUDU is happy, still smiling, shaking the head happily, a happy breath out; at 0:05 (IMAGE 4): MALLAM AUDU is now smiling warmly.
+   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:05-0:06 (IMAGE 2): IRETI is curious, leaning forward, eyes fixed on the other person, talking and MALLAM AUDU is happy, a full smile that reaches the eyes, head tipping back; at 0:06-0:12 (IMAGE 3): IRETI is curious, waiting for the answer, the head still tilted and MALLAM AUDU is happy, still smiling, shaking the head happily, a happy breath out; at 0:06 (IMAGE 4): MALLAM AUDU is now smiling warmly.
 3. WHO TALKS AND HOW THEY SOUND:
    - IRETI TALKS. Her voice: soft, clear, medium-high pitch, warm Yoruba-Nigerian accent, gentle steady pace; she gets quieter, not louder, when hurt. She shows the feeling clearly in the face, voice and body, real and not over the top.
    - MALLAM AUDU does NOT talk. His mouth stays closed the whole time; he only reacts with the face and eyes.
 4. SECOND BY SECOND (follow the clock exactly):
    0:00-0:01  ACTION: IRETI holds her tea. FACES: IRETI: eyebrows lifted, head tilted; MALLAM AUDU: a warm real smile.
-   0:01-0:05  IRETI (the young woman in a light-blue scrubs top) SAYS: "Mallam, why is he like this? Was he always so… hard?"
+   0:01-0:06  IRETI (the young woman in a light-blue scrubs top) SAYS: "Mallam, why is he like this? Was he always so… hard?"
       Voice: curious: thoughtful, the voice rising on the question, in her warm Yoruba-Nigerian accent. Her mouth opens and the lips match every word.
       0:01-0:03 face: eyebrows lift, head tilts toward MALLAM AUDU | body: keeps holding what she is holding; only the head and shoulders move.
-      0:03-0:05 face: eyes narrow a little, thinking | body: keeps holding what she is holding; only the head and shoulders move.
+      0:03-0:06 face: eyes narrow a little, thinking | body: keeps holding what she is holding; only the head and shoulders move.
       MALLAM AUDU only listens, mouth closed: smiling warmly.
-   0:05-0:10  ACTION: MALLAM AUDU laughs gently. FACES: IRETI: eyebrows lifted, head tilted; MALLAM AUDU: a warm real smile.
+   0:06-0:12  ACTION: MALLAM AUDU laughs gently. FACES: IRETI: eyebrows lifted, head tilted; MALLAM AUDU: a warm real smile.
    At 0:05 MALLAM AUDU's face changes slowly and naturally: the face now open with joy: a full smile that reaches the eyes, eyes crinkling and shining, cheeks lifted.
 5. TALKING RULES: say ONLY the words in quotes, word for word, every word finished before the end. One person talks at a time. The person talking moves their lips to match every word, with natural breaths. Every other mouth stays closed. Each person keeps their own Nigerian accent. No American or British voice.
 6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
@@ -76,12 +76,12 @@ GROK, MAKE EXACTLY THIS VIDEO. Do only what is written. Add nothing.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
 10. SOUND: ONLY the spoken words above, loud and clear, in the people's Nigerian voices. No music. No sound effects. No background noise.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 12 seconds.
 
 ======================================================================
 SHOT 16.3 | "He painted pictures."
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.3.
+SET GROK TO 12 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.3.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: The gateman remembers who Chief used to be.
@@ -89,31 +89,31 @@ GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written h
    - MALLAM AUDU = the old man with the white cap in a light brown kaftan.
    - IRETI = the young woman in a light-blue scrubs top.
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): a two-shot of MALLAM AUDU and IRETI, both faces in three-quarter view, looking at each other.
-   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:01-0:02 (IMAGE 2): MALLAM AUDU is happy, a full smile that reaches the eyes, head tipping back, talking and IRETI is curious, leaning forward, eyes fixed on the other person; at 0:08-0:10 (IMAGE 3): MALLAM AUDU is happy, still smiling, shaking the head happily, a happy breath out and IRETI is curious, waiting for the answer, the head still tilted.
+   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:01-0:02 (IMAGE 2): MALLAM AUDU is happy, a full smile that reaches the eyes, head tipping back, talking and IRETI is curious, leaning forward, eyes fixed on the other person; at 0:10-0:12 (IMAGE 3): MALLAM AUDU is happy, still smiling, shaking the head happily, a happy breath out and IRETI is curious, waiting for the answer, the head still tilted.
 3. WHO TALKS AND HOW THEY SOUND:
    - MALLAM AUDU TALKS. His voice: soft, warm, husky, strong Hausa-Nigerian accent, slow and gentle. He shows the feeling clearly in the face, voice and body, real and not over the top.
    - IRETI does NOT talk. Her mouth stays closed the whole time; she only reacts with the face and eyes.
 4. SECOND BY SECOND (follow the clock exactly):
    0:00-0:01  ACTION: MALLAM AUDU smiles. FACES: MALLAM AUDU: a warm real smile; IRETI: eyebrows lifted, head tilted.
-   0:01-0:08  MALLAM AUDU (the old man with the white cap in a light brown kaftan) SAYS: "Hard? Oga used to dance in that garden. He painted pictures. Every Tuesday, he taught young boys business, free of charge."
+   0:01-0:10  MALLAM AUDU (the old man with the white cap in a light brown kaftan) SAYS: "Hard? Oga used to dance in that garden. He painted pictures. Every Tuesday, he taught young boys business, free of charge."
       Voice: happy: warm and bright, a smile and a small laugh in the voice, in his strong Hausa-Nigerian accent. His mouth opens and the lips match every word.
-      0:01-0:04 face: a smile that reaches the eyes, looking at IRETI | body: keeps holding what he is holding; only the head and shoulders move.
-      0:04-0:08 face: a small laugh in the eyes | body: keeps holding what he is holding; only the head and shoulders move.
+      0:01-0:05 face: a smile that reaches the eyes, looking at IRETI | body: keeps holding what he is holding; only the head and shoulders move.
+      0:05-0:10 face: a small laugh in the eyes | body: keeps holding what he is holding; only the head and shoulders move.
       IRETI only listens, mouth closed: head tilted, eyebrows lifted a little.
-   0:08-0:10  ACTION: He sips his tea. FACES: MALLAM AUDU: a warm real smile; IRETI: eyebrows lifted, head tilted.
+   0:10-0:12  ACTION: He sips his tea. FACES: MALLAM AUDU: a warm real smile; IRETI: eyebrows lifted, head tilted.
 5. TALKING RULES: say ONLY the words in quotes, word for word, every word finished before the end. One person talks at a time. The person talking moves their lips to match every word, with natural breaths. Every other mouth stays closed. Each person keeps their own Nigerian accent. No American or British voice.
 6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
 7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
 10. SOUND: ONLY the spoken words above, loud and clear, in the people's Nigerian voices. No music. No sound effects. No background noise.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 12 seconds.
 CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person with feeling and the right accent; every action done at its time.
 
 ======================================================================
 SHOT 16.4 | Madam Abike died
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.4.
+SET GROK TO 12 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.4.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: The gateman tells the loss.
@@ -121,25 +121,25 @@ GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written h
    - MALLAM AUDU = the old man with the white cap in a light brown kaftan.
    - IRETI = the young woman in a light-blue scrubs top.
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): a two-shot of MALLAM AUDU and IRETI, both faces in three-quarter view, looking at each other.
-   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:06-0:09 (IMAGE 2): MALLAM AUDU is happy, a full smile that reaches the eyes, head tipping back, talking and IRETI is sad, lips trembling, chin quivering, eyes glistening with tears; at 0:09-0:10 (IMAGE 3): MALLAM AUDU is happy, still smiling, shaking the head happily, a happy breath out and IRETI is sad, a shaky breath out.
+   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:07-0:11 (IMAGE 2): MALLAM AUDU is happy, a full smile that reaches the eyes, head tipping back, talking and IRETI is sad, lips trembling, chin quivering, eyes glistening with tears; at 0:11-0:12 (IMAGE 3): MALLAM AUDU is happy, still smiling, shaking the head happily, a happy breath out and IRETI is sad, a shaky breath out.
 3. WHO TALKS AND HOW THEY SOUND:
    - MALLAM AUDU TALKS. His voice: soft, warm, husky, strong Hausa-Nigerian accent, slow and gentle. He shows the feeling clearly in the face, voice and body, real and not over the top.
    - IRETI does NOT talk. Her mouth stays closed the whole time; she only reacts with the face and eyes.
 4. SECOND BY SECOND (follow the clock exactly):
    0:00-0:01  ACTION: His smile fades. FACES: MALLAM AUDU: a warm real smile; IRETI: eyes glistening, mouth soft.
-   0:01-0:09  MALLAM AUDU (the old man with the white cap in a light brown kaftan) SAYS: "Then Madam Abike died, twenty-five years ago. He raised the three children alone. Sold his first car to pay Segun's school fees."
+   0:01-0:11  MALLAM AUDU (the old man with the white cap in a light brown kaftan) SAYS: "Then Madam Abike died, twenty-five years ago. He raised the three children alone. Sold his first car to pay Segun's school fees."
       Voice: happy: warm and bright, a smile and a small laugh in the voice, in his strong Hausa-Nigerian accent. His mouth opens and the lips match every word.
-      0:01-0:05 face: a smile that reaches the eyes, looking at IRETI | body: keeps holding what he is holding; only the head and shoulders move.
-      0:05-0:09 face: a small laugh in the eyes | body: keeps holding what he is holding; only the head and shoulders move.
+      0:01-0:06 face: a smile that reaches the eyes, looking at IRETI | body: keeps holding what he is holding; only the head and shoulders move.
+      0:06-0:11 face: a small laugh in the eyes | body: keeps holding what he is holding; only the head and shoulders move.
       IRETI only listens, mouth closed: eyes glistening, shoulders low.
-   0:09-0:10  ACTION: He looks at the house. FACES: MALLAM AUDU: a warm real smile; IRETI: eyes glistening, mouth soft.
+   0:11-0:12  ACTION: He looks at the house. FACES: MALLAM AUDU: a warm real smile; IRETI: eyes glistening, mouth soft.
 5. TALKING RULES: say ONLY the words in quotes, word for word, every word finished before the end. One person talks at a time. The person talking moves their lips to match every word, with natural breaths. Every other mouth stays closed. Each person keeps their own Nigerian accent. No American or British voice.
 6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
 7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
 10. SOUND: ONLY the spoken words above, loud and clear, in the people's Nigerian voices. No music. No sound effects. No background noise.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 12 seconds.
 CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person with feeling and the right accent; every action done at its time.
 
 ======================================================================
@@ -177,7 +177,7 @@ CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes,
 ======================================================================
 SHOT 16.6 | "Money to the money's owner."
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.6.
+SET GROK TO 12 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.6.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: The gateman describes the children who never visit.
@@ -185,25 +185,25 @@ GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written h
    - MALLAM AUDU = the old man with the white cap in a light brown kaftan.
    - IRETI = the young woman in a light-blue scrubs top.
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): a two-shot of MALLAM AUDU and IRETI, both faces in three-quarter view, looking at each other.
-   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:08-0:09 (IMAGE 2): MALLAM AUDU is sad, lips trembling, chin quivering, eyes glistening with tears, talking and IRETI is sad, lips trembling, chin quivering, eyes glistening with tears; at 0:09-0:10 (IMAGE 3): MALLAM AUDU is sad, looking down, a shaky breath out and IRETI is sad, looking down, a shaky breath out.
+   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:10-0:11 (IMAGE 2): MALLAM AUDU is sad, lips trembling, chin quivering, eyes glistening with tears, talking and IRETI is sad, lips trembling, chin quivering, eyes glistening with tears; at 0:11-0:12 (IMAGE 3): MALLAM AUDU is sad, looking down, a shaky breath out and IRETI is sad, looking down, a shaky breath out.
 3. WHO TALKS AND HOW THEY SOUND:
    - MALLAM AUDU TALKS. His voice: soft, warm, husky, strong Hausa-Nigerian accent, slow and gentle. He shows the feeling clearly in the face, voice and body, real and not over the top.
    - IRETI does NOT talk. Her mouth stays closed the whole time; she only reacts with the face and eyes.
 4. SECOND BY SECOND (follow the clock exactly):
    0:00-0:01  ACTION: MALLAM AUDU sighs. FACES: MALLAM AUDU: eyes glistening, mouth soft; IRETI: eyes glistening, mouth soft.
-   0:01-0:09  MALLAM AUDU (the old man with the white cap in a light brown kaftan) SAYS: "Now his children are big people. Abuja. Port Harcourt. London. They send wine. They send cakes. They send money to the money's owner."
+   0:01-0:11  MALLAM AUDU (the old man with the white cap in a light brown kaftan) SAYS: "Now his children are big people. Abuja. Port Harcourt. London. They send wine. They send cakes. They send money to the money's owner."
       Voice: sad: soft and slow, a small catch in the throat, in his strong Hausa-Nigerian accent. His mouth opens and the lips match every word.
-      0:01-0:05 face: eyes glisten, brows lift in the middle | body: keeps holding what he is holding; only the head and shoulders move.
-      0:05-0:09 face: lips tremble a little between the words | body: keeps holding what he is holding; only the head and shoulders move.
+      0:01-0:06 face: eyes glisten, brows lift in the middle | body: keeps holding what he is holding; only the head and shoulders move.
+      0:06-0:11 face: lips tremble a little between the words | body: keeps holding what he is holding; only the head and shoulders move.
       IRETI only listens, mouth closed: eyes glistening, shoulders low.
-   0:09-0:10  ACTION: He shakes his head. FACES: MALLAM AUDU: eyes glistening, mouth soft; IRETI: eyes glistening, mouth soft.
+   0:11-0:12  ACTION: He shakes his head. FACES: MALLAM AUDU: eyes glistening, mouth soft; IRETI: eyes glistening, mouth soft.
 5. TALKING RULES: say ONLY the words in quotes, word for word, every word finished before the end. One person talks at a time. The person talking moves their lips to match every word, with natural breaths. Every other mouth stays closed. Each person keeps their own Nigerian accent. No American or British voice.
 6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
 7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
 10. SOUND: ONLY the spoken words above, loud and clear, in the people's Nigerian voices. No music. No sound effects. No background noise.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 12 seconds.
 CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person with feeling and the right accent; every action done at its time.
 
 ======================================================================
@@ -305,54 +305,54 @@ CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes,
 ======================================================================
 SHOT 16.9x | Up to Chief's door
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.9x.
+SET GROK TO 6 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.9x.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: Ireti goes up to see Chief after hearing his story.
 2. THE PEOPLE (exactly as in the picture):
    - IRETI = the young woman in a light-blue scrubs.
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): The upstairs corridor at dusk: IRETI walking up to CHIEF ADENUGA's bedroom door, knocking softly and opening it, golden dusk light falling out through the doorway onto her face.
-   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:04-0:06 (IMAGE 2): IRETI is tender, eyes shining; at 0:06-0:10 (IMAGE 3): IRETI is tender, a small warm smile, holding the look, a gentle breath out.
+   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:02-0:04 (IMAGE 2): IRETI is tender, eyes shining; at 0:04-0:06 (IMAGE 3): IRETI is tender, a small warm smile, holding the look, a gentle breath out.
    Where they are: IRETI alone in the corridor, walking to the door. IRETI gentle and determined. Nobody moves to a different place unless the clock says so.
 3. WHO TALKS AND HOW THEY SOUND:
    - IRETI does NOT talk. Her mouth stays closed the whole time; she only reacts with the face and eyes.
 4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:04  ACTION: IRETI walks along the corridor to the bedroom door. FACES: IRETI: soft eyes, a small warm smile.
-   0:04-0:06  ACTION: She taps lightly on the door, softly. FACES: IRETI: soft eyes, a small warm smile.
-   0:06-0:10  ACTION: She opens the door slowly; golden light falls on her face as she looks in. FACES: IRETI: soft eyes, a small warm smile.
+   0:00-0:02  ACTION: IRETI walks along the corridor to the bedroom door. FACES: IRETI: soft eyes, a small warm smile.
+   0:02-0:04  ACTION: She taps lightly on the door, softly. FACES: IRETI: soft eyes, a small warm smile.
+   0:04-0:06  ACTION: She opens the door slowly; golden light falls on her face as she looks in. FACES: IRETI: soft eyes, a small warm smile.
 5. TALKING: nobody talks in this clip. All mouths stay closed.
 6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
 7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
 10. SOUND: silence. No talking, no music, no sound effects.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 6 seconds.
 CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person; every action done at its time.
 
 ======================================================================
 SHOT 16.10 | The man at the window
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.10.
+SET GROK TO 6 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.10.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: Chief waits at the window, as every Sunday.
 2. THE PEOPLE (exactly as in the picture):
    - CHIEF ADENUGA = the old man with the white beard in a royal-blue agbada and fila.
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): CHIEF ADENUGA's bedroom at dusk: CHIEF ADENUGA in a royal-blue agbada and fila, perfectly dressed, sitting in his wheelchair at the window in side profile, his face visible, looking down at the empty gate.
-   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:06-0:10 (IMAGE 2): CHIEF ADENUGA is sad, lips trembling, chin quivering, eyes glistening with tears.
+   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:04-0:06 (IMAGE 2): CHIEF ADENUGA is sad, lips trembling, chin quivering, eyes glistening with tears.
    Where they are: CHIEF ADENUGA's bedroom: CHIEF ADENUGA sits in his wheelchair at the window on the RIGHT, in side profile, looking down at the gate; IRETI enters at the door behind him on the LEFT. Nobody moves to a different place unless the clock says so.
 3. WHO TALKS AND HOW THEY SOUND:
    - CHIEF ADENUGA does NOT talk. His mouth stays closed the whole time; he only reacts with the face and eyes.
 4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:06  ACTION: CHIEF ADENUGA sits very still, watching the empty driveway. FACES: CHIEF ADENUGA: eyes glistening, mouth soft.
-   0:06-0:10  ACTION: Behind him, the door opens quietly. FACES: CHIEF ADENUGA: eyes glistening, mouth soft.
+   0:00-0:04  ACTION: CHIEF ADENUGA sits very still, watching the empty driveway. FACES: CHIEF ADENUGA: eyes glistening, mouth soft.
+   0:04-0:06  ACTION: Behind him, the door opens quietly. FACES: CHIEF ADENUGA: eyes glistening, mouth soft.
 5. TALKING: nobody talks in this clip. All mouths stay closed.
 6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
 7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
 10. SOUND: silence. No talking, no music, no sound effects.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 6 seconds.
 CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person; every action done at its time.
 
 ======================================================================
@@ -414,7 +414,7 @@ CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes,
 ======================================================================
 SHOT 16.13 | She sits beside him
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.13.
+SET GROK TO 6 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.13.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: She sits with him in silence.
@@ -422,27 +422,27 @@ GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written h
    - IRETI = the young woman in a light-blue scrubs top.
    - CHIEF ADENUGA = the old man with the white beard in a royal-blue agbada and fila.
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): IRETI sitting on a stool beside CHIEF ADENUGA's wheelchair at the window, both in side profile, looking down at the empty gate.
-   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:05-0:10 (IMAGE 2): IRETI is tender, a slow gentle touch of the hand, eyes shining and CHIEF ADENUGA is sad, lips trembling, chin quivering, eyes glistening with tears.
+   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:03-0:06 (IMAGE 2): IRETI is tender, a slow gentle touch of the hand, eyes shining and CHIEF ADENUGA is sad, lips trembling, chin quivering, eyes glistening with tears.
    Where they are: IRETI sits on a stool at CHIEF ADENUGA's LEFT side; CHIEF ADENUGA in his wheelchair on the RIGHT; both look out of the window at the gate. Nobody moves to a different place unless the clock says so.
 3. WHO TALKS AND HOW THEY SOUND:
    - IRETI does NOT talk. Her mouth stays closed the whole time; she only reacts with the face and eyes.
    - CHIEF ADENUGA does NOT talk. His mouth stays closed the whole time; he only reacts with the face and eyes.
 4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:05  ACTION: IRETI is ALREADY sitting, exactly as in the picture. She stays seated, settles a little and does not stand up or sit down again. FACES: IRETI: soft eyes, a small warm smile; CHIEF ADENUGA: eyes glistening, mouth soft.
-   0:05-0:10  ACTION: They both look down at the gate. He doesn't send her away. FACES: IRETI: soft eyes, a small warm smile; CHIEF ADENUGA: eyes glistening, mouth soft.
+   0:00-0:03  ACTION: IRETI is ALREADY sitting, exactly as in the picture. She stays seated, settles a little and does not stand up or sit down again. FACES: IRETI: soft eyes, a small warm smile; CHIEF ADENUGA: eyes glistening, mouth soft.
+   0:03-0:06  ACTION: They both look down at the gate. He doesn't send her away. FACES: IRETI: soft eyes, a small warm smile; CHIEF ADENUGA: eyes glistening, mouth soft.
 5. TALKING: nobody talks in this clip. All mouths stay closed.
 6. FACES AND EYES: every face stays exactly the same as in the picture from the first second to the last: the same face, eyes, nose, lips, skin and hair. Faces stay sharp and solid. No melting, no stretching, no morphing. Eyes: real human eyes, both the same size, pupils centred and steady, looking at the right person, never into the camera; normal blinks every 3 to 5 seconds.
 7. MOVEMENT: every movement is slow, smooth and complete, like a real person. Hands have five fingers and hold things properly. Hands move only as the clock says. No new people. Nothing appears or disappears.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
 10. SOUND: silence. No talking, no music, no sound effects.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 6 seconds.
 CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person; every action done at its time.
 
 ======================================================================
 SHOT 16.14 | An inch apart
 ======================================================================
-SET GROK TO 10 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.14.
+SET GROK TO 6 SECONDS, 1080p, WITH SOUND ON. START IMAGE: the image you already made for shot 16.14.
 PASTE THIS PROMPT:
 GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written here. Do not add anything. Do not leave anything out. Do not change anything.
 1. WHAT HAPPENS: For the first time in ten years of Sundays, he isn't waiting alone.
@@ -450,13 +450,13 @@ GROK, PLEASE MAKE EXACTLY THIS VIDEO. Read every line. Do only what is written h
    - CHIEF ADENUGA = the old man with the white beard in a royal-blue agbada and fila.
    - IRETI = the young woman in a light-blue scrubs top.
    THE PICTURE AT 0:00 (start exactly like this and keep this framing): Close-up of CHIEF ADENUGA's hand on the armrest and IRETI's hand on the windowsill, an inch apart, in the last golden light. Only the hands are in the frame; no faces appear and the camera does not move up to the faces.
-   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:06-0:10 (IMAGE 2): CHIEF ADENUGA is sad, lips trembling, chin quivering, eyes glistening with tears and IRETI is tender, a slow gentle touch of the hand, eyes shining.
+   THE OTHER PICTURES OF THIS SHOT (the video must pass through these moments; same people, same place, same framing): at 0:04-0:06 (IMAGE 2): CHIEF ADENUGA is sad, lips trembling, chin quivering, eyes glistening with tears and IRETI is tender, a slow gentle touch of the hand, eyes shining.
 4. SECOND BY SECOND (follow the clock exactly):
-   0:00-0:06  ACTION: Neither hand moves.
-   0:06-0:10  ACTION: The light slowly fades from gold to blue.
+   0:00-0:04  ACTION: Neither hand moves.
+   0:04-0:06  ACTION: The light slowly fades from gold to blue.
 5. TALKING: nobody talks in this clip. All mouths stay closed.
 8. CAMERA: still, on a tripod, no shaking, no zoom. One continuous shot, no cuts.
 9. LIGHT: keep the light and colours exactly as in the picture; no flicker.
 10. SOUND: silence. No talking, no music, no sound effects.
-11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 10 seconds.
+11. QUALITY AND LENGTH: photorealistic Nollywood feature film, 1080p, sharp focus on faces and eyes, natural colour and skin. Exactly 6 seconds.
 CHECK BEFORE YOU FINISH: the same faces; perfect eyes; only the words in quotes, said by the right person; every action done at its time.

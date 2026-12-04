@@ -244,22 +244,23 @@ def _short_expr(nm, e):
 
 
 def timed_from_images(scn, s):
-    """Keep the shot on the same 10-second clock the images were made on, and list IMAGE 2/3/4 as moments."""
+    """List IMAGE 2/3/4 as moments the video passes through, on the same clock and length as the Scene 16 video file."""
     import multiclip
     imgs = multiclip.parse_images(scn).get(s["id"], [])
+    sec_ = lambda x: int(x.split(":")[0]) * 60 + int(x.split(":")[1])
+    old = max([sec_(t.split("-")[1]) for t, _ in s["timeline"]] + [sec_(t.split("-")[1]) for t, _, _ in s["dialogue"]] + [1])
+    new = r.fit_length(s)["dur"]
+    f = (1.0 if old <= 10 else 10 / old) if new == 10 else new / old
+    ts = lambda x: f"0:{min(round(x * f), new):02d}"
     mom = []
     for im in imgs[1:]:
-        t = re.match(r"\d+:\d+(?:-\d+:\d+)?", im["head"]).group(0)
+        m = re.match(r"(\d+:\d+)(?:-(\d+:\d+))?", im["head"])
+        t = ts(sec_(m.group(1))) + (f"-{ts(sec_(m.group(2)))}" if m.group(2) else "")
         bits = [_short_expr(nm, e) + (", talking" if nm in im["speaking"] else "") for nm, e in im["expr"]]
         if bits:
             mom.append(f"at {t} (IMAGE {im['n']}): " + " and ".join(bits))
     if s.get("_pic") is not None and mom:
         s["_pic"] = dict(s["_pic"], moments=mom)
-    ends = [r.sec(t.split("-")[1]) if hasattr(r, "sec") else int(t.split("-")[1].split(":")[1]) for t, _ in s["timeline"]]
-    ends += [int(t.split("-")[1].split(":")[0]) * 60 + int(t.split("-")[1].split(":")[1]) for t, _, _ in s["dialogue"]]
-    need = max(ends + [6])
-    s["_nofit"] = True
-    s["dur"] = 6 if need <= 6 else 10 if need <= 10 else 12
 
 
 def build_existing(scenes=("14", "15", "16", "17")):
