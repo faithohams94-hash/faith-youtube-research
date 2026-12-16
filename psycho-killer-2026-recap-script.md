@@ -1,5 +1,5 @@
 # PSYCHO KILLER (2026) — Movie Recap Script
-**Target length:** ~15 minutes (about 2,300 words of narration at a calm, steady recap pace)
+**Target length:** ~15 minutes (about 2,500 words of narration at a steady recap pace of ~165 words per minute)
 **Tone:** Present tense, you're telling a friend a story they've never heard. Build suspense and hold back reveals until they happen on screen.
 
 ---
@@ -317,7 +317,7 @@ So… would you have gone after him like Jane did? Tell me in the comments. And 
 ---
 
 ## PRODUCTION NOTES
-- **Word count:** about 2,300 words, which runs close to 15 minutes at a normal recap pace. If you read fast and come in short, slow down and add pauses on the bolded beats. Don't add more words.
+- **Word count:** about 2,500 words of narration. At a steady recap pace (~165 words a minute) that lands right around 15 minutes. If you come in long, trim the café waitress scene first. If you come in short, slow down and hold the pauses below.
 - **Pauses:** Take a full 1 to 2 second beat after: "BANG," "He's in the back seat," "She's pregnant," "the wardrobe door swings open," and the final shot. Silence is what keeps people watching through those moments.
 - **Swearing:** The "Die in hell" line is the payoff moment. If you're worried about monetization, bleep it or cut it to "Die in hell."
 - **Details to double-check while editing** (I couldn't confirm these from a full plot source):
