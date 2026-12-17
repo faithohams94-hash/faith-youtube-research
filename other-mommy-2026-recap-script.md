@@ -1,6 +1,6 @@
 # OTHER MOMMY (2026) — Movie Recap Script
 
-**Target length:** ~15 minutes (about 2,200 words of narration at a slower, suspenseful pace of ~145 words per minute)
+**Target length:** ~15 minutes (about 2,000 words of narration at a slow, creepy pace of ~135–145 words per minute)
 
 **Tone:** Present tense, quiet and creepy, like telling a scary story at night. Let the dread build and hold back every reveal until it happens on screen.
 
@@ -46,6 +46,8 @@ Bela feels it. She can't explain it, but she knows something in her house is wro
 
 And something else knows it too.
 
+Remember that, because this movie isn't really about a monster in a closet. It's about what happens inside a family when everybody is holding something back, and what can crawl into the gaps between them.
+
 ---
 
 ## [2:30 – 4:00] THE CLOSET
@@ -70,6 +72,8 @@ So it's going to spend the rest of the movie trying to get it.
 
 Bela gives it a name: **Other Mommy.**
 
+Think about how terrifying that is for a child. The person who's supposed to be the safest in the world, the face you run to when you're scared, is now the face of the thing you're scared of. Every time her real mom walks into the room, there's a split second where Bela isn't sure which one she's looking at.
+
 ---
 
 ## [4:00 – 5:30] NOBODY BELIEVES HER
@@ -88,6 +92,10 @@ Every time Bela says no, it gets angrier and more violent.
 
 Then Russ and Ursula see it too.
 
+Doors move by themselves. Things in the house are broken that nobody broke. And one night the parents come face to face with it: a woman with Ursula's face, standing in their home and looking right at them.
+
+Ursula is looking at herself, or at something wearing her. Whatever this thing is, it's not Bela's imagination, and it's not going away.
+
 ---
 
 ## [5:30 – 7:00] UNCLE FRANK
@@ -103,6 +111,8 @@ Bela is eight. She doesn't fully understand what that means, but she understands
 Russ notices too. Whatever has been going on between Ursula and Frank, the suspicion is now sitting in the middle of this family.
 
 And Other Mommy feeds on exactly this. Every secret in this house makes it stronger.
+
+Watch Ursula in these scenes. She's not only scared of the monster. She's scared of what it *knows*. Every time Other Mommy hints at the truth, you can see her flinch, because she's carrying more than one secret, and the biggest one hasn't come out yet.
 
 ---
 
@@ -123,6 +133,8 @@ It's also the last.
 Other Mommy tears through Lois and her crew. The "expert" who was supposed to save them is dead.
 
 Now the Martins know nobody is coming to rescue them.
+
+And Bela watched all of it. Grownups who were supposed to be in charge, who promised they could fix this, were torn apart in front of her. The only one in that room who wasn't afraid was Other Mommy, still smiling and still waiting.
 
 ---
 
@@ -158,6 +170,8 @@ Bela didn't let it into her heart, but she gave it a little of what it wanted, a
 
 Now she believes it's her fault.
 
+That's the cruelest part of this movie. Other Mommy didn't just kill Frank. It made an eight-year-old feel responsible. It's not only hunting her body; it's working on her guilt, her anger and her loneliness, piece by piece, until saying yes feels like the only way to make the pain stop.
+
 ---
 
 ## [11:30 – 13:00] THE TRUTH
@@ -190,7 +204,9 @@ She runs upstairs to her room, crying, and calls out to the one who promised her
 
 Other Mommy comes out of the dark with her arms open and that same smile. After everything, it's finally going to get what it came for.
 
-Bela's mother is downstairs and the truth has just shattered her world. All she has to do is say yes.
+Her mother is downstairs and the truth has just shattered Bela's world. All Bela has to do is say yes.
+
+Everything the movie has been building toward comes down to this one moment: a little girl, a closet and a single word. If she says it, Bela is gone forever, and the thing with her mother's face gets her body.
 
 And at the very last second, she **doesn't**.
 
@@ -226,7 +242,7 @@ So… if something that looked exactly like your mom asked to come into your hea
 ---
 
 ## PRODUCTION NOTES
-- **Word count:** about 2,200 words of narration. Read slowly and creepily, and with the pauses below it lands around 15 minutes.
+- **Word count:** about 2,000 words of narration. Read slowly and creepily (~135–145 words a minute). With the pauses below and a little B-roll silence on the scares, it lands around 15 minutes.
 - **Pauses:** Take a full 1 to 2 second beat after: "Can I come into your heart?", "her mom's contact lens case," "It's also the last," "Russ is not Bela's biological father," "she doesn't," and the final "Shhh." Drop the music completely on the "Shhh."
 - **Built from recaps:** Like *The Mummy*, this was built from published recaps and reviews, not from your notes, and **they disagree on some details**. Check these before recording:
   1. **The affair.** Some recaps say Ursula is clearly cheating with Frank. Others say it's only hinted at. I kept it as a suspicion with the contact-lens clue.
