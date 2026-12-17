@@ -1,0 +1,97 @@
+{
+ "script": "script.md",
+ "scenes": "build/scenes.json",
+ "out_html": "build/book.html",
+ "characters": "characters.md",
+ "title": "The Man at the Gate",
+ "kicker": "SOMBER JOURNAL \u00b7 DRAMA SCRIPT \u00b7 DIALOGUE ONLY",
+ "tagline": "Two people were made to feel worthless by the people they loved most.",
+ "blurb": "His father measured love in grades. Her best was 'not enough'. One rainy evening in Ibadan, a gateman notices a boy sitting outside his estate for the third day in a row and asks him one question: 'Have you eaten today?'",
+ "spot": "TOBI ADEBAYO \u2014 THE BOY OUTSIDE THE GATE",
+ "meta": [
+  [
+   "17",
+   "scenes"
+  ],
+  [
+   "~37",
+   "minutes"
+  ],
+  [
+   "All",
+   "dialogue"
+  ],
+  [
+   "15",
+   "characters"
+  ]
+ ],
+ "threads": [
+  [
+   "The Boy Nobody Clapped For",
+   "The dinner table, the party and the bag he packed.",
+   [
+    "THE PERFECT FAMILY",
+    "THE DAY HE WAS SENT AWAY",
+    "THREE DAYS"
+   ]
+  ],
+  [
+   "The Man Whose Best Was Not Enough",
+   "Envelopes, suitcases and four chairs.",
+   [
+    "THE MAN WHO HAD NOTHING TO SAY",
+    "THE PHONE THAT NEVER RANG",
+    "THE PEOPLE WHO NEVER CAME BACK"
+   ]
+  ],
+  [
+   "The Gate",
+   "Rice, water and a question with no bill.",
+   [
+    "THE BOY OUTSIDE THE GATE",
+    "\"DID I GIVE YOU A BILL?\"",
+    "NOT CHARITY"
+   ]
+  ],
+  [
+   "Learning to Try Again",
+   "Rules, a fixed chair, a lie and a CV.",
+   [
+    "HOUSE RULES",
+    "THE FIRST DISAPPOINTMENT",
+    "TWO APPLICATION FORMS",
+    "THE LONG, ORDINARY MIDDLE"
+   ]
+  ],
+  [
+   "A Life of Their Own",
+   "Five credits, a job offer, a little house and an open gate.",
+   [
+    "FIVE CREDITS",
+    "HIS OWN TURN",
+    "THE LITTLE HOUSE",
+    "THE GATE OPENS AGAIN"
+   ]
+  ]
+ ],
+ "colors": {
+  "TOBI": "#13806c",
+  "SEGUN": "#8a6d2c",
+  "KUNLE": "#8f2a2a",
+  "FUNMI": "#9a3f6a",
+  "IFE": "#6a3f9a",
+  "RONKE": "#b8325a",
+  "WURA": "#2f4f8f",
+  "UNCLE": "#7a4a1a",
+  "MAMA IYABO": "#c25a1e",
+  "MRS KEMI": "#2a6a8a",
+  "MRS LAWAL": "#2a6a8a",
+  "MANAGER": "#33363d",
+  "EMEKA": "#4c7a2a",
+  "GIRL": "#a87400",
+  "VOICE ON PHONE": "#5a5a5a"
+ },
+ "style": "journal",
+ "style_line": "cinematic film still, photorealistic, shot on ARRI Alexa, 35mm lens, shallow depth of field, natural skin texture, soft film grain, modern Ibadan, Nigeria, warm natural light"
+}

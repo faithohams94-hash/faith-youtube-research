@@ -220,7 +220,7 @@ o.append(('' if JOURNAL else '<section><h2 class="sec d">How to use this PDF</h2
          + '<li><b>Characters</b>: every character with an image prompt, next. Tap "first appears" to jump to their first scene.</li></ul></div>')
 if chars:
     o.append('<h2 class="sec d" style="page-break-before:always">Characters &amp; image prompts</h2>'
-             '<p style="color:#6b6260;margin-top:-2mm;font-size:9.4pt">Add this to every prompt: <i>cinematic film still, photorealistic, shot on ARRI Alexa, 35mm lens, shallow depth of field, natural skin texture, soft film grain, modern Lagos, Nigeria</i>. Save your best result for each main character as their reference face.</p>')
+             '<p style="color:#6b6260;margin-top:-2mm;font-size:9.4pt">Add this to every prompt: <i>'+cfg.get('style_line','cinematic film still, photorealistic, shot on ARRI Alexa, 35mm lens, shallow depth of field, natural skin texture, soft film grain, modern Lagos, Nigeria')+'</i>. Save your best result for each main character as their reference face.</p>')
     for head, who, prompts in chars:
         key = re.sub(r'^\d+\.\s*', '', head).split(' (')[0].split(',')[0].upper()
         key = {'SIENNA VALE': 'SIENNA', 'ELI OKAFOR': 'ELI', 'ADA NWOSU': 'ADA', 'CHIOMA BELLO': 'NEWS ANCHOR', 'TUNDE ALLI': 'HOST',
