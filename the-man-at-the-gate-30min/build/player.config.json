@@ -1,0 +1,26 @@
+{
+ "scenes": "the-man-at-the-gate-30min/build/scenes.json",
+ "out": "the-man-at-the-gate-30min/player.html",
+ "title": "The Man at the Gate",
+ "kicker": "An Ibadan family drama · 30-minute cut",
+ "h1": "The Man at the Gate",
+ "key": "matg30_",
+ "cast": {
+  "TOBI": ["#78d8c4","m",1.1],
+  "SEGUN": ["#f4c35a","m",0.75],
+  "KUNLE": ["#ec6a66","m",0.62],
+  "FUNMI": ["#ff9fd0","f",0.9],
+  "IFE": ["#d9b8e8","f",1.05],
+  "RONKE": ["#ff8fb3","f",0.95],
+  "WURA": ["#8fb4ff","f",1.25],
+  "UNCLE": ["#d2a982","m",0.7],
+  "MAMA IYABO": ["#ffb08a","f",0.85],
+  "MRS KEMI": ["#9fe0e0","f",1.0],
+  "MRS LAWAL": ["#9fe0e0","f",1.0],
+  "MANAGER": ["#9a97ad","m",0.85],
+  "EMEKA": ["#a9e07c","m",1.2],
+  "GIRL": ["#f6d27a","f",1.3],
+  "VOICE ON PHONE": ["#c8c3d6","m",0.8]
+ },
+ "read_directions": true
+}
