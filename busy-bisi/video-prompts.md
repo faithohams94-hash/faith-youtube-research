@@ -8,13 +8,13 @@ Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Close-up at pillow height, 65mm, almost still, very slow push-in.
-Scene: @Image1 is the first frame. The alarm clock rattles and pings behind her. Her heavy eyelids flutter, shut again, then drag open one after the other. Her eyes are crossed and unfocused, then slowly drift apart and find the camera. She groans, and without looking slaps a hand backwards onto the clock, which stops. She sighs into the pillow and murmurs her line, barely moving her lips, eyes sliding towards the door on the word "sofa".
+Camera: Extreme close-up at eye level, 35mm very near her face, tiny handheld sway, almost still.
+Scene: @Image1 is the first frame. She is sitting up in bed, barely awake. The alarm pings behind her. Her heavy eyelids sink shut, her head droops forward, then she jerks awake again. She blinks slowly, one eye a moment later than the other, and her unfocused eyes gradually find the camera. Without looking she slaps a hand backwards onto the clock and the ringing stops. She rubs one eye with her knuckle, gives a long sigh and murmurs her line, eyes sliding towards the door on the word "sofa".
 Dialogue: Bisi says: "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-Note: The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her.
+Note: The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her. She is already sitting up, which leads straight into 1B.
 
 ## 1B · The words land (2s in the edit)
 
