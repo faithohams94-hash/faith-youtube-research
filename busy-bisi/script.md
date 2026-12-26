@@ -81,9 +81,9 @@
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** Her right arm, high and well clear of the other arm, swings back once with real weight, her body following, then flings the yellow T-shirt and the blue-green leggings high into the air. They open out and spin in slow motion in the gold light, the T-shirt first and the leggings twirling after it, circling back towards the camera until they sweep across the lens and fill the whole frame with yellow and teal. Her left hand, the one nearest the camera, never leaves the brass knob and the door keeps hiding her face, trembling a little with the throw.
+- **Action:** The door trembles as she rummages behind it. Her right arm dips back behind the door for a beat, then pops out again and flings the yellow T-shirt and the blue-green leggings high into the air, her back leg kicking up for balance. The clothes open out and spin in the gold light, the T-shirt first and the leggings twirling after it, and sweep across the lens until they fill the whole frame with yellow and teal. Her left fingers never leave the brass knob.
 - **Sound:** Song kicks back in, one big fabric whoosh, a sparkle as the clothes spin
-- **Note:** The picture only shows her about to throw. Cut to 2D while the yellow and teal cover the lens. In the next shot she is wearing them, so it feels like the clothes flew onto her.
+- **Note:** Make the empty room first. Attach your last 2C picture and type: Remove the woman and the clothes she is holding completely. Keep the room, wardrobe, open door, sock on the knob, rug and light exactly the same, and fill in the wall, window, curtain and laundry basket behind her. Save it and use it as the first picture. Cut to 2D while the clothes cover the lens. In the next shot she is wearing them.
 
 ### 2D · The spin change (0:23, 4s)
 

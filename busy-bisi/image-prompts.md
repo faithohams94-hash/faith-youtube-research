@@ -270,27 +270,26 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### 2C · Behind the door: out come the gym clothes
 
-Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C1 (for the gym clothes and her skin tone). Leave out the striped shirt picture
+Characters: Bisi. Attach: 1. The empty bedroom with the wardrobe door open (your last 2C picture with Bisi removed). 2. C1, Bisi in her gym clothes
 
 ```
-A single frame from an animated film: Bisi is behind her open wardrobe door, one hand holding the door, the other about to fling her gym clothes across the room. IMAGE 1 is the bedroom: copy its room and wardrobe exactly. IMAGE 2 is Bisi: copy her skin tone, her build, and the exact yellow T-shirt and blue-green leggings, which she is holding, not wearing.
+Use the first attached picture as the finished background. Keep its room, wardrobe, open door, light and camera exactly as they are. Add only Bisi, the mum from the second attached picture.
 
-THE WARDROBE: the same two-door honey-oak wardrobe as Image 1, on the right of the frame, with its curved top, carved sun and short rounded feet. Only one door is open, the one with the cream spotty sock on its brass knob. It is swung towards us, so we see its wooden outside, and it hides Bisi's whole head. The other half of the wardrobe is shut. To the right of the open door there is only closed, solid wood. No shelves, no clothes and no opening.
+THE IDEA: a funny animated film moment. Bisi is hidden BEHIND the open wardrobe door, digging for her gym clothes. The door hides nearly all of her. We only see the parts that pop out from behind it.
 
-HER POSE: Bisi stands on the round coral rug behind the door, side-on, leaning back to the left with her weight on her back foot, hips twisted, like someone in a real hurry.
-Her LEFT arm, nearest to us, is low and relaxed. The elbow is softly bent and the hand holds the brass knob at the edge of the door, fingers wrapped around it naturally, thumb on top.
-Her RIGHT arm, further from us, is high and wide. It reaches up and away to the far left, well above shoulder height, elbow slightly bent, wrist loose, at the top of a big throwing swing.
-There is a big, clear gap between the two arms. They open in a wide V shape, one low and one high, and we can see the teal wall and the bright window through the space between them. The arms do not touch, cross or overlap, and the two hands are far apart. The outline of each arm reads clearly.
+WHAT THE DOOR HIDES: her head, neck, both shoulders, chest and tummy are all behind the solid door. None of them can be seen. Do not show a torso beside the door.
 
-THE CLOTHES: in her right hand, the marigold yellow T-shirt and the blue-green leggings, pinched together at the top. They drag behind the swing with real weight: the T-shirt twisted and creased, one sleeve flipped inside out, the two legs of the leggings trailing at different lengths. The clothes hang well away from her body and from her other arm. Nothing else is in the air or on the floor.
+WHAT WE SEE, only these four things:
+1. HER LEFT HAND on the brass doorknob. Four fingers and a thumb curl around the left edge of the door and hold the knob. Her wrist and arm disappear behind the door.
+2. HER RIGHT ARM popping out from behind the left edge of the door, much higher up, at the height of her hidden shoulder. We see it from just above the elbow, with a little of the teal sleeve. It reaches up and out to the left in one smooth, loose curve, with a soft elbow and a relaxed wrist. There is a wide empty space between this arm and the hand on the knob.
+3. HER GYM CLOTHES in that right hand: the yellow T-shirt and the blue-green leggings, held in a messy bunch by the fingertips, soft and creased, swinging out to the left.
+4. HER LEGS: one hip and one bent leg in starry marigold pyjama bottoms kick out from behind the lower left edge of the door, balancing on the toes of a fluffy pink slipper. Her other slipper shows in the gap under the door.
 
-SMALL REAL DETAILS: her pyjama top has ridden up a little on one side and is creased at the waist, one pyjama leg is bunched above her slipper, one slipper heel is lifting off the rug, and the spotty sock on the knob swings a little.
+Everything must connect to one real person standing upright behind the door: the arm at shoulder height, the hand on the knob at waist height, the hip below it, the feet on the rug. Her size matches the door, and the door is taller than she is.
 
-THE ROOM: exactly as Image 1, seen closer: teal walls, window with the sunrise, curtains with coral spots, plant and books on the sill, wicker basket, wooden floor, and the end of the bed at the left edge. One soft warm light from the window side, natural shadows on the floor.
+Rich deep brown skin exactly as in the second picture, not orange and not light. Soft contact shadows where her fingers touch the door and her slippers touch the rug, and her shadow falls on the floor. No speed lines and no motion streaks.
 
-Camera: medium-wide, chest height, 35mm lens, slightly off-centre like a real film shot. Slight motion blur only on the trailing clothes.
-
-Characters: Bisi, with the same body, skin tone and pyjamas as the attached pictures: a soft, strong, curvy build and rich deep brown skin, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock, one spotty sock and fluffy pink slippers. Her whole head is hidden behind the wardrobe door. Do not show her face, hair, headwrap or a reflection.
+Characters: Bisi, almost completely hidden behind the wardrobe door. Rich deep brown skin exactly like the attached Bisi picture, soft rounded arms, teal sleep T-shirt sleeve, marigold pyjama bottoms with tiny white stars, odd socks and fluffy pink slippers.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
