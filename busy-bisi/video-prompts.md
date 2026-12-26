@@ -77,9 +77,9 @@ Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Locked medium-wide side view, 35mm, very slight push-in.
-Scene: @Image1 is the first frame. She flings the striped T-shirt away to the left and it sails out of frame. Her hand dives back behind the door and comes out with another piece, then another: a cardigan, a school shirt, a sequin dress, jeans, each one thrown in time with the music, faster and faster. Her other hand never leaves the knob and the door keeps hiding her face, wobbling with every throw. The clothes pile up and start to whirl in the air, until they fly across the lens and fill the whole frame.
-Keep: The wardrobe door covers her whole head for the entire clip and her face is never seen. One hand stays on the knob. She has exactly two arms, with natural hands. The wardrobe, pyjamas and room stay exactly as in the reference images. One continuous shot, no text, no extra characters.
+Camera: Locked medium-wide view, 35mm, very slight push-in.
+Scene: @Image1 is the first frame. Her left hand flings the white shirt away to the left and it sails out of frame. Her left hand dives back behind the door and comes out with another piece, then another: a cardigan, a school shirt, a sequin dress, jeans, each one thrown in time with the music, faster and faster. Her right hand never leaves the brass knob and the door keeps hiding her face, trembling a little with every throw. The clothes start to whirl in the air, until they fly across the lens and fill the whole frame.
+Keep: The wardrobe door stays at the same angle and covers her whole head for the entire clip, so her face and the inside of the wardrobe are never seen. Her right hand stays on the knob. Only her left hand throws. She has exactly two arms, with natural hands. The wardrobe, pyjamas and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.
 ```
 
 Note: The first throw is the start of the video, so the picture only shows her about to do it. Cut to 2D while the clothes cover the lens. That is where we see her face again, already dressed.

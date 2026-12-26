@@ -81,8 +81,8 @@
 ### 2C · Behind the door: clothes start flying (0:19, 4s)
 
 - **Characters:** Bisi
-- **Setting:** The wardrobe
-- **Action:** She flings the striped T-shirt away to the left and it sails out of frame. Her hand dives back behind the door and comes out with another piece, then another: a cardigan, a school shirt, a sequin dress, jeans, each one thrown in time with the music, faster and faster. Her other hand never leaves the knob and the door keeps hiding her face, wobbling with every throw. The clothes pile up and start to whirl in the air, until they fly across the lens and fill the whole frame.
+- **Setting:** Bisi's bedroom, 6:45am
+- **Action:** Her left hand flings the white shirt away to the left and it sails out of frame. Her left hand dives back behind the door and comes out with another piece, then another: a cardigan, a school shirt, a sequin dress, jeans, each one thrown in time with the music, faster and faster. Her right hand never leaves the brass knob and the door keeps hiding her face, trembling a little with every throw. The clothes start to whirl in the air, until they fly across the lens and fill the whole frame.
 - **Sound:** Song kicks back in, a fabric whoosh on every beat, hangers rattling
 - **Note:** The first throw is the start of the video, so the picture only shows her about to do it. Cut to 2D while the clothes cover the lens. That is where we see her face again, already dressed.
 
