@@ -1,4 +1,4 @@
-"""python3 build.py -> script.md, image-prompts.md, video-prompts.md, script.pdf, index.html"""
+"""python3 build.py -> script.md, image-prompts.md, video-prompts.md, script.pdf, Busy-Bisi-Film-Book.pdf, index.html"""
 import json, html, subprocess, pathlib
 import film as f
 H = pathlib.Path(__file__).parent
@@ -86,3 +86,27 @@ h2{color:#0c6f66;font-size:17pt;margin:22px 0 4px;border-bottom:3px solid #f2b93
 tmp = pathlib.Path("/tmp/claude-0/s/522348570174/scratchpad/print.html")
 tmp.write_text(f"<!DOCTYPE html><meta charset=utf-8><style>{css}</style>" + "".join(b))
 subprocess.run(["node", "-e", f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();await p.goto('file://{tmp}');await p.pdf({{path:'{H}/script.pdf',printBackground:true,preferCSSPageSize:true}});await b.close()}})()"], check=True)
+
+# Full book PDF: everything on the page, prompts printed in full
+pr = lambda label, t: f"<div class=p><b>{label}</b><pre>{e(t)}</pre></div>"
+k = [f"<header><h1>Busy Bisi film book</h1><p>{e(f.TITLE)}</p><p>6 minutes · 9 scenes · {len(shots)} shots · every image and video prompt</p></header>"]
+toc = [("check","Check first"),("steps","How to make it"),("cast","Characters"),("sets","Settings")] + [(f"s{s['n']}", f"Scene {s['n']}: {s['title']}") for s in f.SCENES] + [("voice","Voice lines"),("upload","Upload")]
+k.append("<div class=toc>" + "".join(f"<a href='#{i}'>{e(t)}</a>" for i, t in toc) + "</div>")
+k.append("<h2 id=check>Check first</h2>" + "".join(f"<article><h3>{e(a)}</h3><p>{e(x)}</p></article>" for a, x in f.DECISIONS))
+k.append("<article><h3>The fast cut: she shouts at 0:04</h3>" + "".join(f"<p><b>{e(a)}</b> {e(x)}</p>" for a, x in f.FASTCUT) + "</article>")
+k.append("<h2 id=steps>How to make it</h2><ol>" + "".join(f"<li><b>{e(a)}.</b> {e(x)}</li>" for a, x in f.STEPS) + "</ol>")
+k.append("<h2 id=cast class=n>Characters</h2>" + "".join(f"<article><h3><b>{c['id']}</b> {e(c['name'])}</h3><p class=m>Attach: {e(c['attach'])}</p>{pr('Image prompt', c['p'])}</article>" for c in D["sheets"]))
+k.append("<h2 id=sets class=n>Settings</h2>" + "".join(f"<article><h3><b>{c['id']}</b> {e(c['name'])}</h3><p class=m>Used in scenes {c['scenes']}. {e(c['use'])}</p>{pr('Image prompt', c['p'])}</article>" for c in D["sets"]))
+for s in f.SCENES:
+    k.append(f"<h2 id=s{s['n']} class=n>Scene {s['n']}: {e(s['title'])}<small>{clock(s['start'])} to {clock(s['end'])}</small></h2><p class=w>{e(s['why'])}</p>")
+    for h in s["shots"]:
+        rows = [("Characters", names(h)), ("Setting", loc(h)["name"]), ("Attach", refs(h)), ("Workout", f"{h['rnd']}, {h['reps'].lower()}" if h.get("rnd") else ""), ("On screen", h["screen"]), ("Sound", h["sound"]), ("Note", h.get("note", ""))]
+        k.append(f"<section class=shot><article><h3><b>{h['id']}</b> {e(h['t'])}<small>{clock(h['start'])} · {h['d']}s</small></h3><p>{e(h['act'])}</p>"
+          + "".join(f"<blockquote><b>{e(w)}</b> {e(l)}</blockquote>" for w, l in h["voice"])
+          + "".join(f"<p class=m><b>{a}:</b> {e(x)}</p>" for a, x in rows if x) + "</article>" + pr("Image prompt", f.img_prompt(h)) + pr("Video prompt", f.vid_prompt(h)) + "</section>")
+k.append("<h2 id=voice class=n>Voice lines</h2>" + "".join(f"<h3>{e(w)}</h3>" + "".join(f"<p><b>{i}</b> {e(l)}</p>" for i, l in ls) for w, ls in voices.items()))
+k.append("<h2 id=upload class=n>Upload</h2><h3>Thumbnail</h3><p class=m>Attach: C1, C3, C4</p>" + pr("Image prompt", f.THUMB) + "<h3>YouTube description</h3>" + pr("Description", desc))
+css2 = css + """.n{break-before:page;margin-top:0}h3{break-after:avoid;margin-top:12px}.toc{columns:2;margin:0 0 10px}.toc a{display:block;color:#0c6f66;font-weight:600;padding:3px 0}.shot{break-inside:avoid;border-top:1px solid #d9dce6;margin-bottom:16px}article{margin-bottom:8px}.p{break-inside:avoid;background:#e8f5f2;border-radius:8px;padding:9px 13px;margin:7px 0}.p>b{color:#0c6f66;font-size:9.5pt}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:9pt/1.45 Inter,sans-serif;margin:3px 0 0}li{margin-bottom:7px}"""
+tmp.write_text(f"<!DOCTYPE html><html lang=en><meta charset=utf-8><title>Busy Bisi film book</title><style>{css2}</style>" + "".join(k))
+foot = "<div style='font:8px sans-serif;width:100%;text-align:center;color:#555'><span class=pageNumber></span></div>"
+subprocess.run(["node", "-e", f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();await p.goto('file://{tmp}');await p.pdf({{path:'{H}/Busy-Bisi-Film-Book.pdf',printBackground:true,preferCSSPageSize:true,outline:true,tagged:true,displayHeaderFooter:true,headerTemplate:'<i></i>',footerTemplate:{json.dumps(foot)}}});await b.close()}})()"], check=True)
