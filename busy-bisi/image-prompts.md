@@ -217,9 +217,9 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1A
 
 ```
-Wide shot of the bedroom, seen straight on from the foot of the bed. Giant puffy letters made of soft white cloud foam float in the air in front of Bisi, between her and the camera, as if the sky has come into her room. They are bright white, thick, rounded and fluffy like whipped clouds, with soft pale-blue shadows in the folds, little wisps of mist drifting off the edges and a touch of gold where the sunbeam catches them. The letters fill the upper two thirds of the frame in three stacked, centred lines that read exactly: "I DON'T EVEN" / "HAVE TIME" / "TO WORK OUT". Every letter is complete, evenly spaced and easy to read against the teal wall. Below the bottom line, in the centre, Bisi sits up in bed behind the words, small under them, her face and shoulders clearly visible, looking up at them with tired, fed-up eyes and her mouth slightly open. Camera: wide, front-on and symmetrical, 24mm lens, eye level with the bed, the letters and Bisi both in focus.
+Close shot from directly in front of Bisi, who is sitting up in bed facing the camera. Big, puffy, pure white letters made of soft cloud foam, like thick sky clouds mixed with shaving foam, float in the air between her and the camera, right in front of her chest and chin. They are stacked in three centred lines that read exactly: "I DON'T EVEN" / "HAVE TIME" / "TO WORK OUT". The letters are chunky, rounded and fluffy, with soft pale blue shadows in their folds and little wisps of foam drifting off the edges, and every letter is complete and easy to read. They fill the lower two thirds of the frame. Above them, in the top third, Bisi's face peeks over the words, close and large: tired puffy eyes looking down at the letters, eyebrows raised, deeply unimpressed. A tiny blob of white foam sits on the tip of her nose. The bedroom behind her is dark, blue and softly blurred so the white letters stand out brightly. One warm gold sunbeam glows along the edges of the foam. Camera: close shot, straight on at her eye level, 40mm lens, the letters and her eyes both sharp.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt slipping off one shoulder, with the marigold duvet bunched in her lap; her coral headwrap has slipped sideways and collapsed messily over her forehead, and both eyes are visible.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral headwrap has slipped sideways and collapsed messily over her forehead, and both eyes are visible.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
@@ -231,7 +231,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1B
 
 ```
-Dynamic medium shot from slightly below. Bisi kneels up on the bed, outraged, one arm swinging in a huge open-handed swipe straight through a wall of giant white cloud-foam letters. The letters are just starting to crack into chunks. Gold sunlight breaks through the gap she is making.
+Close, dynamic shot from directly in front. Bisi bursts forward through a wall of big white cloud foam letters, one open hand smashing straight through the middle towards the camera. The letters are exploding into fluffy white puffs and flying blobs of foam, no longer readable. Her outraged face fills the gap she has made, eyes wide open and fully awake for the first time, a streak of foam on her cheek. Gold sunlight bursts through the hole behind her.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock and one spotty sock, no shoes; her coral headwrap droops to one side.
 
@@ -245,7 +245,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2
 
 ```
-Heroic low-angle shot of Bisi standing on top of her bed like a superhero on a mountain, duvet slipping off like a cape, one fist up. White cloud-foam chunks still hang in the air around her. The curtains blow open behind her and sunrise floods the room gold.
+Heroic low-angle shot of Bisi standing on top of her bed like a superhero on a mountain, duvet slipping off like a cape, one fist up. Fluffy white puffs of cloud foam still hang in the air around her. The curtains blow open behind her and sunrise floods the room gold.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock and one spotty sock, no shoes; her coral headwrap sits half up, with a hopeful wobble.
 

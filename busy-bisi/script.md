@@ -41,19 +41,19 @@
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** @Image2 is the last frame. As the camera flies back, puffs of white cloud foam rush in from both sides in front of Bisi and squash together into three lines of giant letters, one line after another, each landing with a soft bounce. By the end the words match @Image2 exactly, spelled the same and not moving except for a little drifting mist. Bisi, behind them, says her line and stares up at the words.
+- **Action:** She groans her line. As she speaks, the white cloud foam letters puff up in front of her one line after another, each line bouncing softly into place like whipped cream. She leans back a little in surprise. When the last line lands she reads it, and her eyes slowly narrow.
 - **Bisi:** "I don't even have time to work out!"
-- **On screen:** I DON'T EVEN HAVE TIME TO WORK OUT (giant white cloud-foam letters, inside the picture)
-- **Sound:** Fast whoosh as the camera flies back, three soft foam thuds, then silence
-- **Note:** Make this with first and last frame. @Image1 is a screenshot of the final moment of clip 1A, and @Image2 is this picture. If the letters go wobbly, use the still picture in CapCut with a fast zoom out and a small bounce.
+- **On screen:** I DON'T EVEN HAVE TIME TO WORK OUT (white cloud foam letters, inside the picture)
+- **Sound:** Three soft airy puffs, one for each line, then silence
+- **Note:** Generate 5 seconds and keep the best 3. If the letters go wobbly, hold the still picture and add three quick puffs in CapCut.
 
 ### 1C · "WHO?!" (0:11, 2s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** She winds up, then smashes her hand through the foam letters. They burst into bouncing white cloud chunks and puffs of mist that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face fills the gap and she shouts one word: "Who?!"
+- **Action:** She swings her open hand and smashes through the white foam words. They burst into soft clouds and blobs that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face pushes through the gap and she shouts one word: "Who?!"
 - **Bisi:** "WHO?!"
-- **Sound:** Whoosh, big foam POP, soft pattering bits
+- **Sound:** Whoosh, big soft foam POOF, tiny pattering blobs
 - **Note:** This is the trailer moment. Make five or six takes and pick the funniest face.
 
 ## Scene 2: Oya, Mama, Move! (0:13 to 0:30)

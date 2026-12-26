@@ -22,13 +22,13 @@ Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Starts very close on her face, then flies straight backwards to a wide front view of the bed in under a second, 24mm, and stops dead.
-Scene: @Image1 is the first frame. @Image2 is the last frame. As the camera flies back, puffs of white cloud foam rush in from both sides in front of Bisi and squash together into three lines of giant letters, one line after another, each landing with a soft bounce. By the end the words match @Image2 exactly, spelled the same and not moving except for a little drifting mist. Bisi, behind them, says her line and stares up at the words.
+Camera: Quick smooth move round to directly in front of her, ending in a locked close shot, 40mm.
+Scene: @Image1 is the first frame. She groans her line. As she speaks, the white cloud foam letters puff up in front of her one line after another, each line bouncing softly into place like whipped cream. She leans back a little in surprise. When the last line lands she reads it, and her eyes slowly narrow.
 Dialogue: Bisi says: "I don't even have time to work out!"
-Keep: Bisi's face, headwrap, pyjamas and the bedroom stay exactly as in both images. One continuous shot. The only words are the three foam lines shown in @Image2, with the same spelling. No other text or characters.
+Keep: Bisi's face, headwrap and T-shirt and the bedroom stay exactly as in the reference images. The letters keep the same spelling, order and shape and stay readable. One continuous shot, natural hands, no other text.
 ```
 
-Note: Make this with first and last frame. @Image1 is a screenshot of the final moment of clip 1A, and @Image2 is this picture. If the letters go wobbly, use the still picture in CapCut with a fast zoom out and a small bounce.
+Note: Generate 5 seconds and keep the best 3. If the letters go wobbly, hold the still picture and add three quick puffs in CapCut.
 
 ## 1C · "WHO?!" (2s in the edit)
 
@@ -36,8 +36,8 @@ Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Low medium shot, 24mm, fast push-in ending on her face.
-Scene: @Image1 is the first frame. She winds up, then smashes her hand through the foam letters. They burst into bouncing white cloud chunks and puffs of mist that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face fills the gap and she shouts one word: "Who?!"
+Camera: Close shot, straight on, 28mm, fast push-in ending on her face.
+Scene: @Image1 is the first frame. She swings her open hand and smashes through the white foam words. They burst into soft clouds and blobs that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face pushes through the gap and she shouts one word: "Who?!"
 Dialogue: Bisi says: "WHO?!"
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
