@@ -32,10 +32,10 @@
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** She is sitting up in bed, barely awake. The alarm pings behind her. Her heavy eyelids sink shut, her head droops forward, then she jerks awake again. She blinks slowly, one eye a moment later than the other, and her unfocused eyes gradually find the camera. Without looking she slaps a hand backwards onto the clock and the ringing stops. She rubs one eye with her knuckle, gives a long sigh and murmurs her line, eyes sliding towards the door on the word "sofa".
+- **Action:** The alarm pings behind her. Her back keeps lifting off the bed as she stretches both arms up, fingers opening and closing on the air as if pulling herself up on an invisible rope. She yawns hugely, wobbles, and flops forward into a slumped sitting position with her face right in front of the lens. Her arms drop. Her eyes open one after the other, unfocused and slightly crossed, then slowly find the camera. She slaps a hand backwards onto the clock and it stops. She sighs and murmurs her line, eyes sliding towards the door on the word "sofa".
 - **Bisi:** "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
 - **Sound:** Alarm: ping ping! ping ping! A groan, a hand slaps the clock, silence, one bird, a far-off sleepy "Bisiii..."
-- **Note:** The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her. She is already sitting up, which leads straight into 1B.
+- **Note:** The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her. She ends the shot sitting up, which leads straight into 1B.
 
 ### 1B · The words land (0:08, 2s)
 

@@ -8,13 +8,13 @@ Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Extreme close-up at eye level, 35mm very near her face, tiny handheld sway, almost still.
-Scene: @Image1 is the first frame. She is sitting up in bed, barely awake. The alarm pings behind her. Her heavy eyelids sink shut, her head droops forward, then she jerks awake again. She blinks slowly, one eye a moment later than the other, and her unfocused eyes gradually find the camera. Without looking she slaps a hand backwards onto the clock and the ringing stops. She rubs one eye with her knuckle, gives a long sigh and murmurs her line, eyes sliding towards the door on the word "sofa".
+Camera: Very close to her face, 28mm, drifting back slightly as she rises towards us, then settling into an extreme close-up.
+Scene: @Image1 is the first frame. The alarm pings behind her. Her back keeps lifting off the bed as she stretches both arms up, fingers opening and closing on the air as if pulling herself up on an invisible rope. She yawns hugely, wobbles, and flops forward into a slumped sitting position with her face right in front of the lens. Her arms drop. Her eyes open one after the other, unfocused and slightly crossed, then slowly find the camera. She slaps a hand backwards onto the clock and it stops. She sighs and murmurs her line, eyes sliding towards the door on the word "sofa".
 Dialogue: Bisi says: "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-Note: The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her. She is already sitting up, which leads straight into 1B.
+Note: The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her. She ends the shot sitting up, which leads straight into 1B.
 
 ## 1B · The words land (2s in the edit)
 
