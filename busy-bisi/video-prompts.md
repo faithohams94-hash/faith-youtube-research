@@ -25,7 +25,7 @@ Style: High-end 3D animated family feature film, expressive character animation 
 Camera: Starts very close on her face, then flies straight backwards to a wide front view of the bed in under a second, 24mm, and stops dead.
 Scene: @Image1 is the first frame. @Image2 is the last frame. As the camera flies back, puffs of white cloud foam rush in from both sides in front of Bisi and squash together into three lines of giant letters, one line after another, each landing with a soft bounce. By the end the words match @Image2 exactly, spelled the same and not moving except for a little drifting mist. Bisi, behind them, says her line and stares up at the words.
 Dialogue: Bisi says: "I don't even have time to work out!"
-Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+Keep: Bisi's face, headwrap, pyjamas and the bedroom stay exactly as in both images. One continuous shot. The only words are the three foam lines shown in @Image2, with the same spelling. No other text or characters.
 ```
 
 Note: Make this with first and last frame. @Image1 is a screenshot of the final moment of clip 1A, and @Image2 is this picture. If the letters go wobbly, use the still picture in CapCut with a fast zoom out and a small bounce.
