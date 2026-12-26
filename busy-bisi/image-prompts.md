@@ -226,14 +226,14 @@ Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 1C · "WHO?!"
+### 1C · The slap: "WHO?!"
 
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1B
 
 ```
-Close, dynamic shot from directly in front. Bisi bursts forward through a wall of big white cloud foam letters, one open hand smashing straight through the middle towards the camera. The letters are exploding into fluffy white puffs and flying blobs of foam, no longer readable. Her outraged face fills the gap she has made, eyes wide open and fully awake for the first time, a streak of foam on her cheek. Gold sunlight bursts through the hole behind her.
+Close shot from directly in front of Bisi, sitting up in bed, a split second before she slaps the words away. The same big, puffy white cloud foam letters float in front of her chest, still whole, in three centred lines that read exactly: "I DON'T EVEN" / "HAVE TIME" / "TO WORK OUT". Bisi has raised one arm high beside her head, elbow bent and pulled back, palm open and fingers spread, wound up like she is about to swat an annoying fly. Her open hand is large and clear in the upper right of the frame. Her shoulders are twisted with the wind-up and she leans forward over the letters. Her face is close and fully visible above the words: eyebrows crashed down, eyes suddenly wide awake and locked on the letters, nostrils flared, lips pressed tight, offended and very funny. The letters nearest her hand are already bending away and squashing together, as if they are scared of her, with little wisps of foam blowing off. The bedroom behind is soft, blue and blurred, and a warm gold sunbeam lights her raised hand. Camera: close shot, straight on at her eye level, 35mm lens, her face, her hand and the letters all sharp.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock and one spotty sock, no shoes; her coral headwrap droops to one side.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral headwrap has slipped sideways but is starting to lift, and both eyes are visible.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 

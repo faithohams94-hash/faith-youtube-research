@@ -22,27 +22,27 @@ Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Quick smooth move round to directly in front of her, ending in a locked close shot, 40mm.
-Scene: @Image1 is the first frame. She groans her line. As she speaks, the white cloud foam letters puff up in front of her one line after another, each line bouncing softly into place like whipped cream. She leans back a little in surprise. When the last line lands she reads it, and her eyes slowly narrow.
+Camera: Locked close shot from directly in front of her, 40mm, very slow push-in.
+Scene: @Image1 is the first frame. The white cloud foam letters have just puffed into place in front of her and are still bouncing softly, like whipped cream. She groans her line, leans back a little in surprise, then reads the words and her eyes slowly narrow.
 Dialogue: Bisi says: "I don't even have time to work out!"
 Keep: Bisi's face, headwrap and T-shirt and the bedroom stay exactly as in the reference images. The letters keep the same spelling, order and shape and stay readable. One continuous shot, natural hands, no other text.
 ```
 
 Note: Generate 5 seconds and keep the best 3. If the letters go wobbly, hold the still picture and add three quick puffs in CapCut.
 
-## 1C · "WHO?!" (2s in the edit)
+## 1C · The slap: "WHO?!" (2s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Close shot, straight on, 28mm, fast push-in ending on her face.
-Scene: @Image1 is the first frame. She swings her open hand and smashes through the white foam words. They burst into soft clouds and blobs that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face pushes through the gap and she shouts one word: "Who?!"
+Camera: Close shot, straight on, 35mm, held still for the wind-up, then a fast push-in to her face on the slap.
+Scene: @Image1 is the first frame. Her raised hand pulls back a tiny bit further and holds for one beat while the foam letters tremble. Then she slaps hard across the front of her, right to left, sweeping straight through all three lines. The white cloud letters burst into fluffy puffs and soft blobs that fly sideways and past the lens, with a flash of slow motion on the impact. Her hand follows through out of frame. The air clears, gold sunlight pours in, and her outraged face fills the gap with a streak of foam on her cheek. She shouts one word: "Who?!"
 Dialogue: Bisi says: "WHO?!"
-Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+Keep: Bisi's face, headwrap, T-shirt and the bedroom stay exactly as in the reference images. Her hand stays natural with five fingers. The foam letters break apart and never form new words. One continuous shot, no other text.
 ```
 
-Note: This is the trailer moment. Make five or six takes and pick the funniest face.
+Note: This is the trailer moment. Generate 5 seconds, make five or six takes, and cut to the best 2, starting just before the hand moves.
 
 ## 2A · The battle cry (4s in the edit)
 

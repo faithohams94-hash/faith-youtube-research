@@ -41,20 +41,20 @@
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** She groans her line. As she speaks, the white cloud foam letters puff up in front of her one line after another, each line bouncing softly into place like whipped cream. She leans back a little in surprise. When the last line lands she reads it, and her eyes slowly narrow.
+- **Action:** The white cloud foam letters have just puffed into place in front of her and are still bouncing softly, like whipped cream. She groans her line, leans back a little in surprise, then reads the words and her eyes slowly narrow.
 - **Bisi:** "I don't even have time to work out!"
 - **On screen:** I DON'T EVEN HAVE TIME TO WORK OUT (white cloud foam letters, inside the picture)
 - **Sound:** Three soft airy puffs, one for each line, then silence
 - **Note:** Generate 5 seconds and keep the best 3. If the letters go wobbly, hold the still picture and add three quick puffs in CapCut.
 
-### 1C · "WHO?!" (0:11, 2s)
+### 1C · The slap: "WHO?!" (0:11, 2s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** She swings her open hand and smashes through the white foam words. They burst into soft clouds and blobs that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face pushes through the gap and she shouts one word: "Who?!"
+- **Action:** Her raised hand pulls back a tiny bit further and holds for one beat while the foam letters tremble. Then she slaps hard across the front of her, right to left, sweeping straight through all three lines. The white cloud letters burst into fluffy puffs and soft blobs that fly sideways and past the lens, with a flash of slow motion on the impact. Her hand follows through out of frame. The air clears, gold sunlight pours in, and her outraged face fills the gap with a streak of foam on her cheek. She shouts one word: "Who?!"
 - **Bisi:** "WHO?!"
-- **Sound:** Whoosh, big soft foam POOF, tiny pattering blobs
-- **Note:** This is the trailer moment. Make five or six takes and pick the funniest face.
+- **Sound:** Quick whoosh, big soft foam POOF, tiny pattering blobs
+- **Note:** This is the trailer moment. Generate 5 seconds, make five or six takes, and cut to the best 2, starting just before the hand moves.
 
 ## Scene 2: Oya, Mama, Move! (0:13 to 0:30)
 
