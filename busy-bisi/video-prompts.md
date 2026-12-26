@@ -44,7 +44,7 @@ Keep: Bisi's face, headwrap, T-shirt and the bedroom stay exactly as in the refe
 
 Note: This is the trailer moment. Generate 5 seconds, make five or six takes, and cut to the best 2, starting just before the hand moves.
 
-## 2A · She turns to leave the bed: Oya, Mama, Move! (4s in the edit)
+## 2A · She turns to leave the bed: Oya, Mama, Move! (3s in the edit)
 
 Characters: Bisi
 
@@ -58,7 +58,20 @@ Keep: Bisi's face, pyjamas, headwrap and socks and the bedroom stay exactly as i
 
 Note: The joke is how serious she is, so no smile. Cut to 2B in the middle of the blur and it will feel like one move. We never need to see her walk to the wardrobe.
 
-## 2B · The wardrobe explodes (5s in the edit)
+## 2B · Her hand opens the wardrobe (3s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Extreme close shot at knob height, 60mm, still at first, then a slow push past the hand towards the clothes.
+Scene: @Image1 is the first frame. The hand grips the brass knob, tightens, and pulls the door wide open with one strong tug. The spotty sock swings. Golden light spills out across the fingers and dust floats up. The packed old clothes bulge forward, a sleeve flops out, and one old T-shirt slides off the shelf and falls. The hand lets go of the knob and plunges in among the clothes.
+Keep: Only one hand and forearm are ever visible, with five natural fingers. Her face and body never enter the picture. The wardrobe stays exactly as in the reference images. One continuous shot, no text.
+```
+
+Note: Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she starts throwing.
+
+## 2C · The wardrobe explodes (4s in the edit)
 
 Characters: Bisi
 
@@ -71,7 +84,7 @@ Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in t
 
 Note: Keep the same wardrobe from the bedroom picture: honey oak, carved sun, brass knobs, odd socks on the handles.
 
-## 2C · The spin change (4s in the edit)
+## 2D · The spin change (4s in the edit)
 
 Characters: Bisi
 
@@ -82,9 +95,9 @@ Scene: @Image1 is the first frame. The ring of clothes whirls around her like a 
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-Note: She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2B, so nobody is ever undressed on screen.
+Note: She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2C, so nobody is ever undressed on screen.
 
-## 2D · The Slipper Switch (4s in the edit)
+## 2E · The Slipper Switch (3s in the edit)
 
 Characters: Bisi
 

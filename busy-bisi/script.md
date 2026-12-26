@@ -2,7 +2,7 @@
 
 **I Have No Time to Exercise... So I Use the Kettle (Meet Busy Bisi)**
 
-6:00 · 16:9 · 9 scenes · 52 shots
+6:00 · 16:9 · 9 scenes · 53 shots
 
 ## Please check first
 
@@ -60,7 +60,7 @@
 
 *The excuse is gone, so the whole room wakes up with her. By the end she is dressed and in her trainers.*
 
-### 2A · She turns to leave the bed: Oya, Mama, Move! (0:13, 4s)
+### 2A · She turns to leave the bed: Oya, Mama, Move! (0:13, 3s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
@@ -70,7 +70,15 @@
 - **Sound:** Duvet whoosh, mattress creak, jingle hits on "Oya", sharp whip whoosh as the camera snaps right
 - **Note:** The joke is how serious she is, so no smile. Cut to 2B in the middle of the blur and it will feel like one move. We never need to see her walk to the wardrobe.
 
-### 2B · The wardrobe explodes (0:17, 5s)
+### 2B · Her hand opens the wardrobe (0:16, 3s)
+
+- **Characters:** Bisi
+- **Setting:** The wardrobe
+- **Action:** The hand grips the brass knob, tightens, and pulls the door wide open with one strong tug. The spotty sock swings. Golden light spills out across the fingers and dust floats up. The packed old clothes bulge forward, a sleeve flops out, and one old T-shirt slides off the shelf and falls. The hand lets go of the knob and plunges in among the clothes.
+- **Sound:** Song drops to just the drum, brass knob click, long old wooden creak, soft flump of fabric
+- **Note:** Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she starts throwing.
+
+### 2C · The wardrobe explodes (0:19, 4s)
 
 - **Characters:** Bisi
 - **Setting:** The wardrobe
@@ -78,15 +86,15 @@
 - **Sound:** Song keeps going, doors bang, fabric whooshes in rhythm
 - **Note:** Keep the same wardrobe from the bedroom picture: honey oak, carved sun, brass knobs, odd socks on the handles.
 
-### 2C · The spin change (0:22, 4s)
+### 2D · The spin change (0:23, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
 - **Action:** The ring of clothes whirls around her like a carousel and then drops away. She lands the spin in a proud hands-on-hips pose. She looks down, sees one striped sock and one spotty sock and shrugs happily. Then she notices she is still in her fluffy pink slippers, and gives us a look.
 - **Sound:** Spin whoosh, two sock snaps on the beat
-- **Note:** She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2B, so nobody is ever undressed on screen.
+- **Note:** She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2C, so nobody is ever undressed on screen.
 
-### 2D · The Slipper Switch (0:26, 4s)
+### 2E · The Slipper Switch (0:27, 3s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am

@@ -254,7 +254,21 @@ Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2B · The wardrobe explodes
+### 2B · Her hand opens the wardrobe
+
+Characters: Bisi. Attach: Start with L2 (The wardrobe), then L1 and C1, for her skin tone and hand
+
+```
+Extreme close shot of a hand opening an old wardrobe. Only the hand and part of the bare forearm are visible, reaching in from the left edge of the frame. The fingers are wrapped firmly around the round brass knob of the right-hand door of the honey-oak wardrobe, pulling it open. A spotty sock hangs from the knob and swings with the movement. The door is already halfway open, and through the wide gap we can clearly see the inside, crammed from top to bottom with old clothes: faded T-shirts, creased school shirts, stretched cardigans, worn jeans, a forgotten sequin party dress, tangled scarves and odd socks, squashed together on the rail and stuffed onto the shelves, bulging outwards as if they might fall. A sleeve is already flopping out through the gap. Warm golden light glows from deep inside, lighting the fingers and the brass, with tiny specks of dust floating in it. Worn wood grain and scratches are visible on the door. The rest of the room is dark, soft and blurred. Camera: extreme close shot at the height of the knob, 60mm lens, the hand and knob sharp in the foreground, the old clothes clear just behind.
+
+Characters: Only Bisi's hand and bare forearm are in the picture: a soft, strong woman's hand with deep brown skin, short neat natural nails and no jewellery, matching the skin tone in the attached Bisi picture. Do not show her face, hair, headwrap, body or reflection.
+
+Setting: use the attached setting picture (The wardrobe) for the room, layout, colours and light.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+```
+
+### 2C · The wardrobe explodes
 
 Characters: Bisi. Attach: Start with L2 (The wardrobe), then C2, L1
 
@@ -268,7 +282,7 @@ Setting: use the attached setting picture (The wardrobe) for the room, layout, c
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2C · The spin change
+### 2D · The spin change
 
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C1
 
@@ -282,7 +296,7 @@ Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2D · The Slipper Switch
+### 2E · The Slipper Switch
 
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C1
 

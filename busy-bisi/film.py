@@ -126,14 +126,22 @@ SCENES = [
    note="This is the trailer moment. Generate 5 seconds, make five or six takes, and cut to the best 2, starting just before the hand moves."),
  ]),
  dict(n=2, title="Oya, Mama, Move!", why="The excuse is gone, so the whole room wakes up with her. By the end she is dressed and in her trainers.", shots=[
-  dict(d=4, t="She turns to leave the bed: Oya, Mama, Move!", cast="B", fit="pj", wrap=3, loc="L1", refs="C2 and your finished frame 1C",
+  dict(d=3, t="She turns to leave the bed: Oya, Mama, Move!", cast="B", fit="pj", wrap=3, loc="L1", refs="C2 and your finished frame 1C",
    voice=[("Bisi","Oya, Mama, Move!")], screen="OYA, MAMA, MOVE!", sound="Duvet whoosh, mattress creak, jingle hits on \"Oya\", sharp whip whoosh as the camera snaps right",
    keep="Bisi's face, pyjamas, headwrap and socks and the bedroom stay exactly as in the reference images. Natural hands and feet. Her face stays serious. One continuous shot, no text, no extra characters.",
    img="Medium close shot of Bisi in the middle of turning to get out of bed, caught at the exact moment before she stands up. She is still sitting on the edge of the mattress. Her body is twisting quickly towards the right side of the frame: her head and shoulders have already turned, and her hips and legs are following. Her legs are swinging over the side of the bed, one striped-sock foot just about to touch the floor, the spotty-sock foot still coming off the mattress. One hand pushes down hard on the mattress to lift herself, and the other is throwing the marigold duvet off behind her. She leans forward, weight already shifting onto her front foot, about to rise. Her face is turned three-quarters to the right, large and clear: completely serious and focused, eyebrows low, eyes locked on something off to the right, jaw set, mouth firmly closed, like someone with urgent business. She is not smiling. Her fluffy pink slippers wait on the floor right beneath her feet. The last white puffs of cloud foam drift in the air behind her. Strong gold sunrise light comes from the right and catches her face; the rest of the room is soft blue. Camera: at her eye level beside the bed, 35mm lens, Bisi on the left half of the frame from her head to her feet, with clear space on the right where she is looking, her face sharp, slight motion blur on the duvet and her swinging legs.",
    cam="Eye level beside the bed, 35mm, still for a beat, then one violent whip pan to the right",
    act="She finishes the turn fast: duvet flying off, both feet landing in her slippers, hand pushing off the mattress. She looks hard to the right, completely serious, and growls her line like an order. The moment she starts to rise off the bed, the camera whips hard to the right ahead of her, the whole room smearing into fast horizontal blur, and stops dead on the honey-oak wardrobe.",
    note="The joke is how serious she is, so no smile. Cut to 2B in the middle of the blur and it will feel like one move. We never need to see her walk to the wardrobe."),
-  dict(d=5, t="The wardrobe explodes", cast="B", fit="pjslip", wrap=3, loc="L2", refs="C2, L1",
+  dict(d=3, t="Her hand opens the wardrobe", cast="B", fit="pjslip", wrap=3, loc="L2", refs="L1 and C1, for her skin tone and hand",
+   who="Only Bisi's hand and bare forearm are in the picture: a soft, strong woman's hand with deep brown skin, short neat natural nails and no jewellery, matching the skin tone in the attached Bisi picture. Do not show her face, hair, headwrap, body or reflection.",
+   keep="Only one hand and forearm are ever visible, with five natural fingers. Her face and body never enter the picture. The wardrobe stays exactly as in the reference images. One continuous shot, no text.",
+   voice=[], screen="", sound="Song drops to just the drum, brass knob click, long old wooden creak, soft flump of fabric",
+   img="Extreme close shot of a hand opening an old wardrobe. Only the hand and part of the bare forearm are visible, reaching in from the left edge of the frame. The fingers are wrapped firmly around the round brass knob of the right-hand door of the honey-oak wardrobe, pulling it open. A spotty sock hangs from the knob and swings with the movement. The door is already halfway open, and through the wide gap we can clearly see the inside, crammed from top to bottom with old clothes: faded T-shirts, creased school shirts, stretched cardigans, worn jeans, a forgotten sequin party dress, tangled scarves and odd socks, squashed together on the rail and stuffed onto the shelves, bulging outwards as if they might fall. A sleeve is already flopping out through the gap. Warm golden light glows from deep inside, lighting the fingers and the brass, with tiny specks of dust floating in it. Worn wood grain and scratches are visible on the door. The rest of the room is dark, soft and blurred. Camera: extreme close shot at the height of the knob, 60mm lens, the hand and knob sharp in the foreground, the old clothes clear just behind.",
+   cam="Extreme close shot at knob height, 60mm, still at first, then a slow push past the hand towards the clothes",
+   act="The hand grips the brass knob, tightens, and pulls the door wide open with one strong tug. The spotty sock swings. Golden light spills out across the fingers and dust floats up. The packed old clothes bulge forward, a sleeve flops out, and one old T-shirt slides off the shelf and falls. The hand lets go of the knob and plunges in among the clothes.",
+   note="Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she starts throwing."),
+  dict(d=4, t="The wardrobe explodes", cast="B", fit="pjslip", wrap=3, loc="L2", refs="C2, L1",
    voice=[], screen="", sound="Song keeps going, doors bang, fabric whooshes in rhythm",
    img="Full shot of the open, overflowing honey-oak wardrobe exactly as in the attached setting picture. Bisi stands in front of it in her pyjamas and fluffy pink slippers, seen from behind at a slight angle, both arms deep in the clothes. A scarf, a school shirt and a sequin dress are already flying over her shoulders towards us, frozen in the golden light.",
    cam="Slightly low full shot, 28mm, slow push-in",
@@ -144,8 +152,8 @@ SCENES = [
    img="Full-length shot of Bisi mid-spin on the round coral rug, fully dressed in her exercise clothes. A swirl of colourful clothes and gold sparkles spirals around her. Her arms are out and one foot is lifted, showing a spotty sock and a fluffy pink slipper.",
    cam="Full shot, 35mm, half-circle orbit around her",
    act="The ring of clothes whirls around her like a carousel and then drops away. She lands the spin in a proud hands-on-hips pose. She looks down, sees one striped sock and one spotty sock and shrugs happily. Then she notices she is still in her fluffy pink slippers, and gives us a look.",
-   note="She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2B, so nobody is ever undressed on screen."),
-  dict(d=4, t="The Slipper Switch", keep="Only the shoes transform. The bedroom, clothes and socks stay exactly as in the reference images. One continuous shot, natural feet, no text.", cast="B", fit="gymslip", wrap=3, loc="L1", refs="C1",
+   note="She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2C, so nobody is ever undressed on screen."),
+  dict(d=3, t="The Slipper Switch", keep="Only the shoes transform. The bedroom, clothes and socks stay exactly as in the reference images. One continuous shot, natural feet, no text.", cast="B", fit="gymslip", wrap=3, loc="L1", refs="C1",
    voice=[], screen="", sound="Foot stamp, sparkle whoosh, two trainer squeaks",
    img="Very low close-up at floor level in the bedroom. Bisi's two feet in fluffy pink slippers, one striped sock and one spotty sock, one foot raised to stamp on the round coral rug. Thrown clothes lie all around. Gold sparkles are beginning to gather around the raised slipper.",
    cam="Floor-level close-up, 35mm, locked",
@@ -422,6 +430,7 @@ def img_prompt(h):
     who = []
     for c in h["cast"]:
         l = CHARS[c]["lock"]
+        if c == "B" and h.get("who"): who.append(h["who"]); continue
         if c == "B": l += ", " + h.get("look", f"wearing {OUTFIT[h['fit']]}; {WRAP[h['wrap']]}")
         who.append(l + ".")
     loc = next(l for l in SETTINGS if l["id"] == h["loc"])
