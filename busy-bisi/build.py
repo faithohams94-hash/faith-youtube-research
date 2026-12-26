@@ -5,6 +5,7 @@ H = pathlib.Path(__file__).parent
 clock = lambda t: f"{t//60}:{t%60:02d}"
 shots = [(s, h) for s in f.SCENES for h in s["shots"]]
 names = lambda h: ", ".join(f.CHARS[c]["name"] for c in h["cast"])
+for l in f.SETTINGS: l["scenes"] = ", ".join(str(s["n"]) for s in f.SCENES if any(h["loc"] == l["id"] for h in s["shots"]))
 loc = lambda h: next(l for l in f.SETTINGS if l["id"] == h["loc"])
 refs = lambda h: "Start with " + h["loc"] + " (" + loc(h)["name"] + "), then " + h["refs"]
 

@@ -71,13 +71,26 @@ Characters: Bisi
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Full shot, 35mm, half-circle orbit around her.
-Scene: @Image1 is the first frame. The ring of clothes whirls around her like a carousel and then drops away. She lands the spin with a stamp and a hands-on-hips pose. She looks down, sees one striped sock and one spotty sock, shrugs happily and looks back at us.
+Scene: @Image1 is the first frame. The ring of clothes whirls around her like a carousel and then drops away. She lands the spin in a proud hands-on-hips pose. She looks down, sees one striped sock and one spotty sock and shrugs happily. Then she notices she is still in her fluffy pink slippers, and gives us a look.
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
 Note: She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2B, so nobody is ever undressed on screen.
 
-## 2D · Bisi + Kettle (6s in the edit)
+## 2D · The Slipper Switch (4s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Floor-level close-up, 35mm, locked.
+Scene: @Image1 is the first frame. The foot stamps down on the rug. A ring of gold sparkles bursts outward and lifts the clothes on the floor. The pink slippers spin like tops and become white trainers with coral laces. She bounces twice on her toes, ready to go.
+Keep: Only the shoes transform. The bedroom, clothes and socks stay exactly as in the reference images. One continuous shot, natural feet, no text.
+```
+
+Note: Best as a first-and-last-frame clip. The end frame is the same bedroom shot with trainers on.
+
+## 3A · Bisi + Kettle (6s in the edit)
 
 Characters: Bisi, Mr Kettle
 
@@ -91,56 +104,32 @@ Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in t
 
 Note: Add the + and = signs and the words in CapCut so they stay sharp.
 
-## 3A · Stamp! (4s in the edit)
+## 3B · The backdrop becomes the kitchen (4s in the edit)
 
-Characters: Bisi
+Characters: Bisi, Mr Kettle
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Floor-level close-up, 35mm, locked.
-Scene: @Image1 is the first frame. The foot stamps down. A ring of gold sparkles bursts outward. The pink slippers spin like tops and become white trainers with coral laces, and as the ring spreads the bedroom rug turns into the terracotta kitchen floor.
-Keep: Only the shoes and the floor transform. Everything else stays as in the reference images. One continuous shot, natural feet, no text.
+Camera: Locked wide shot, 28mm, slow pull-back.
+Scene: @Image1 is the first frame. The coral backdrop folds open like a giant pop-up book. Behind it her real kitchen unfolds: cupboards, window, fridge. The sunburst becomes the sunrise in the window. Mr Kettle's pedestal turns into the kitchen counter under him, and Bisi hops down onto the kitchen floor.
+Keep: Bisi and Mr Kettle stay exactly as in the reference images while the set around them changes into the attached kitchen. One continuous shot, natural hands and feet, no text.
 ```
 
-Note: Best as a first-and-last-frame clip: end frame is the same shot with trainers on the kitchen floor.
+Note: Best as a first-and-last-frame clip. The end frame is your finished frame 3C, so the kitchen she lands in is the one she exercises in.
 
-## 3B · Hi, I'm Bisi (7s in the edit)
+## 3C · You as well! (7s in the edit)
 
 Characters: Bisi, Mr Kettle
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Wide to medium, 28mm, smooth dolly-in.
-Scene: @Image1 is the first frame. She opens her arms to the camera and introduces herself. On "referee" she blows an invisible whistle. On "lost shoes" she pulls a child's shoe out of a bread bin without looking, and is not surprised.
-Dialogue: Bisi says: "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
+Scene: @Image1 is the first frame. She points a thumb at Mr Kettle, then points right down the lens at us on "you as well" and beckons us up off our sofas. She reaches back, clicks his switch with one finger and bounces into position, ready to start.
+Dialogue: Bisi says: "I'm going to exercise with the kettle. And you as well! When he whistles, we're done."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 3C · The rule (7s in the edit)
-
-Characters: Bisi, Mr Kettle
-
-```
-Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Counter-height two-shot, 50mm, slow push-in.
-Scene: @Image1 is the first frame. Bisi tells us the rule like a secret. She clicks his switch with one finger. A small teal light glows in his belly window and the first tiny bubble rises. He clears his throat, very pleased.
-Dialogue: Bisi says: "Here's the rule. We move for as long as Mr Kettle takes to boil. When he whistles, we're done."
-Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
-```
-
-## 3D · Learn the kettle squat (8s in the edit)
-
-Characters: Bisi
-
-```
-Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Locked full-body three-quarter view, 40mm.
-Scene: @Image1 is the first frame. From the bottom of the squat she rises smoothly to standing, then lowers slowly once more. Heels stay down, knees track over toes, chest stays proud. She lightly touches the counter to show the easy option.
-Dialogue: Bisi says: "Today, the kettle squat. Feet hip-width. Bottom back, like there's a chair. Knees follow your toes. Need the counter? Hold it."
-Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
-```
-
-## 3E · Kettle Clock is ON (4s in the edit)
+## 3D · Kettle Clock is ON (4s in the edit)
 
 Characters: Mr Kettle
 
@@ -152,21 +141,33 @@ Dialogue: Mr Kettle says: "Kettle Clock is ON. Begin, madam."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4A · Round 1, squats 1 to 3 (10s in the edit)
+## 4A · Round 1: the first squat (8s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked full-body three-quarter view, 40mm.
+Scene: @Image1 is the first frame. She lowers slowly into one careful squat, showing each step: feet planted, hips back, knees in line with her toes, heels flat, chest proud. She pauses at the bottom, then pushes up to standing with a grin.
+Dialogue: Bisi says: "Round one! Feet hip-width. Bottom back, like there's a chair. Knees follow your toes. And up!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4B · Hi, I'm Bisi (9s in the edit)
 
 Characters: Bisi, Mr Kettle
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Locked wide shot, 28mm, whole body in frame.
-Scene: @Image1 is the first frame. She does three slow, even squats at about three seconds each. Heels flat, knees over toes, chest up. She stands fully tall each time. Mr Kettle nods on every rep.
-Dialogue: Bisi says: "Round one. Ten squats, with me. Down... and up. Lovely." Mr Kettle says: "One."
+Scene: @Image1 is the first frame. She does three slow, even squats at about three seconds each while introducing herself. Heels flat, knees over toes, chest up, standing fully tall each time. Mr Kettle nods on every rep.
+Dialogue: Bisi says: "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
 Note: This is your master squat clip. Get it perfect, because you can reuse it whenever a later take breaks.
 
-## 4B · Cold tea, odd socks (10s in the edit)
+## 4C · Cold tea, odd socks (9s in the edit)
 
 Characters: Bisi
 
@@ -178,7 +179,7 @@ Dialogue: Bisi says: "My socks never match. My tea is always cold. An hour at th
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4C · The deal (10s in the edit)
+## 4D · The deal (9s in the edit)
 
 Characters: Bisi
 
@@ -190,7 +191,7 @@ Dialogue: Bisi says: "So I made a deal with myself. If I can't find an hour, I'l
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4D · Tiptoes (8s in the edit)
+## 4E · Tiptoes (8s in the edit)
 
 Characters: Bisi
 
@@ -202,7 +203,7 @@ Dialogue: Bisi says: "Now hold the counter. Up on your tiptoes... and slowly dow
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4E · Spirit in Lagos (7s in the edit)
+## 4F · Spirit in Lagos (7s in the edit)
 
 Characters: Bisi
 
@@ -214,7 +215,7 @@ Dialogue: Bisi says: "Ooh. My body is here, but my spirit has gone to Lagos."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4F · Round 2: Tobi arrives (8s in the edit)
+## 4G · Round 2: Tobi arrives (8s in the edit)
 
 Characters: Bisi, Tobi
 
@@ -226,7 +227,7 @@ Dialogue: Tobi says: "Me too! Me too!" Bisi says: "Round two! And look who's joi
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4G · Small power station (8s in the edit)
+## 4H · Small power station (8s in the edit)
 
 Characters: Bisi, Tobi
 
@@ -238,7 +239,7 @@ Dialogue: Bisi says: "He has the energy of a small power station." Tobi says: "M
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4H · Ada is not impressed (7s in the edit)
+## 4I · Ada is not impressed (7s in the edit)
 
 Characters: Bisi, Ada
 
@@ -250,7 +251,7 @@ Dialogue: Bisi says: "That's Ada. Eleven. She thinks I'm embarrassing." Ada says
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4I · Three shoes (7s in the edit)
+## 4J · Three shoes (7s in the edit)
 
 Characters: Bisi, Tobi
 
@@ -262,7 +263,7 @@ Dialogue: Bisi says: "Two children. Four shoes. On a good day, we can find three
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4J · Family tiptoes (8s in the edit)
+## 4K · Family tiptoes (8s in the edit)
 
 Characters: Bisi, Tobi
 
@@ -274,7 +275,7 @@ Dialogue: Bisi says: "Calf raises! Up... and down. Tobi, that's just jumping. Ca
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4K · Bubbling nicely (7s in the edit)
+## 4L · Bubbling nicely (7s in the edit)
 
 Characters: Mr Kettle
 
@@ -286,9 +287,9 @@ Dialogue: Mr Kettle says: "Bubbling nicely, madam. One more round."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-Note: Bisi's reps continue on the counter. If you want to see her, put clip 4D in a small round window in the corner.
+Note: Bisi's reps continue on the counter. If you want to see her, put clip 4E in a small round window in the corner.
 
-## 4L · Round 3: the sofa calls (8s in the edit)
+## 4M · Round 3: the sofa calls (8s in the edit)
 
 Characters: Bisi, Sofa Voice
 
@@ -300,7 +301,7 @@ Dialogue: Sofa Voice says: "Bisiii... that's enough now... come and sit..."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4M · Every tired parent has one (7s in the edit)
+## 4N · Every tired parent has one (7s in the edit)
 
 Characters: Bisi, Sofa Voice
 
@@ -312,7 +313,7 @@ Dialogue: Bisi says: "You see this one? This is Sofa Voice. Every tired parent h
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4N · Yes, I am tired (8s in the edit)
+## 4O · Yes, I am tired (8s in the edit)
 
 Characters: Bisi, Sofa Voice
 
@@ -326,7 +327,7 @@ Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in t
 
 Note: This is the heart of the film. No jokes on this shot. Let Mary say it like she means it.
 
-## 4O · Not today, Sofa (7s in the edit)
+## 4P · Not today, Sofa (7s in the edit)
 
 Characters: Bisi, Sofa Voice
 
@@ -338,7 +339,7 @@ Dialogue: Bisi says: "Ah ahn. Not today, Sofa. Not today!"
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4P · Everybody up (8s in the edit)
+## 4Q · Everybody up (8s in the edit)
 
 Characters: Bisi, Tobi, Ada
 
@@ -350,7 +351,7 @@ Dialogue: Bisi says: "Last ten! Everybody up! Keep going, keep going..."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4Q · The whistle (7s in the edit)
+## 4R · The whistle (7s in the edit)
 
 Characters: Bisi, Mr Kettle
 
@@ -611,7 +612,7 @@ Keep: Bisi's face, outfit and headwrap stay exactly as in the reference images w
 
 Note: Attach Mary's song clip as the audio reference if your model accepts one, or match the beat in the edit.
 
-## 9F · Bisi's solo (6s in the edit)
+## 9F · Bisi's solo (8s in the edit)
 
 Characters: Bisi, Mr Kettle
 
@@ -622,7 +623,7 @@ Scene: @Image1 is the first frame. She dances with total freedom, headwrap bounc
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 9G · The whole house (6s in the edit)
+## 9G · The whole house (8s in the edit)
 
 Characters: Bisi, Tobi, Ada, Sofa Voice
 
@@ -635,7 +636,7 @@ Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in t
 
 Note: Four characters is hard for AI video. Keep the camera calm, or build it from two clips.
 
-## 9H · Fade (6s in the edit)
+## 9H · Fade (8s in the edit)
 
 Characters: Bisi
 

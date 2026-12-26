@@ -8,7 +8,7 @@
 
 - **"Oya, Mama, Move!" by 4 seconds** The wake-up story needs room, so in the main cut she shouts it at 0:12, four seconds after the foam words land. If the note meant four seconds from the start, use the fast cut below. It is made from the same clips.
 - **Does Bisi look right?** These prompts were written without seeing the saved Bisi picture. They tell the tool to match it, but her clothes, skin tone and age here are a reading of the script. Compare them with the picture before making C1.
-- **Ten calf raises, not fifteen** Three full rounds have to fit in 2:15, so each round is 10 squats and 10 calf raises. The original had 15 calf raises over two rounds.
+- **Ten calf raises, not fifteen** Three full rounds have to fit in 2:20, so each round is 10 squats and 10 calf raises. The original had 15 calf raises over two rounds.
 
 ### Fast cut
 
@@ -47,9 +47,9 @@
 - **Sound:** Whoosh, big foam POP, soft pattering bits
 - **Note:** This is the trailer moment. Make five or six takes and pick the funniest face.
 
-## Scene 2: Oya, Mama, Move! (0:12 to 0:32)
+## Scene 2: Oya, Mama, Move! (0:12 to 0:30)
 
-*The excuse is gone, so the whole room wakes up with her.*
+*The excuse is gone, so the whole room wakes up with her. By the end she is dressed and in her trainers.*
 
 ### 2A · The battle cry (0:12, 4s)
 
@@ -71,11 +71,23 @@
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** The ring of clothes whirls around her like a carousel and then drops away. She lands the spin with a stamp and a hands-on-hips pose. She looks down, sees one striped sock and one spotty sock, shrugs happily and looks back at us.
+- **Action:** The ring of clothes whirls around her like a carousel and then drops away. She lands the spin in a proud hands-on-hips pose. She looks down, sees one striped sock and one spotty sock and shrugs happily. Then she notices she is still in her fluffy pink slippers, and gives us a look.
 - **Sound:** Spin whoosh, two sock snaps on the beat
 - **Note:** She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2B, so nobody is ever undressed on screen.
 
-### 2D · Bisi + Kettle (0:26, 6s)
+### 2D · The Slipper Switch (0:26, 4s)
+
+- **Characters:** Bisi
+- **Setting:** Bisi's bedroom, 6:45am
+- **Action:** The foot stamps down on the rug. A ring of gold sparkles bursts outward and lifts the clothes on the floor. The pink slippers spin like tops and become white trainers with coral laces. She bounces twice on her toes, ready to go.
+- **Sound:** Foot stamp, sparkle whoosh, two trainer squeaks
+- **Note:** Best as a first-and-last-frame clip. The end frame is the same bedroom shot with trainers on.
+
+## Scene 3: Bisi + Kettle (0:30 to 0:51)
+
+*She meets her kettle, the backdrop opens into her kitchen, and she invites us to join in.*
+
+### 3A · Bisi + Kettle (0:30, 6s)
 
 - **Characters:** Bisi, Mr Kettle
 - **Setting:** Title stage: Bisi + Kettle
@@ -86,46 +98,24 @@
 - **Sound:** Ding on the plus sign, ding on the equals, little cup clink
 - **Note:** Add the + and = signs and the words in CapCut so they stay sharp.
 
-## Scene 3: The Slipper Switch (0:32 to 1:02)
+### 3B · The backdrop becomes the kitchen (0:36, 4s)
 
-*One stamp takes us from the bedroom to the kitchen, and she tells us the rule of the game.*
+- **Characters:** Bisi, Mr Kettle
+- **Setting:** Title stage: Bisi + Kettle
+- **Action:** The coral backdrop folds open like a giant pop-up book. Behind it her real kitchen unfolds: cupboards, window, fridge. The sunburst becomes the sunrise in the window. Mr Kettle's pedestal turns into the kitchen counter under him, and Bisi hops down onto the kitchen floor.
+- **Sound:** Big paper-fold whoosh, birds, sunshine chord
+- **Note:** Best as a first-and-last-frame clip. The end frame is your finished frame 3C, so the kitchen she lands in is the one she exercises in.
 
-### 3A · Stamp! (0:32, 4s)
-
-- **Characters:** Bisi
-- **Setting:** Bisi's bedroom, 6:45am
-- **Action:** The foot stamps down. A ring of gold sparkles bursts outward. The pink slippers spin like tops and become white trainers with coral laces, and as the ring spreads the bedroom rug turns into the terracotta kitchen floor.
-- **Sound:** Foot stamp, sparkle whoosh
-- **Note:** Best as a first-and-last-frame clip: end frame is the same shot with trainers on the kitchen floor.
-
-### 3B · Hi, I'm Bisi (0:36, 7s)
+### 3C · You as well! (0:40, 7s)
 
 - **Characters:** Bisi, Mr Kettle
 - **Setting:** The kitchen, main view
-- **Action:** She opens her arms to the camera and introduces herself. On "referee" she blows an invisible whistle. On "lost shoes" she pulls a child's shoe out of a bread bin without looking, and is not surprised.
-- **Bisi:** "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
-- **On screen:** Bisi, working mum
-- **Sound:** Upbeat track settles underneath
+- **Action:** She points a thumb at Mr Kettle, then points right down the lens at us on "you as well" and beckons us up off our sofas. She reaches back, clicks his switch with one finger and bounces into position, ready to start.
+- **Bisi:** "I'm going to exercise with the kettle. And you as well! When he whistles, we're done."
+- **On screen:** Exercise with me!
+- **Sound:** Upbeat track kicks in, kettle switch click
 
-### 3C · The rule (0:43, 7s)
-
-- **Characters:** Bisi, Mr Kettle
-- **Setting:** Kitchen counter close-up
-- **Action:** Bisi tells us the rule like a secret. She clicks his switch with one finger. A small teal light glows in his belly window and the first tiny bubble rises. He clears his throat, very pleased.
-- **Bisi:** "Here's the rule. We move for as long as Mr Kettle takes to boil. When he whistles, we're done."
-- **On screen:** The workout = one boil
-- **Sound:** Kettle switch click
-
-### 3D · Learn the kettle squat (0:50, 8s)
-
-- **Characters:** Bisi
-- **Setting:** The kitchen, main view
-- **Action:** From the bottom of the squat she rises smoothly to standing, then lowers slowly once more. Heels stay down, knees track over toes, chest stays proud. She lightly touches the counter to show the easy option.
-- **Bisi:** "Today, the kettle squat. Feet hip-width. Bottom back, like there's a chair. Knees follow your toes. Need the counter? Hold it."
-- **On screen:** Feet hip-width · Bottom back · Knees follow toes
-- **Sound:** Soft tick for each tip
-
-### 3E · Kettle Clock is ON (0:58, 4s)
+### 3D · Kettle Clock is ON (0:47, 4s)
 
 - **Characters:** Mr Kettle
 - **Setting:** Kitchen counter close-up
@@ -134,45 +124,55 @@
 - **On screen:** KETTLE CLOCK: ON
 - **Sound:** Ding, low bubbling starts
 
-## Scene 4: The Kettle Clock workout (1:02 to 3:17)
+## Scene 4: The Kettle Clock workout (0:51 to 3:11)
 
 *Three real rounds people can follow. Round 1 is Bisi, Round 2 is the children, Round 3 is the fight with the sofa.*
 
-### 4A · Round 1, squats 1 to 3 (1:02, 10s)
+### 4A · Round 1: the first squat (0:51, 8s)
 
-- **Workout:** Round 1, squats 1–3
+- **Workout:** Round 1, squat 1
+- **Characters:** Bisi
+- **Setting:** The kitchen, main view
+- **Action:** She lowers slowly into one careful squat, showing each step: feet planted, hips back, knees in line with her toes, heels flat, chest proud. She pauses at the bottom, then pushes up to standing with a grin.
+- **Bisi:** "Round one! Feet hip-width. Bottom back, like there's a chair. Knees follow your toes. And up!"
+- **Mr Kettle:** "One."
+- **On screen:** ROUND 1 · Feet hip-width · Bottom back · Knees follow toes · counter 1
+- **Sound:** Beat starts, soft tick for each tip
+
+### 4B · Hi, I'm Bisi (0:59, 9s)
+
+- **Workout:** Round 1, squats 2–4
 - **Characters:** Bisi, Mr Kettle
 - **Setting:** The kitchen, main view
-- **Action:** She does three slow, even squats at about three seconds each. Heels flat, knees over toes, chest up. She stands fully tall each time. Mr Kettle nods on every rep.
-- **Bisi:** "Round one. Ten squats, with me. Down... and up. Lovely."
-- **Mr Kettle:** "One."
-- **On screen:** ROUND 1 · counter 1, 2, 3 · Tired? Half squats count.
+- **Action:** She does three slow, even squats at about three seconds each while introducing herself. Heels flat, knees over toes, chest up, standing fully tall each time. Mr Kettle nods on every rep.
+- **Bisi:** "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
+- **On screen:** Bisi, working mum · counter 2, 3, 4 · Tired? Half squats count.
 - **Sound:** Steady beat locked to the squats, quiet bubbling
 - **Note:** This is your master squat clip. Get it perfect, because you can reuse it whenever a later take breaks.
 
-### 4B · Cold tea, odd socks (1:12, 10s)
+### 4C · Cold tea, odd socks (1:08, 9s)
 
-- **Workout:** Round 1, squats 4–6
+- **Workout:** Round 1, squats 5–7
 - **Characters:** Bisi
 - **Setting:** The kitchen, main view
 - **Action:** She squats three times at an even pace while chatting to us. Each time she rises she looks at the cold tea with more disappointment.
 - **Bisi:** "My socks never match. My tea is always cold. An hour at the gym? I can't finish a cup of tea in an hour!"
 - **Mr Kettle:** "Five."
-- **On screen:** counter 4, 5, 6
+- **On screen:** counter 5, 6, 7
 - **Sound:** Beat, a sad little tea "plop"
 
-### 4C · The deal (1:22, 10s)
+### 4D · The deal (1:17, 9s)
 
-- **Workout:** Round 1, squats 7–10
+- **Workout:** Round 1, squats 8–10
 - **Characters:** Bisi
 - **Setting:** The kitchen, main view
 - **Action:** She keeps squatting to the beat and tells us her secret plan. On "steal" she glances left and right like a thief. On the last rep she pops up tall with both arms high.
 - **Bisi:** "So I made a deal with myself. If I can't find an hour, I'll steal minutes. And... ten!"
 - **Mr Kettle:** "Ten."
-- **On screen:** counter 7, 8, 9, 10 · Stolen minutes > no minutes
+- **On screen:** counter 8, 9, 10 · Stolen minutes > no minutes
 - **Sound:** Music lifts, ding on ten
 
-### 4D · Tiptoes (1:32, 8s)
+### 4E · Tiptoes (1:26, 8s)
 
 - **Workout:** Round 1, calf raises 1–5
 - **Characters:** Bisi
@@ -182,7 +182,7 @@
 - **On screen:** CALF RAISES · counter 1 to 5
 - **Sound:** Plucky strings going up and down
 
-### 4E · Spirit in Lagos (1:40, 7s)
+### 4F · Spirit in Lagos (1:34, 7s)
 
 - **Workout:** Round 1, calf raises 6–10
 - **Characters:** Bisi
@@ -192,7 +192,7 @@
 - **On screen:** counter 6 to 10
 - **Sound:** Wobbly violin, tiny ghostly highlife trumpet
 
-### 4F · Round 2: Tobi arrives (1:47, 8s)
+### 4G · Round 2: Tobi arrives (1:41, 8s)
 
 - **Workout:** Round 2, squats 1–3
 - **Characters:** Bisi, Tobi
@@ -203,7 +203,7 @@
 - **On screen:** ROUND 2 · counter 1, 2, 3 · Tobi, 3
 - **Sound:** Toddler giggle, bouncy bass joins in
 
-### 4G · Small power station (1:55, 8s)
+### 4H · Small power station (1:49, 8s)
 
 - **Workout:** Round 2, squats 4–6
 - **Characters:** Bisi, Tobi
@@ -215,7 +215,7 @@
 - **On screen:** counter 4, 5, 6
 - **Sound:** Electric fizz, giggle
 
-### 4H · Ada is not impressed (2:03, 7s)
+### 4I · Ada is not impressed (1:57, 7s)
 
 - **Workout:** Round 2, squats 7–8
 - **Characters:** Bisi, Ada
@@ -226,7 +226,7 @@
 - **On screen:** counter 7, 8 · Ada, 11
 - **Sound:** Record scratch on Ada's line, then the beat comes back
 
-### 4I · Three shoes (2:10, 7s)
+### 4J · Three shoes (2:04, 7s)
 
 - **Workout:** Round 2, squats 9–10
 - **Characters:** Bisi, Tobi
@@ -237,7 +237,7 @@
 - **On screen:** counter 9, 10
 - **Sound:** Tiny running feet, one shoe squeak
 
-### 4J · Family tiptoes (2:17, 8s)
+### 4K · Family tiptoes (2:11, 8s)
 
 - **Workout:** Round 2, calf raises 1–5
 - **Characters:** Bisi, Tobi
@@ -247,7 +247,7 @@
 - **On screen:** CALF RAISES · counter 1 to 5
 - **Sound:** Plucky strings, little thumps
 
-### 4K · Bubbling nicely (2:25, 7s)
+### 4L · Bubbling nicely (2:19, 7s)
 
 - **Workout:** Round 2, calf raises 6–10
 - **Characters:** Mr Kettle
@@ -256,9 +256,9 @@
 - **Mr Kettle:** "Bubbling nicely, madam. One more round."
 - **On screen:** counter 6 to 10
 - **Sound:** Bubbling much louder
-- **Note:** Bisi's reps continue on the counter. If you want to see her, put clip 4D in a small round window in the corner.
+- **Note:** Bisi's reps continue on the counter. If you want to see her, put clip 4E in a small round window in the corner.
 
-### 4L · Round 3: the sofa calls (2:32, 8s)
+### 4M · Round 3: the sofa calls (2:26, 8s)
 
 - **Workout:** Round 3, squats 1–3
 - **Characters:** Bisi, Sofa Voice
@@ -268,7 +268,7 @@
 - **On screen:** ROUND 3 · counter 1, 2, 3
 - **Sound:** Music goes underwater, sleepy sigh
 
-### 4M · Every tired parent has one (2:40, 7s)
+### 4N · Every tired parent has one (2:34, 7s)
 
 - **Workout:** Round 3, squats 4–5
 - **Characters:** Bisi, Sofa Voice
@@ -279,7 +279,7 @@
 - **On screen:** counter 4, 5 · Sofa Voice
 - **Sound:** Heavy cushion flump
 
-### 4N · Yes, I am tired (2:47, 8s)
+### 4O · Yes, I am tired (2:41, 8s)
 
 - **Workout:** Round 3, squats 6–8
 - **Characters:** Bisi, Sofa Voice
@@ -290,7 +290,7 @@
 - **Sound:** Music drops to one soft guitar
 - **Note:** This is the heart of the film. No jokes on this shot. Let Mary say it like she means it.
 
-### 4O · Not today, Sofa (2:55, 7s)
+### 4P · Not today, Sofa (2:49, 7s)
 
 - **Workout:** Round 3, squats 9–10
 - **Characters:** Bisi, Sofa Voice
@@ -301,7 +301,7 @@
 - **On screen:** NOT TODAY, SOFA · counter 9, 10
 - **Sound:** Towel crack, wind whoosh, full band returns
 
-### 4P · Everybody up (3:02, 8s)
+### 4Q · Everybody up (2:56, 8s)
 
 - **Workout:** Round 3, calf raises 1–7
 - **Characters:** Bisi, Tobi, Ada
@@ -311,7 +311,7 @@
 - **On screen:** CALF RAISES · counter 1 to 7
 - **Sound:** Claps on the beat, whistle building underneath
 
-### 4Q · The whistle (3:10, 7s)
+### 4R · The whistle (3:04, 7s)
 
 - **Workout:** Round 3, calf raises 8–10
 - **Characters:** Bisi, Mr Kettle
@@ -323,11 +323,11 @@
 - **Sound:** Full kettle whistle, crowd cheer
 - **Note:** Nobody touches or leans over Mr Kettle once he is hot, and no child is in this shot. Parents will notice.
 
-## Scene 5: Did your knees do this? (3:17 to 3:57)
+## Scene 5: Did your knees do this? (3:11 to 3:51)
 
 *The useful part people save and share.*
 
-### 5A · Quick check (3:17, 6s)
+### 5A · Quick check (3:11, 6s)
 
 - **Characters:** Bisi
 - **Setting:** The kitchen, main view
@@ -336,7 +336,7 @@
 - **On screen:** Did your knees do this?
 - **Sound:** Beat pauses, curious pizzicato
 
-### 5B · STOP (3:23, 8s)
+### 5B · STOP (3:17, 8s)
 
 - **Characters:** Bisi
 - **Setting:** Form studio, split in two
@@ -346,7 +346,7 @@
 - **Sound:** Buzzer, jelly wobble
 - **Note:** AI video likes to correct bad posture. If it does, animate from the still in short 4-second takes.
 
-### 5C · DO THIS (3:31, 10s)
+### 5C · DO THIS (3:25, 10s)
 
 - **Characters:** Bisi
 - **Setting:** Form studio, split in two
@@ -355,7 +355,7 @@
 - **On screen:** DO THIS, then ticks: Feet hip-width ✔ Bottom back ✔ Knees over toes ✔ Chest proud ✔
 - **Sound:** Happy ding, then one tick per tip
 
-### 5D · See this glow? (3:41, 9s)
+### 5D · See this glow? (3:35, 9s)
 
 - **Characters:** Bisi
 - **Setting:** Form studio, split in two
@@ -364,7 +364,7 @@
 - **On screen:** Thighs + bum = working
 - **Sound:** Warm hum that swells
 
-### 5E · Half squats count (3:50, 7s)
+### 5E · Half squats count (3:44, 7s)
 
 - **Characters:** Bisi
 - **Setting:** Form studio, split in two
@@ -373,11 +373,11 @@
 - **On screen:** Tired-day version: half squats
 - **Sound:** Gentle ding
 
-## Scene 6: Day 1, Week 1, Week 4 (3:57 to 4:42)
+## Scene 6: Day 1, Week 1, Week 4 (3:51 to 4:36)
 
 *The payoff. We watch small small add up.*
 
-### 6A · Story time (3:57, 6s)
+### 6A · Story time (3:51, 6s)
 
 - **Characters:** Bisi, Tobi
 - **Setting:** The kitchen, main view
@@ -386,7 +386,7 @@
 - **Sound:** Soft version of the track
 - **Note:** Put DAY 1, WEEK 1 and WEEK 4 on the calendar in CapCut, with a page-flip each time.
 
-### 6B · Day 1: baby giraffe (4:03, 9s)
+### 6B · Day 1: baby giraffe (3:57, 9s)
 
 - **Characters:** Bisi
 - **Setting:** Hallway and stairs
@@ -395,7 +395,7 @@
 - **On screen:** DAY 1: wobbly legs (normal!)
 - **Sound:** Page flip, rubbery bassoon steps
 
-### 6C · Week 1: it's just what I do (4:12, 10s)
+### 6C · Week 1: it's just what I do (4:06, 10s)
 
 - **Characters:** Bisi
 - **Setting:** Hallway and stairs
@@ -404,7 +404,7 @@
 - **On screen:** WEEK 1: easier, becoming a habit
 - **Sound:** Page flip, steady finger clicks
 
-### 6D · Week 4: the bus (4:22, 10s)
+### 6D · Week 4: the bus (4:16, 10s)
 
 - **Characters:** Bisi, Tobi
 - **Setting:** Street and bus stop
@@ -413,7 +413,7 @@
 - **On screen:** WEEK 4: stronger for everyday life
 - **Sound:** Page flip, full brass, bus bell
 
-### 6E · Small small (4:32, 10s)
+### 6E · Small small (4:26, 10s)
 
 - **Characters:** Bisi, Tobi
 - **Setting:** The kitchen, main view
@@ -422,11 +422,11 @@
 - **On screen:** Small small is still something.
 - **Sound:** Music almost stops, one warm chord
 
-## Scene 7: Bisi's Fruit Bowl (4:42 to 4:54)
+## Scene 7: Bisi's Fruit Bowl (4:36 to 4:48)
 
 *A quick, bright breath, and a segment that can return in every video.*
 
-### 7A · The bowl pops up (4:42, 4s)
+### 7A · The bowl pops up (4:36, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Kitchen counter close-up
@@ -435,7 +435,7 @@
 - **On screen:** BISI'S FRUIT BOWL
 - **Sound:** Ding
 
-### 7B · The banana (4:46, 8s)
+### 7B · The banana (4:40, 8s)
 
 - **Characters:** Bisi, Tobi
 - **Setting:** Kitchen counter close-up
@@ -445,11 +445,11 @@
 - **On screen:** The banana. Grab & go.
 - **Sound:** Tiny trophy fanfare, giggle
 
-## Scene 8: Bisi's Safety Note (4:54 to 5:10)
+## Scene 8: Bisi's Safety Note (4:48 to 5:04)
 
 *Short, clear and kind. People should trust her.*
 
-### 8A · Slap! (4:54, 4s)
+### 8A · Slap! (4:48, 4s)
 
 - **Characters:** Bisi
 - **Setting:** The kitchen, main view
@@ -457,7 +457,7 @@
 - **Bisi:** "Bisi's Safety Note."
 - **Sound:** Soft paper slap
 
-### 8B · Listen to your body (4:58, 6s)
+### 8B · Listen to your body (4:52, 6s)
 
 - **Characters:** Bisi
 - **Setting:** The kitchen, main view
@@ -466,7 +466,7 @@
 - **On screen:** On the note: Knees follow toes · Hold the counter · Pain = stop
 - **Sound:** Pencil scribble for each line
 
-### 8C · Check with your GP (5:04, 6s)
+### 8C · Check with your GP (4:58, 6s)
 
 - **Characters:** Bisi
 - **Setting:** The kitchen, main view
@@ -475,11 +475,11 @@
 - **On screen:** On the note: Health condition or recent baby? Check with your GP first.
 - **Sound:** Soft chord
 
-## Scene 9: Odd socks up, and the dance (5:10 to 6:00)
+## Scene 9: Odd socks up, and the dance (5:04 to 6:00)
 
 *She wins, we join her club, then the kitchen turns into a party.*
 
-### 9A · Stolen minutes, saved (5:10, 5s)
+### 9A · Stolen minutes, saved (5:04, 5s)
 
 - **Characters:** Bisi
 - **Setting:** The kitchen, main view
@@ -489,7 +489,7 @@
 - **Sound:** Sip, sparkle, crowd cheer
 - **Note:** Pays off the cold tea from Round 1.
 
-### 9B · I saw that squat (5:15, 6s)
+### 9B · I saw that squat (5:09, 6s)
 
 - **Characters:** Bisi, Ada
 - **Setting:** Kitchen doorway
@@ -498,7 +498,7 @@
 - **Bisi:** "I saw that squat, Ada!"
 - **Sound:** Music dips, cheeky "boing"
 
-### 9C · The Odd Socks Club (5:21, 9s)
+### 9C · The Odd Socks Club (5:15, 9s)
 
 - **Characters:** Bisi
 - **Setting:** The kitchen, main view
@@ -507,7 +507,7 @@
 - **On screen:** Welcome to the Odd Socks Club · Subscribe · What's YOUR kettle?
 - **Sound:** Track builds, subscribe click
 
-### 9D · Odd socks up! (5:30, 4s)
+### 9D · Odd socks up! (5:24, 4s)
 
 - **Characters:** Bisi
 - **Setting:** The kitchen, main view
@@ -516,7 +516,7 @@
 - **On screen:** ODD SOCKS UP!
 - **Sound:** Drum fill, half a beat of silence
 
-### 9E · The beat drops (5:34, 8s)
+### 9E · The beat drops (5:28, 8s)
 
 - **Characters:** Bisi
 - **Setting:** The Oya stage: kitchen after the beat drops
@@ -524,7 +524,7 @@
 - **Sound:** Mary's song, full volume, first chorus
 - **Note:** Attach Mary's song clip as the audio reference if your model accepts one, or match the beat in the edit.
 
-### 9F · Bisi's solo (5:42, 6s)
+### 9F · Bisi's solo (5:36, 8s)
 
 - **Characters:** Bisi, Mr Kettle
 - **Setting:** The Oya stage: kitchen after the beat drops
@@ -532,7 +532,7 @@
 - **On screen:** YouTube end screen can start here (right third is clear)
 - **Sound:** Song continues
 
-### 9G · The whole house (5:48, 6s)
+### 9G · The whole house (5:44, 8s)
 
 - **Characters:** Bisi, Tobi, Ada, Sofa Voice
 - **Setting:** The Oya stage: kitchen after the beat drops
@@ -540,7 +540,7 @@
 - **Sound:** Song continues, claps and cheers
 - **Note:** Four characters is hard for AI video. Keep the camera calm, or build it from two clips.
 
-### 9H · Fade (5:54, 6s)
+### 9H · Fade (5:52, 8s)
 
 - **Characters:** Bisi
 - **Setting:** The Oya stage: kitchen after the beat drops
@@ -556,25 +556,24 @@
 - [ ] 1A: "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
 - [ ] 1C: "WHO?!"
 - [ ] 2A: "Oya, Mama, Move!"
-- [ ] 2D: "Not a kettlebell... my KETTLE."
-- [ ] 3B: "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
-- [ ] 3C: "Here's the rule. We move for as long as Mr Kettle takes to boil. When he whistles, we're done."
-- [ ] 3D: "Today, the kettle squat. Feet hip-width. Bottom back, like there's a chair. Knees follow your toes. Need the counter? Hold it."
-- [ ] 4A: "Round one. Ten squats, with me. Down... and up. Lovely."
-- [ ] 4B: "My socks never match. My tea is always cold. An hour at the gym? I can't finish a cup of tea in an hour!"
-- [ ] 4C: "So I made a deal with myself. If I can't find an hour, I'll steal minutes. And... ten!"
-- [ ] 4D: "Now hold the counter. Up on your tiptoes... and slowly down. Ten of these."
-- [ ] 4E: "Ooh. My body is here, but my spirit has gone to Lagos."
-- [ ] 4F: "Round two! And look who's joining. This is Tobi. He's three."
-- [ ] 4G: "He has the energy of a small power station."
-- [ ] 4H: "That's Ada. Eleven. She thinks I'm embarrassing."
-- [ ] 4I: "Two children. Four shoes. On a good day, we can find three."
-- [ ] 4J: "Calf raises! Up... and down. Tobi, that's just jumping. Carry on."
-- [ ] 4M: "You see this one? This is Sofa Voice. Every tired parent has one."
-- [ ] 4N: "And yes, I am tired. But most days, moving a little gives me some energy back."
-- [ ] 4O: "Ah ahn. Not today, Sofa. Not today!"
-- [ ] 4P: "Last ten! Everybody up! Keep going, keep going..."
-- [ ] 4Q: "Three, two, one!"
+- [ ] 3A: "Not a kettlebell... my KETTLE."
+- [ ] 3C: "I'm going to exercise with the kettle. And you as well! When he whistles, we're done."
+- [ ] 4A: "Round one! Feet hip-width. Bottom back, like there's a chair. Knees follow your toes. And up!"
+- [ ] 4B: "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
+- [ ] 4C: "My socks never match. My tea is always cold. An hour at the gym? I can't finish a cup of tea in an hour!"
+- [ ] 4D: "So I made a deal with myself. If I can't find an hour, I'll steal minutes. And... ten!"
+- [ ] 4E: "Now hold the counter. Up on your tiptoes... and slowly down. Ten of these."
+- [ ] 4F: "Ooh. My body is here, but my spirit has gone to Lagos."
+- [ ] 4G: "Round two! And look who's joining. This is Tobi. He's three."
+- [ ] 4H: "He has the energy of a small power station."
+- [ ] 4I: "That's Ada. Eleven. She thinks I'm embarrassing."
+- [ ] 4J: "Two children. Four shoes. On a good day, we can find three."
+- [ ] 4K: "Calf raises! Up... and down. Tobi, that's just jumping. Carry on."
+- [ ] 4N: "You see this one? This is Sofa Voice. Every tired parent has one."
+- [ ] 4O: "And yes, I am tired. But most days, moving a little gives me some energy back."
+- [ ] 4P: "Ah ahn. Not today, Sofa. Not today!"
+- [ ] 4Q: "Last ten! Everybody up! Keep going, keep going..."
+- [ ] 4R: "Three, two, one!"
 - [ ] 5A: "Quick check. What were your knees doing just now? Let me show you my old mistake."
 - [ ] 5B: "This was me. Knees falling in, heels coming up, wobbling like jelly. Not good."
 - [ ] 5C: "This is better. Feet hip-width. Bottom back. Knees the same way as your toes. Chest proud."
@@ -597,32 +596,32 @@
 
 ### Mr Kettle
 
-- [ ] 2D: "Good morning, madam."
-- [ ] 3E: "Kettle Clock is ON. Begin, madam."
+- [ ] 3A: "Good morning, madam."
+- [ ] 3D: "Kettle Clock is ON. Begin, madam."
 - [ ] 4A: "One."
-- [ ] 4B: "Five."
-- [ ] 4C: "Ten."
-- [ ] 4G: "Five."
-- [ ] 4I: "Ten."
-- [ ] 4K: "Bubbling nicely, madam. One more round."
-- [ ] 4M: "Five."
-- [ ] 4O: "Ten!"
-- [ ] 4Q: "Time, madam. Well done."
+- [ ] 4C: "Five."
+- [ ] 4D: "Ten."
+- [ ] 4H: "Five."
+- [ ] 4J: "Ten."
+- [ ] 4L: "Bubbling nicely, madam. One more round."
+- [ ] 4N: "Five."
+- [ ] 4P: "Ten!"
+- [ ] 4R: "Time, madam. Well done."
 
 ### Tobi
 
-- [ ] 4F: "Me too! Me too!"
-- [ ] 4G: "Mummy! Again!"
+- [ ] 4G: "Me too! Me too!"
+- [ ] 4H: "Mummy! Again!"
 - [ ] 7B: "Nana! Nana!"
 
 ### Ada
 
-- [ ] 4H: "Because you are, Mum."
+- [ ] 4I: "Because you are, Mum."
 - [ ] 9B: "Mum. Please. Stop."
 
 ### Sofa Voice
 
-- [ ] 4L: "Bisiii... that's enough now... come and sit..."
+- [ ] 4M: "Bisiii... that's enough now... come and sit..."
 
 ## YouTube description
 
@@ -637,13 +636,13 @@ No diets. No guilt. Just stolen minutes.
 
 0:00 The foam wall
 0:12 Oya, Mama, Move!
-0:32 The Slipper Switch
-1:02 The Kettle Clock workout
-3:17 Did your knees do this?
-3:57 Day 1, Week 1, Week 4
-4:42 Bisi's Fruit Bowl
-4:54 Bisi's Safety Note
-5:10 Odd socks up, and the dance
+0:30 Bisi + Kettle
+0:51 The Kettle Clock workout
+3:11 Did your knees do this?
+3:51 Day 1, Week 1, Week 4
+4:36 Bisi's Fruit Bowl
+4:48 Bisi's Safety Note
+5:04 Odd socks up, and the dance
 
 This video is for general fitness information. If anything hurts, stop. If you have a health condition, an injury or have had a baby recently, check with your GP first.
 

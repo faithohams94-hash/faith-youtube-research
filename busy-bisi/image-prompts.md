@@ -108,7 +108,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### L3 · The kitchen, main view
 
-Used in scenes 3, 4, 6, 9. The home of the film. Make this one perfect first; L4, L5 and L10 are built from it.
+Used in scenes 3, 4, 5, 6, 8, 9. The home of the film. Make this one perfect first; L4, L5 and L10 are built from it.
 
 ```
 An empty family kitchen in a London terraced house, early morning. Teal shaker cupboards, warm wooden worktops, cream tiles, terracotta floor. A sturdy wooden counter runs across the back at hip height, with a large open area of floor in front of it where a person can exercise. On the counter, far right and well back from the edge, is an empty round marigold mat where a kettle belongs. A window over the sink on the left pours in golden sunrise light. A coral fridge covered in children's drawings stands on the right beside a doorway to a dim living room. A blank wall calendar hangs between window and fridge. School bags, lunchboxes and one lost shoe sit on the floor at the edges. Camera: wide, eye level, straight on, 28mm lens, floor visible so feet can always be seen. Mood: warm, busy, loved. No people or characters.
@@ -138,7 +138,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### L6 · Title stage: Bisi + Kettle
 
-Used in scenes 2. The Bisi + Kettle = Workout card.
+Used in scenes 3. The Bisi + Kettle = Workout card.
 
 ```
 An empty stylised studio stage for an animated title card. A seamless coral backdrop curves into a coral floor, with a big marigold sunburst rising behind the centre. Two round teal pedestals stand left and right with a clear gap between them, and open space on the far right third. Soft theatrical spotlights, a few floating sparkles, gentle floor reflections. Camera: straight on, symmetrical, 35mm lens. Mood: bold, playful, showbiz. No people or characters.
@@ -249,9 +249,9 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L2 (The wardrobe), then C2
 
 ```
-View from inside the packed wardrobe looking out through the opening doors. Bisi stands outside in gold light, both arms already deep in the clothes, grinning with total determination. Leggings, scarves, T-shirts and socks frame the shot on all sides.
+View from inside the packed wardrobe looking out through the opening doors. Bisi stands outside in gold light in her pyjamas and fluffy pink slippers, both arms already deep in the clothes, grinning with total determination. Leggings, scarves, T-shirts and socks frame the shot on all sides.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock and one spotty sock, no shoes; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock, one spotty sock and fluffy pink slippers; her coral headwrap sits half up, with a hopeful wobble.
 
 Setting: use the attached setting picture (The wardrobe) for the room, layout, colours and light.
 
@@ -272,26 +272,12 @@ Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2D · Bisi + Kettle
+### 2D · The Slipper Switch
 
-Characters: Bisi, Mr Kettle. Attach: Start with L6 (Title stage: Bisi + Kettle), then C1, C4
-
-```
-Symmetrical title-card shot. Bisi stands on the left round pedestal in a proud pose. Mr Kettle stands on the right pedestal, small but very dignified. An ordinary black iron kettlebell sits on the floor between them, being ignored. The space between and to the right of them is clear for graphics.
-
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and fluffy pink slippers; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
-
-Setting: use the attached setting picture (Title stage: Bisi + Kettle) for the room, layout, colours and light.
-
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
-```
-
-### 3A · Stamp!
-
-Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C1, L3
+Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C1
 
 ```
-Very low close-up at floor level. Bisi's two feet in fluffy pink slippers, one striped sock and one spotty sock, one foot raised to stamp on the round coral rug. Gold sparkles are beginning to gather around the raised slipper.
+Very low close-up at floor level in the bedroom. Bisi's two feet in fluffy pink slippers, one striped sock and one spotty sock, one foot raised to stamp on the round coral rug. Thrown clothes lie all around. Gold sparkles are beginning to gather around the raised slipper.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and fluffy pink slippers; her coral headwrap sits half up, with a hopeful wobble.
 
@@ -300,12 +286,40 @@ Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 3B · Hi, I'm Bisi
+### 3A · Bisi + Kettle
+
+Characters: Bisi, Mr Kettle. Attach: Start with L6 (Title stage: Bisi + Kettle), then C1, C4
+
+```
+Symmetrical title-card shot. Bisi stands on the left round pedestal in a proud pose. Mr Kettle stands on the right pedestal, small but very dignified. An ordinary black iron kettlebell sits on the floor between them, being ignored. The space between and to the right of them is clear for graphics.
+
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
+
+Setting: use the attached setting picture (Title stage: Bisi + Kettle) for the room, layout, colours and light.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+```
+
+### 3B · The backdrop becomes the kitchen
+
+Characters: Bisi, Mr Kettle. Attach: Start with L6 (Title stage: Bisi + Kettle), then C1, C4, L3
+
+```
+Bisi and Mr Kettle on their two teal pedestals in front of the coral backdrop and marigold sunburst. Bisi has just clicked her fingers. The coral backdrop is starting to split down the middle, and golden kitchen light pours through the gap.
+
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
+
+Setting: use the attached setting picture (Title stage: Bisi + Kettle) for the room, layout, colours and light.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+```
+
+### 3C · You as well!
 
 Characters: Bisi, Mr Kettle. Attach: Start with L3 (The kitchen, main view), then C1, C4
 
 ```
-Wide shot of the sunny kitchen. Bisi stands centre in her exercise clothes with both feet visible, arms open, welcoming us in. Mr Kettle sits on his marigold mat at the back right of the counter. Lunchboxes, school bags and a lost shoe are around the edges.
+Wide shot of the sunny kitchen. Bisi stands centre on the open floor in her exercise clothes with both feet visible, pointing straight at us with a big inviting grin. Mr Kettle sits on his marigold mat at the back right of the counter.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
@@ -314,35 +328,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 3C · The rule
-
-Characters: Bisi, Mr Kettle. Attach: Start with L4 (Kitchen counter close-up), then C1, C4
-
-```
-Close shot at counter height. Mr Kettle in the foreground on the right, looking important. Bisi leans her elbows on the counter on the left, face level with him, sharing a secret with the camera.
-
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
-
-Setting: use the attached setting picture (Kitchen counter close-up) for the room, layout, colours and light.
-
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
-```
-
-### 3D · Learn the kettle squat
-
-Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
-
-```
-Three-quarter full-body shot of Bisi at the bottom of a careful squat: feet hip-width, both heels flat, hips back, knees in line with her toes, chest lifted, arms forward for balance. The counter is within easy reach beside her. Both feet and knees are fully visible.
-
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
-
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
-
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
-```
-
-### 3E · Kettle Clock is ON
+### 3D · Kettle Clock is ON
 
 Characters: Mr Kettle. Attach: Start with L4 (Kitchen counter close-up), then C4
 
@@ -356,12 +342,26 @@ Setting: use the attached setting picture (Kitchen counter close-up) for the roo
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4A · Round 1, squats 1 to 3
+### 4A · Round 1: the first squat
+
+Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
+
+```
+Three-quarter full-body shot of Bisi standing tall on the kitchen floor, about to squat: feet hip-width, arms forward for balance, the counter within easy reach beside her. Both feet and knees are fully visible.
+
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
+
+Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+```
+
+### 4B · Hi, I'm Bisi
 
 Characters: Bisi, Mr Kettle. Attach: Start with L3 (The kitchen, main view), then C1, C4
 
 ```
-Wide full-body front view of Bisi standing ready on the kitchen floor, feet hip-width, facing us, smiling. Mr Kettle watches from the back right of the counter. Lots of floor visible.
+Wide full-body front view of Bisi standing on the kitchen floor, feet hip-width, facing us, smiling. Mr Kettle watches from the back right of the counter. Lots of floor visible.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
@@ -370,7 +370,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4B · Cold tea, odd socks
+### 4C · Cold tea, odd socks
 
 Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
 
@@ -384,7 +384,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4C · The deal
+### 4D · The deal
 
 Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
 
@@ -398,7 +398,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4D · Tiptoes
+### 4E · Tiptoes
 
 Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
 
@@ -412,7 +412,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4E · Spirit in Lagos
+### 4F · Spirit in Lagos
 
 Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
 
@@ -426,7 +426,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4F · Round 2: Tobi arrives
+### 4G · Round 2: Tobi arrives
 
 Characters: Bisi, Tobi. Attach: Start with L3 (The kitchen, main view), then C1, C6
 
@@ -440,7 +440,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4G · Small power station
+### 4H · Small power station
 
 Characters: Bisi, Tobi. Attach: Start with L3 (The kitchen, main view), then C1, C6
 
@@ -454,7 +454,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4H · Ada is not impressed
+### 4I · Ada is not impressed
 
 Characters: Bisi, Ada. Attach: Start with L5 (Kitchen doorway), then C1, C7
 
@@ -468,7 +468,7 @@ Setting: use the attached setting picture (Kitchen doorway) for the room, layout
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4I · Three shoes
+### 4J · Three shoes
 
 Characters: Bisi, Tobi. Attach: Start with L5 (Kitchen doorway), then C1, C6
 
@@ -482,7 +482,7 @@ Setting: use the attached setting picture (Kitchen doorway) for the room, layout
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4J · Family tiptoes
+### 4K · Family tiptoes
 
 Characters: Bisi, Tobi. Attach: Start with L3 (The kitchen, main view), then C1, C6
 
@@ -496,7 +496,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4K · Bubbling nicely
+### 4L · Bubbling nicely
 
 Characters: Mr Kettle. Attach: Start with L4 (Kitchen counter close-up), then C4
 
@@ -510,7 +510,7 @@ Setting: use the attached setting picture (Kitchen counter close-up) for the roo
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4L · Round 3: the sofa calls
+### 4M · Round 3: the sofa calls
 
 Characters: Bisi, Sofa Voice. Attach: Start with L5 (Kitchen doorway), then C1, C5
 
@@ -524,7 +524,7 @@ Setting: use the attached setting picture (Kitchen doorway) for the room, layout
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4M · Every tired parent has one
+### 4N · Every tired parent has one
 
 Characters: Bisi, Sofa Voice. Attach: Start with L3 (The kitchen, main view), then C1, C5
 
@@ -538,7 +538,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4N · Yes, I am tired
+### 4O · Yes, I am tired
 
 Characters: Bisi, Sofa Voice. Attach: Start with L3 (The kitchen, main view), then C1, C5
 
@@ -552,7 +552,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4O · Not today, Sofa
+### 4P · Not today, Sofa
 
 Characters: Bisi, Sofa Voice. Attach: Start with L3 (The kitchen, main view), then C1, C5
 
@@ -566,7 +566,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4P · Everybody up
+### 4Q · Everybody up
 
 Characters: Bisi, Tobi, Ada. Attach: Start with L3 (The kitchen, main view), then C1, C6, C7
 
@@ -580,7 +580,7 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4Q · The whistle
+### 4R · The whistle
 
 Characters: Bisi, Mr Kettle. Attach: Start with L4 (Kitchen counter close-up), then C1, C4
 
