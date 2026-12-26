@@ -34,8 +34,6 @@ CHARS = {
    lock="Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail"),
  "A": dict(name="Ada", ref="C7 Ada", role="Eleven. Flat, unimpressed, secretly loves this.",
    lock="Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand"),
- "W": dict(name="Kemi and Kola", ref="C8 The twins", role="Seven-year-old twins. No lines. Pure chaos in the background.",
-   lock="Kemi and Kola, seven-year-old British-Nigerian twins, a girl with two afro puffs and a boy with a flat-top, both in crumpled white polo shirts and navy school bottoms, each wearing only one shoe"),
 }
 
 SETTINGS = [
@@ -52,7 +50,7 @@ SETTINGS = [
   use="Mr Kettle's stage and the Fruit Bowl. Attach L3 so it matches.",
   p="Using the attached kitchen exactly, a close view along the warm wooden kitchen worktop. An empty round marigold mat sits centre frame like a tiny stage, lit by a golden sunbeam from the left. Behind it, cream tiles and hanging mugs fall softly out of focus. A teal mug with the hand-painted words MAMA FUEL stands to the left. Camera: counter height, 50mm lens, very shallow focus. Mood: a small theatre before the star walks on."),
  dict(id="L5", name="Kitchen doorway", scenes="4, 9",
-  use="Where Ada leans, the twins run past and Sofa Voice creeps in. Attach L3.",
+  use="Where Ada leans, Tobi runs past and Sofa Voice creeps in. Attach L3.",
   p="Using the attached kitchen exactly, the view from the kitchen counter towards the open doorway. The kitchen side is warm and golden, with the coral fridge on the right. Through the doorway is a dim blue-grey living room with a huge soft grey sofa sagging invitingly, cushions dented, blanket half on the floor. The line between gold light and grey light falls exactly at the door frame. Camera: medium wide, 35mm lens. Mood: cosy temptation."),
  dict(id="L6", name="Title stage: Bisi + Kettle", scenes="2",
   use="The Bisi + Kettle = Workout card.",
@@ -86,10 +84,8 @@ SHEETS = [
   p="Character sheet of "+CHARS["T"]["lock"]+". He clearly belongs to the family of the woman in the attached sheet. Plain warm-white background. Front, side and back views, then four poses: arms up shouting, wobbly toddler squat with his bottom out, giggling on the floor, reaching up with grabby hands. Barefoot, chubby, full of energy."),
  dict(id="C7", name="Ada", attach="C1, for family likeness",
   p="Character sheet of "+CHARS["A"]["lock"]+". She clearly belongs to the family of the woman in the attached sheet. Plain warm-white background. Front, side and back views, then four expressions: giant eye-roll, flat stare over her phone, caught in the act, trying not to smile."),
- dict(id="C8", name="The twins, Kemi and Kola", attach="C1, for family likeness",
-  p="Character sheet of "+CHARS["W"]["lock"]+". They clearly belong to the family of the woman in the attached sheet. Plain warm-white background. Front and side views of each child, then two action poses together: running with one shoe each held high, and fast asleep in a heap."),
- dict(id="C9", name="Family height line-up", attach="C1, C4, C5, C6, C7, C8",
-  p="Line-up of every attached character standing together on one ground line against a plain warm-white background, for scale. Left to right: Ada, Bisi, Kemi, Kola, Tobi, then Mr Kettle on a hip-high wooden stool and Sofa Voice floating at Bisi's shoulder height. Ada reaches Bisi's chin, the twins reach Bisi's ribs, Tobi reaches Bisi's hip. Keep every character exactly as in their own sheet. Even soft light."),
+ dict(id="C8", name="Family height line-up", attach="C1, C4, C5, C6, C7",
+  p="Line-up of every attached character standing together on one ground line against a plain warm-white background, for scale. Left to right: Ada, Bisi, Tobi, then Mr Kettle on a hip-high wooden stool and Sofa Voice floating at Bisi's shoulder height. Ada reaches Bisi's chin, Tobi reaches Bisi's hip. Keep every character exactly as in their own sheet. Even soft light."),
 ]
 
 # Shots: id, seconds, title, cast, outfit, headwrap level, setting, extra refs, voice, screen text, sound, start frame, camera, action, note
@@ -145,7 +141,7 @@ SCENES = [
    act="The foot stamps down. A ring of gold sparkles bursts outward. The pink slippers spin like tops and become white trainers with coral laces, and as the ring spreads the bedroom rug turns into the terracotta kitchen floor.",
    note="Best as a first-and-last-frame clip: end frame is the same shot with trainers on the kitchen floor."),
   dict(d=7, t="Hi, I'm Bisi", cast="BK", fit="gym", wrap=3, loc="L3", refs="C1, C4",
-   voice=[("Bisi","Hi, I'm Bisi! Working mum of four. Full-time job, part-time referee, and full-time finder of lost shoes.")], screen="Bisi, working mum", sound="Upbeat track settles underneath",
+   voice=[("Bisi","Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes.")], screen="Bisi, working mum", sound="Upbeat track settles underneath",
    img="Wide shot of the sunny kitchen. Bisi stands centre in her exercise clothes with both feet visible, arms open, welcoming us in. Mr Kettle sits on his marigold mat at the back right of the counter. Lunchboxes, school bags and a lost shoe are around the edges.",
    cam="Wide to medium, 28mm, smooth dolly-in",
    act="She opens her arms to the camera and introduces herself. On \"referee\" she blows an invisible whistle. On \"lost shoes\" she pulls a child's shoe out of a bread bin without looking, and is not surprised."),
@@ -208,11 +204,11 @@ SCENES = [
    img="Ada leans in the kitchen doorway in the foreground right, looking at her phone, one eyebrow raised. Behind her, softly out of focus, Bisi is squatting cheerfully in golden light.",
    cam="Medium shot on Ada, 50mm, focus pulls from Ada to Bisi and back",
    act="Without looking up from her phone Ada delivers her line. Behind her Bisi sinks out of view in a squat and rises again, beaming. Ada rolls her eyes with her whole head."),
-  dict(d=7, t="And the twins", cast="BW", fit="gym", wrap=3, loc="L5", refs="C1, C8", rnd="Round 2", reps="Squats 9–10", four=True,
-   voice=[("Bisi","And the twins, Kemi and Kola. We don't ask where the other shoes are."),("Mr Kettle","Ten.")], screen="counter 9, 10 · Kemi and Kola, 7", sound="Two pairs of running feet, one shoe squeak",
-   img="Bisi squats in the kitchen facing us, perfectly calm, with the open doorway behind her. The twins are running in from the left behind her, blurred with speed, each wearing one shoe and holding a lunchbox high.",
+  dict(d=7, t="Three shoes", cast="BT", fit="gym", wrap=3, loc="L5", refs="C1, C6", rnd="Round 2", reps="Squats 9–10",
+   voice=[("Bisi","Two children. Four shoes. On a good day, we can find three."),("Mr Kettle","Ten.")], screen="counter 9, 10", sound="Tiny running feet, one shoe squeak",
+   img="Bisi squats in the kitchen facing us, perfectly calm, with the open doorway behind her. Tobi is running in from the left behind her, blurred with speed, waving one small school shoe high above his head like treasure.",
    cam="Locked medium wide, 35mm",
-   act="The twins sprint behind Bisi from left to right. She lowers into her squat exactly as a flying school jumper passes over her head, then stands up as if nothing happened."),
+   act="Tobi sprints behind Bisi from left to right, waving the shoe. She lowers into her squat, calmly picks up a second small shoe from the floor, looks at it, looks at us, and stands up with a shrug. The two shoes do not match."),
   dict(d=8, t="Family tiptoes", cast="BT", fit="gym", wrap=4, loc="L3", refs="C1, C6", rnd="Round 2", reps="Calf raises 1–5",
    voice=[("Bisi","Calf raises! Up... and down. Tobi, that's just jumping. Carry on.")], screen="CALF RAISES · counter 1 to 5", sound="Plucky strings, little thumps",
    img="Side view of Bisi holding the counter on tiptoes, tall and strong. Beside her on open floor, Tobi is mid-jump with both feet off the ground, cheeks puffed with effort.",
@@ -246,11 +242,11 @@ SCENES = [
    img="Action shot. Bisi rises out of a squat, spinning a striped tea towel over her head like a champion. Sofa Voice is bending sideways in the wind it makes, eyes wide.",
    cam="Low angle, 24mm, fast half-circle orbit",
    act="She cracks the tea towel once. The gust folds Sofa Voice in half and blows it tumbling back through the doorway, sulking. Colour floods back into the kitchen and her headwrap springs up."),
-  dict(d=8, t="Everybody up", cast="BTW", fit="gym", wrap=4, loc="L3", refs="C1, C6, C8", rnd="Round 3", reps="Calf raises 1–7", four=True,
+  dict(d=8, t="Everybody up", cast="BTA", fit="gym", wrap=4, loc="L3", refs="C1, C6, C7", rnd="Round 3", reps="Calf raises 1–7",
    voice=[("Bisi","Last ten! Everybody up! Keep going, keep going...")], screen="CALF RAISES · counter 1 to 7", sound="Claps on the beat, whistle building underneath",
-   img="Wide full-body shot. Bisi holds the counter on her tiptoes in the centre. Kemi and Kola are on tiptoes on her left and Tobi on her right, all on the floor with clear space, all concentrating very hard.",
+   img="Wide full-body shot. Bisi holds the counter on her tiptoes in the centre. Tobi is on tiptoes on her right with clear floor around him, concentrating very hard. Ada leans by the doorway on the left, eyes on her phone, and her heels are secretly lifted too.",
    cam="Wide shot, 28mm, slow push-in",
-   act="They all rise and lower on their toes together. The twins are slightly out of time, Tobi stretches his arms up to be taller, and Bisi glows with pride."),
+   act="Bisi and Tobi rise and lower on their toes together, Tobi stretching his arms up to be taller. By the doorway Ada never looks up from her phone, but her heels are going up and down in time. Bisi notices and hides a smile."),
   dict(d=7, t="The whistle", cast="BK", fit="gym", wrap=4, loc="L4", refs="C1, C4", rnd="Round 3", reps="Calf raises 8–10",
    voice=[("Bisi","Three, two, one!"),("Mr Kettle","Time, madam. Well done.")], screen="counter 8, 9, 10 · DONE!", sound="Full kettle whistle, crowd cheer",
    img="Mr Kettle close in the foreground, belly window completely full of glowing bubbles, straining with joy, steam starting to shoot straight up. Behind him, a safe distance back, Bisi is on her tiptoes counting down.",
@@ -376,12 +372,12 @@ SCENES = [
    img="Medium full shot of Bisi dancing in the left half of the frame, eyes closed, singing along, one arm high. Mr Kettle sits far behind on the counter puffing steam like a stage machine. The right third is clear and softly lit.",
    cam="Medium full, 35mm, slow arc to the left",
    act="She dances with total freedom, headwrap bouncing on every beat, spins once and points to the sky. Mr Kettle bobs and puffs in time."),
-  dict(d=6, t="The whole house", cast="BTAWS", fit="gym", wrap=5, loc="L10", refs="C1, C9", four=True,
+  dict(d=6, t="The whole house", cast="BTAS", fit="gym", wrap=5, loc="L10", refs="C1, C8",
    voice=[], screen="", sound="Song continues, claps and cheers",
-   img="Wide shot of the family dancing together in the left two thirds of the stage. Bisi is in the middle, Tobi stomps like a dinosaur at the front, the twins jump, and Ada dances at the edge pretending not to. Sofa Voice floats above them wearing one odd sock, swaying shyly. The right third is clear.",
+   img="Wide shot of the family dancing together in the left two thirds of the stage. Bisi is in the middle, Tobi stomps like a dinosaur at the front, and Ada dances at the edge pretending not to. Sofa Voice floats above them wearing one odd sock, swaying shyly. The right third is clear.",
    cam="Wide, 24mm, gentle push-in",
    act="Everyone moves to the same beat with their own style. Ada gives up pretending and dances properly. Sofa Voice does a tiny shy wiggle.",
-   note="Six characters is hard for AI video. Keep the camera calm, or build it from two clips."),
+   note="Four characters is hard for AI video. Keep the camera calm, or build it from two clips."),
   dict(d=6, t="Fade", cast="B", fit="gym", wrap=5, loc="L10", refs="C1",
    voice=[], screen="OYA, MAMA, MOVE! then fade to black", sound="Song fades, last sound is one soft kettle click",
    img="View from outside the house through the glowing kitchen window at sunrise. Bisi is a small happy dancing silhouette inside, coral and gold light spilling on a quiet garden with odd socks on the washing line.",
@@ -424,7 +420,6 @@ THUMB = ("YouTube thumbnail, 16:9. Teal background with a soft marigold glow in 
  + CHARS["B"]["lock"] + ". " + CHARS["K"]["lock"] + ".\n\n" + IMG_STYLE.replace(" No captions, logos, watermark or extra text."," No other text."))
 
 DECISIONS = [
- ("Four children or two?", "The new direction says four. The original script says \"working mum of two\", Tobi and Ada. This cut uses four, with silent seven-year-old twins, Kemi and Kola, added. Settle it before recording. If it is two: say \"mum of two\" in 3B, replace 4I with a repeat of the squats from 4F and the line \"And yes, those two are mine. Send help.\", and leave the twins out of 4P and 9G."),
  ("\"Oya, Mama, Move!\" by 4 seconds", "The wake-up story needs room, so in the main cut she shouts it at 0:12, four seconds after the foam words land. If the note meant four seconds from the start, use the fast cut below. It is made from the same clips."),
  ("Does Bisi look right?", "These prompts were written without seeing the saved Bisi picture. They tell the tool to match it, but her clothes, skin tone and age here are a reading of the script. Compare them with the picture before making C1."),
  ("Ten calf raises, not fifteen", "Three full rounds have to fit in 2:15, so each round is 10 squats and 10 calf raises. The original had 15 calf raises over two rounds."),
@@ -436,7 +431,7 @@ FASTCUT = [
  ("0:04", "2A, \"Oya, Mama, Move!\" and straight on"),
 ]
 STEPS = [
- ("Lock the cast", "In ChatGPT, upload Mary's Bisi picture and make C1. Then make C2 to C9. Do not move on until C1 is really her."),
+ ("Lock the cast", "In ChatGPT, upload Mary's Bisi picture and make C1. Then make C2 to C8. Do not move on until C1 is really her."),
  ("Build the settings", "Make L3, the kitchen, first. Attach it when you make L4, L5 and L10. Choose one winner per setting and save it with its code."),
  ("Make the start frames", "For each shot, attach the pictures listed, paste the image prompt and save the result as 1A.png, 1B.png and so on."),
  ("Animate", "In Dreamina or Higgsfield, upload the start frame first so it becomes @Image1, add the character sheet as a second reference, then paste the video prompt. If your tool will not make a clip this short, generate its minimum length and trim."),

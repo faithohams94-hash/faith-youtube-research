@@ -10,7 +10,7 @@ refs = lambda h: "Start with " + h["loc"] + " (" + loc(h)["name"] + "), then " +
 
 desc = f"""No time to exercise? Same. So I use the kettle.
 
-Meet Bisi: working mum of four, full-time job, cold tea, and never a matching pair of socks. She doesn't have an hour for the gym, so she steals minutes while the kettle boils.
+Meet Bisi: working mum of two, full-time job, cold tea, and never a matching pair of socks. She doesn't have an hour for the gym, so she steals minutes while the kettle boils.
 
 In this video: the kettle squat, how to do it properly, a 3-round follow-along workout, and what Bisi noticed on Day 1, Week 1 and Week 4.
 

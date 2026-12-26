@@ -112,7 +112,7 @@ Characters: Bisi, Mr Kettle
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Wide to medium, 28mm, smooth dolly-in.
 Scene: @Image1 is the first frame. She opens her arms to the camera and introduces herself. On "referee" she blows an invisible whistle. On "lost shoes" she pulls a child's shoe out of a bread bin without looking, and is not surprised.
-Dialogue: Bisi says: "Hi, I'm Bisi! Working mum of four. Full-time job, part-time referee, and full-time finder of lost shoes."
+Dialogue: Bisi says: "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
@@ -250,15 +250,15 @@ Dialogue: Bisi says: "That's Ada. Eleven. She thinks I'm embarrassing." Ada says
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-## 4I · And the twins (7s in the edit)
+## 4I · Three shoes (7s in the edit)
 
-Characters: Bisi, Kemi and Kola
+Characters: Bisi, Tobi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Locked medium wide, 35mm.
-Scene: @Image1 is the first frame. The twins sprint behind Bisi from left to right. She lowers into her squat exactly as a flying school jumper passes over her head, then stands up as if nothing happened.
-Dialogue: Bisi says: "And the twins, Kemi and Kola. We don't ask where the other shoes are."
+Scene: @Image1 is the first frame. Tobi sprints behind Bisi from left to right, waving the shoe. She lowers into her squat, calmly picks up a second small shoe from the floor, looks at it, looks at us, and stands up with a shrug. The two shoes do not match.
+Dialogue: Bisi says: "Two children. Four shoes. On a good day, we can find three."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
@@ -340,12 +340,12 @@ Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in t
 
 ## 4P · Everybody up (8s in the edit)
 
-Characters: Bisi, Tobi, Kemi and Kola
+Characters: Bisi, Tobi, Ada
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Wide shot, 28mm, slow push-in.
-Scene: @Image1 is the first frame. They all rise and lower on their toes together. The twins are slightly out of time, Tobi stretches his arms up to be taller, and Bisi glows with pride.
+Scene: @Image1 is the first frame. Bisi and Tobi rise and lower on their toes together, Tobi stretching his arms up to be taller. By the doorway Ada never looks up from her phone, but her heels are going up and down in time. Bisi notices and hides a smile.
 Dialogue: Bisi says: "Last ten! Everybody up! Keep going, keep going..."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
@@ -624,7 +624,7 @@ Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in t
 
 ## 9G · The whole house (6s in the edit)
 
-Characters: Bisi, Tobi, Ada, Kemi and Kola, Sofa Voice
+Characters: Bisi, Tobi, Ada, Sofa Voice
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
@@ -633,7 +633,7 @@ Scene: @Image1 is the first frame. Everyone moves to the same beat with their ow
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-Note: Six characters is hard for AI video. Keep the camera calm, or build it from two clips.
+Note: Four characters is hard for AI video. Keep the camera calm, or build it from two clips.
 
 ## 9H · Fade (6s in the edit)
 

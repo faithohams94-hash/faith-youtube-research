@@ -6,7 +6,6 @@
 
 ## Please check first
 
-- **Four children or two?** The new direction says four. The original script says "working mum of two", Tobi and Ada. This cut uses four, with silent seven-year-old twins, Kemi and Kola, added. Settle it before recording. If it is two: say "mum of two" in 3B, replace 4I with a repeat of the squats from 4F and the line "And yes, those two are mine. Send help.", and leave the twins out of 4P and 9G.
 - **"Oya, Mama, Move!" by 4 seconds** The wake-up story needs room, so in the main cut she shouts it at 0:12, four seconds after the foam words land. If the note meant four seconds from the start, use the fast cut below. It is made from the same clips.
 - **Does Bisi look right?** These prompts were written without seeing the saved Bisi picture. They tell the tool to match it, but her clothes, skin tone and age here are a reading of the script. Compare them with the picture before making C1.
 - **Ten calf raises, not fifteen** Three full rounds have to fit in 2:15, so each round is 10 squats and 10 calf raises. The original had 15 calf raises over two rounds.
@@ -104,7 +103,7 @@
 - **Characters:** Bisi, Mr Kettle
 - **Setting:** The kitchen, main view
 - **Action:** She opens her arms to the camera and introduces herself. On "referee" she blows an invisible whistle. On "lost shoes" she pulls a child's shoe out of a bread bin without looking, and is not surprised.
-- **Bisi:** "Hi, I'm Bisi! Working mum of four. Full-time job, part-time referee, and full-time finder of lost shoes."
+- **Bisi:** "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
 - **On screen:** Bisi, working mum
 - **Sound:** Upbeat track settles underneath
 
@@ -227,16 +226,16 @@
 - **On screen:** counter 7, 8 · Ada, 11
 - **Sound:** Record scratch on Ada's line, then the beat comes back
 
-### 4I · And the twins (2:10, 7s)
+### 4I · Three shoes (2:10, 7s)
 
 - **Workout:** Round 2, squats 9–10
-- **Characters:** Bisi, Kemi and Kola
+- **Characters:** Bisi, Tobi
 - **Setting:** Kitchen doorway
-- **Action:** The twins sprint behind Bisi from left to right. She lowers into her squat exactly as a flying school jumper passes over her head, then stands up as if nothing happened.
-- **Bisi:** "And the twins, Kemi and Kola. We don't ask where the other shoes are."
+- **Action:** Tobi sprints behind Bisi from left to right, waving the shoe. She lowers into her squat, calmly picks up a second small shoe from the floor, looks at it, looks at us, and stands up with a shrug. The two shoes do not match.
+- **Bisi:** "Two children. Four shoes. On a good day, we can find three."
 - **Mr Kettle:** "Ten."
-- **On screen:** counter 9, 10 · Kemi and Kola, 7
-- **Sound:** Two pairs of running feet, one shoe squeak
+- **On screen:** counter 9, 10
+- **Sound:** Tiny running feet, one shoe squeak
 
 ### 4J · Family tiptoes (2:17, 8s)
 
@@ -305,9 +304,9 @@
 ### 4P · Everybody up (3:02, 8s)
 
 - **Workout:** Round 3, calf raises 1–7
-- **Characters:** Bisi, Tobi, Kemi and Kola
+- **Characters:** Bisi, Tobi, Ada
 - **Setting:** The kitchen, main view
-- **Action:** They all rise and lower on their toes together. The twins are slightly out of time, Tobi stretches his arms up to be taller, and Bisi glows with pride.
+- **Action:** Bisi and Tobi rise and lower on their toes together, Tobi stretching his arms up to be taller. By the doorway Ada never looks up from her phone, but her heels are going up and down in time. Bisi notices and hides a smile.
 - **Bisi:** "Last ten! Everybody up! Keep going, keep going..."
 - **On screen:** CALF RAISES · counter 1 to 7
 - **Sound:** Claps on the beat, whistle building underneath
@@ -535,11 +534,11 @@
 
 ### 9G · The whole house (5:48, 6s)
 
-- **Characters:** Bisi, Tobi, Ada, Kemi and Kola, Sofa Voice
+- **Characters:** Bisi, Tobi, Ada, Sofa Voice
 - **Setting:** The Oya stage: kitchen after the beat drops
 - **Action:** Everyone moves to the same beat with their own style. Ada gives up pretending and dances properly. Sofa Voice does a tiny shy wiggle.
 - **Sound:** Song continues, claps and cheers
-- **Note:** Six characters is hard for AI video. Keep the camera calm, or build it from two clips.
+- **Note:** Four characters is hard for AI video. Keep the camera calm, or build it from two clips.
 
 ### 9H · Fade (5:54, 6s)
 
@@ -558,7 +557,7 @@
 - [ ] 1C: "WHO?!"
 - [ ] 2A: "Oya, Mama, Move!"
 - [ ] 2D: "Not a kettlebell... my KETTLE."
-- [ ] 3B: "Hi, I'm Bisi! Working mum of four. Full-time job, part-time referee, and full-time finder of lost shoes."
+- [ ] 3B: "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
 - [ ] 3C: "Here's the rule. We move for as long as Mr Kettle takes to boil. When he whistles, we're done."
 - [ ] 3D: "Today, the kettle squat. Feet hip-width. Bottom back, like there's a chair. Knees follow your toes. Need the counter? Hold it."
 - [ ] 4A: "Round one. Ten squats, with me. Down... and up. Lovely."
@@ -569,7 +568,7 @@
 - [ ] 4F: "Round two! And look who's joining. This is Tobi. He's three."
 - [ ] 4G: "He has the energy of a small power station."
 - [ ] 4H: "That's Ada. Eleven. She thinks I'm embarrassing."
-- [ ] 4I: "And the twins, Kemi and Kola. We don't ask where the other shoes are."
+- [ ] 4I: "Two children. Four shoes. On a good day, we can find three."
 - [ ] 4J: "Calf raises! Up... and down. Tobi, that's just jumping. Carry on."
 - [ ] 4M: "You see this one? This is Sofa Voice. Every tired parent has one."
 - [ ] 4N: "And yes, I am tired. But most days, moving a little gives me some energy back."
@@ -630,7 +629,7 @@
 ```
 No time to exercise? Same. So I use the kettle.
 
-Meet Bisi: working mum of four, full-time job, cold tea, and never a matching pair of socks. She doesn't have an hour for the gym, so she steals minutes while the kettle boils.
+Meet Bisi: working mum of two, full-time job, cold tea, and never a matching pair of socks. She doesn't have an hour for the gym, so she steals minutes while the kettle boils.
 
 In this video: the kettle squat, how to do it properly, a 3-round follow-along workout, and what Bisi noticed on Day 1, Week 1 and Week 4.
 

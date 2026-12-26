@@ -74,22 +74,12 @@ Character sheet of Ada, a tall slim eleven-year-old British-Nigerian girl with l
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### C8 · The twins, Kemi and Kola
+### C8 · Family height line-up
 
-Attach: C1, for family likeness
-
-```
-Character sheet of Kemi and Kola, seven-year-old British-Nigerian twins, a girl with two afro puffs and a boy with a flat-top, both in crumpled white polo shirts and navy school bottoms, each wearing only one shoe. They clearly belong to the family of the woman in the attached sheet. Plain warm-white background. Front and side views of each child, then two action poses together: running with one shoe each held high, and fast asleep in a heap.
-
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
-```
-
-### C9 · Family height line-up
-
-Attach: C1, C4, C5, C6, C7, C8
+Attach: C1, C4, C5, C6, C7
 
 ```
-Line-up of every attached character standing together on one ground line against a plain warm-white background, for scale. Left to right: Ada, Bisi, Kemi, Kola, Tobi, then Mr Kettle on a hip-high wooden stool and Sofa Voice floating at Bisi's shoulder height. Ada reaches Bisi's chin, the twins reach Bisi's ribs, Tobi reaches Bisi's hip. Keep every character exactly as in their own sheet. Even soft light.
+Line-up of every attached character standing together on one ground line against a plain warm-white background, for scale. Left to right: Ada, Bisi, Tobi, then Mr Kettle on a hip-high wooden stool and Sofa Voice floating at Bisi's shoulder height. Ada reaches Bisi's chin, Tobi reaches Bisi's hip. Keep every character exactly as in their own sheet. Even soft light.
 
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
@@ -138,7 +128,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### L5 · Kitchen doorway
 
-Used in scenes 4, 9. Where Ada leans, the twins run past and Sofa Voice creeps in. Attach L3.
+Used in scenes 4, 9. Where Ada leans, Tobi runs past and Sofa Voice creeps in. Attach L3.
 
 ```
 Using the attached kitchen exactly, the view from the kitchen counter towards the open doorway. The kitchen side is warm and golden, with the coral fridge on the right. Through the doorway is a dim blue-grey living room with a huge soft grey sofa sagging invitingly, cushions dented, blanket half on the floor. The line between gold light and grey light falls exactly at the door frame. Camera: medium wide, 35mm lens. Mood: cosy temptation. No people or characters.
@@ -478,14 +468,14 @@ Setting: use the attached setting picture (Kitchen doorway) for the room, layout
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 4I · And the twins
+### 4I · Three shoes
 
-Characters: Bisi, Kemi and Kola. Attach: Start with L5 (Kitchen doorway), then C1, C8
+Characters: Bisi, Tobi. Attach: Start with L5 (Kitchen doorway), then C1, C6
 
 ```
-Bisi squats in the kitchen facing us, perfectly calm, with the open doorway behind her. The twins are running in from the left behind her, blurred with speed, each wearing one shoe and holding a lunchbox high.
+Bisi squats in the kitchen facing us, perfectly calm, with the open doorway behind her. Tobi is running in from the left behind her, blurred with speed, waving one small school shoe high above his head like treasure.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Kemi and Kola, seven-year-old British-Nigerian twins, a girl with two afro puffs and a boy with a flat-top, both in crumpled white polo shirts and navy school bottoms, each wearing only one shoe.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
 Setting: use the attached setting picture (Kitchen doorway) for the room, layout, colours and light.
 
@@ -578,12 +568,12 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### 4P · Everybody up
 
-Characters: Bisi, Tobi, Kemi and Kola. Attach: Start with L3 (The kitchen, main view), then C1, C6, C8
+Characters: Bisi, Tobi, Ada. Attach: Start with L3 (The kitchen, main view), then C1, C6, C7
 
 ```
-Wide full-body shot. Bisi holds the counter on her tiptoes in the centre. Kemi and Kola are on tiptoes on her left and Tobi on her right, all on the floor with clear space, all concentrating very hard.
+Wide full-body shot. Bisi holds the counter on her tiptoes in the centre. Tobi is on tiptoes on her right with clear floor around him, concentrating very hard. Ada leans by the doorway on the left, eyes on her phone, and her heels are secretly lifted too.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. Kemi and Kola, seven-year-old British-Nigerian twins, a girl with two afro puffs and a boy with a flat-top, both in crumpled white polo shirts and navy school bottoms, each wearing only one shoe.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -900,12 +890,12 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### 9G · The whole house
 
-Characters: Bisi, Tobi, Ada, Kemi and Kola, Sofa Voice. Attach: Start with L10 (The Oya stage: kitchen after the beat drops), then C1, C9
+Characters: Bisi, Tobi, Ada, Sofa Voice. Attach: Start with L10 (The Oya stage: kitchen after the beat drops), then C1, C8
 
 ```
-Wide shot of the family dancing together in the left two thirds of the stage. Bisi is in the middle, Tobi stomps like a dinosaur at the front, the twins jump, and Ada dances at the edge pretending not to. Sofa Voice floats above them wearing one odd sock, swaying shyly. The right third is clear.
+Wide shot of the family dancing together in the left two thirds of the stage. Bisi is in the middle, Tobi stomps like a dinosaur at the front, and Ada dances at the edge pretending not to. Sofa Voice floats above them wearing one odd sock, swaying shyly. The right third is clear.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand. Kemi and Kola, seven-year-old British-Nigerian twins, a girl with two afro puffs and a boy with a flat-top, both in crumpled white polo shirts and navy school bottoms, each wearing only one shoe. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
 Setting: use the attached setting picture (The Oya stage: kitchen after the beat drops) for the room, layout, colours and light.
 
