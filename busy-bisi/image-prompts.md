@@ -11,7 +11,7 @@ Attach: Mary's saved Bisi picture
 ```
 Character model sheet of the woman in the attached picture. Keep her face, skin tone, body shape and headwrap exactly the same. Four full-body views side by side on a plain warm-white background: front, three-quarter, side and back. Relaxed standing pose, arms slightly away from the body, both feet flat and fully visible. She wears a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces. Even soft studio light, same height and scale in every view.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### C2 · Bisi: pyjamas and faces
@@ -21,7 +21,7 @@ Attach: C1
 ```
 Character sheet of the same woman as in the attached sheet, identical face and build. Left side: one full-body front view wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock and one spotty sock, no shoes. Right side: a grid of six head-and-shoulders expressions: exhausted with one eye open, suspicious side-eye, outraged "who?!", determined grin, out-of-breath laugh, joyful singing. Plain warm-white background, even soft light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### C3 · Bisi: the five headwrap levels
@@ -31,7 +31,7 @@ Attach: C1
 ```
 Five head-and-shoulders portraits of the same woman as in the attached sheet, in a row from left to right on a plain warm-white background. Only the coral headwrap and her energy change. One: collapsed over one eye, exhausted. Two: drooping to one side, awake. Three: half up and wobbling, smiling. Four: nearly tall, glowing. Five: gloriously tall like a crown, radiant. Same framing, scale and light in all five.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### C4 · Mr Kettle
@@ -41,7 +41,7 @@ Attach: Nothing
 ```
 Character sheet of Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level. Plain warm-white background. Top row: front, side and back views. Bottom row: five expressions: one eye opening, polite bow, bossy pointing with his handle, straining as he starts to boil, proud with steam rising straight up. The belly window shows water still, lightly bubbling, half full of bubbles and completely full of bubbles. Polished metal with small warm reflections, a little scuffed and loved.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### C5 · Sofa Voice
@@ -51,7 +51,7 @@ Attach: Nothing
 ```
 Character sheet of Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist. Plain pale background. Front and side views, then five poses: whispering in someone's ear, sprawled like a melted cushion, tugging with wispy arms, startled and blown sideways, sulking with a tiny rain drip. Cuddly and funny, never frightening.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### C6 · Tobi
@@ -61,7 +61,7 @@ Attach: C1, for family likeness
 ```
 Character sheet of Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. He clearly belongs to the family of the woman in the attached sheet. Plain warm-white background. Front, side and back views, then four poses: arms up shouting, wobbly toddler squat with his bottom out, giggling on the floor, reaching up with grabby hands. Barefoot, chubby, full of energy.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### C7 · Ada
@@ -71,7 +71,7 @@ Attach: C1, for family likeness
 ```
 Character sheet of Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand. She clearly belongs to the family of the woman in the attached sheet. Plain warm-white background. Front, side and back views, then four expressions: giant eye-roll, flat stare over her phone, caught in the act, trying not to smile.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### C8 · Family height line-up
@@ -81,7 +81,7 @@ Attach: C1, C4, C5, C6, C7
 ```
 Line-up of every attached character standing together on one ground line against a plain warm-white background, for scale. Left to right: Ada, Bisi, Tobi, then Mr Kettle on a hip-high wooden stool and Sofa Voice floating at Bisi's shoulder height. Ada reaches Bisi's chin, Tobi reaches Bisi's hip. Keep every character exactly as in their own sheet. Even soft light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ## Settings
@@ -93,7 +93,7 @@ Used in scenes 1, 2. Where she wakes and the foam words land.
 ```
 An empty, lived-in bedroom in a London terraced house at 6:45 in the morning. A big soft bed with a rumpled marigold duvet sits centre-left, facing camera. Teal walls, a coral throw, a wooden bedside table with a round coral twin-bell alarm clock showing quarter to seven, a cold cup of tea and one child's shoe. Family drawings are taped to the wall. Thin blue dawn light comes through half-open curtains on the right, with one warm gold sunbeam crossing the floor. There is clear open space above the bed for giant 3D words. On the right side of the room, angled slightly towards us and fully visible from top to feet, stands a tall, chunky, old honey-coloured oak wardrobe with two doors, a gently curved top with a small carved sun in the centre, two round brass knobs and short rounded feet. One striped sock hangs from the left knob and one spotty sock hangs from the right knob. Its doors are shut but bulging, clearly overstuffed, with a coral scarf and one teal legging leg trapped in the gap between them. A round coral rug lies on the wooden floor in front of it. A small gap in the bedroom door shows a dim hallway. Camera: wide shot at bed height, 24mm lens. Mood: sleepy, tender, a little messy. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L2 · The wardrobe
@@ -103,7 +103,7 @@ Used in scenes 2. The clothes explosion. Attach your finished L1 so it is the sa
 ```
 Using the attached bedroom picture exactly, move the camera closer to the same wardrobe. Do not redesign it. It is a tall, chunky, old honey-coloured oak wardrobe with two doors, a gently curved top with a small carved sun in the centre, two round brass knobs and short rounded feet. One striped sock hangs from the left knob and one spotty sock hangs from the right knob. Now both doors are flung wide open. Inside, it is packed to bursting with colourful clothes: school shirts, scarves, a sequin dress, leggings and T-shirts spilling from the shelves and rail, with teal leggings and a marigold T-shirt easy to spot in the middle. A warm golden light glows from inside. A few clothes have already tumbled onto the same round coral rug. Same teal walls, same wooden floor, same dawn light, with a corner of the marigold bed at the left edge. Clear floor in front of the wardrobe for a person to stand. Camera: straight on, slightly low, 28mm lens, whole wardrobe in frame. Mood: comic, magical, about to explode. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L3 · The kitchen, main view
@@ -113,7 +113,7 @@ Used in scenes 3, 6, 8, 9. The home of the film. Make this one perfect first; L4
 ```
 An empty family kitchen in a London terraced house, early morning. Teal shaker cupboards, warm wooden worktops, cream tiles, terracotta floor. A sturdy wooden counter runs across the back at hip height, with a large open area of floor in front of it where a person can exercise. On the counter, far right and well back from the edge, is an empty round marigold mat where a kettle belongs. A window over the sink on the left pours in golden sunrise light. A coral fridge covered in children's drawings stands on the right beside a doorway to a dim living room. A blank wall calendar hangs between window and fridge. School bags, lunchboxes and one lost shoe sit on the floor at the edges. Camera: wide, eye level, straight on, 28mm lens, floor visible so feet can always be seen. Mood: warm, busy, loved. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L4 · Kitchen counter close-up
@@ -123,7 +123,7 @@ Used in scenes 3, 7. Mr Kettle's stage and the Fruit Bowl. Attach L3 so it match
 ```
 Using the attached kitchen exactly, a close view along the warm wooden kitchen worktop. An empty round marigold mat sits centre frame like a tiny stage, lit by a golden sunbeam from the left. Behind it, cream tiles and hanging mugs fall softly out of focus. A teal mug with the hand-painted words MAMA FUEL stands to the left. Camera: counter height, 50mm lens, very shallow focus. Mood: a small theatre before the star walks on. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L5 · Kitchen doorway
@@ -133,7 +133,7 @@ Used in scenes 9. Where Ada leans, Tobi runs past and Sofa Voice creeps in. Atta
 ```
 Using the attached kitchen exactly, the view from the kitchen counter towards the open doorway. The kitchen side is warm and golden, with the coral fridge on the right. Through the doorway is a dim blue-grey living room with a huge soft grey sofa sagging invitingly, cushions dented, blanket half on the floor. The line between gold light and grey light falls exactly at the door frame. Camera: medium wide, 35mm lens. Mood: cosy temptation. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L6 · Title stage: Bisi + Kettle
@@ -143,7 +143,7 @@ Used in scenes 3. The Bisi + Kettle = Workout card.
 ```
 An empty stylised studio stage for an animated title card. A seamless coral backdrop curves into a coral floor, with a big marigold sunburst rising behind the centre. Two round teal pedestals stand left and right with a clear gap between them, and open space on the far right third. Soft theatrical spotlights, a few floating sparkles, gentle floor reflections. Camera: straight on, symmetrical, 35mm lens. Mood: bold, playful, showbiz. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L7 · Form studio, split in two
@@ -153,7 +153,7 @@ Used in scenes 5. Stop on the left, Do This on the right. Attach L11 so the purp
 ```
 An empty stylised studio split exactly down the middle by a clean vertical line. The left half is a dusty red room with dim, slightly crooked lighting and a scuffed floor. The right half is the bright violet purple of the attached workout stage, with clean light and a polished floor. Both halves have the same simple wooden counter at the back and the same round floor mat in the centre, seen from the same angle. Camera: straight on, eye level, 35mm lens, full floor visible. Mood: clear, graphic, easy to read at a glance. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L8 · Hallway and stairs
@@ -163,7 +163,7 @@ Used in scenes 6. Day 1 giraffe legs and Week 1 laundry.
 ```
 An empty narrow hallway in a London terraced house, looking up a wooden staircase with a coral runner and white banister. Marigold walls covered in mismatched family photo frames, coats piled on hooks, small wellies in a row, one lonely shoe on the third step. Soft morning light falls from a window at the top of the stairs. Camera: low angle from the bottom step, 24mm lens, every step visible. Mood: homely, slightly heroic, like a mountain. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L9 · Street and bus stop
@@ -173,7 +173,7 @@ Used in scenes 6. Week 4 victory run.
 ```
 A busy, bustling London high street on a bright morning after rain, full of life. Both sides of the pavement are packed with friendly background people of many ages and backgrounds: commuters with coffees and umbrellas, a parent with a pushchair, school children with backpacks, an older couple with a shopping trolley, a cyclist, a dog walker with a scruffy little dog. A cheerful stallholder serves a small queue at a fruit and veg stall piled with plantain, yams and oranges. A row of small colourful shopfronts with open doors, striped awnings and pavement cafe tables. The road is busy with a black cab, a delivery van and bicycles. A red double-decker bus waits at the stop in the distance with a queue of people getting on. A plane tree drops golden leaves, pigeons flutter up, steam rises from coffee cups, and wet pavement reflects coral and gold. One clear, open strip of pavement runs down the centre from the foreground to the bus, with nobody standing in it. The background people are smaller, slightly soft in focus, and busy with their own morning; nobody looks at the camera. All shop signs, the bus and the van are blank. Camera: low angle, 24mm lens, deep perspective towards the bus. Mood: triumphant, fresh, noisy, alive. Bisi and her family are not in this picture.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L10 · The Oya stage: kitchen after the beat drops
@@ -183,7 +183,7 @@ Used in scenes 9. The final dance. Attach L3 so people recognise the kitchen.
 ```
 The attached kitchen magically transformed into a concert stage, same layout and same camera. Cupboards glow from inside in coral, teal and marigold, saucepan lids hang above like stage lights, the terracotta floor has become a glowing chequered dance floor, steam rolls along the ground like stage smoke, and odd socks hang overhead like carnival bunting. The window shows a huge golden sunrise. A clear dance area fills the left two thirds; the right third stays calm and uncluttered. Camera: wide, slightly low, 24mm lens. Mood: pure joy. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L11 · The purple workout stage
@@ -193,7 +193,7 @@ Used in scenes 4, 5. Where the whole workout happens. Make this one early, strai
 ```
 An empty, stylised 3D workout stage in rich violet purple. A seamless purple backdrop curves smoothly into a purple floor, slightly lighter in the centre like a soft spotlight, deeper purple at the edges. One sturdy waist-high wooden counter block stands at the back left, safe to hold for balance. A small round teal pedestal with a marigold mat stands at the back right, well away from it, where a kettle belongs. Large clear floor in the middle for exercising. A few soft lilac bubbles float in the air. The top right corner is plain purple and completely empty. Camera: wide, eye level, straight on, 28mm lens, whole floor visible so feet can always be seen. Mood: energetic, clean, playful, nothing to distract from the exercise. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ## Start frames
@@ -209,7 +209,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 1B · The words land
@@ -223,7 +223,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 1C · The slap: "WHO?!"
@@ -237,7 +237,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 2A · She turns to leave the bed: Oya, Mama, Move!
@@ -251,7 +251,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 2B · Her hand opens the wardrobe
@@ -265,34 +265,36 @@ Characters: Only Bisi's hand and bare forearm are in the picture: a soft, strong
 
 Setting: use the attached setting picture (The wardrobe) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 2C · Behind the door: out come the gym clothes
 
-Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then your first try at 2C (for the pose and pyjamas), then C1 (for the gym clothes and her skin tone)
+Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C1 (for the gym clothes and her skin tone). Leave out the striped shirt picture
 
 ```
-Make a new picture. IMAGE 1 is the bedroom: copy its room and its wardrobe exactly. IMAGE 2 is only for the camera distance, her legs, her pyjamas and the door covering her face. Do NOT copy its arms: they are wrong and must change as described below. Also ignore its wardrobe, its room and its striped shirt. IMAGE 3 is Bisi in her gym clothes: copy her skin tone and build, and use her exact yellow T-shirt and blue-green leggings as the clothes she is holding.
+A single frame from an animated film: Bisi is behind her open wardrobe door, one hand holding the door, the other about to fling her gym clothes across the room. IMAGE 1 is the bedroom: copy its room and wardrobe exactly. IMAGE 2 is Bisi: copy her skin tone, her build, and the exact yellow T-shirt and blue-green leggings, which she is holding, not wearing.
 
-THE WARDROBE (most important): it is the same two-door honey-oak wardrobe as in Image 1, on the right of the frame. Only ONE door is open: the door with the cream spotty sock on its brass knob. It is swung towards the camera, so we see the flat wooden outside of that one door, and it covers Bisi's head and face. The OTHER HALF of the wardrobe stays completely SHUT. Everything to the right of the open door is closed, smooth, solid honey-oak wood from top to bottom: the wardrobe's closed wooden body and side support. There is no gap, no opening and no view inside. No shelves, no drawers, no hanging rail, no folded clothes and no glow of light. The wardrobe keeps the same curved top with the carved sun, the same basket, teal box and plant on top, and the same short rounded feet as Image 1.
+THE WARDROBE: the same two-door honey-oak wardrobe as Image 1, on the right of the frame, with its curved top, carved sun and short rounded feet. Only one door is open, the one with the cream spotty sock on its brass knob. It is swung towards us, so we see its wooden outside, and it hides Bisi's whole head. The other half of the wardrobe is shut. To the right of the open door there is only closed, solid wood. No shelves, no clothes and no opening.
 
-HER ARMS (changed from Image 2): both arms are visible past the left edge of the open door, one in front of the other.
-1. The arm NEAREST the camera, her LEFT arm, is the one that holds the door. This is the arm that was holding the striped shirt in Image 2. It is now empty of clothes. It is bent at the elbow, close to her body, and its hand reaches to the brass knob in the middle of the picture and grips it firmly, fingers wrapped around the knob, the spotty sock hanging just below.
-2. The arm FURTHER from the camera, her RIGHT arm, is the one that throws. It comes out from behind her body, higher than the first arm, and stretches out to the left side of the picture. Its hand holds up her gym clothes together in one fist: the plain marigold yellow T-shirt and the dark teal blue-green leggings from Image 3. Both are empty, soft and hanging loose, just starting to swing, about to be thrown. The yellow T-shirt hangs in front and the two long legs of the leggings dangle clearly below it, against the bright window so both are easy to see.
-She has exactly two arms and two hands: the near hand on the knob, the far hand with the clothes. The hand on the knob holds no clothes.
+HER POSE: Bisi stands on the round coral rug behind the door, side-on, leaning back to the left with her weight on her back foot, hips twisted, like someone in a real hurry.
+Her LEFT arm, nearest to us, is low and relaxed. The elbow is softly bent and the hand holds the brass knob at the edge of the door, fingers wrapped around it naturally, thumb on top.
+Her RIGHT arm, further from us, is high and wide. It reaches up and away to the far left, well above shoulder height, elbow slightly bent, wrist loose, at the top of a big throwing swing.
+There is a big, clear gap between the two arms. They open in a wide V shape, one low and one high, and we can see the teal wall and the bright window through the space between them. The arms do not touch, cross or overlap, and the two hands are far apart. The outline of each arm reads clearly.
 
-HER BODY: she stands behind the open door on the round coral rug, side-on to the camera, with her body facing the left side of the picture, the way she is throwing, in a wide stance. Past the left edge of the door we see her left shoulder, both arms, her hip, starry pyjama bottoms and fluffy pink slippers. Her head stays completely hidden behind the door. She is still wearing her pyjamas. The yellow T-shirt and blue-green leggings are the only loose clothes in the picture. Nothing is in the air or on the floor.
+THE CLOTHES: in her right hand, the marigold yellow T-shirt and the blue-green leggings, pinched together at the top. They drag behind the swing with real weight: the T-shirt twisted and creased, one sleeve flipped inside out, the two legs of the leggings trailing at different lengths. The clothes hang well away from her body and from her other arm. Nothing else is in the air or on the floor.
 
-THE ROOM: exactly as in Image 1, with the camera moved closer to the wardrobe: the same teal walls, window with the sunrise and rooftops, teal curtains with big coral spots, plant and books on the windowsill, wicker laundry basket, dark wooden floor, round fluffy coral rug, and the end of the bed with its marigold duvet and coral throw at the left edge. Same warm, soft light.
+SMALL REAL DETAILS: her pyjama top has ridden up a little on one side and is creased at the waist, one pyjama leg is bunched above her slipper, one slipper heel is lifting off the rug, and the spotty sock on the knob swings a little.
 
-Camera: medium-wide, chest height, 35mm lens, the door, both hands, the yellow T-shirt and the leggings all sharp.
+THE ROOM: exactly as Image 1, seen closer: teal walls, window with the sunrise, curtains with coral spots, plant and books on the sill, wicker basket, wooden floor, and the end of the bed at the left edge. One soft warm light from the window side, natural shadows on the floor.
+
+Camera: medium-wide, chest height, 35mm lens, slightly off-centre like a real film shot. Slight motion blur only on the trailing clothes.
 
 Characters: Bisi, with the same body, skin tone and pyjamas as the attached pictures: a soft, strong, curvy build and rich deep brown skin, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock, one spotty sock and fluffy pink slippers. Her whole head is hidden behind the wardrobe door. Do not show her face, hair, headwrap or a reflection.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 2D · The spin change
@@ -306,7 +308,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 2E · The Slipper Switch
@@ -320,7 +322,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 3A · Bisi + Kettle
@@ -334,7 +336,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Title stage: Bisi + Kettle) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 3B · The backdrop becomes the kitchen
@@ -348,7 +350,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Title stage: Bisi + Kettle) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 3C · You as well!
@@ -362,7 +364,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 3D · Purple steam: Kettle Clock is ON
@@ -376,7 +378,7 @@ Characters: Mr Kettle, a chubby polished-silver electric kettle with two kind ey
 
 Setting: use the attached setting picture (Kitchen counter close-up) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4A · Round 1: the first squat
@@ -392,7 +394,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4B · Hi, I'm Bisi
@@ -408,7 +410,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4C · Cold tea, odd socks
@@ -424,7 +426,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4D · The deal
@@ -440,7 +442,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4E · Tiptoes
@@ -456,7 +458,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4F · Spirit in Lagos
@@ -472,7 +474,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4G · Round 2: Tobi arrives
@@ -488,7 +490,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4H · Small power station
@@ -504,7 +506,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4I · Ada is not impressed
@@ -520,7 +522,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4J · Three shoes
@@ -536,7 +538,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4K · Family tiptoes
@@ -552,7 +554,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4L · Bubbling nicely
@@ -568,7 +570,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4M · Round 3: the sofa calls
@@ -584,7 +586,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4N · Every tired parent has one
@@ -600,7 +602,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4O · Yes, I am tired
@@ -616,7 +618,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4P · Not today, Sofa
@@ -632,7 +634,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4Q · Everybody up
@@ -648,7 +650,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4R · The whistle
@@ -664,7 +666,7 @@ Setting: use the attached setting picture (The purple workout stage) for the roo
 
 Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 5A · Quick check
@@ -678,7 +680,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 5B · STOP
@@ -692,7 +694,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Form studio, split in two) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 5C · DO THIS
@@ -706,7 +708,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Form studio, split in two) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 5D · See this glow?
@@ -720,7 +722,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Form studio, split in two) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 5E · Half squats count
@@ -734,7 +736,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Form studio, split in two) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 6A · Story time
@@ -748,7 +750,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 6B · Day 1: baby giraffe
@@ -762,7 +764,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Hallway and stairs) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 6C · Week 1: it's just what I do
@@ -776,7 +778,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Hallway and stairs) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 6D · Week 4: the bus
@@ -790,7 +792,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Street and bus stop) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 6E · Small small
@@ -804,7 +806,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 7A · The bowl pops up
@@ -818,7 +820,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Kitchen counter close-up) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 7B · The banana
@@ -832,7 +834,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Kitchen counter close-up) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 8A · Slap!
@@ -846,7 +848,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 8B · Listen to your body
@@ -860,7 +862,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 8C · Check with your GP
@@ -874,7 +876,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 9A · Stolen minutes, saved
@@ -888,7 +890,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 9B · I saw that squat
@@ -902,7 +904,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (Kitchen doorway) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 9C · The Odd Socks Club
@@ -916,7 +918,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 9D · Odd socks up!
@@ -930,7 +932,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 9E · The beat drops
@@ -944,7 +946,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The Oya stage: kitchen after the beat drops) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 9F · Bisi's solo
@@ -958,7 +960,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The Oya stage: kitchen after the beat drops) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 9G · The whole house
@@ -972,7 +974,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The Oya stage: kitchen after the beat drops) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 9H · Fade
@@ -986,7 +988,7 @@ Characters: Bisi, matching the attached Bisi picture exactly (the picture wins o
 
 Setting: use the attached setting picture (The Oya stage: kitchen after the beat drops) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ## Thumbnail
@@ -998,5 +1000,5 @@ YouTube thumbnail, 16:9. Teal background with a soft marigold glow in the centre
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No other text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No other text.
 ```
