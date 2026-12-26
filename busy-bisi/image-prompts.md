@@ -268,28 +268,32 @@ Setting: use the attached setting picture (The wardrobe) for the room, layout, c
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2C · Behind the door: out come the gym clothes
+### 2C · Behind the door: the yellow shirt flies
 
-Characters: Bisi. Attach: 1. The empty bedroom with the wardrobe door open (your last 2C picture with Bisi removed). 2. C1, Bisi in her gym clothes
+Characters: Bisi. Attach: 1. Your last 2C picture (Bisi behind the wardrobe door). 2. C1, the Bisi character sheet
 
 ```
-Use the first attached picture as the finished background. Keep its room, wardrobe, open door, light and camera exactly as they are. Add only Bisi, the mum from the second attached picture.
+A close shot from a funny, charming 3D cartoon film. Bisi has her head stuck in the wardrobe, looking for her gym clothes, and tosses her yellow T-shirt out behind her without even looking.
 
-THE IDEA: a funny animated film moment. Bisi is hidden BEHIND the open wardrobe door, digging for her gym clothes. The door hides nearly all of her. We only see the parts that pop out from behind it.
+PICTURE 1 gives the bedroom, the wardrobe, the open door and the basic pose. PICTURE 2 is Bisi: copy her exact skin colour, build, headwrap, locs and rounded cartoon style. Draw her fresh as one complete, natural character. Do not paste her onto the old picture.
 
-WHAT THE DOOR HIDES: her head, neck, both shoulders, chest and tummy are all behind the solid door. None of them can be seen. Do not show a torso beside the door.
+CLOSE FRAMING: she fills the frame from the top of her headwrap down to her hips. No legs, no feet and no rug. The door edge and brass knob are on the right, the thrown shirt is at the upper left, and the bedroom is softly blurred behind.
 
-WHAT WE SEE, only these four things:
-1. HER LEFT HAND on the brass doorknob. Four fingers and a thumb curl around the left edge of the door and hold the knob. Her wrist and arm disappear behind the door.
-2. HER RIGHT ARM popping out from behind the left edge of the door, much higher up, at the height of her hidden shoulder. We see it from just above the elbow, with a little of the teal sleeve. It reaches up and out to the left in one smooth, loose curve, with a soft elbow and a relaxed wrist. There is a wide empty space between this arm and the hand on the knob.
-3. HER GYM CLOTHES in that right hand: the yellow T-shirt and the blue-green leggings, held in a messy bunch by the fingertips, soft and creased, swinging out to the left.
-4. HER LEGS: one hip and one bent leg in starry marigold pyjama bottoms kick out from behind the lower left edge of the door, balancing on the toes of a fluffy pink slipper. Her other slipper shows in the gap under the door.
+HER HEAD: she must clearly have a head. She is turned towards the wardrobe, so her face is hidden behind the edge of the door. The back half of her big coral and teal headwrap and her beaded locs stick out past the door edge, sitting naturally on her neck above her shoulders, like the side view on the character sheet. No eyes, nose or mouth are visible.
 
-Everything must connect to one real person standing upright behind the door: the arm at shoulder height, the hand on the knob at waist height, the hip below it, the feet on the rug. Her size matches the door, and the door is taller than she is.
+HER BODY: her chest is turned partly towards us, leaning away from the door in one flowing curve from her headwrap to her hip. Both shoulders are easy to see, one on each side of her neck, with an arm growing naturally from each one.
 
-Rich deep brown skin exactly as in the second picture, not orange and not light. Soft contact shadows where her fingers touch the door and her slippers touch the rug, and her shadow falls on the floor. No speed lines and no motion streaks.
+HER LEFT HAND, on the right of the picture: the arm is low and softly bent, and the hand rests comfortably around the round brass knob, with the spotty sock hanging below it.
 
-Characters: Bisi, almost completely hidden behind the wardrobe door. Rich deep brown skin exactly like the attached Bisi picture, soft rounded arms, teal sleep T-shirt sleeve, marigold pyjama bottoms with tiny white stars, odd socks and fluffy pink slippers.
+HER RIGHT HAND, on the left of the picture: the arm sweeps up and out in one smooth, rounded curve, shoulder to elbow to wrist, like the follow-through of a playful throw. The fingers are just opening to let go of the shirt.
+
+HANDS: smooth, simple, rounded cartoon hands like the character sheet, each with four soft fingers and a thumb. No sharp knuckles, wrinkles or twisted wrists. Lots of clear space between the two arms.
+
+THE SHIRT: only one piece of clothing, the plain marigold yellow T-shirt from the character sheet. It is just leaving her fingertips, puffed up with air like a little parachute, with big, bouncy cartoon folds. No leggings and no other clothes.
+
+CARTOON FEELING: bold, clear outline, a lively exaggerated pose, chunky rounded shapes, clean simple surfaces and playful energy. Warm morning light with soft shadows.
+
+Characters: Bisi, exactly the woman on the attached character sheet: the same rich deep brown skin, soft curvy build, coral headwrap with teal swirls and short dark locs with gold and teal beads. She is wearing her teal sleep T-shirt and marigold pyjama bottoms with tiny white stars. Her face is hidden behind the door.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 

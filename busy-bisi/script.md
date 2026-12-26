@@ -77,13 +77,13 @@
 - **Sound:** Song drops to just the drum, brass knob click, long old wooden creak, soft flump of fabric
 - **Note:** Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes.
 
-### 2C · Behind the door: out come the gym clothes (0:19, 4s)
+### 2C · Behind the door: the yellow shirt flies (0:19, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** The door trembles as she rummages behind it. Her right arm dips back behind the door for a beat, then pops out again and flings the yellow T-shirt and the blue-green leggings high into the air, her back leg kicking up for balance. The clothes open out and spin in the gold light, the T-shirt first and the leggings twirling after it, and sweep across the lens until they fill the whole frame with yellow and teal. Her left fingers never leave the brass knob.
-- **Sound:** Song kicks back in, one big fabric whoosh, a sparkle as the clothes spin
-- **Note:** Make the empty room first. Attach your last 2C picture and type: Remove the woman and the clothes she is holding completely. Keep the room, wardrobe, open door, sock on the knob, rug and light exactly the same, and fill in the wall, window, curtain and laundry basket behind her. Save it and use it as the first picture. Cut to 2D while the clothes cover the lens. In the next shot she is wearing them.
+- **Action:** Bisi rummages behind the door, her headwrap and beaded locs bobbing with the beat. Her right arm dips down for a tiny wind-up, then sweeps up in one smooth arc and tosses the yellow T-shirt. The shirt puffs up like a parachute, spins once in the gold light, then flops towards the camera and covers the whole lens in yellow. Her left hand never leaves the brass knob.
+- **Sound:** Song kicks back in, one big fabric whoosh, a sparkle as the shirt spins
+- **Note:** Cut to 2D while the yellow shirt covers the lens. In the next shot she is already wearing it with her leggings.
 
 ### 2D · The spin change (0:23, 4s)
 
