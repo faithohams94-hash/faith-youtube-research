@@ -60,14 +60,15 @@
 
 *The excuse is gone, so the whole room wakes up with her. By the end she is dressed and in her trainers.*
 
-### 2A · The battle cry (0:13, 4s)
+### 2A · Out of bed: Oya, Mama, Move! (0:13, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** She springs to her feet on the bouncing mattress, throws one fist up and shouts "Oya, Mama, Move!" On the last word the curtains fly open, the blue room turns gold and her headwrap jumps up a level.
+- **Action:** She hangs in mid-air in extreme slow motion, duvet rippling behind her, foam puffs drifting past, her face completely serious. She growls her line like an order. On the word "Move" time snaps back to full speed, she drops towards her slippers, and the camera whips hard to the right, the whole room smearing into fast horizontal blur, and stops dead on the honey-oak wardrobe.
 - **Bisi:** "Oya, Mama, Move!"
 - **On screen:** OYA, MAMA, MOVE!
-- **Sound:** Jingle hits on "Oya"
+- **Sound:** Duvet whoosh, half a second of silence while she hangs in the air, jingle hits on "Oya", sharp whip whoosh as the camera snaps right
+- **Note:** The joke is how serious she is, so no smile. Cut to 2B in the middle of the blur and it will feel like one move. She lands in the slippers, which is why she is wearing them at the wardrobe.
 
 ### 2B · The wardrobe explodes (0:17, 5s)
 

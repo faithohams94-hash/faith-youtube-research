@@ -44,17 +44,19 @@ Keep: Bisi's face, headwrap, T-shirt and the bedroom stay exactly as in the refe
 
 Note: This is the trailer moment. Generate 5 seconds, make five or six takes, and cut to the best 2, starting just before the hand moves.
 
-## 2A · The battle cry (4s in the edit)
+## 2A · Out of bed: Oya, Mama, Move! (4s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Low angle, 24mm, quick crane up from her odd socks to her face.
-Scene: @Image1 is the first frame. She springs to her feet on the bouncing mattress, throws one fist up and shouts "Oya, Mama, Move!" On the last word the curtains fly open, the blue room turns gold and her headwrap jumps up a level.
+Camera: Low angle beside the bed, 24mm, hanging almost still with her in mid-air, then one violent whip pan to the right.
+Scene: @Image1 is the first frame. She hangs in mid-air in extreme slow motion, duvet rippling behind her, foam puffs drifting past, her face completely serious. She growls her line like an order. On the word "Move" time snaps back to full speed, she drops towards her slippers, and the camera whips hard to the right, the whole room smearing into fast horizontal blur, and stops dead on the honey-oak wardrobe.
 Dialogue: Bisi says: "Oya, Mama, Move!"
-Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+Keep: Bisi's face, pyjamas, headwrap and socks and the bedroom stay exactly as in the reference images. Natural hands and feet. Her face stays serious. One continuous shot, no text, no extra characters.
 ```
+
+Note: The joke is how serious she is, so no smile. Cut to 2B in the middle of the blur and it will feel like one move. She lands in the slippers, which is why she is wearing them at the wardrobe.
 
 ## 2B · The wardrobe explodes (5s in the edit)
 

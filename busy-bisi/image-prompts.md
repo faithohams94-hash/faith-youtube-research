@@ -240,12 +240,12 @@ Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2A · The battle cry
+### 2A · Out of bed: Oya, Mama, Move!
 
-Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2
+Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1C
 
 ```
-Heroic low-angle shot of Bisi standing on top of her bed like a superhero on a mountain, duvet slipping off like a cape, one fist up. Fluffy white puffs of cloud foam still hang in the air around her. The curtains blow open behind her and sunrise floods the room gold.
+Dynamic full-body action shot of Bisi launching herself out of bed, frozen in mid-air. She is off the mattress completely, nothing touching the bed or the floor, her body turned and flying from the bed towards the right side of the frame. One leg is stretched forward to land, the other is bent behind her, and her striped sock and spotty sock are both clearly visible. Her front arm drives forward with a clenched fist and her back arm is still flinging the marigold duvet away, which billows behind her like a cape. Her face is turned towards where she is going, close enough to read clearly: completely serious and focused, eyebrows low, eyes locked ahead, jaw set, mouth firmly closed, like an action hero on an urgent mission. She is not smiling. Her fluffy pink slippers wait side by side on the floor below, right where she will land. The mattress is still springing up behind her, her pillow is tumbling, and the last white puffs of cloud foam hang in the air. On the right edge of the frame the honey-oak wardrobe is partly visible. Strong gold sunrise light cuts across the blue room and catches her face. Camera: low angle from the floor beside the bed, 24mm lens, Bisi large in the centre-left of the frame with clear space in front of her on the right, her body sharp, slight motion blur only on the duvet and the background.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock and one spotty sock, no shoes; her coral headwrap sits half up, with a hopeful wobble.
 
