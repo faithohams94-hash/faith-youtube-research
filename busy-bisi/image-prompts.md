@@ -265,7 +265,7 @@ Characters: Only Bisi's hand and bare forearm are in the picture: a soft, strong
 
 Setting: use the attached setting picture (The wardrobe) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 2C · The wardrobe explodes

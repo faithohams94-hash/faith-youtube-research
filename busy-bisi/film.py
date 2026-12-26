@@ -437,7 +437,7 @@ def img_prompt(h):
     p.append("Characters: " + " ".join(who))
     p.append(f"Setting: use the attached setting picture ({loc['name']}) for the room, layout, colours and light.")
     if h["id"][0] == "4": p.append("Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.")
-    p.append(IMG_STYLE.replace("Palette of coral, teal and marigold with warm navy shadows.", PURPLE) if h["loc"] == "L11" else IMG_STYLE)
+    p.append(IMG_STYLE.replace("Palette of coral, teal and marigold with warm navy shadows.", PURPLE) if h["loc"] == "L11" else SET_STYLE.replace("touchable fabric", "soft light glowing through skin, touchable fabric") if h.get("who") else IMG_STYLE)
     return "\n\n".join(p)
 
 def vid_prompt(h):
