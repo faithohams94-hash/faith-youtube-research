@@ -6,7 +6,7 @@
 
 ## Please check first
 
-- **"Oya, Mama, Move!" by 4 seconds** The wake-up story needs room, so in the main cut she shouts it at 0:12, four seconds after the foam words land. If the note meant four seconds from the start, use the fast cut below. It is made from the same clips.
+- **"Oya, Mama, Move!" by 4 seconds** The wake-up story needs room, so in the main cut she shouts it at 0:13, about five seconds after the foam words start to land. If the note meant four seconds from the start, use the fast cut below. It is made from the same clips.
 - **Does Bisi look right?** These prompts were written without seeing the saved Bisi picture. They tell the tool to match it, but her clothes, skin tone and age here are a reading of the script. Compare them with the picture before making C1.
 - **Ten calf raises, not fifteen** Three full rounds have to fit in 2:20, so each round is 10 squats and 10 calf raises. The original had 15 calf raises over two rounds.
 
@@ -24,7 +24,7 @@
 - **2:26 to 3:11:** Round 3, 45 seconds: squats 2:26 to 2:56, calf raises 2:56 to 3:11
 - **One countdown:** If you prefer a single timer, start it at 2:20 when Round 1 begins. It reaches 0:00 as Mr Kettle whistles.
 
-## Scene 1: The foam wall (0:00 to 0:12)
+## Scene 1: The foam wall (0:00 to 0:13)
 
 *We meet a tired mum. The world hands her an excuse, and she breaks it with her fist.*
 
@@ -37,29 +37,30 @@
 - **Sound:** Alarm: ping ping! ping ping! A groan, a hand slaps the clock, silence, one bird, a far-off sleepy "Bisiii..."
 - **Note:** The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her. She ends the shot sitting up, which leads straight into 1B.
 
-### 1B · The words land (0:08, 2s)
+### 1B · The words land (0:08, 3s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** The foam letters have just dropped in. They bounce and squash against each other, then settle. The mattress bounces Bisi up a little. She stares up at the words, then slowly narrows her eyes. The spelling and order of the letters do not change.
-- **On screen:** I DON'T EVEN HAVE TIME TO EXERCISE (giant foam letters, inside the picture)
-- **Sound:** Three soft foam thuds and a mattress squeak, then silence
-- **Note:** Generate 4 to 5 seconds and keep the best 2. If the letters go wobbly, hold the still image and add the bounce in CapCut.
+- **Action:** @Image2 is the last frame. As the camera flies back, puffs of white cloud foam rush in from both sides in front of Bisi and squash together into three lines of giant letters, one line after another, each landing with a soft bounce. By the end the words match @Image2 exactly, spelled the same and not moving except for a little drifting mist. Bisi, behind them, says her line and stares up at the words.
+- **Bisi:** "I don't even have time to work out!"
+- **On screen:** I DON'T EVEN HAVE TIME TO WORK OUT (giant white cloud-foam letters, inside the picture)
+- **Sound:** Fast whoosh as the camera flies back, three soft foam thuds, then silence
+- **Note:** Make this with first and last frame. @Image1 is a screenshot of the final moment of clip 1A, and @Image2 is this picture. If the letters go wobbly, use the still picture in CapCut with a fast zoom out and a small bounce.
 
-### 1C · "WHO?!" (0:10, 2s)
+### 1C · "WHO?!" (0:11, 2s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** She winds up, then smashes her hand through the foam letters. They burst into bouncing coral chunks that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face fills the gap and she shouts one word: "Who?!"
+- **Action:** She winds up, then smashes her hand through the foam letters. They burst into bouncing white cloud chunks and puffs of mist that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face fills the gap and she shouts one word: "Who?!"
 - **Bisi:** "WHO?!"
 - **Sound:** Whoosh, big foam POP, soft pattering bits
 - **Note:** This is the trailer moment. Make five or six takes and pick the funniest face.
 
-## Scene 2: Oya, Mama, Move! (0:12 to 0:30)
+## Scene 2: Oya, Mama, Move! (0:13 to 0:30)
 
 *The excuse is gone, so the whole room wakes up with her. By the end she is dressed and in her trainers.*
 
-### 2A · The battle cry (0:12, 4s)
+### 2A · The battle cry (0:13, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
@@ -68,7 +69,7 @@
 - **On screen:** OYA, MAMA, MOVE!
 - **Sound:** Jingle hits on "Oya"
 
-### 2B · The wardrobe explodes (0:16, 5s)
+### 2B · The wardrobe explodes (0:17, 5s)
 
 - **Characters:** Bisi
 - **Setting:** The wardrobe
@@ -76,7 +77,7 @@
 - **Sound:** Song keeps going, doors bang, fabric whooshes in rhythm
 - **Note:** Keep the same wardrobe from the bedroom picture: honey oak, carved sun, brass knobs, odd socks on the handles.
 
-### 2C · The spin change (0:21, 5s)
+### 2C · The spin change (0:22, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
@@ -564,6 +565,7 @@
 ### Bisi
 
 - [ ] 1A: "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
+- [ ] 1B: "I don't even have time to work out!"
 - [ ] 1C: "WHO?!"
 - [ ] 2A: "Oya, Mama, Move!"
 - [ ] 3A: "Not a kettlebell... my KETTLE."
@@ -645,7 +647,7 @@ In this video: the kettle squat, how to do it properly, a 3-round follow-along w
 No diets. No guilt. Just stolen minutes.
 
 0:00 The foam wall
-0:12 Oya, Mama, Move!
+0:13 Oya, Mama, Move!
 0:30 Bisi + Kettle
 0:51 The Kettle Clock workout
 3:11 Did your knees do this?

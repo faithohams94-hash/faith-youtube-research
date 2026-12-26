@@ -16,18 +16,19 @@ Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in t
 
 Note: The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her. She ends the shot sitting up, which leads straight into 1B.
 
-## 1B · The words land (2s in the edit)
+## 1B · The words land (3s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Snap from close-up to a locked wide shot, 24mm.
-Scene: @Image1 is the first frame. The foam letters have just dropped in. They bounce and squash against each other, then settle. The mattress bounces Bisi up a little. She stares up at the words, then slowly narrows her eyes. The spelling and order of the letters do not change.
+Camera: Starts very close on her face, then flies straight backwards to a wide front view of the bed in under a second, 24mm, and stops dead.
+Scene: @Image1 is the first frame. @Image2 is the last frame. As the camera flies back, puffs of white cloud foam rush in from both sides in front of Bisi and squash together into three lines of giant letters, one line after another, each landing with a soft bounce. By the end the words match @Image2 exactly, spelled the same and not moving except for a little drifting mist. Bisi, behind them, says her line and stares up at the words.
+Dialogue: Bisi says: "I don't even have time to work out!"
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-Note: Generate 4 to 5 seconds and keep the best 2. If the letters go wobbly, hold the still image and add the bounce in CapCut.
+Note: Make this with first and last frame. @Image1 is a screenshot of the final moment of clip 1A, and @Image2 is this picture. If the letters go wobbly, use the still picture in CapCut with a fast zoom out and a small bounce.
 
 ## 1C · "WHO?!" (2s in the edit)
 
@@ -36,7 +37,7 @@ Characters: Bisi
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Low medium shot, 24mm, fast push-in ending on her face.
-Scene: @Image1 is the first frame. She winds up, then smashes her hand through the foam letters. They burst into bouncing coral chunks that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face fills the gap and she shouts one word: "Who?!"
+Scene: @Image1 is the first frame. She winds up, then smashes her hand through the foam letters. They burst into bouncing white cloud chunks and puffs of mist that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face fills the gap and she shouts one word: "Who?!"
 Dialogue: Bisi says: "WHO?!"
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
@@ -68,7 +69,7 @@ Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in t
 
 Note: Keep the same wardrobe from the bedroom picture: honey oak, carved sun, brass knobs, odd socks on the handles.
 
-## 2C · The spin change (5s in the edit)
+## 2C · The spin change (4s in the edit)
 
 Characters: Bisi
 
