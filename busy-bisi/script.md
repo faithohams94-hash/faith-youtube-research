@@ -81,7 +81,7 @@
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** Her right hand swings back once, then flings the yellow T-shirt and the blue-green leggings high into the air. They open out and spin in slow motion in the gold light, the T-shirt first and the leggings twirling after it, circling back towards the camera until they sweep across the lens and fill the whole frame with yellow and teal. Her left hand never leaves the brass knob and the door keeps hiding her face, trembling a little with the throw.
+- **Action:** Her right arm, the one further from the camera, swings back once, then flings the yellow T-shirt and the blue-green leggings high into the air. They open out and spin in slow motion in the gold light, the T-shirt first and the leggings twirling after it, circling back towards the camera until they sweep across the lens and fill the whole frame with yellow and teal. Her left hand, the one nearest the camera, never leaves the brass knob and the door keeps hiding her face, trembling a little with the throw.
 - **Sound:** Song kicks back in, one big fabric whoosh, a sparkle as the clothes spin
 - **Note:** The picture only shows her about to throw. Cut to 2D while the yellow and teal cover the lens. In the next shot she is wearing them, so it feels like the clothes flew onto her.
 
