@@ -7,7 +7,6 @@
 ## Please check first
 
 - **"Oya, Mama, Move!" by 4 seconds** The wake-up story needs room, so in the main cut she shouts it at 0:13, about five seconds after the foam words start to land. If the note meant four seconds from the start, use the fast cut below. It is made from the same clips.
-- **Does Bisi look right?** These prompts were written without seeing the saved Bisi picture. They tell the tool to match it, but her clothes, skin tone and age here are a reading of the script. Compare them with the picture before making C1.
 - **Ten calf raises, not fifteen** Three full rounds have to fit in 2:20, so each round is 10 squats and 10 calf raises. The original had 15 calf raises over two rounds.
 
 ### Fast cut
@@ -76,29 +75,29 @@
 - **Setting:** The wardrobe
 - **Action:** The hand grips the brass knob, tightens, and pulls the door wide open with one strong tug. The spotty sock swings. Golden light spills out across the fingers and dust floats up. The packed old clothes bulge forward, a sleeve flops out, and one old T-shirt slides off the shelf and falls. The hand lets go of the knob and plunges in among the clothes.
 - **Sound:** Song drops to just the drum, brass knob click, long old wooden creak, soft flump of fabric
-- **Note:** Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she starts throwing.
+- **Note:** Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes.
 
-### 2C · Behind the door: clothes start flying (0:19, 4s)
+### 2C · Behind the door: out come the gym clothes (0:19, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** Her right hand flings the white shirt away to the left and it sails out of frame. Her right hand dives back behind the door and comes out with another piece, then another: a cardigan, a school shirt, a sequin dress, jeans, each one thrown in time with the music, faster and faster. Her left hand never leaves the brass knob and the door keeps hiding her face, trembling a little with every throw. The clothes start to whirl in the air, until they fly across the lens and fill the whole frame.
-- **Sound:** Song kicks back in, a fabric whoosh on every beat, hangers rattling
-- **Note:** The first throw is the start of the video, so the picture only shows her about to do it. Cut to 2D while the clothes cover the lens. That is where we see her face again, already dressed.
+- **Action:** Her right hand swings back once, then flings the yellow T-shirt and the blue-green leggings high into the air. They open out and spin in slow motion in the gold light, the T-shirt first and the leggings twirling after it, circling back towards the camera until they sweep across the lens and fill the whole frame with yellow and teal. Her left hand never leaves the brass knob and the door keeps hiding her face, trembling a little with the throw.
+- **Sound:** Song kicks back in, one big fabric whoosh, a sparkle as the clothes spin
+- **Note:** The picture only shows her about to throw. Cut to 2D while the yellow and teal cover the lens. In the next shot she is wearing them, so it feels like the clothes flew onto her.
 
 ### 2D · The spin change (0:23, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** The ring of clothes whirls around her like a carousel and then drops away. She lands the spin in a proud hands-on-hips pose. She looks down, sees one striped sock and one spotty sock and shrugs happily. Then she notices she is still in her fluffy pink slippers, and gives us a look.
+- **Action:** The ring of gold sparkles whirls around her like a carousel and then drops away. She lands the spin in a proud hands-on-hips pose. She looks down, sees one striped sock and one spotty sock and shrugs happily. Then she notices she is still in her fluffy pink slippers, and gives us a look.
 - **Sound:** Spin whoosh, two sock snaps on the beat
-- **Note:** She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2C, so nobody is ever undressed on screen.
+- **Note:** She is already dressed at the start. The change happens while the clothes cover the lens at the end of 2C, so nobody is ever undressed on screen.
 
 ### 2E · The Slipper Switch (0:27, 3s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** The foot stamps down on the rug. A ring of gold sparkles bursts outward and lifts the clothes on the floor. The pink slippers spin like tops and become white trainers with coral laces. She bounces twice on her toes, ready to go.
+- **Action:** The foot stamps down on the rug. A ring of gold sparkles bursts outward. The pink slippers spin like tops and become white trainers with coral laces. She bounces twice on her toes, ready to go.
 - **Sound:** Foot stamp, sparkle whoosh, two trainer squeaks
 - **Note:** Best as a first-and-last-frame clip. The end frame is the same bedroom shot with trainers on.
 

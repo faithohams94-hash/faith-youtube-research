@@ -9,7 +9,7 @@ Make them in order: characters, settings, then start frames.
 Attach: Mary's saved Bisi picture
 
 ```
-Character model sheet of the woman in the attached picture. Keep her face, skin tone, body shape and headwrap exactly the same. Four full-body views side by side on a plain warm-white background: front, three-quarter, side and back. Relaxed standing pose, arms slightly away from the body, both feet flat and fully visible. She wears a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces. Even soft studio light, same height and scale in every view.
+Character model sheet of the woman in the attached picture. Keep her face, skin tone, body shape and headwrap exactly the same. Four full-body views side by side on a plain warm-white background: front, three-quarter, side and back. Relaxed standing pose, arms slightly away from the body, both feet flat and fully visible. She wears a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces. Even soft studio light, same height and scale in every view.
 
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
@@ -205,7 +205,7 @@ Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2
 ```
 Close-up of Bisi caught in the exact moment of waking up, halfway between lying down and sitting up in bed. Her back is arched and lifting off the mattress, her shoulders and head have just come up off the pillow, and the pillow behind her still holds the dent of her head. Both arms are stretching up into the air on either side of her face, elbows bent, sleepy hands half open as if she is grabbing hold of the air to pull herself up. The marigold duvet is sliding down from her chest. The camera is very close to her face, which is large in the centre of the frame and leaning towards us, with her raised forearms and hands framing it at the left and right edges. Her face is scrunched in a huge waking-up stretch: eyelids heavy and puffy, one eye squeezed shut, the other just cracking open, glassy and unfocused, with a little sleep crust in the corner. Eyebrows pushed up, mouth open in a big yawn, pillow creases on her cheek. She looks exhausted, half asleep, funny and lovable. Behind her, blurred, a round coral twin-bell alarm clock shakes on the bedside table. One thin gold sunbeam crosses her face and catches her fingertips; the rest is soft blue dawn. Camera: close to her face, just above the duvet and slightly low, 28mm lens, her face razor sharp, the bed and room softly out of focus.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral headwrap has slipped sideways and collapsed messily over her forehead, and both eyes are visible.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral and teal headwrap has slipped sideways and collapsed messily over her forehead, and both eyes are visible.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
@@ -219,7 +219,7 @@ Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and yo
 ```
 Close shot from directly in front of Bisi, who is sitting up in bed facing the camera. Big, puffy, pure white letters made of soft cloud foam, like thick sky clouds mixed with shaving foam, float in the air between her and the camera, right in front of her chest and chin. They are stacked in three centred lines that read exactly: "I DON'T EVEN" / "HAVE TIME" / "TO WORK OUT". The letters are chunky, rounded and fluffy, with soft pale blue shadows in their folds and little wisps of foam drifting off the edges, and every letter is complete and easy to read. They fill the lower two thirds of the frame. Above them, in the top third, Bisi's face peeks over the words, close and large: tired puffy eyes looking down at the letters, eyebrows raised, deeply unimpressed. A tiny blob of white foam sits on the tip of her nose. The bedroom behind her is dark, blue and softly blurred so the white letters stand out brightly. One warm gold sunbeam glows along the edges of the foam. Camera: close shot, straight on at her eye level, 40mm lens, the letters and her eyes both sharp.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral headwrap has slipped sideways and collapsed messily over her forehead, and both eyes are visible.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral and teal headwrap has slipped sideways and collapsed messily over her forehead, and both eyes are visible.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
@@ -233,7 +233,7 @@ Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and yo
 ```
 Close shot from directly in front of Bisi, sitting up in bed, a split second before she slaps the words away. The same big, puffy white cloud foam letters float in front of her chest, still whole, in three centred lines that read exactly: "I DON'T EVEN" / "HAVE TIME" / "TO WORK OUT". Bisi has raised one arm high beside her head, elbow bent and pulled back, palm open and fingers spread, wound up like she is about to swat an annoying fly. Her open hand is large and clear in the upper right of the frame. Her shoulders are twisted with the wind-up and she leans forward over the letters. Her face is close and fully visible above the words: eyebrows crashed down, eyes suddenly wide awake and locked on the letters, nostrils flared, lips pressed tight, offended and very funny. The letters nearest her hand are already bending away and squashing together, as if they are scared of her, with little wisps of foam blowing off. The bedroom behind is soft, blue and blurred, and a warm gold sunbeam lights her raised hand. Camera: close shot, straight on at her eye level, 35mm lens, her face, her hand and the letters all sharp.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral headwrap has slipped sideways but is starting to lift, and both eyes are visible.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral and teal headwrap has slipped sideways but is starting to lift, and both eyes are visible.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
@@ -247,7 +247,7 @@ Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and yo
 ```
 Medium close shot of Bisi in the middle of turning to get out of bed, caught at the exact moment before she stands up. She is still sitting on the edge of the mattress. Her body is twisting quickly towards the right side of the frame: her head and shoulders have already turned, and her hips and legs are following. Her legs are swinging over the side of the bed, one striped-sock foot just about to touch the floor, the spotty-sock foot still coming off the mattress. One hand pushes down hard on the mattress to lift herself, and the other is throwing the marigold duvet off behind her. She leans forward, weight already shifting onto her front foot, about to rise. Her face is turned three-quarters to the right, large and clear: completely serious and focused, eyebrows low, eyes locked on something off to the right, jaw set, mouth firmly closed, like someone with urgent business. She is not smiling. Her fluffy pink slippers wait on the floor right beneath her feet. The last white puffs of cloud foam drift in the air behind her. Strong gold sunrise light comes from the right and catches her face; the rest of the room is soft blue. Camera: at her eye level beside the bed, 35mm lens, Bisi on the left half of the frame from her head to her feet, with clear space on the right where she is looking, her face sharp, slight motion blur on the duvet and her swinging legs.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock and one spotty sock, no shoes; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock and one spotty sock, no shoes; her coral and teal headwrap sits half up, with a hopeful wobble.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
@@ -268,24 +268,24 @@ Setting: use the attached setting picture (The wardrobe) for the room, layout, c
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2C · Behind the door: clothes start flying
+### 2C · Behind the door: out come the gym clothes
 
-Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then your first try at 2C (for the pose only), then C2
+Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then your first try at 2C (for the pose and pyjamas), then C1 (for the gym clothes and her skin tone)
 
 ```
-Make a new picture. IMAGE 1 is the bedroom: copy its room and its wardrobe exactly. IMAGE 2 is only for the pose and how close the camera is: ignore its wardrobe, its room and its striped shirt.
+Make a new picture. IMAGE 1 is the bedroom: copy its room and its wardrobe exactly. IMAGE 2 is only for her pose, her pyjamas and how close the camera is: ignore its wardrobe, its room and its striped shirt. IMAGE 3 is Bisi in her gym clothes: copy her skin tone and build, and use her exact yellow T-shirt and blue-green leggings as the clothes she is holding.
 
 THE WARDROBE (most important): it is the same two-door honey-oak wardrobe as in Image 1, on the right of the frame. Only ONE door is open: the door with the cream spotty sock on its brass knob. It is swung towards the camera, so we see the flat wooden outside of that one door, and it covers Bisi's head and face. The OTHER HALF of the wardrobe stays completely SHUT. Everything to the right of the open door is closed, smooth, solid honey-oak wood from top to bottom: the wardrobe's closed wooden body and side support. There is no gap, no opening and no view inside. No shelves, no drawers, no hanging rail, no folded clothes and no glow of light. The wardrobe keeps the same curved top with the carved sun, the same basket, teal box and plant on top, and the same short rounded feet as Image 1.
 
-HER HANDS: her LEFT hand holds the doorknob. It comes around the edge of the open door in the middle of the picture and grips the round brass knob, fingers clearly visible, the spotty sock hanging just below. Her RIGHT hand throws the clothes. It is stretched out to the left side of the picture, away from the wardrobe, holding up one plain pure white shirt, no stripes and no pattern, about to throw it. She has exactly two arms: left hand on the knob, right hand with the white shirt.
+HER HANDS: her LEFT hand holds the doorknob. It comes around the edge of the open door in the middle of the picture and grips the round brass knob, fingers clearly visible, the spotty sock hanging just below. Her RIGHT hand throws the clothes. It is stretched out to the left side of the picture, away from the wardrobe, holding up her gym clothes together in one fist: the plain marigold yellow T-shirt and the dark teal blue-green leggings from Image 3. Both are empty, soft and hanging loose, just starting to swing, about to be thrown. The yellow T-shirt hangs in front and the two long legs of the leggings dangle clearly below it, against the bright window so both are easy to see. She is holding these clothes, not wearing them. She has exactly two arms: left hand on the knob, right hand with the yellow T-shirt and leggings.
 
-HER BODY: she stands behind the open door on the round coral rug with her body facing the camera, in a wide stance, toes pointing towards us. Past the left edge of the door we see her right shoulder, right hip, starry pyjama bottoms and fluffy pink slippers. The white shirt is the only piece of clothing outside the wardrobe, and no other clothes are in the air or on the floor.
+HER BODY: she stands behind the open door on the round coral rug with her body facing the camera, in a wide stance, toes pointing towards us. Past the left edge of the door we see her right shoulder, right hip, starry pyjama bottoms and fluffy pink slippers. She is still wearing her pyjamas. The yellow T-shirt and blue-green leggings are the only loose clothes in the picture. Nothing is in the air or on the floor.
 
 THE ROOM: exactly as in Image 1, with the camera moved closer to the wardrobe: the same teal walls, window with the sunrise and rooftops, teal curtains with big coral spots, plant and books on the windowsill, wicker laundry basket, dark wooden floor, round fluffy coral rug, and the end of the bed with its marigold duvet and coral throw at the left edge. Same warm, soft light.
 
-Camera: medium-wide, chest height, 35mm lens, the door, both hands and the white shirt all sharp.
+Camera: medium-wide, chest height, 35mm lens, the door, both hands, the yellow T-shirt and the leggings all sharp.
 
-Characters: Bisi, with the same body, skin tone and pyjamas as the attached Bisi sheet: a soft, strong, curvy build and deep brown skin, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock, one spotty sock and fluffy pink slippers. Her whole head is hidden behind the wardrobe door. Do not show her face, hair, headwrap or a reflection.
+Characters: Bisi, with the same body, skin tone and pyjamas as the attached pictures: a soft, strong, curvy build and rich deep brown skin, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock, one spotty sock and fluffy pink slippers. Her whole head is hidden behind the wardrobe door. Do not show her face, hair, headwrap or a reflection.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
@@ -297,9 +297,9 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C1
 
 ```
-Full-length shot of Bisi mid-spin on the round coral rug, fully dressed in her exercise clothes. A swirl of colourful clothes and gold sparkles spirals around her. Her arms are out and one foot is lifted, showing a spotty sock and a fluffy pink slipper.
+Full-length shot of Bisi mid-spin on the round coral rug, fully dressed in her exercise clothes. A swirl of gold sparkles spirals around her. Her arms are out and one foot is lifted, showing a spotty sock and a fluffy pink slipper.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and fluffy pink slippers; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and fluffy pink slippers; her coral and teal headwrap sits half up, with a hopeful wobble.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
@@ -311,9 +311,9 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C1
 
 ```
-Very low close-up at floor level in the bedroom. Bisi's two feet in fluffy pink slippers, one striped sock and one spotty sock, one foot raised to stamp on the round coral rug. Thrown clothes lie all around. Gold sparkles are beginning to gather around the raised slipper.
+Very low close-up at floor level in the bedroom. Bisi's two feet in fluffy pink slippers, one striped sock and one spotty sock, one foot raised to stamp on the round coral rug. Gold sparkles are beginning to gather around the raised slipper.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and fluffy pink slippers; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and fluffy pink slippers; her coral and teal headwrap sits half up, with a hopeful wobble.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
@@ -327,7 +327,7 @@ Characters: Bisi, Mr Kettle. Attach: Start with L6 (Title stage: Bisi + Kettle),
 ```
 Symmetrical title-card shot. Bisi stands on the left round pedestal in a proud pose. Mr Kettle stands on the right pedestal, small but very dignified. An ordinary black iron kettlebell sits on the floor between them, being ignored. The space between and to the right of them is clear for graphics.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
 Setting: use the attached setting picture (Title stage: Bisi + Kettle) for the room, layout, colours and light.
 
@@ -341,7 +341,7 @@ Characters: Bisi, Mr Kettle. Attach: Start with L6 (Title stage: Bisi + Kettle),
 ```
 Bisi and Mr Kettle on their two teal pedestals in front of the coral backdrop and marigold sunburst. Bisi has just clicked her fingers. The coral backdrop is starting to split down the middle, and golden kitchen light pours through the gap.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
 Setting: use the attached setting picture (Title stage: Bisi + Kettle) for the room, layout, colours and light.
 
@@ -355,7 +355,7 @@ Characters: Bisi, Mr Kettle. Attach: Start with L3 (The kitchen, main view), the
 ```
 Wide shot of the sunny kitchen. Bisi stands centre on the open floor in her exercise clothes with both feet visible, pointing straight at us with a big inviting grin. Mr Kettle sits on his marigold mat at the back right of the counter.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -383,7 +383,7 @@ Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 ```
 Three-quarter full-body shot of Bisi standing tall in the centre of the purple stage, about to squat: feet hip-width, arms forward for balance, the wooden counter block within easy reach beside her. Both feet and knees are fully visible.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -399,7 +399,7 @@ Characters: Bisi, Mr Kettle. Attach: Start with L11 (The purple workout stage), 
 ```
 Wide full-body front view of Bisi standing in the centre of the purple stage, feet hip-width, facing us, smiling. Mr Kettle watches from his round pedestal at the back right. Lots of floor visible.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -415,7 +415,7 @@ Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 ```
 Side-on full-body view of Bisi halfway down a squat with excellent form, talking to us over her shoulder. Beside her on the wooden counter block sits her teal MAMA FUEL mug with an ice-cold skin on the tea. Her striped and spotty socks are clearly visible.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -431,7 +431,7 @@ Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 ```
 Medium front shot of Bisi from the knees up, rising out of a squat towards camera with a mischievous look, a violet spotlight behind her making a bright rim of light.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -447,7 +447,7 @@ Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 ```
 Low three-quarter view. Bisi holds the wooden counter block with both hands, rising on her tiptoes, heels high, body tall and straight. Her trainers and odd socks are large in the foreground.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -463,7 +463,7 @@ Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 ```
 Medium shot of Bisi holding the counter, knees wobbling, eyes crossed. A small see-through golden spirit version of her, wearing sunglasses and pulling a tiny suitcase, floats up out of the top of her headwrap.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap droops to one side.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap droops to one side.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -479,7 +479,7 @@ Characters: Bisi, Tobi. Attach: Start with L11 (The purple workout stage), then 
 ```
 Wide full-body front view. Bisi is standing ready on the left. Tobi waddles into the space on the right, arms up, dinosaur tail swinging. Both have plenty of open purple floor around them, well away from Mr Kettle.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -495,7 +495,7 @@ Characters: Bisi, Tobi. Attach: Start with L11 (The purple workout stage), then 
 ```
 Medium-wide shot at toddler height. Tobi bounces in a squat in the foreground with tiny cartoon sparks of energy around his dinosaur spikes. Bisi squats behind him, amused and slightly afraid of him.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -511,7 +511,7 @@ Characters: Bisi, Ada. Attach: Start with L11 (The purple workout stage), then C
 ```
 Ada leans on the wooden counter block in the foreground left, looking at her phone, one eyebrow raised. Behind her, softly out of focus, Bisi is squatting cheerfully under the violet spotlight.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -527,7 +527,7 @@ Characters: Bisi, Tobi. Attach: Start with L11 (The purple workout stage), then 
 ```
 Bisi squats in the centre of the purple stage facing us, perfectly calm. Tobi is running in from the left behind her, blurred with speed, waving one small school shoe high above his head like treasure.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -543,7 +543,7 @@ Characters: Bisi, Tobi. Attach: Start with L11 (The purple workout stage), then 
 ```
 Side view of Bisi holding the counter on tiptoes, tall and strong. Beside her on open floor, Tobi is mid-jump with both feet off the ground, cheeks puffed with effort.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -575,7 +575,7 @@ Characters: Bisi, Sofa Voice. Attach: Start with L11 (The purple workout stage),
 ```
 Bisi squats on the bright purple stage in the foreground. Behind her, grey mist rolls in from the dark edge of the stage, and Sofa Voice floats out of it with arms stretched towards her.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -591,7 +591,7 @@ Characters: Bisi, Sofa Voice. Attach: Start with L11 (The purple workout stage),
 ```
 Medium shot of Bisi in a half squat with Sofa Voice sitting on top of her head like a huge heavy hat, squashing her headwrap flat. She looks at us from underneath with a completely straight face.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap has completely collapsed and flops over one eye. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap has completely collapsed and flops over one eye. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -607,7 +607,7 @@ Characters: Bisi, Sofa Voice. Attach: Start with L11 (The purple workout stage),
 ```
 Close-up of Bisi's face, honest and tender, eyes shining, a little out of breath. Sofa Voice hovers softly out of focus at her shoulder, listening. Bright violet and gold light is beginning to return on one side of her face.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap droops to one side. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap droops to one side. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -623,7 +623,7 @@ Characters: Bisi, Sofa Voice. Attach: Start with L11 (The purple workout stage),
 ```
 Action shot. Bisi rises out of a squat, spinning a striped tea towel over her head like a champion. Sofa Voice is bending sideways in the wind it makes, eyes wide.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -639,7 +639,7 @@ Characters: Bisi, Tobi, Ada. Attach: Start with L11 (The purple workout stage), 
 ```
 Wide full-body shot. Bisi holds the counter on her tiptoes in the centre. Tobi is on tiptoes on her right with clear floor around him, concentrating very hard. Ada leans on the wooden counter block on the left, eyes on her phone, and her heels are secretly lifted too.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -655,7 +655,7 @@ Characters: Bisi, Mr Kettle. Attach: Start with L11 (The purple workout stage), 
 ```
 Mr Kettle on his pedestal close in the foreground, purple backdrop behind him, belly window completely full of glowing bubbles, straining with joy, steam starting to shoot straight up. Behind him, a safe distance back, Bisi is on her tiptoes counting down.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -671,7 +671,7 @@ Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 ```
 Medium close-up of Bisi leaning towards the camera, one finger up, one eyebrow raised, catching her breath with a towel round her neck.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall.
 
 Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
@@ -685,7 +685,7 @@ Characters: Bisi. Attach: Start with L7 (Form studio, split in two), then C1
 ```
 Split-screen studio. On the red left half, Bisi squats badly: knees collapsing inwards towards each other, heels lifted, back rounded, arms flailing. The right purple half is empty. Full body and feet visible.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap droops to one side.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap droops to one side.
 
 Setting: use the attached setting picture (Form studio, split in two) for the room, layout, colours and light.
 
@@ -699,7 +699,7 @@ Characters: Bisi. Attach: Start with L7 (Form studio, split in two), then C1
 ```
 Split-screen studio. On the bright purple right half, Bisi holds a strong squat at a slight three-quarter angle: heels flat, hips back, knees in line with toes, chest lifted, arms forward. The red left half is empty and dim. Full body and feet visible.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall.
 
 Setting: use the attached setting picture (Form studio, split in two) for the room, layout, colours and light.
 
@@ -713,7 +713,7 @@ Characters: Bisi. Attach: Start with L7 (Form studio, split in two), then C1
 ```
 Bright purple stage, full frame. Side view of Bisi in a strong squat. A soft warm orange glow shines through her leggings along the thighs and hips like gentle lantern light, showing which muscles are working. Tasteful, clear and educational.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall.
 
 Setting: use the attached setting picture (Form studio, split in two) for the room, layout, colours and light.
 
@@ -727,7 +727,7 @@ Characters: Bisi. Attach: Start with L7 (Form studio, split in two), then C1
 ```
 Bright purple stage, full frame. Front three-quarter view of Bisi doing a small shallow squat with one hand resting on the wooden counter, relaxed and smiling kindly.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall.
 
 Setting: use the attached setting picture (Form studio, split in two) for the room, layout, colours and light.
 
@@ -741,7 +741,7 @@ Characters: Bisi, Tobi. Attach: Start with L3 (The kitchen, main view), then C1,
 ```
 Cosy medium shot. Bisi sits on a kitchen stool away from the counter with Tobi curled in her lap, sleepy and happy. Behind them the wall calendar catches the light.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -755,7 +755,7 @@ Characters: Bisi. Attach: Start with L8 (Hallway and stairs), then C1
 ```
 Low shot up the staircase. Bisi comes down gripping the banister with both hands, legs long and wobbly like a newborn giraffe, knees pointing in different directions, face fixed in a brave smile. Her shadow on the wall is the shape of a baby giraffe.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap droops to one side.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap droops to one side.
 
 Setting: use the attached setting picture (Hallway and stairs) for the room, layout, colours and light.
 
@@ -769,7 +769,7 @@ Characters: Bisi. Attach: Start with L8 (Hallway and stairs), then C1
 ```
 Same staircase, brighter light. Bisi walks up with a full laundry basket on her hip, humming. A single odd sock is falling from the basket behind her.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap sits half up, with a hopeful wobble.
 
 Setting: use the attached setting picture (Hallway and stairs) for the room, layout, colours and light.
 
@@ -783,7 +783,7 @@ Characters: Bisi, Tobi. Attach: Start with L9 (Street and bus stop), then C1, C6
 ```
 Heroic low-angle shot of Bisi striding along the pavement towards the camera, shopping bags full of plantain on one arm, Tobi riding happily on her hip on the other side. The busy high street bustles softly out of focus on both sides, leaving her path clear. Sunlight behind her tall headwrap, golden leaves in the air, red bus behind.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands gloriously tall, like a crown. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
 Setting: use the attached setting picture (Street and bus stop) for the room, layout, colours and light.
 
@@ -797,7 +797,7 @@ Characters: Bisi, Tobi. Attach: Start with L3 (The kitchen, main view), then C1,
 ```
 Close, warm two-shot back on the kitchen stool. Bisi rests her cheek on Tobi's hood and looks at us kindly. Golden light, dust sparkling in the air, everything soft behind them.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -811,7 +811,7 @@ Characters: Bisi. Attach: Start with L4 (Kitchen counter close-up), then C1
 ```
 Counter close-up. A round coral bowl piled with shiny mangoes, oranges and bananas sits on the wooden worktop in a spotlight of sun. Bisi's face rises into frame behind it, wide-eyed, like a sunrise.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall.
 
 Setting: use the attached setting picture (Kitchen counter close-up) for the room, layout, colours and light.
 
@@ -825,7 +825,7 @@ Characters: Bisi, Tobi. Attach: Start with L4 (Kitchen counter close-up), then C
 ```
 Medium shot. Bisi lifts a banana high like a golden trophy with light rays behind it. At the bottom of the frame two small green dinosaur sleeves reach up with grabby hands.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
 Setting: use the attached setting picture (Kitchen counter close-up) for the room, layout, colours and light.
 
@@ -839,7 +839,7 @@ Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
 ```
 Close shot of the coral fridge door covered in children's drawings. Bisi's hand is pressing a large blank yellow sticky note onto the middle. A small doodle of one striped sock and one spotty sock is in its corner.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -853,7 +853,7 @@ Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
 ```
 Medium shot of Bisi standing beside the coral fridge with the large blank yellow sticky note, pointing to it like a friendly teacher. The note fills the right side of the frame and is empty.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -867,7 +867,7 @@ Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
 ```
 Medium close-up of Bisi beside the yellow note on the fridge, one hand on her heart, warm and sincere, looking straight at us.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands nearly tall.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -881,7 +881,7 @@ Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1, C3
 ```
 Medium close-up of Bisi holding her teal MAMA FUEL mug with both hands, eyes closed in bliss, gentle steam curling from the tea. Golden window light. Her headwrap is rising with a trail of sparkles.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands gloriously tall, like a crown.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -895,7 +895,7 @@ Characters: Bisi, Ada. Attach: Start with L5 (Kitchen doorway), then C1, C7
 ```
 Bisi in the foreground left, back to the doorway, enjoying her tea. Behind her in the doorway Ada checks nobody is looking, starting to bend her knees.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands gloriously tall, like a crown. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand.
 
 Setting: use the attached setting picture (Kitchen doorway) for the room, layout, colours and light.
 
@@ -909,7 +909,7 @@ Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
 ```
 Medium shot of Bisi centre-left, open and radiant, pointing right at us. Odd socks are strung like bunting across the kitchen behind her. The right third of the frame is clear.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands gloriously tall, like a crown.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -923,7 +923,7 @@ Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
 ```
 Fun low wide-angle shot. Bisi balances with one hand on the counter and lifts one foot towards the camera, trainer off, spotty sock huge in the foreground, laughing face behind it.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt and teal leggings, a white trainer with coral laces over the striped sock on her standing foot, and only a spotty sock on the lifted foot; her coral headwrap stands gloriously tall, like a crown.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt and teal leggings, a white trainer with coral laces over the striped sock on her standing foot, and only a spotty sock on the lifted foot; her coral and teal headwrap stands gloriously tall, like a crown.
 
 Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
 
@@ -937,7 +937,7 @@ Characters: Bisi. Attach: Start with L10 (The Oya stage: kitchen after the beat 
 ```
 Wide shot of Bisi in the left half of the glowing Oya stage kitchen, foot just landing, lights bursting outward from where she stamps, arms opening to dance.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands gloriously tall, like a crown.
 
 Setting: use the attached setting picture (The Oya stage: kitchen after the beat drops) for the room, layout, colours and light.
 
@@ -951,7 +951,7 @@ Characters: Bisi, Mr Kettle. Attach: Start with L10 (The Oya stage: kitchen afte
 ```
 Medium full shot of Bisi dancing in the left half of the frame, eyes closed, singing along, one arm high. Mr Kettle sits far behind on the counter puffing steam like a stage machine. The right third is clear and softly lit.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands gloriously tall, like a crown. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
 Setting: use the attached setting picture (The Oya stage: kitchen after the beat drops) for the room, layout, colours and light.
 
@@ -965,7 +965,7 @@ Characters: Bisi, Tobi, Ada, Sofa Voice. Attach: Start with L10 (The Oya stage: 
 ```
 Wide shot of the family dancing together in the left two thirds of the stage. Bisi is in the middle, Tobi stomps like a dinosaur at the front, and Ada dances at the edge pretending not to. Sofa Voice floats above them wearing one odd sock, swaying shyly. The right third is clear.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands gloriously tall, like a crown. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
 Setting: use the attached setting picture (The Oya stage: kitchen after the beat drops) for the room, layout, colours and light.
 
@@ -979,7 +979,7 @@ Characters: Bisi. Attach: Start with L10 (The Oya stage: kitchen after the beat 
 ```
 View from outside the house through the glowing kitchen window at sunrise. Bisi is a small happy dancing silhouette inside, coral and gold light spilling on a quiet garden with odd socks on the washing line.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands gloriously tall, like a crown.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing a marigold T-shirt, teal leggings, cream socks that do not match, teal stripes on her right foot and teal spots on her left foot, pulled up so both show, and white trainers with coral laces; her coral and teal headwrap stands gloriously tall, like a crown.
 
 Setting: use the attached setting picture (The Oya stage: kitchen after the beat drops) for the room, layout, colours and light.
 
@@ -993,7 +993,7 @@ Attach: C1, C3, C4
 ```
 YouTube thumbnail, 16:9. Teal background with a soft marigold glow in the centre. Left: exhausted Bisi slumped on a wooden counter, coral headwrap collapsed over one eye, cold mug beside her, slightly desaturated. Right: the same Bisi, bright and powerful, in a strong squat with heels flat, coral headwrap standing tall, thighs softly glowing orange, with Mr Kettle beside her steaming proudly with his curled moustache. Huge chunky coral foam letters with a white edge across the top read exactly: "NO GYM?" Clear silhouettes, strong contrast, readable at phone size.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No other text.
 ```

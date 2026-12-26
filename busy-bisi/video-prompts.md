@@ -69,20 +69,20 @@ Scene: @Image1 is the first frame. The hand grips the brass knob, tightens, and 
 Keep: Only one hand and forearm are ever visible, with five natural fingers. Her face and body never enter the picture. The wardrobe stays exactly as in the reference images. One continuous shot, no text.
 ```
 
-Note: Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she starts throwing.
+Note: Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes.
 
-## 2C · Behind the door: clothes start flying (4s in the edit)
+## 2C · Behind the door: out come the gym clothes (4s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Locked medium-wide view, 35mm, very slight push-in.
-Scene: @Image1 is the first frame. Her right hand flings the white shirt away to the left and it sails out of frame. Her right hand dives back behind the door and comes out with another piece, then another: a cardigan, a school shirt, a sequin dress, jeans, each one thrown in time with the music, faster and faster. Her left hand never leaves the brass knob and the door keeps hiding her face, trembling a little with every throw. The clothes start to whirl in the air, until they fly across the lens and fill the whole frame.
-Keep: The one open door stays at the same angle and covers her whole head for the entire clip. The other half of the wardrobe stays shut, solid wood. Her face and the inside of the wardrobe are never seen. Her left hand stays on the knob. Only her right hand throws. She has exactly two arms, with natural hands. The wardrobe, pyjamas and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.
+Scene: @Image1 is the first frame. Her right hand swings back once, then flings the yellow T-shirt and the blue-green leggings high into the air. They open out and spin in slow motion in the gold light, the T-shirt first and the leggings twirling after it, circling back towards the camera until they sweep across the lens and fill the whole frame with yellow and teal. Her left hand never leaves the brass knob and the door keeps hiding her face, trembling a little with the throw.
+Keep: The one open door stays at the same angle and covers her whole head for the entire clip. The other half of the wardrobe stays shut, solid wood. Her face and the inside of the wardrobe are never seen. Her left hand stays on the knob. Only her right hand throws, and only the yellow T-shirt and the leggings. She has exactly two arms, with natural hands. The wardrobe, pyjamas and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.
 ```
 
-Note: The first throw is the start of the video, so the picture only shows her about to do it. Cut to 2D while the clothes cover the lens. That is where we see her face again, already dressed.
+Note: The picture only shows her about to throw. Cut to 2D while the yellow and teal cover the lens. In the next shot she is wearing them, so it feels like the clothes flew onto her.
 
 ## 2D · The spin change (4s in the edit)
 
@@ -91,11 +91,11 @@ Characters: Bisi
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Full shot, 35mm, half-circle orbit around her.
-Scene: @Image1 is the first frame. The ring of clothes whirls around her like a carousel and then drops away. She lands the spin in a proud hands-on-hips pose. She looks down, sees one striped sock and one spotty sock and shrugs happily. Then she notices she is still in her fluffy pink slippers, and gives us a look.
+Scene: @Image1 is the first frame. The ring of gold sparkles whirls around her like a carousel and then drops away. She lands the spin in a proud hands-on-hips pose. She looks down, sees one striped sock and one spotty sock and shrugs happily. Then she notices she is still in her fluffy pink slippers, and gives us a look.
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
 
-Note: She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2C, so nobody is ever undressed on screen.
+Note: She is already dressed at the start. The change happens while the clothes cover the lens at the end of 2C, so nobody is ever undressed on screen.
 
 ## 2E · The Slipper Switch (3s in the edit)
 
@@ -104,7 +104,7 @@ Characters: Bisi
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Floor-level close-up, 35mm, locked.
-Scene: @Image1 is the first frame. The foot stamps down on the rug. A ring of gold sparkles bursts outward and lifts the clothes on the floor. The pink slippers spin like tops and become white trainers with coral laces. She bounces twice on her toes, ready to go.
+Scene: @Image1 is the first frame. The foot stamps down on the rug. A ring of gold sparkles bursts outward. The pink slippers spin like tops and become white trainers with coral laces. She bounces twice on her toes, ready to go.
 Keep: Only the shoes transform. The bedroom, clothes and socks stay exactly as in the reference images. One continuous shot, natural feet, no text.
 ```
 
