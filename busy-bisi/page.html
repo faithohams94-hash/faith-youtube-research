@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Busy Bisi film book</title>
+<meta name="claude:search" content="A production book for a six-minute 3D animated film about Busy Bisi, a tired mum who exercises while her kettle boils. Read nine scenes and 52 shots, filter by character, copy image and video prompts, and tick off finished clips. Teal, coral and marigold with chunky foam lettering. Also a storyboard, shot list or prompt pack.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b2b2b);--ink:light-dark(#1f2240,#f4f7f2);--soft:light-dark(#555a78,#b5cbc6);--line:light-dark(#d9dcE6,#275150);--say:light-dark(#ffe9dc,#4a2b2a);--tint:light-dark(#e3f4f0,#123c3b);--teal:light-dark(#0c6f66,#7fd8c8);--btn:light-dark(#1f2240,#f2b93b);--btnk:light-dark(#fff,#1f2240)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Titan One",Nunito,sans-serif;font-weight:400;line-height:1.05;margin:0}h2{font-size:clamp(30px,4.5vw,44px)}h3{font-size:20px;line-height:1.25;margin:0;font-weight:800}
+p{margin:0;max-width:68ch}.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#top{background:#0c6f66;color:#fff;padding-bottom:0;overflow:hidden}#top .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+#top h1{font-size:clamp(38px,6vw,64px);color:#fff}#top p{margin-top:16px;font-size:18px}#top .txt{padding-bottom:48px;align-self:center}#top svg{display:block;width:100%;height:auto}
+.time{display:flex;height:64px}.time a{color:#1f2240;font-weight:800;text-decoration:none;display:grid;place-items:center;font-size:16px}.time a:nth-child(3n+1){background:#ff806b}.time a:nth-child(3n+2){background:#f2b93b}.time a:nth-child(3n){background:#8fdccd}
+nav{background:var(--bg);border-bottom:1px solid var(--line);display:flex;overflow-x:auto;padding:0 max(5vw,16px);gap:22px}nav a{flex:none;color:var(--ink);font-weight:800;text-decoration:none;padding:13px 0}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2}}
+.lead{margin:12px 0 28px;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 40px}.two h3{margin-bottom:6px}
+.sun{background:#f2b93b;color:#1f2240}.sun .lead{color:#1f2240}.tint{background:var(--tint)}
+.fast{margin-top:32px;padding-top:24px;border-top:2px solid #1f2240}.fast dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin:12px 0 0}dt{font-weight:800}dd{margin:0}
+ol{padding-left:24px;margin:20px 0 0;display:grid;gap:14px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}li::marker{font-weight:800;color:var(--teal)}
+button{font:800 15px/1.2 Nunito,system-ui,sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:2px solid var(--btn);background:var(--btn);color:var(--btnk);cursor:pointer}button.b{background:none;color:var(--ink)}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #ff6f59;outline-offset:2px}
+.item{padding:20px 0;border-top:1px solid var(--line)}.item .hd{display:flex;gap:12px;justify-content:space-between;align-items:start;flex-wrap:wrap}.item .hd>div{flex:1 1 280px}.meta{font-size:15px;color:var(--soft)}
+details{margin-top:8px}summary{cursor:pointer;font-weight:800;color:var(--teal);padding:8px 0;font-size:15px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Nunito,system-ui,sans-serif;background:var(--tint);padding:16px;border-radius:12px;margin:4px 0 10px}.tint pre{background:var(--bg)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 10px}.bar button[aria-pressed=false]{background:none;color:var(--ink)}
+.scene{margin-top:52px}.scene>header{margin-bottom:18px}.scene>header p{margin-top:8px}
+.shot{display:grid;grid-template-columns:92px minmax(0,1fr) minmax(0,260px);gap:8px 28px;padding:26px 0;border-top:1px solid var(--line)}.shot .no{font:400 34px/1 "Titan One",Nunito,sans-serif;color:#d9472f}
+:root[data-theme=dark] .shot .no{color:#ff806b}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .shot .no{color:#ff806b}}
+.shot .no span{display:block;font:800 14px/1.5 Nunito,sans-serif;color:var(--soft)}.say{background:var(--say);border-radius:14px;padding:10px 16px;margin-top:10px;width:fit-content;max-width:100%}.say b{display:block;font-size:14px}
+.side{font-size:15px;display:grid;gap:8px;align-content:start}.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}.acts label{display:flex;gap:8px;align-items:center;min-height:44px;font-weight:800;font-size:15px}input[type=checkbox]{width:22px;height:22px;accent-color:#0c6f66}
+@media(max-width:860px){.shot{grid-template-columns:minmax(0,1fr)}.shot .no{display:flex;gap:12px;align-items:baseline}}@media(max-width:640px){#top .in{grid-template-columns:minmax(0,1fr)}#top .txt{padding-bottom:0}#top svg{max-width:340px;margin:auto}.time{height:52px}.time a{font-size:13px}}
+[hidden]{display:none!important}
+</style></head><body>
+<header id="top" class="band"><div class="in"><div class="txt"><h1>Busy Bisi film book</h1><p>A six-minute animated film in nine scenes. A tired mum punches through her own excuse, squats until the kettle whistles, and turns her kitchen into a dance floor.</p></div>
+<svg viewBox="0 0 520 400" role="img" aria-label="Mr Kettle, a silver kettle with a moustache, steaming in front of a sunrise"><defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#fbfdfd"/><stop offset=".55" stop-color="#cfdcdf"/><stop offset="1" stop-color="#8fa6ad"/></linearGradient><linearGradient id="w" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a6efe2"/><stop offset="1" stop-color="#1d9a8a"/></linearGradient></defs>
+<circle cx="260" cy="330" r="238" fill="#f2b93b"/><circle cx="260" cy="330" r="188" fill="#ff806b"/>
+<path d="M262 74c-34-20 20-34-4-62M300 78c-22-22 26-30 8-56" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".85"/>
+<path d="M356 152c96-22 112 128 12 160" fill="none" stroke="#1f2240" stroke-width="26" stroke-linecap="round"/><path d="M168 176 92 134q-10 54 56 104z" fill="#b7c8cc"/>
+<path d="M190 122h150c26 60 42 130 42 214q0 26-26 26H174q-26 0-26-26c0-84 16-154 42-214z" fill="url(#m)"/><path d="M340 122c26 60 42 130 42 214q0 26-26 26h-34c22-70 18-170-10-240z" fill="#6f8890" opacity=".45"/>
+<path d="M182 122q8-34 83-34t83 34z" fill="#dfe8ea"/><circle cx="265" cy="82" r="13" fill="#1f2240"/>
+<ellipse cx="228" cy="180" rx="22" ry="25" fill="#fff"/><ellipse cx="300" cy="180" rx="22" ry="25" fill="#fff"/><circle cx="233" cy="184" r="12" fill="#1f2240"/><circle cx="295" cy="184" r="12" fill="#1f2240"/><circle cx="237" cy="179" r="4" fill="#fff"/><circle cx="299" cy="179" r="4" fill="#fff"/>
+<path d="M202 150q24-16 46-2M280 148q24-14 46 2" fill="none" stroke="#1f2240" stroke-width="10" stroke-linecap="round"/>
+<path d="M264 222c-22-20-56-6-66 14-8 14-28 12-28-4-10 32 28 46 56 32 18-8 30-20 38-30 8 10 20 22 38 30 28 14 66 0 56-32 0 16-20 18-28 4-10-20-44-34-66-14z" fill="#1f2240"/>
+<rect x="222" y="276" width="86" height="68" rx="20" fill="url(#w)" stroke="#1f2240" stroke-width="5"/><g fill="#fff"><circle cx="246" cy="322" r="7"/><circle cx="268" cy="302" r="5"/><circle cx="286" cy="320" r="8"/></g>
+<rect x="136" y="358" width="258" height="20" rx="10" fill="#1f2240"/><path d="M0 376h520v24H0z" fill="#a85a35"/></svg></div></header>
+<div class="time" id="time" role="navigation" aria-label="Scenes by length"></div>
+<nav aria-label="Sections"><a href="#check">Check first</a><a href="#steps">How to make it</a><a href="#cast">Characters</a><a href="#settings">Settings</a><a href="#scenes">Scenes</a><a href="#voice">Voice lines</a><a href="#upload">Upload</a></nav>
+<section class="band sun" id="check"><div class="in"><h2>Check these with Mary first</h2><p class="lead">These change what gets recorded or generated.</p><div class="two" id="dec" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"></div><div class="fast"><h3>The fast cut: she shouts at 0:04</h3><dl id="fast"></dl></div></div></section>
+<section class="band" id="steps"><div class="in"><h2>How to make it</h2><ol id="st"></ol></div></section>
+<section class="band tint" id="cast"><div class="in"><h2>Characters</h2><p class="lead">Make these in ChatGPT before anything else. They keep every face the same for the whole film.</p><div id="sh"></div></div></section>
+<section class="band" id="settings"><div class="in"><h2>Settings</h2><p class="lead">Empty rooms on purpose. Each shot puts its characters in afterwards.</p><div id="se"></div></div></section>
+<section class="band" id="scenes" style="padding-top:0"><div class="in"><h2>Scenes</h2><p class="lead" style="margin-bottom:0">Show only shots with one character, or tick clips off as you finish. Ticks stay in this browser.</p><div class="bar" id="flt"></div><p class="meta" id="cnt" aria-live="polite"></p><div id="sc"></div></div></section>
+<section class="band tint" id="voice"><div class="in"><h2>Voice lines</h2><p class="lead">Mary records these, one file per character. Clap after a mistake, then say the line again.</p><div id="vo"></div></div></section>
+<section class="band" id="upload"><div class="in"><h2>Upload</h2><div id="up" style="margin-top:20px"></div></div></section>
+<script>{
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),T=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0'),nm=k=>D.chars.find(c=>c.k===k).name;
+const txt=[],cp=(t,l,c='')=>`<button class="${c}" data-c="${txt.push(t)-1}">${l}</button>`;
+$('time').innerHTML=D.scenes.map(s=>`<a href="#s${s.n}" style="flex:${s.b-s.a} 1 0" title="Scene ${s.n}: ${E(s.t)}, ${T(s.a)}" aria-label="Scene ${s.n}: ${E(s.t)}">${s.n}</a>`).join('');
+$('dec').innerHTML=D.dec.map(d=>`<div><h3>${E(d[0])}</h3><p>${E(d[1])}</p></div>`).join('');
+$('fast').innerHTML=D.fast.map(d=>`<dt>${E(d[0])}</dt><dd>${E(d[1])}</dd>`).join('');
+$('st').innerHTML=D.steps.map(d=>`<li><strong>${E(d[0])}.</strong> ${E(d[1])}</li>`).join('');
+const item=(c,m,p,l)=>`<div class="item"><div class="hd"><div><h3>${E(c)}</h3><p class="meta">${E(m)}</p></div>${cp(p,l)}</div><details><summary>Read the prompt</summary><pre>${E(p)}</pre></details></div>`;
+$('sh').innerHTML=D.sheets.map(c=>item(c.id+' '+c.name,'Attach: '+c.attach,c.p,'Copy image prompt')).join('');
+$('se').innerHTML=D.sets.map(c=>item(c.id+' '+c.name,(c.scenes.includes(',')?'Scenes ':'Scene ')+c.scenes+'. '+c.use,c.p,'Copy image prompt')).join('');
+$('sc').innerHTML=D.scenes.map(s=>`<section class="scene" id="s${s.n}"><header><h2 style="font-size:30px">Scene ${s.n}: ${E(s.t)}</h2><p>${T(s.a)} to ${T(s.b)}. ${E(s.why)}</p></header>${s.shots.map(h=>`<article class="shot" data-k="${h.cast}"><div class="no">${h.id}<span>${T(h.a)}, ${h.d}s</span></div><div><h3>${E(h.t)}</h3><p>${E(h.act)}</p>${h.voice.map(v=>`<div class="say"><b>${E(v[0])}</b>${E(v[1])}</div>`).join('')}<div class="acts">${cp(h.img,'Copy image prompt')}${cp(h.vid,'Copy video prompt','b')}<label><input type="checkbox" id="d-${h.id}">Clip done</label></div><details><summary>Read both prompts</summary><pre>${E(h.img)}</pre><pre>${E(h.vid)}</pre></details></div><div class="side"><p><strong>Characters:</strong> ${E([...h.cast].map(nm).join(', '))}</p><p><strong>Setting:</strong> ${E(h.loc)}</p>${h.rep?`<p><strong>Workout:</strong> ${E(h.rep)}</p>`:''}<p><strong>Attach:</strong> ${E(h.refs)}</p>${h.screen?`<p><strong>On screen:</strong> ${E(h.screen)}</p>`:''}<p><strong>Sound:</strong> ${E(h.sound)}</p>${h.note?`<p><strong>Note:</strong> ${E(h.note)}</p>`:''}</div></article>`).join('')}</section>`).join('');
+$('vo').innerHTML=D.voices.map(v=>`<div class="item"><div class="hd"><h3>${E(v[0])}</h3>${cp(v[1].map(l=>l[0]+': '+l[1]).join('\n'),'Copy lines')}</div><pre>${v[1].map(l=>`<strong>${l[0]}</strong>  ${E(l[1])}`).join('\n')}</pre></div>`).join('');
+$('up').innerHTML=item('Thumbnail','Attach: C1, C3, C4',D.thumb,'Copy image prompt')+`<div class="item"><div class="hd"><div><h3>YouTube description</h3><p class="meta">Chapter times match this cut. Check them again after the final edit.</p></div>${cp(D.desc,'Copy description')}</div><pre>${E(D.desc)}</pre></div>`;
+let done={};try{done=JSON.parse(localStorage.getItem('bisi-done')||'{}')}catch{}
+const all=[...document.querySelectorAll('.shot')],boxes=[...document.querySelectorAll('.shot input')];let pick='';
+const draw=()=>{all.forEach(a=>a.hidden=!!pick&&!a.dataset.k.includes(pick));document.querySelectorAll('.scene').forEach(s=>s.hidden=!s.querySelector('.shot:not([hidden])'));document.querySelectorAll('#flt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===pick));$('cnt').textContent=`${all.filter(a=>!a.hidden).length} shots shown. ${boxes.filter(b=>b.checked).length} of ${all.length} clips done.`};
+$('flt').innerHTML=[['','Everyone'],...D.chars.map(c=>[c.k,c.name])].map(c=>`<button data-k="${c[0]}">${E(c[1])}</button>`).join('');
+$('flt').onclick=e=>{const b=e.target.closest('button');if(b){pick=b.dataset.k;draw()}};
+$('time').onclick=()=>{pick='';draw()};
+boxes.forEach(b=>{b.checked=!!done[b.id];b.onchange=()=>{done[b.id]=b.checked;try{localStorage.setItem('bisi-done',JSON.stringify(done))}catch{}draw()}});draw();
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-c]');if(!b)return;const o=b.dataset.l||(b.dataset.l=b.textContent);try{await navigator.clipboard.writeText(txt[b.dataset.c]);b.textContent='Copied'}catch{const d=b.closest('.item,.shot').querySelector('details');if(d)d.open=true;b.textContent='Select and copy below'}setTimeout(()=>b.textContent=o,1600)});
+if(location.hash.length>1)$(location.hash.slice(1))?.scrollIntoView();
+}</script></body></html>

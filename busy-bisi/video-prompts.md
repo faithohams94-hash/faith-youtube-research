@@ -1,0 +1,647 @@
+# Busy Bisi: Video Prompts
+
+Upload the start frame first so it becomes @Image1.
+
+## 1A · One eye opens (8s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Extreme close-up, 85mm, very slow push-in, tiny handheld breathing.
+Scene: @Image1 is the first frame. Her eyelid flickers, then one eye opens and finds the camera. She sighs so deeply the pillow edge lifts. She murmurs her line, lips barely moving, and her eyes slide towards the bedroom door on the word "sofa".
+Dialogue: Bisi says: "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 1B · The words land (2s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Snap from close-up to a locked wide shot, 24mm.
+Scene: @Image1 is the first frame. The foam letters have just dropped in. They bounce and squash against each other, then settle. The mattress bounces Bisi up a little. She stares up at the words, then slowly narrows her eyes. The spelling and order of the letters do not change.
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: Generate 4 to 5 seconds and keep the best 2. If the letters go wobbly, hold the still image and add the bounce in CapCut.
+
+## 1C · "WHO?!" (2s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Low medium shot, 24mm, fast push-in ending on her face.
+Scene: @Image1 is the first frame. She winds up, then smashes her hand through the foam letters. They burst into bouncing coral chunks that fly past the lens. Half a beat of slow motion on the impact, then full speed. Her face fills the gap and she shouts one word: "Who?!"
+Dialogue: Bisi says: "WHO?!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: This is the trailer moment. Make five or six takes and pick the funniest face.
+
+## 2A · The battle cry (4s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Low angle, 24mm, quick crane up from her odd socks to her face.
+Scene: @Image1 is the first frame. She springs to her feet on the bouncing mattress, throws one fist up and shouts "Oya, Mama, Move!" On the last word the curtains fly open, the blue room turns gold and her headwrap jumps up a level.
+Dialogue: Bisi says: "Oya, Mama, Move!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 2B · The wardrobe explodes (5s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked shot from inside the wardrobe, 20mm.
+Scene: @Image1 is the first frame. She throws clothes over her shoulders in time with the music: a scarf, a sequin dress, school shirts, a wellington boot, all spinning through the sunlight behind her. She stops, lifts out teal leggings and a marigold T-shirt, and her eyes light up. One last sock lands on her head.
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 2C · The spin change (5s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Full shot, 35mm, half-circle orbit around her.
+Scene: @Image1 is the first frame. The ring of clothes whirls around her like a carousel and then drops away. She lands the spin with a stamp and a hands-on-hips pose. She looks down, sees one striped sock and one spotty sock, shrugs happily and looks back at us.
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: She is already dressed at the start. The change happens inside the clothes cyclone at the end of 2B, so nobody is ever undressed on screen.
+
+## 2D · Bisi + Kettle (6s in the edit)
+
+Characters: Bisi, Mr Kettle
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked symmetrical wide shot, 35mm, slow push-in.
+Scene: @Image1 is the first frame. Bisi looks at the kettlebell, shakes her head and rolls it out of frame with her foot. She presents Mr Kettle with both hands. He opens one eye, twirls his moustache with a puff of steam and gives a small formal bow.
+Dialogue: Bisi says: "Not a kettlebell... my KETTLE." Mr Kettle says: "Good morning, madam."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: Add the + and = signs and the words in CapCut so they stay sharp.
+
+## 3A · Stamp! (4s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Floor-level close-up, 35mm, locked.
+Scene: @Image1 is the first frame. The foot stamps down. A ring of gold sparkles bursts outward. The pink slippers spin like tops and become white trainers with coral laces, and as the ring spreads the bedroom rug turns into the terracotta kitchen floor.
+Keep: Only the shoes and the floor transform. Everything else stays as in the reference images. One continuous shot, natural feet, no text.
+```
+
+Note: Best as a first-and-last-frame clip: end frame is the same shot with trainers on the kitchen floor.
+
+## 3B · Hi, I'm Bisi (7s in the edit)
+
+Characters: Bisi, Mr Kettle
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Wide to medium, 28mm, smooth dolly-in.
+Scene: @Image1 is the first frame. She opens her arms to the camera and introduces herself. On "referee" she blows an invisible whistle. On "lost shoes" she pulls a child's shoe out of a bread bin without looking, and is not surprised.
+Dialogue: Bisi says: "Hi, I'm Bisi! Working mum of four. Full-time job, part-time referee, and full-time finder of lost shoes."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 3C · The rule (7s in the edit)
+
+Characters: Bisi, Mr Kettle
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Counter-height two-shot, 50mm, slow push-in.
+Scene: @Image1 is the first frame. Bisi tells us the rule like a secret. She clicks his switch with one finger. A small teal light glows in his belly window and the first tiny bubble rises. He clears his throat, very pleased.
+Dialogue: Bisi says: "Here's the rule. We move for as long as Mr Kettle takes to boil. When he whistles, we're done."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 3D · Learn the kettle squat (8s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked full-body three-quarter view, 40mm.
+Scene: @Image1 is the first frame. From the bottom of the squat she rises smoothly to standing, then lowers slowly once more. Heels stay down, knees track over toes, chest stays proud. She lightly touches the counter to show the easy option.
+Dialogue: Bisi says: "Today, the kettle squat. Feet hip-width. Bottom back, like there's a chair. Knees follow your toes. Need the counter? Hold it."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 3E · Kettle Clock is ON (4s in the edit)
+
+Characters: Mr Kettle
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Low close-up, 50mm, fast push-in then hold.
+Scene: @Image1 is the first frame. His eyebrows drop, his moustache stiffens and he gives the order. The belly window lights up teal and the bubbles start to climb.
+Dialogue: Mr Kettle says: "Kettle Clock is ON. Begin, madam."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4A · Round 1, squats 1 to 3 (10s in the edit)
+
+Characters: Bisi, Mr Kettle
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked wide shot, 28mm, whole body in frame.
+Scene: @Image1 is the first frame. She does three slow, even squats at about three seconds each. Heels flat, knees over toes, chest up. She stands fully tall each time. Mr Kettle nods on every rep.
+Dialogue: Bisi says: "Round one. Ten squats, with me. Down... and up. Lovely." Mr Kettle says: "One."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: This is your master squat clip. Get it perfect, because you can reuse it whenever a later take breaks.
+
+## 4B · Cold tea, odd socks (10s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Side view, 35mm, slow sideways track.
+Scene: @Image1 is the first frame. She squats three times at an even pace while chatting to us. Each time she rises she looks at the cold tea with more disappointment.
+Dialogue: Bisi says: "My socks never match. My tea is always cold. An hour at the gym? I can't finish a cup of tea in an hour!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4C · The deal (10s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium shot, 50mm, camera rises and falls with her.
+Scene: @Image1 is the first frame. She keeps squatting to the beat and tells us her secret plan. On "steal" she glances left and right like a thief. On the last rep she pops up tall with both arms high.
+Dialogue: Bisi says: "So I made a deal with myself. If I can't find an hour, I'll steal minutes. And... ten!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4D · Tiptoes (8s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Low angle, 35mm, slow tilt from heels up to her face.
+Scene: @Image1 is the first frame. She rises smoothly onto her toes and lowers her heels slowly, again and again in an even rhythm, both hands resting on the counter.
+Dialogue: Bisi says: "Now hold the counter. Up on your tiptoes... and slowly down. Ten of these."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4E · Spirit in Lagos (7s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium shot, 50mm, gentle sway.
+Scene: @Image1 is the first frame. She wobbles dramatically but keeps both hands on the counter. Her tiny golden spirit waves goodbye and floats towards the window with its suitcase. She looks up, grabs it by the ankle and stuffs it back in.
+Dialogue: Bisi says: "Ooh. My body is here, but my spirit has gone to Lagos."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4F · Round 2: Tobi arrives (8s in the edit)
+
+Characters: Bisi, Tobi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked wide shot, 28mm.
+Scene: @Image1 is the first frame. Tobi waddles in and plants himself beside her. Bisi squats properly. He copies her with his bottom stuck out much too far, half a beat late, and is delighted with himself.
+Dialogue: Tobi says: "Me too! Me too!" Bisi says: "Round two! And look who's joining. This is Tobi. He's three."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4G · Small power station (8s in the edit)
+
+Characters: Bisi, Tobi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Toddler-height medium wide, 28mm, slow push-in.
+Scene: @Image1 is the first frame. Tobi squats four times for every one of hers, faster and faster, tail thumping the floor. Little gold sparks pop off his hood. Bisi keeps her own slow, steady squat and raises her eyebrows at us.
+Dialogue: Bisi says: "He has the energy of a small power station." Tobi says: "Mummy! Again!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4H · Ada is not impressed (7s in the edit)
+
+Characters: Bisi, Ada
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium shot on Ada, 50mm, focus pulls from Ada to Bisi and back.
+Scene: @Image1 is the first frame. Without looking up from her phone Ada delivers her line. Behind her Bisi sinks out of view in a squat and rises again, beaming. Ada rolls her eyes with her whole head.
+Dialogue: Bisi says: "That's Ada. Eleven. She thinks I'm embarrassing." Ada says: "Because you are, Mum."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4I · And the twins (7s in the edit)
+
+Characters: Bisi, Kemi and Kola
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked medium wide, 35mm.
+Scene: @Image1 is the first frame. The twins sprint behind Bisi from left to right. She lowers into her squat exactly as a flying school jumper passes over her head, then stands up as if nothing happened.
+Dialogue: Bisi says: "And the twins, Kemi and Kola. We don't ask where the other shoes are."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4J · Family tiptoes (8s in the edit)
+
+Characters: Bisi, Tobi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Side medium-wide, 35mm, locked.
+Scene: @Image1 is the first frame. Bisi rises and lowers slowly on her toes. Tobi tries to do the same but simply jumps on the spot, landing with a proud thump each time.
+Dialogue: Bisi says: "Calf raises! Up... and down. Tobi, that's just jumping. Carry on."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4K · Bubbling nicely (7s in the edit)
+
+Characters: Mr Kettle
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Close-up, 60mm, slow push-in on the belly window.
+Scene: @Image1 is the first frame. The bubbles climb and jostle. His lid rattles and he holds it down with dignity. He gives his line with a wobble in his moustache.
+Dialogue: Mr Kettle says: "Bubbling nicely, madam. One more round."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: Bisi's reps continue on the counter. If you want to see her, put clip 4D in a small round window in the corner.
+
+## 4L · Round 3: the sofa calls (8s in the edit)
+
+Characters: Bisi, Sofa Voice
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium wide, 35mm, slow creeping push-in.
+Scene: @Image1 is the first frame. Sofa Voice drifts up behind Bisi's ear and whispers. The gold light around her cools to grey. She keeps squatting but gets slower, and her eyelids grow heavy.
+Dialogue: Sofa Voice says: "Bisiii... that's enough now... come and sit..."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4M · Every tired parent has one (7s in the edit)
+
+Characters: Bisi, Sofa Voice
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked medium shot, 50mm.
+Scene: @Image1 is the first frame. She pushes up slowly with the cloud on her head, legs shaking a little, and points up at it with one thumb. The cloud yawns and gets comfortable.
+Dialogue: Bisi says: "You see this one? This is Sofa Voice. Every tired parent has one."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4N · Yes, I am tired (8s in the edit)
+
+Characters: Bisi, Sofa Voice
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Close-up, 85mm, very slow push-in.
+Scene: @Image1 is the first frame. She speaks quietly and honestly to us while still moving gently up and down. Gold light creeps back across her face and the grey around the cloud begins to thin.
+Dialogue: Bisi says: "And yes, I am tired. But most days, moving a little gives me some energy back."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: This is the heart of the film. No jokes on this shot. Let Mary say it like she means it.
+
+## 4O · Not today, Sofa (7s in the edit)
+
+Characters: Bisi, Sofa Voice
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Low angle, 24mm, fast half-circle orbit.
+Scene: @Image1 is the first frame. She cracks the tea towel once. The gust folds Sofa Voice in half and blows it tumbling back through the doorway, sulking. Colour floods back into the kitchen and her headwrap springs up.
+Dialogue: Bisi says: "Ah ahn. Not today, Sofa. Not today!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4P · Everybody up (8s in the edit)
+
+Characters: Bisi, Tobi, Kemi and Kola
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Wide shot, 28mm, slow push-in.
+Scene: @Image1 is the first frame. They all rise and lower on their toes together. The twins are slightly out of time, Tobi stretches his arms up to be taller, and Bisi glows with pride.
+Dialogue: Bisi says: "Last ten! Everybody up! Keep going, keep going..."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 4Q · The whistle (7s in the edit)
+
+Characters: Bisi, Mr Kettle
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Counter height, 35mm, quick push-in on Mr Kettle, then tilt up with the steam.
+Scene: @Image1 is the first frame. His lid pops and he whistles, sending a tall column of steam straight up where it bursts into gold confetti. Bisi drops her heels, throws both arms up and laughs, out of breath.
+Dialogue: Bisi says: "Three, two, one!" Mr Kettle says: "Time, madam. Well done."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: Nobody touches or leans over Mr Kettle once he is hot, and no child is in this shot. Parents will notice.
+
+## 5A · Quick check (6s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium close-up, 50mm, quick push-in.
+Scene: @Image1 is the first frame. She leans right into the lens as if checking on us, looks down at where our knees would be, then beckons us to follow her.
+Dialogue: Bisi says: "Quick check. What were your knees doing just now? Let me show you my old mistake."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 5B · STOP (8s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked straight-on full-body shot, 35mm.
+Scene: @Image1 is the first frame. On the left half only, she wobbles in the bad squat, knees knocking together like jelly, heels bouncing off the floor. She pulls an "oh dear" face at us. The right half stays still.
+Dialogue: Bisi says: "This was me. Knees falling in, heels coming up, wobbling like jelly. Not good."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: AI video likes to correct bad posture. If it does, animate from the still in short 4-second takes.
+
+## 5C · DO THIS (10s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked straight-on full-body shot, 35mm.
+Scene: @Image1 is the first frame. On the right half only, she stands, then lowers slowly and evenly into a strong squat, pauses, and rises. Knees stay over toes and heels stay flat. She is calm and proud.
+Dialogue: Bisi says: "This is better. Feet hip-width. Bottom back. Knees the same way as your toes. Chest proud."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 5D · See this glow? (9s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Side view, 40mm, slow quarter-circle move.
+Scene: @Image1 is the first frame. As she pushes up through her heels the orange glow brightens along her thighs and hips, then softens when she stands tall. She looks at it, impressed with herself.
+Dialogue: Bisi says: "Push through your heels and stand tall. See this glow? That's your thighs and your bum doing the work."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 5E · Half squats count (7s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked full-body shot, 40mm.
+Scene: @Image1 is the first frame. She does two easy half squats, bending only a little, one hand on the counter. On "still counts" she winks.
+Dialogue: Bisi says: "Tired today? Do half squats. Just go down a little bit. It still counts."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 6A · Story time (6s in the edit)
+
+Characters: Bisi, Tobi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium shot, 50mm, slow push past them towards the calendar.
+Scene: @Image1 is the first frame. She strokes Tobi's hood as she talks. The camera drifts past them to the calendar, whose top page starts to lift by itself.
+Dialogue: Bisi says: "So what happens if you steal these minutes every day? Here's what happened to me."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: Put DAY 1, WEEK 1 and WEEK 4 on the calendar in CapCut, with a page-flip each time.
+
+## 6B · Day 1: baby giraffe (9s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Low angle from the bottom step, 24mm, locked.
+Scene: @Image1 is the first frame. She comes down three steps, one wobbly leg at a time, holding on tightly. Her giraffe shadow wobbles along the wall beside her. She reaches the bottom and pats the banister in thanks.
+Dialogue: Bisi says: "Day one. My legs were jelly. I came down the stairs like a baby giraffe. Totally normal."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 6C · Week 1: it's just what I do (10s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Tracking shot rising beside her, 35mm.
+Scene: @Image1 is the first frame. She climbs the stairs at an easy, bouncy pace with the laundry. A sock drops. Without stopping she dips into a neat squat, scoops it up and carries on.
+Dialogue: Bisi says: "Week one. The squats felt easier. And I stopped arguing with myself. Kettle goes on, I squat. That's just what I do now."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 6D · Week 4: the bus (10s in the edit)
+
+Characters: Bisi, Tobi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Low tracking shot moving backwards in front of her, 24mm, a touch of slow motion.
+Scene: @Image1 is the first frame. She powers along the pavement with a big smile. Tobi points ahead like a captain. Leaves swirl up as she passes and she gives the bus driver a queenly nod.
+Dialogue: Bisi says: "Week four. Stairs, shopping, a three-year-old who refuses to walk... my legs feel stronger. I feel more like ME."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 6E · Small small (10s in the edit)
+
+Characters: Bisi, Tobi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Close two-shot, 85mm, very slow push-in.
+Scene: @Image1 is the first frame. She speaks softly to us. Tobi holds up his finger and thumb to show "small". She copies him and they touch fingertips.
+Dialogue: Bisi says: "Everyone's body is different, so go at your own pace. But small small is still something."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 7A · The bowl pops up (4s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Counter height, 50mm, small bounce on landing.
+Scene: @Image1 is the first frame. The bowl drops into place and bounces once, fruit hopping and settling. Bisi pops up behind it with a delighted grin.
+Dialogue: Bisi says: "Bisi's Fruit Bowl!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 7B · The banana (8s in the edit)
+
+Characters: Bisi, Tobi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium shot, 40mm, tilt from the banana down to Tobi.
+Scene: @Image1 is the first frame. She shows off the banana like a prize. Tobi's hands grab from below. She drops a second banana into her work bag, turns back, and the trophy banana has gone. Happy munching from below.
+Dialogue: Bisi says: "Today: the banana. Comes in its own wrapper, fits in any bag. One with my tea, one for work." Tobi says: "Nana! Nana!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 8A · Slap! (4s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Close-up, 50mm, tiny shake on impact.
+Scene: @Image1 is the first frame. Her hand slaps the yellow note onto the fridge. The drawings flutter. She leans into frame and taps the note twice.
+Dialogue: Bisi says: "Bisi's Safety Note."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 8B · Listen to your body (6s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked medium shot, 40mm.
+Scene: @Image1 is the first frame. She points to the note three times, once for each tip. On "stop" she holds up a flat palm, kind but firm.
+Dialogue: Bisi says: "Knees follow your toes. Hold the counter if you wobble. If anything hurts, stop."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 8C · Check with your GP (6s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium close-up, 60mm, gentle push-in.
+Scene: @Image1 is the first frame. She speaks directly and kindly, hand on heart, gives a small nod, then smooths down the corner of the note.
+Dialogue: Bisi says: "Knee pain, a health condition, or a new baby? Check with your GP first."
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 9A · Stolen minutes, saved (5s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium close-up, 60mm, slow rise.
+Scene: @Image1 is the first frame. She takes a small sip. Her eyes fly open: it is finally hot. Her headwrap springs up to its full height with a burst of sparkles.
+Dialogue: Bisi says: "Mmm. It's HOT! Stolen minutes, saved!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: Pays off the cold tea from Round 1.
+
+## 9B · I saw that squat (6s in the edit)
+
+Characters: Bisi, Ada
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium wide, 35mm, focus pulls from Bisi back to Ada.
+Scene: @Image1 is the first frame. Ada looks left, looks right, then does one quick perfect squat behind her mum's back. Bisi, without turning round, smiles into her tea and speaks. Ada freezes halfway up.
+Dialogue: Ada says: "Mum. Please. Stop." Bisi says: "I saw that squat, Ada!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 9C · The Odd Socks Club (9s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium shot, 35mm, slow push-in.
+Scene: @Image1 is the first frame. She talks to us like a best friend. On "one of us" she points at the lens. On "your kettle" she cups a hand to her ear, waiting for our answer.
+Dialogue: Bisi says: "If your socks don't match either, you're one of us. Welcome to the Odd Socks Club! Subscribe, and tell me: what's YOUR kettle?"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 9D · Odd socks up! (4s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Low angle, 20mm, snap push-in then freeze.
+Scene: @Image1 is the first frame. She kicks her spotty-socked foot up towards the lens and shouts her line. Everything freezes on the pose, sparkles hanging in the air.
+Dialogue: Bisi says: "Odd socks up!"
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 9E · The beat drops (8s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Wide, slightly low, 24mm, slow crane down.
+Scene: @Image1 is the first frame. Her foot lands on the beat and a wave of light rolls out from it, turning the kitchen into a stage. She breaks into a joyful Afrobeats groove: shoulders rolling, hips swaying, light quick steps side to side.
+Keep: Bisi's face, outfit and headwrap stay exactly as in the reference images while the lights change. One continuous shot, natural hands and feet, no text.
+```
+
+Note: Attach Mary's song clip as the audio reference if your model accepts one, or match the beat in the edit.
+
+## 9F · Bisi's solo (6s in the edit)
+
+Characters: Bisi, Mr Kettle
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Medium full, 35mm, slow arc to the left.
+Scene: @Image1 is the first frame. She dances with total freedom, headwrap bouncing on every beat, spins once and points to the sky. Mr Kettle bobs and puffs in time.
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+## 9G · The whole house (6s in the edit)
+
+Characters: Bisi, Tobi, Ada, Kemi and Kola, Sofa Voice
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Wide, 24mm, gentle push-in.
+Scene: @Image1 is the first frame. Everyone moves to the same beat with their own style. Ada gives up pretending and dances properly. Sofa Voice does a tiny shy wiggle.
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
+
+Note: Six characters is hard for AI video. Keep the camera calm, or build it from two clips.
+
+## 9H · Fade (6s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Slow pull-back and rise away from the window, 35mm.
+Scene: @Image1 is the first frame. Bisi keeps dancing inside the bright window as we float gently backwards. The socks on the washing line sway in time. The light dims slowly to black.
+Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+```
