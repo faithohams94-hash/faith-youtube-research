@@ -417,7 +417,7 @@
 
 - **Characters:** Bisi, Tobi
 - **Setting:** Street and bus stop
-- **Action:** She powers along the pavement with a big smile. Tobi points ahead like a captain. Leaves swirl up as she passes and she gives the bus driver a queenly nod.
+- **Action:** She powers along the pavement with a big smile. Tobi points ahead like a captain. Commuters, shoppers and cyclists bustle past on both sides, and pigeons flutter up as she passes. She gives the stallholder a queenly nod without slowing down.
 - **Bisi:** "Week four. Stairs, shopping, a three-year-old who refuses to walk... my legs feel stronger. I feel more like ME."
 - **On screen:** WEEK 4: stronger for everyday life
 - **Sound:** Page flip, full brass, bus bell

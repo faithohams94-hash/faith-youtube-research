@@ -476,9 +476,9 @@ Characters: Bisi, Tobi
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Low tracking shot moving backwards in front of her, 24mm, a touch of slow motion.
-Scene: @Image1 is the first frame. She powers along the pavement with a big smile. Tobi points ahead like a captain. Leaves swirl up as she passes and she gives the bus driver a queenly nod.
+Scene: @Image1 is the first frame. She powers along the pavement with a big smile. Tobi points ahead like a captain. Commuters, shoppers and cyclists bustle past on both sides, and pigeons flutter up as she passes. She gives the stallholder a queenly nod without slowing down.
 Dialogue: Bisi says: "Week four. Stairs, shopping, a three-year-old who refuses to walk... my legs feel stronger. I feel more like ME."
-Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+Keep: Bisi and Tobi stay exactly as in the reference images and in sharp focus. The background crowd stays soft, small and natural, and never crosses in front of them. One continuous shot, natural hands and feet, no captions, no new text.
 ```
 
 ## 6E · Small small (10s in the edit)
