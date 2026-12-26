@@ -268,32 +268,30 @@ Setting: use the attached setting picture (The wardrobe) for the room, layout, c
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2C · Behind the door: the yellow shirt flies
+### 2C · At the wardrobe: the yellow shirt flies
 
-Characters: Bisi. Attach: 1. Your last 2C picture (Bisi behind the wardrobe door). 2. C1, the Bisi character sheet
+Characters: Bisi. Attach: 1. L1, the bedroom picture. 2. C1, the Bisi character sheet. Leave out every earlier try at 2C
 
 ```
-A close shot from a funny, charming 3D cartoon film. Bisi has her head stuck in the wardrobe, looking for her gym clothes, and is about to toss her yellow T-shirt out behind her without even looking.
+A warm, believable moment from a 3D animated family film. Bisi stands at her wardrobe in the morning, seen from behind, about to throw her yellow T-shirt over to the bed.
 
-PICTURE 1 gives the bedroom, the wardrobe, the open door and the basic pose. PICTURE 2 is Bisi: copy her exact skin colour, build, headwrap, locs and rounded cartoon style. Draw her fresh as one complete, natural character. Do not paste her onto the old picture.
+PICTURE 1 is her bedroom: use the same wardrobe, walls, curtains and light. PICTURE 2 is Bisi: use the last figure, the back view, for her body, headwrap, locs and skin colour.
 
-CLOSE FRAMING: she fills the frame from the top of her headwrap down to her hips. No legs, no feet and no rug. The door edge and brass knob are on the right, the yellow shirt is at the upper left, and the bedroom is softly blurred behind.
+CAMERA: behind Bisi at shoulder height, looking at the front of the wardrobe. Medium close shot, from just above her headwrap down to her hips. She is in the middle of the frame.
 
-HER HEAD: she must clearly have a head. She is turned towards the wardrobe, so her face is hidden behind the edge of the door. The back half of her big coral and teal headwrap and her beaded locs stick out past the door edge, sitting naturally on her neck above her shoulders, like the side view on the character sheet. No eyes, nose or mouth are visible.
+BISI: her whole upper body is clearly visible from behind: headwrap, locs, neck, both shoulders, back and both arms. Nothing covers her. She stands upright and relaxed, facing the wardrobe, with her weight on one hip.
 
-HER BODY: her chest is turned partly towards us, leaning away from the door in one flowing curve from her headwrap to her hip. Both shoulders are easy to see, one on each side of her neck, with an arm growing naturally from each one.
+RIGHT ARM, on the right of the picture: hangs from her right shoulder, elbow bent at her side, her hand holding the round brass knob of the right-hand wardrobe door at waist height. The cream spotty sock hangs from the knob.
 
-HER LEFT HAND, on the right of the picture: the arm is low and softly bent, and the hand rests comfortably around the round brass knob, with the spotty sock hanging below it.
+LEFT ARM, on the left of the picture: lifted out to her side from her left shoulder, elbow softly bent, hand at head height, holding the plain marigold yellow T-shirt by its shoulder. The T-shirt hangs down naturally in soft folds against the teal wall.
 
-HER RIGHT HAND, on the left of the picture: the arm sweeps up and out in one smooth, rounded curve, shoulder to elbow to wrist, like the top of a playful throw. Her fingers hold the shirt loosely by one shoulder, about to let go.
+ANATOMY: a real person's proportions in a gentle cartoon style. Both arms are the same length and thickness and join the shoulders naturally. Each hand has four fingers and a thumb, about the size of her face, in an easy, relaxed grip.
 
-HANDS: smooth, simple, rounded cartoon hands like the character sheet, each with four soft fingers and a thumb. No sharp knuckles, wrinkles or twisted wrists. Lots of clear space between the two arms.
+THE WARDROBE: the same honey-oak wardrobe with two doors. The left door is shut. The right door is open only a little, so we still see its wooden front and its knob. Bisi's body covers the narrow gap, so no shelves and no clothes can be seen inside.
 
-THE SHIRT: only one piece of clothing, the plain marigold yellow T-shirt from the character sheet. It swings from her fingertips, puffed up with air like a little parachute, with big, bouncy cartoon folds. No leggings and no other clothes.
+The yellow T-shirt is the only loose piece of clothing. Soft morning light from the window on the left, gentle shadows, background slightly out of focus.
 
-CARTOON FEELING: bold, clear outline, a lively exaggerated pose, chunky rounded shapes, clean simple surfaces and playful energy. Warm morning light with soft shadows.
-
-Characters: Bisi, exactly the woman on the attached character sheet: the same rich deep brown skin, soft curvy build, coral headwrap with teal swirls and short dark locs with gold and teal beads. She is wearing her teal sleep T-shirt and marigold pyjama bottoms with tiny white stars. Her face is hidden behind the door.
+Characters: Bisi, exactly the woman on the attached character sheet, seen from behind like the last figure on it: the same rich deep brown skin, soft curvy build, coral headwrap with teal swirls and short dark locs with gold and teal beads. She is wearing a teal sleep T-shirt and marigold pyjama bottoms with tiny white stars.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 

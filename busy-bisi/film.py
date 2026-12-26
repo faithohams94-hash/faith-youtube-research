@@ -142,31 +142,29 @@ SCENES = [
    cam="Extreme close shot at knob height, 60mm, still at first, then a slow push past the hand towards the clothes",
    act="The hand grips the brass knob, tightens, and pulls the door wide open with one strong tug. The spotty sock swings. Golden light spills out across the fingers and dust floats up. The packed old clothes bulge forward, a sleeve flops out, and one old T-shirt slides off the shelf and falls. The hand lets go of the knob and plunges in among the clothes.",
    note="Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes."),
-  dict(d=4, t="Behind the door: the yellow shirt flies", cast="B", fit="pjslip", wrap=3, loc="L1", attach="1. Your last 2C picture (Bisi behind the wardrobe door). 2. C1, the Bisi character sheet",
-   who="Bisi, exactly the woman on the attached character sheet: the same rich deep brown skin, soft curvy build, coral headwrap with teal swirls and short dark locs with gold and teal beads. She is wearing her teal sleep T-shirt and marigold pyjama bottoms with tiny white stars. Her face is hidden behind the door.",
-   keep="The door stays at the same angle and her face stays hidden behind it, with her headwrap and locs peeking out. Her left hand stays on the brass knob. Only her right hand throws, and only the yellow T-shirt. Exactly two arms, smooth simple cartoon hands that never change shape. The headwrap, pyjamas, wardrobe and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.",
+  dict(d=4, t="At the wardrobe: the yellow shirt flies", cast="B", fit="pjslip", wrap=3, loc="L1", attach="1. L1, the bedroom picture. 2. C1, the Bisi character sheet. Leave out every earlier try at 2C",
+   who="Bisi, exactly the woman on the attached character sheet, seen from behind like the last figure on it: the same rich deep brown skin, soft curvy build, coral headwrap with teal swirls and short dark locs with gold and teal beads. She is wearing a teal sleep T-shirt and marigold pyjama bottoms with tiny white stars.",
+   keep="We only see her from behind, so her face is never shown. Her right hand stays on the brass knob. Only her left hand throws, and only the yellow T-shirt. She has normal human proportions, exactly two arms and two natural hands that never change shape. The wardrobe door stays where it is. The headwrap, pyjamas, wardrobe and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.",
    voice=[], screen="", sound="Song kicks back in, one big fabric whoosh, a sparkle as the shirt spins",
-   img="""A close shot from a funny, charming 3D cartoon film. Bisi has her head stuck in the wardrobe, looking for her gym clothes, and is about to toss her yellow T-shirt out behind her without even looking.
+   img="""A warm, believable moment from a 3D animated family film. Bisi stands at her wardrobe in the morning, seen from behind, about to throw her yellow T-shirt over to the bed.
 
-PICTURE 1 gives the bedroom, the wardrobe, the open door and the basic pose. PICTURE 2 is Bisi: copy her exact skin colour, build, headwrap, locs and rounded cartoon style. Draw her fresh as one complete, natural character. Do not paste her onto the old picture.
+PICTURE 1 is her bedroom: use the same wardrobe, walls, curtains and light. PICTURE 2 is Bisi: use the last figure, the back view, for her body, headwrap, locs and skin colour.
 
-CLOSE FRAMING: she fills the frame from the top of her headwrap down to her hips. No legs, no feet and no rug. The door edge and brass knob are on the right, the yellow shirt is at the upper left, and the bedroom is softly blurred behind.
+CAMERA: behind Bisi at shoulder height, looking at the front of the wardrobe. Medium close shot, from just above her headwrap down to her hips. She is in the middle of the frame.
 
-HER HEAD: she must clearly have a head. She is turned towards the wardrobe, so her face is hidden behind the edge of the door. The back half of her big coral and teal headwrap and her beaded locs stick out past the door edge, sitting naturally on her neck above her shoulders, like the side view on the character sheet. No eyes, nose or mouth are visible.
+BISI: her whole upper body is clearly visible from behind: headwrap, locs, neck, both shoulders, back and both arms. Nothing covers her. She stands upright and relaxed, facing the wardrobe, with her weight on one hip.
 
-HER BODY: her chest is turned partly towards us, leaning away from the door in one flowing curve from her headwrap to her hip. Both shoulders are easy to see, one on each side of her neck, with an arm growing naturally from each one.
+RIGHT ARM, on the right of the picture: hangs from her right shoulder, elbow bent at her side, her hand holding the round brass knob of the right-hand wardrobe door at waist height. The cream spotty sock hangs from the knob.
 
-HER LEFT HAND, on the right of the picture: the arm is low and softly bent, and the hand rests comfortably around the round brass knob, with the spotty sock hanging below it.
+LEFT ARM, on the left of the picture: lifted out to her side from her left shoulder, elbow softly bent, hand at head height, holding the plain marigold yellow T-shirt by its shoulder. The T-shirt hangs down naturally in soft folds against the teal wall.
 
-HER RIGHT HAND, on the left of the picture: the arm sweeps up and out in one smooth, rounded curve, shoulder to elbow to wrist, like the top of a playful throw. Her fingers hold the shirt loosely by one shoulder, about to let go.
+ANATOMY: a real person's proportions in a gentle cartoon style. Both arms are the same length and thickness and join the shoulders naturally. Each hand has four fingers and a thumb, about the size of her face, in an easy, relaxed grip.
 
-HANDS: smooth, simple, rounded cartoon hands like the character sheet, each with four soft fingers and a thumb. No sharp knuckles, wrinkles or twisted wrists. Lots of clear space between the two arms.
+THE WARDROBE: the same honey-oak wardrobe with two doors. The left door is shut. The right door is open only a little, so we still see its wooden front and its knob. Bisi's body covers the narrow gap, so no shelves and no clothes can be seen inside.
 
-THE SHIRT: only one piece of clothing, the plain marigold yellow T-shirt from the character sheet. It swings from her fingertips, puffed up with air like a little parachute, with big, bouncy cartoon folds. No leggings and no other clothes.
-
-CARTOON FEELING: bold, clear outline, a lively exaggerated pose, chunky rounded shapes, clean simple surfaces and playful energy. Warm morning light with soft shadows.""",
-   cam="Locked close shot from headwrap to hips, 40mm, very slight push-in",
-   act="Bisi rummages behind the door, her headwrap and beaded locs bobbing with the beat. Her right arm dips down for a tiny wind-up, then sweeps up in one smooth arc and tosses the yellow T-shirt. The shirt puffs up like a parachute, spins once in the gold light, then flops towards the camera and covers the whole lens in yellow. Her left hand never leaves the brass knob.",
+The yellow T-shirt is the only loose piece of clothing. Soft morning light from the window on the left, gentle shadows, background slightly out of focus.""",
+   cam="Locked medium close shot from behind her, shoulder height, 40mm, very slight push-in",
+   act="Bisi bobs her head to the beat, beaded locs swinging. She dips her left arm for a small wind-up, then tosses the yellow T-shirt back over her shoulder without looking, her shoulders and hips turning naturally with the throw. The shirt opens out, turns once in the gold light and flops towards the camera until it covers the whole lens in yellow. Her right hand stays on the brass knob.",
    note="Cut to 2D while the yellow shirt covers the lens. In the next shot she is already wearing it with her leggings."),
   dict(d=4, t="The spin change", cast="B", fit="gymslip", wrap=3, loc="L1", refs="C1",
    voice=[], screen="", sound="Spin whoosh, two sock snaps on the beat",

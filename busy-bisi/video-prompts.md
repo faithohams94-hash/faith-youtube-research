@@ -71,15 +71,15 @@ Keep: Only one hand and forearm are ever visible, with five natural fingers. Her
 
 Note: Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes.
 
-## 2C · Behind the door: the yellow shirt flies (4s in the edit)
+## 2C · At the wardrobe: the yellow shirt flies (4s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Locked close shot from headwrap to hips, 40mm, very slight push-in.
-Scene: @Image1 is the first frame. Bisi rummages behind the door, her headwrap and beaded locs bobbing with the beat. Her right arm dips down for a tiny wind-up, then sweeps up in one smooth arc and tosses the yellow T-shirt. The shirt puffs up like a parachute, spins once in the gold light, then flops towards the camera and covers the whole lens in yellow. Her left hand never leaves the brass knob.
-Keep: The door stays at the same angle and her face stays hidden behind it, with her headwrap and locs peeking out. Her left hand stays on the brass knob. Only her right hand throws, and only the yellow T-shirt. Exactly two arms, smooth simple cartoon hands that never change shape. The headwrap, pyjamas, wardrobe and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.
+Camera: Locked medium close shot from behind her, shoulder height, 40mm, very slight push-in.
+Scene: @Image1 is the first frame. Bisi bobs her head to the beat, beaded locs swinging. She dips her left arm for a small wind-up, then tosses the yellow T-shirt back over her shoulder without looking, her shoulders and hips turning naturally with the throw. The shirt opens out, turns once in the gold light and flops towards the camera until it covers the whole lens in yellow. Her right hand stays on the brass knob.
+Keep: We only see her from behind, so her face is never shown. Her right hand stays on the brass knob. Only her left hand throws, and only the yellow T-shirt. She has normal human proportions, exactly two arms and two natural hands that never change shape. The wardrobe door stays where it is. The headwrap, pyjamas, wardrobe and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.
 ```
 
 Note: Cut to 2D while the yellow shirt covers the lens. In the next shot she is already wearing it with her leggings.
