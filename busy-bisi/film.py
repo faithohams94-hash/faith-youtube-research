@@ -146,11 +146,11 @@ SCENES = [
    who="Bisi, exactly the woman on the attached character sheet: the same rich deep brown skin, soft curvy build, coral headwrap with teal swirls and short dark locs with gold and teal beads. She is wearing her teal sleep T-shirt and marigold pyjama bottoms with tiny white stars. Her face is hidden behind the door.",
    keep="The door stays at the same angle and her face stays hidden behind it, with her headwrap and locs peeking out. Her left hand stays on the brass knob. Only her right hand throws, and only the yellow T-shirt. Exactly two arms, smooth simple cartoon hands that never change shape. The headwrap, pyjamas, wardrobe and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.",
    voice=[], screen="", sound="Song kicks back in, one big fabric whoosh, a sparkle as the shirt spins",
-   img="""A close shot from a funny, charming 3D cartoon film. Bisi has her head stuck in the wardrobe, looking for her gym clothes, and tosses her yellow T-shirt out behind her without even looking.
+   img="""A close shot from a funny, charming 3D cartoon film. Bisi has her head stuck in the wardrobe, looking for her gym clothes, and is about to toss her yellow T-shirt out behind her without even looking.
 
 PICTURE 1 gives the bedroom, the wardrobe, the open door and the basic pose. PICTURE 2 is Bisi: copy her exact skin colour, build, headwrap, locs and rounded cartoon style. Draw her fresh as one complete, natural character. Do not paste her onto the old picture.
 
-CLOSE FRAMING: she fills the frame from the top of her headwrap down to her hips. No legs, no feet and no rug. The door edge and brass knob are on the right, the thrown shirt is at the upper left, and the bedroom is softly blurred behind.
+CLOSE FRAMING: she fills the frame from the top of her headwrap down to her hips. No legs, no feet and no rug. The door edge and brass knob are on the right, the yellow shirt is at the upper left, and the bedroom is softly blurred behind.
 
 HER HEAD: she must clearly have a head. She is turned towards the wardrobe, so her face is hidden behind the edge of the door. The back half of her big coral and teal headwrap and her beaded locs stick out past the door edge, sitting naturally on her neck above her shoulders, like the side view on the character sheet. No eyes, nose or mouth are visible.
 
@@ -158,11 +158,11 @@ HER BODY: her chest is turned partly towards us, leaning away from the door in o
 
 HER LEFT HAND, on the right of the picture: the arm is low and softly bent, and the hand rests comfortably around the round brass knob, with the spotty sock hanging below it.
 
-HER RIGHT HAND, on the left of the picture: the arm sweeps up and out in one smooth, rounded curve, shoulder to elbow to wrist, like the follow-through of a playful throw. The fingers are just opening to let go of the shirt.
+HER RIGHT HAND, on the left of the picture: the arm sweeps up and out in one smooth, rounded curve, shoulder to elbow to wrist, like the top of a playful throw. Her fingers hold the shirt loosely by one shoulder, about to let go.
 
 HANDS: smooth, simple, rounded cartoon hands like the character sheet, each with four soft fingers and a thumb. No sharp knuckles, wrinkles or twisted wrists. Lots of clear space between the two arms.
 
-THE SHIRT: only one piece of clothing, the plain marigold yellow T-shirt from the character sheet. It is just leaving her fingertips, puffed up with air like a little parachute, with big, bouncy cartoon folds. No leggings and no other clothes.
+THE SHIRT: only one piece of clothing, the plain marigold yellow T-shirt from the character sheet. It swings from her fingertips, puffed up with air like a little parachute, with big, bouncy cartoon folds. No leggings and no other clothes.
 
 CARTOON FEELING: bold, clear outline, a lively exaggerated pose, chunky rounded shapes, clean simple surfaces and playful energy. Warm morning light with soft shadows.""",
    cam="Locked close shot from headwrap to hips, 40mm, very slight push-in",
