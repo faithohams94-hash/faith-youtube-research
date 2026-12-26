@@ -71,8 +71,9 @@
 
 - **Characters:** Bisi
 - **Setting:** The wardrobe
-- **Action:** She throws clothes over her shoulders in time with the music: a scarf, a sequin dress, school shirts, a wellington boot, all spinning through the sunlight behind her. She stops, lifts out teal leggings and a marigold T-shirt, and her eyes light up. One last sock lands on her head.
+- **Action:** She digs into the wardrobe and throws clothes over her shoulders towards the camera in time with the music: a scarf, a sequin dress, school shirts, a wellington boot. She stops, pulls out teal leggings and a marigold T-shirt and spins round to show us, eyes shining. One last sock lands on her head, and all the thrown clothes lift off the floor and start to whirl around her.
 - **Sound:** Song keeps going, doors bang, fabric whooshes in rhythm
+- **Note:** Keep the same wardrobe from the bedroom picture: honey oak, carved sun, brass knobs, odd socks on the handles.
 
 ### 2C · The spin change (0:21, 5s)
 

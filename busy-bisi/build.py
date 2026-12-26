@@ -54,7 +54,7 @@ m.append("\n## YouTube description\n\n```\n" + desc + "\n```")
 m = ["# Busy Bisi: Image Prompts\n\nMake them in order: characters, settings, then start frames.\n\n## Characters\n"]
 for c in f.SHEETS: m.append(f"### {c['id']} · {c['name']}\n\nAttach: {c['attach']}\n\n```\n{c['p']}\n\n{f.IMG_STYLE}\n```\n")
 m.append("## Settings\n")
-for l in f.SETTINGS: m.append(f"### {l['id']} · {l['name']}\n\nUsed in scenes {l['scenes']}. {l['use']}\n\n```\n{l['p']} No people or characters.\n\n{f.IMG_STYLE}\n```\n")
+for l in f.SETTINGS: m.append(f"### {l['id']} · {l['name']}\n\nUsed in scenes {l['scenes']}. {l['use']}\n\n```\n{l['p']} No people or characters.\n\n{f.SET_STYLE}\n```\n")
 m.append("## Start frames\n")
 for s, h in shots: m.append(f"### {h['id']} · {h['t']}\n\nCharacters: {names(h)}. Attach: {refs(h)}\n\n```\n{f.img_prompt(h)}\n```\n")
 m.append("## Thumbnail\n\nAttach: C1, C3, C4\n\n```\n" + f.THUMB + "\n```\n")
@@ -67,7 +67,7 @@ for s, h in shots:
 
 D = dict(chars=[dict(k=k, name=c["name"], role=c["role"]) for k, c in f.CHARS.items()],
  sheets=[dict(id=c["id"], name=c["name"], attach=c["attach"], p=c["p"]+"\n\n"+f.IMG_STYLE) for c in f.SHEETS],
- sets=[dict(id=l["id"], name=l["name"], scenes=l["scenes"], use=l["use"], p=l["p"]+" No people or characters.\n\n"+f.IMG_STYLE) for l in f.SETTINGS],
+ sets=[dict(id=l["id"], name=l["name"], scenes=l["scenes"], use=l["use"], p=l["p"]+" No people or characters.\n\n"+f.SET_STYLE) for l in f.SETTINGS],
  scenes=[dict(n=s["n"], t=s["title"], why=s["why"], a=s["start"], b=s["end"], shots=[dict(id=h["id"], t=h["t"], d=h["d"], a=h["start"], cast=h["cast"], loc=loc(h)["name"], refs=refs(h),
    voice=h["voice"], screen=h["screen"], sound=h["sound"], act=h["act"], note=h.get("note",""), rep=(h["rnd"]+", "+h["reps"].lower()) if h.get("rnd") else "", img=f.img_prompt(h), vid=f.vid_prompt(h)) for h in s["shots"]]) for s in f.SCENES],
  voices=[[w, ls] for w, ls in voices.items()], dec=f.DECISIONS, fast=f.FASTCUT, timer=f.TIMER, steps=f.STEPS, thumb=f.THUMB, desc=desc)

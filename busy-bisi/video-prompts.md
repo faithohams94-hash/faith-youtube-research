@@ -59,10 +59,12 @@ Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Locked shot from inside the wardrobe, 20mm.
-Scene: @Image1 is the first frame. She throws clothes over her shoulders in time with the music: a scarf, a sequin dress, school shirts, a wellington boot, all spinning through the sunlight behind her. She stops, lifts out teal leggings and a marigold T-shirt, and her eyes light up. One last sock lands on her head.
+Camera: Slightly low full shot, 28mm, slow push-in.
+Scene: @Image1 is the first frame. She digs into the wardrobe and throws clothes over her shoulders towards the camera in time with the music: a scarf, a sequin dress, school shirts, a wellington boot. She stops, pulls out teal leggings and a marigold T-shirt and spins round to show us, eyes shining. One last sock lands on her head, and all the thrown clothes lift off the floor and start to whirl around her.
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
+
+Note: Keep the same wardrobe from the bedroom picture: honey oak, carved sun, brass knobs, odd socks on the handles.
 
 ## 2C · The spin change (5s in the edit)
 

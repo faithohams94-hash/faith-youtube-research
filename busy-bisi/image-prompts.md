@@ -91,19 +91,19 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Used in scenes 1, 2. Where she wakes and the foam words land.
 
 ```
-An empty, lived-in bedroom in a London terraced house at 6:45 in the morning. A big soft bed with a rumpled marigold duvet sits centre-left, facing camera. Teal walls, a coral throw, a wooden bedside table with a glowing alarm clock reading 6:45, a cold cup of tea and one child's shoe. Family drawings are taped to the wall. Thin blue dawn light comes through half-open curtains on the right, with one warm gold sunbeam crossing the floor. There is clear open space above the bed for giant 3D words. A tall wooden wardrobe stands on the far right, doors closed. A small gap in the bedroom door shows a dim hallway. Camera: wide shot at bed height, 24mm lens. Mood: sleepy, tender, a little messy. No people or characters.
+An empty, lived-in bedroom in a London terraced house at 6:45 in the morning. A big soft bed with a rumpled marigold duvet sits centre-left, facing camera. Teal walls, a coral throw, a wooden bedside table with a glowing alarm clock reading 6:45, a cold cup of tea and one child's shoe. Family drawings are taped to the wall. Thin blue dawn light comes through half-open curtains on the right, with one warm gold sunbeam crossing the floor. There is clear open space above the bed for giant 3D words. On the right side of the room, angled slightly towards us and fully visible from top to feet, stands a tall, chunky, old honey-coloured oak wardrobe with two doors, a gently curved top with a small carved sun in the centre, two round brass knobs and short rounded feet. One striped sock hangs from the left knob and one spotty sock hangs from the right knob. Its doors are shut but bulging, clearly overstuffed, with a coral scarf and one teal legging leg trapped in the gap between them. A round coral rug lies on the wooden floor in front of it. A small gap in the bedroom door shows a dim hallway. Camera: wide shot at bed height, 24mm lens. Mood: sleepy, tender, a little messy. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L2 · The wardrobe
 
-Used in scenes 2. The clothes explosion.
+Used in scenes 2. The clothes explosion. Attach your finished L1 so it is the same wardrobe.
 
 ```
-Straight-on view of a tall old wooden wardrobe in the same teal bedroom at dawn, doors slightly open and straining, packed so full that sleeves, leggings and scarves poke out of every gap. A golden light leaks from inside as if something magical is about to burst out. One striped sock and one spotty sock hang from the handles. Marigold bed corner in the foreground, wooden floor with a round coral rug in front. Camera: low angle, 24mm lens, wardrobe towering over us. Mood: comic suspense. No people or characters.
+Using the attached bedroom picture exactly, move the camera closer to the same wardrobe. Do not redesign it. It is a tall, chunky, old honey-coloured oak wardrobe with two doors, a gently curved top with a small carved sun in the centre, two round brass knobs and short rounded feet. One striped sock hangs from the left knob and one spotty sock hangs from the right knob. Now both doors are flung wide open. Inside, it is packed to bursting with colourful clothes: school shirts, scarves, a sequin dress, leggings and T-shirts spilling from the shelves and rail, with teal leggings and a marigold T-shirt easy to spot in the middle. A warm golden light glows from inside. A few clothes have already tumbled onto the same round coral rug. Same teal walls, same wooden floor, same dawn light, with a corner of the marigold bed at the left edge. Clear floor in front of the wardrobe for a person to stand. Camera: straight on, slightly low, 28mm lens, whole wardrobe in frame. Mood: comic, magical, about to explode. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L3 · The kitchen, main view
@@ -113,7 +113,7 @@ Used in scenes 3, 6, 8, 9. The home of the film. Make this one perfect first; L4
 ```
 An empty family kitchen in a London terraced house, early morning. Teal shaker cupboards, warm wooden worktops, cream tiles, terracotta floor. A sturdy wooden counter runs across the back at hip height, with a large open area of floor in front of it where a person can exercise. On the counter, far right and well back from the edge, is an empty round marigold mat where a kettle belongs. A window over the sink on the left pours in golden sunrise light. A coral fridge covered in children's drawings stands on the right beside a doorway to a dim living room. A blank wall calendar hangs between window and fridge. School bags, lunchboxes and one lost shoe sit on the floor at the edges. Camera: wide, eye level, straight on, 28mm lens, floor visible so feet can always be seen. Mood: warm, busy, loved. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L4 · Kitchen counter close-up
@@ -123,7 +123,7 @@ Used in scenes 3, 7. Mr Kettle's stage and the Fruit Bowl. Attach L3 so it match
 ```
 Using the attached kitchen exactly, a close view along the warm wooden kitchen worktop. An empty round marigold mat sits centre frame like a tiny stage, lit by a golden sunbeam from the left. Behind it, cream tiles and hanging mugs fall softly out of focus. A teal mug with the hand-painted words MAMA FUEL stands to the left. Camera: counter height, 50mm lens, very shallow focus. Mood: a small theatre before the star walks on. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L5 · Kitchen doorway
@@ -133,7 +133,7 @@ Used in scenes 9. Where Ada leans, Tobi runs past and Sofa Voice creeps in. Atta
 ```
 Using the attached kitchen exactly, the view from the kitchen counter towards the open doorway. The kitchen side is warm and golden, with the coral fridge on the right. Through the doorway is a dim blue-grey living room with a huge soft grey sofa sagging invitingly, cushions dented, blanket half on the floor. The line between gold light and grey light falls exactly at the door frame. Camera: medium wide, 35mm lens. Mood: cosy temptation. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L6 · Title stage: Bisi + Kettle
@@ -143,7 +143,7 @@ Used in scenes 3. The Bisi + Kettle = Workout card.
 ```
 An empty stylised studio stage for an animated title card. A seamless coral backdrop curves into a coral floor, with a big marigold sunburst rising behind the centre. Two round teal pedestals stand left and right with a clear gap between them, and open space on the far right third. Soft theatrical spotlights, a few floating sparkles, gentle floor reflections. Camera: straight on, symmetrical, 35mm lens. Mood: bold, playful, showbiz. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L7 · Form studio, split in two
@@ -153,7 +153,7 @@ Used in scenes 5. Stop on the left, Do This on the right. Attach L11 so the purp
 ```
 An empty stylised studio split exactly down the middle by a clean vertical line. The left half is a dusty red room with dim, slightly crooked lighting and a scuffed floor. The right half is the bright violet purple of the attached workout stage, with clean light and a polished floor. Both halves have the same simple wooden counter at the back and the same round floor mat in the centre, seen from the same angle. Camera: straight on, eye level, 35mm lens, full floor visible. Mood: clear, graphic, easy to read at a glance. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L8 · Hallway and stairs
@@ -163,7 +163,7 @@ Used in scenes 6. Day 1 giraffe legs and Week 1 laundry.
 ```
 An empty narrow hallway in a London terraced house, looking up a wooden staircase with a coral runner and white banister. Marigold walls covered in mismatched family photo frames, coats piled on hooks, small wellies in a row, one lonely shoe on the third step. Soft morning light falls from a window at the top of the stairs. Camera: low angle from the bottom step, 24mm lens, every step visible. Mood: homely, slightly heroic, like a mountain. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L9 · Street and bus stop
@@ -173,7 +173,7 @@ Used in scenes 6. Week 4 victory run.
 ```
 An empty London high street on a bright morning after rain. A row of small colourful shopfronts, a fruit and veg stall with plantain, yams and oranges, a plane tree dropping golden leaves and a red double-decker bus waiting at a stop in the distance. Wet pavement reflects coral and gold. A clear run of pavement leads from the foreground to the bus. All shop signs are blank. Camera: low angle, 24mm lens, deep perspective towards the bus. Mood: triumphant, fresh, alive. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L10 · The Oya stage: kitchen after the beat drops
@@ -183,7 +183,7 @@ Used in scenes 9. The final dance. Attach L3 so people recognise the kitchen.
 ```
 The attached kitchen magically transformed into a concert stage, same layout and same camera. Cupboards glow from inside in coral, teal and marigold, saucepan lids hang above like stage lights, the terracotta floor has become a glowing chequered dance floor, steam rolls along the ground like stage smoke, and odd socks hang overhead like carnival bunting. The window shows a huge golden sunrise. A clear dance area fills the left two thirds; the right third stays calm and uncluttered. Camera: wide, slightly low, 24mm lens. Mood: pure joy. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### L11 · The purple workout stage
@@ -193,7 +193,7 @@ Used in scenes 4, 5. Where the whole workout happens. Make this one early, strai
 ```
 An empty, stylised 3D workout stage in rich violet purple. A seamless purple backdrop curves smoothly into a purple floor, slightly lighter in the centre like a soft spotlight, deeper purple at the edges. One sturdy waist-high wooden counter block stands at the back left, safe to hold for balance. A small round teal pedestal with a marigold mat stands at the back right, well away from it, where a kettle belongs. Large clear floor in the middle for exercising. A few soft lilac bubbles float in the air. The top right corner is plain purple and completely empty. Camera: wide, eye level, straight on, 28mm lens, whole floor visible so feet can always be seen. Mood: energetic, clean, playful, nothing to distract from the exercise. No people or characters.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ## Start frames
@@ -256,10 +256,10 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### 2B · The wardrobe explodes
 
-Characters: Bisi. Attach: Start with L2 (The wardrobe), then C2
+Characters: Bisi. Attach: Start with L2 (The wardrobe), then C2, L1
 
 ```
-View from inside the packed wardrobe looking out through the opening doors. Bisi stands outside in gold light in her pyjamas and fluffy pink slippers, both arms already deep in the clothes, grinning with total determination. Leggings, scarves, T-shirts and socks frame the shot on all sides.
+Full shot of the open, overflowing honey-oak wardrobe exactly as in the attached setting picture. Bisi stands in front of it in her pyjamas and fluffy pink slippers, seen from behind at a slight angle, both arms deep in the clothes. A scarf, a school shirt and a sequin dress are already flying over her shoulders towards us, frozen in the golden light.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock, one spotty sock and fluffy pink slippers; her coral headwrap sits half up, with a hopeful wobble.
 

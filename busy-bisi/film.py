@@ -37,13 +37,16 @@ CHARS = {
    lock="Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand"),
 }
 
+WARDROBE = ("a tall, chunky, old honey-coloured oak wardrobe with two doors, a gently curved top with a small carved sun in the centre, "
+ "two round brass knobs and short rounded feet. One striped sock hangs from the left knob and one spotty sock hangs from the right knob")
+
 SETTINGS = [
  dict(id="L1", name="Bisi's bedroom, 6:45am", scenes="1, 2",
   use="Where she wakes and the foam words land.",
-  p="An empty, lived-in bedroom in a London terraced house at 6:45 in the morning. A big soft bed with a rumpled marigold duvet sits centre-left, facing camera. Teal walls, a coral throw, a wooden bedside table with a glowing alarm clock reading 6:45, a cold cup of tea and one child's shoe. Family drawings are taped to the wall. Thin blue dawn light comes through half-open curtains on the right, with one warm gold sunbeam crossing the floor. There is clear open space above the bed for giant 3D words. A tall wooden wardrobe stands on the far right, doors closed. A small gap in the bedroom door shows a dim hallway. Camera: wide shot at bed height, 24mm lens. Mood: sleepy, tender, a little messy."),
+  p="An empty, lived-in bedroom in a London terraced house at 6:45 in the morning. A big soft bed with a rumpled marigold duvet sits centre-left, facing camera. Teal walls, a coral throw, a wooden bedside table with a glowing alarm clock reading 6:45, a cold cup of tea and one child's shoe. Family drawings are taped to the wall. Thin blue dawn light comes through half-open curtains on the right, with one warm gold sunbeam crossing the floor. There is clear open space above the bed for giant 3D words. On the right side of the room, angled slightly towards us and fully visible from top to feet, stands "+WARDROBE+". Its doors are shut but bulging, clearly overstuffed, with a coral scarf and one teal legging leg trapped in the gap between them. A round coral rug lies on the wooden floor in front of it. A small gap in the bedroom door shows a dim hallway. Camera: wide shot at bed height, 24mm lens. Mood: sleepy, tender, a little messy."),
  dict(id="L2", name="The wardrobe", scenes="2",
-  use="The clothes explosion.",
-  p="Straight-on view of a tall old wooden wardrobe in the same teal bedroom at dawn, doors slightly open and straining, packed so full that sleeves, leggings and scarves poke out of every gap. A golden light leaks from inside as if something magical is about to burst out. One striped sock and one spotty sock hang from the handles. Marigold bed corner in the foreground, wooden floor with a round coral rug in front. Camera: low angle, 24mm lens, wardrobe towering over us. Mood: comic suspense."),
+  use="The clothes explosion. Attach your finished L1 so it is the same wardrobe.",
+  p="Using the attached bedroom picture exactly, move the camera closer to the same wardrobe. Do not redesign it. It is "+WARDROBE+". Now both doors are flung wide open. Inside, it is packed to bursting with colourful clothes: school shirts, scarves, a sequin dress, leggings and T-shirts spilling from the shelves and rail, with teal leggings and a marigold T-shirt easy to spot in the middle. A warm golden light glows from inside. A few clothes have already tumbled onto the same round coral rug. Same teal walls, same wooden floor, same dawn light, with a corner of the marigold bed at the left edge. Clear floor in front of the wardrobe for a person to stand. Camera: straight on, slightly low, 28mm lens, whole wardrobe in frame. Mood: comic, magical, about to explode."),
  dict(id="L3", name="The kitchen, main view", scenes="3, 4, 6, 9",
   use="The home of the film. Make this one perfect first; L4, L5 and L10 are built from it.",
   p="An empty family kitchen in a London terraced house, early morning. Teal shaker cupboards, warm wooden worktops, cream tiles, terracotta floor. A sturdy wooden counter runs across the back at hip height, with a large open area of floor in front of it where a person can exercise. On the counter, far right and well back from the edge, is an empty round marigold mat where a kettle belongs. A window over the sink on the left pours in golden sunrise light. A coral fridge covered in children's drawings stands on the right beside a doorway to a dim living room. A blank wall calendar hangs between window and fridge. School bags, lunchboxes and one lost shoe sit on the floor at the edges. Camera: wide, eye level, straight on, 28mm lens, floor visible so feet can always be seen. Mood: warm, busy, loved."),
@@ -72,6 +75,8 @@ SETTINGS = [
   use="Where the whole workout happens. Make this one early, straight after the kitchen.",
   p="An empty, stylised 3D workout stage in rich violet purple. A seamless purple backdrop curves smoothly into a purple floor, slightly lighter in the centre like a soft spotlight, deeper purple at the edges. One sturdy waist-high wooden counter block stands at the back left, safe to hold for balance. A small round teal pedestal with a marigold mat stands at the back right, well away from it, where a kettle belongs. Large clear floor in the middle for exercising. A few soft lilac bubbles float in the air. The top right corner is plain purple and completely empty. Camera: wide, eye level, straight on, 28mm lens, whole floor visible so feet can always be seen. Mood: energetic, clean, playful, nothing to distract from the exercise."),
 ]
+
+SET_STYLE = IMG_STYLE.replace("Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable", "Appealing stylised shapes, touchable")
 
 SHEETS = [
  dict(id="C1", name="Bisi: turnaround", attach="Mary's saved Bisi picture",
@@ -119,11 +124,12 @@ SCENES = [
    img="Heroic low-angle shot of Bisi standing on top of her bed like a superhero on a mountain, duvet slipping off like a cape, one fist up. Coral foam chunks still hang in the air around her. The curtains blow open behind her and sunrise floods the room gold.",
    cam="Low angle, 24mm, quick crane up from her odd socks to her face",
    act="She springs to her feet on the bouncing mattress, throws one fist up and shouts \"Oya, Mama, Move!\" On the last word the curtains fly open, the blue room turns gold and her headwrap jumps up a level."),
-  dict(d=5, t="The wardrobe explodes", cast="B", fit="pjslip", wrap=3, loc="L2", refs="C2",
+  dict(d=5, t="The wardrobe explodes", cast="B", fit="pjslip", wrap=3, loc="L2", refs="C2, L1",
    voice=[], screen="", sound="Song keeps going, doors bang, fabric whooshes in rhythm",
-   img="View from inside the packed wardrobe looking out through the opening doors. Bisi stands outside in gold light in her pyjamas and fluffy pink slippers, both arms already deep in the clothes, grinning with total determination. Leggings, scarves, T-shirts and socks frame the shot on all sides.",
-   cam="Locked shot from inside the wardrobe, 20mm",
-   act="She throws clothes over her shoulders in time with the music: a scarf, a sequin dress, school shirts, a wellington boot, all spinning through the sunlight behind her. She stops, lifts out teal leggings and a marigold T-shirt, and her eyes light up. One last sock lands on her head."),
+   img="Full shot of the open, overflowing honey-oak wardrobe exactly as in the attached setting picture. Bisi stands in front of it in her pyjamas and fluffy pink slippers, seen from behind at a slight angle, both arms deep in the clothes. A scarf, a school shirt and a sequin dress are already flying over her shoulders towards us, frozen in the golden light.",
+   cam="Slightly low full shot, 28mm, slow push-in",
+   act="She digs into the wardrobe and throws clothes over her shoulders towards the camera in time with the music: a scarf, a sequin dress, school shirts, a wellington boot. She stops, pulls out teal leggings and a marigold T-shirt and spins round to show us, eyes shining. One last sock lands on her head, and all the thrown clothes lift off the floor and start to whirl around her.",
+   note="Keep the same wardrobe from the bedroom picture: honey oak, carved sun, brass knobs, odd socks on the handles."),
   dict(d=5, t="The spin change", cast="B", fit="gymslip", wrap=3, loc="L1", refs="C1",
    voice=[], screen="", sound="Spin whoosh, two sock snaps on the beat",
    img="Full-length shot of Bisi mid-spin on the round coral rug, fully dressed in her exercise clothes. A swirl of colourful clothes and gold sparkles spirals around her. Her arms are out and one foot is lifted, showing a spotty sock and a fluffy pink slipper.",
@@ -447,7 +453,7 @@ FASTCUT = [
 ]
 STEPS = [
  ("Lock the cast", "In ChatGPT, upload Mary's Bisi picture and make C1. Then make C2 to C8. Do not move on until C1 is really her."),
- ("Build the settings", "Make L3, the kitchen, first and attach it when you make L4, L5 and L10. Then make L11, the purple stage, and attach it when you make L7. Choose one winner per setting and save it with its code."),
+ ("Build the settings", "Make L1, the bedroom, and attach it when you make L2 so the wardrobe matches. Make L3, the kitchen, and attach it when you make L4, L5 and L10. Then make L11, the purple stage, and attach it when you make L7. Choose one winner per setting and save it with its code."),
  ("Make the start frames", "For each shot, attach the pictures listed, paste the image prompt and save the result as 1A.png, 1B.png and so on."),
  ("Animate", "In Dreamina or Higgsfield, upload the start frame first so it becomes @Image1, add the character sheet as a second reference, then paste the video prompt. If your tool will not make a clip this short, generate its minimum length and trim."),
  ("Add Mary", "Mute the voice the video tool makes. Lay in Mary's recording, then lip-sync the close-ups. Wide shots rarely need it."),
