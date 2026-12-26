@@ -71,18 +71,18 @@ Keep: Only one hand and forearm are ever visible, with five natural fingers. Her
 
 Note: Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she starts throwing.
 
-## 2C · The wardrobe explodes (4s in the edit)
+## 2C · Behind the door: clothes start flying (4s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Slightly low full shot, 28mm, slow push-in.
-Scene: @Image1 is the first frame. She digs into the wardrobe and throws clothes over her shoulders towards the camera in time with the music: a scarf, a sequin dress, school shirts, a wellington boot. She stops, pulls out teal leggings and a marigold T-shirt and spins round to show us, eyes shining. One last sock lands on her head, and all the thrown clothes lift off the floor and start to whirl around her.
-Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+Camera: Locked medium-wide side view, 35mm, very slight push-in.
+Scene: @Image1 is the first frame. She flings the striped T-shirt away to the left and it sails out of frame. Her hand dives back behind the door and comes out with another piece, then another: a cardigan, a school shirt, a sequin dress, jeans, each one thrown in time with the music, faster and faster. Her other hand never leaves the knob and the door keeps hiding her face, wobbling with every throw. The clothes pile up and start to whirl in the air, until they fly across the lens and fill the whole frame.
+Keep: The wardrobe door covers her whole head for the entire clip and her face is never seen. One hand stays on the knob. She has exactly two arms, with natural hands. The wardrobe, pyjamas and room stay exactly as in the reference images. One continuous shot, no text, no extra characters.
 ```
 
-Note: Keep the same wardrobe from the bedroom picture: honey oak, carved sun, brass knobs, odd socks on the handles.
+Note: The first throw is the start of the video, so the picture only shows her about to do it. Cut to 2D while the clothes cover the lens. That is where we see her face again, already dressed.
 
 ## 2D · The spin change (4s in the edit)
 

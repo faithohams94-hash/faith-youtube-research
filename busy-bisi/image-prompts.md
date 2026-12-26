@@ -268,18 +268,18 @@ Setting: use the attached setting picture (The wardrobe) for the room, layout, c
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2C · The wardrobe explodes
+### 2C · Behind the door: clothes start flying
 
-Characters: Bisi. Attach: Start with L2 (The wardrobe), then C2, L1
+Characters: Bisi. Attach: Start with L2 (The wardrobe), then C2 and your finished frame 2B
 
 ```
-Full shot of the open, overflowing honey-oak wardrobe exactly as in the attached setting picture. Bisi stands in front of it in her pyjamas and fluffy pink slippers, seen from behind at a slight angle, both arms deep in the clothes. A scarf, a school shirt and a sequin dress are already flying over her shoulders towards us, frozen in the golden light.
+Medium-wide side view of Bisi standing at the open honey-oak wardrobe, at the exact moment before she throws the first piece of clothing. The wardrobe is on the right of the frame. Its tall door is swung open towards the camera, so the flat outside of the door faces us in the centre of the picture and completely covers her head and face. One of her hands comes around the edge of the door and grips the round brass knob, holding the door in place, with the spotty sock dangling beside her fingers. The rest of her body shows past the edge of the door on the left: her shoulder, her hip, her starry pyjama bottoms and her fluffy pink slippers planted wide apart on the coral rug. Her other arm is stretched out to the left, away from the wardrobe, elbow bent and pulled back, gripping one single old striped T-shirt by the shoulder, the fabric just starting to swing, about to be thrown. Nothing is in the air yet and the floor is still tidy. Old clothes bulge out of the wardrobe behind the door, and warm golden light glows from inside around the edges of the door. Soft blue dawn light fills the rest of the room, with plenty of empty space on the left for clothes to fly into. Camera: straight side view at chest height, 35mm lens, the door, both hands and the T-shirt all sharp.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock, one spotty sock and fluffy pink slippers; her coral headwrap sits half up, with a hopeful wobble.
+Characters: Bisi, with the same body, skin tone and pyjamas as the attached Bisi sheet: a soft, strong, curvy build and deep brown skin, wearing an oversized teal sleep T-shirt, marigold pyjama bottoms with tiny white stars, one striped sock, one spotty sock and fluffy pink slippers. Her whole head is hidden behind the wardrobe door. Do not show her face, hair, headwrap or a reflection.
 
 Setting: use the attached setting picture (The wardrobe) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 2D · The spin change
