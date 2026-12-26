@@ -33,7 +33,7 @@ details{margin-top:8px}summary{cursor:pointer;font-weight:800;color:var(--teal);
 @media(max-width:860px){.shot{grid-template-columns:minmax(0,1fr)}.shot .no{display:flex;gap:12px;align-items:baseline}}@media(max-width:640px){#top .in{grid-template-columns:minmax(0,1fr)}#top .txt{padding-bottom:0}#top svg{max-width:340px;margin:auto}.time{height:52px}.time a{font-size:13px}}
 [hidden]{display:none!important}
 </style></head><body>
-<header id="top" class="band"><div class="in"><div class="txt"><h1>Busy Bisi film book</h1><p>A six-minute animated film in nine scenes. A tired mum punches through her own excuse, squats until the kettle whistles, and turns her kitchen into a dance floor.</p></div>
+<header id="top" class="band"><div class="in"><div class="txt"><h1>Busy Bisi film book</h1><p>A six-minute animated film in nine scenes. A tired mum punches through her own excuse, squats on a purple stage until the kettle whistles, and turns her kitchen into a dance floor.</p></div>
 <svg viewBox="0 0 520 400" role="img" aria-label="Mr Kettle, a silver kettle with a moustache, steaming in front of a sunrise"><defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#fbfdfd"/><stop offset=".55" stop-color="#cfdcdf"/><stop offset="1" stop-color="#8fa6ad"/></linearGradient><linearGradient id="w" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a6efe2"/><stop offset="1" stop-color="#1d9a8a"/></linearGradient></defs>
 <circle cx="260" cy="330" r="238" fill="#f2b93b"/><circle cx="260" cy="330" r="188" fill="#ff806b"/>
 <path d="M262 74c-34-20 20-34-4-62M300 78c-22-22 26-30 8-56" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".85"/>
@@ -47,7 +47,7 @@ details{margin-top:8px}summary{cursor:pointer;font-weight:800;color:var(--teal);
 <rect x="136" y="358" width="258" height="20" rx="10" fill="#1f2240"/><path d="M0 376h520v24H0z" fill="#a85a35"/></svg></div></header>
 <div class="time" id="time" role="navigation" aria-label="Scenes by length"></div>
 <nav aria-label="Sections"><a href="#check">Check first</a><a href="#steps">How to make it</a><a href="#cast">Characters</a><a href="#settings">Settings</a><a href="#scenes">Scenes</a><a href="#voice">Voice lines</a><a href="#upload">Upload</a></nav>
-<section class="band sun" id="check"><div class="in"><h2>Check these with Mary first</h2><p class="lead">These change what gets recorded or generated.</p><div class="two" id="dec" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"></div><div class="fast"><h3>The fast cut: she shouts at 0:04</h3><dl id="fast"></dl></div></div></section>
+<section class="band sun" id="check"><div class="in"><h2>Check these with Mary first</h2><p class="lead">These change what gets recorded or generated.</p><div class="two" id="dec" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"></div><div class="fast"><h3>The fast cut: she shouts at 0:04</h3><dl id="fast"></dl></div><div class="fast"><h3>Your workout timer, top right corner</h3><dl id="tm"></dl></div></div></section>
 <section class="band" id="steps"><div class="in"><h2>How to make it</h2><ol id="st"></ol></div></section>
 <section class="band tint" id="cast"><div class="in"><h2>Characters</h2><p class="lead">Make these in ChatGPT before anything else. They keep every face the same for the whole film.</p><div id="sh"></div></div></section>
 <section class="band" id="settings"><div class="in"><h2>Settings</h2><p class="lead">Empty rooms on purpose. Each shot puts its characters in afterwards.</p><div id="se"></div></div></section>
@@ -61,6 +61,7 @@ const txt=[],cp=(t,l,c='')=>`<button class="${c}" data-c="${txt.push(t)-1}">${l}
 $('time').innerHTML=D.scenes.map(s=>`<a href="#s${s.n}" style="flex:${s.b-s.a} 1 0" title="Scene ${s.n}: ${E(s.t)}, ${T(s.a)}" aria-label="Scene ${s.n}: ${E(s.t)}">${s.n}</a>`).join('');
 $('dec').innerHTML=D.dec.map(d=>`<div><h3>${E(d[0])}</h3><p>${E(d[1])}</p></div>`).join('');
 $('fast').innerHTML=D.fast.map(d=>`<dt>${E(d[0])}</dt><dd>${E(d[1])}</dd>`).join('');
+$('tm').innerHTML=D.timer.map(d=>`<dt>${E(d[0])}</dt><dd>${E(d[1])}</dd>`).join('');
 $('st').innerHTML=D.steps.map(d=>`<li><strong>${E(d[0])}.</strong> ${E(d[1])}</li>`).join('');
 const item=(c,m,p,l)=>`<div class="item"><div class="hd"><div><h3>${E(c)}</h3><p class="meta">${E(m)}</p></div>${cp(p,l)}</div><details><summary>Read the prompt</summary><pre>${E(p)}</pre></details></div>`;
 $('sh').innerHTML=D.sheets.map(c=>item(c.id+' '+c.name,'Attach: '+c.attach,c.p,'Copy image prompt')).join('');

@@ -17,6 +17,13 @@
 - 0:03.6 to 0:04: 1C, the punch, with no "WHO?!"
 - 0:04: 2A, "Oya, Mama, Move!" and straight on
 
+### Your workout timer (top right corner)
+
+- **0:51 to 1:41:** Round 1, 50 seconds: squats 0:51 to 1:26, calf raises 1:26 to 1:41
+- **1:41 to 2:26:** Round 2, 45 seconds: squats 1:41 to 2:11, calf raises 2:11 to 2:26
+- **2:26 to 3:11:** Round 3, 45 seconds: squats 2:26 to 2:56, calf raises 2:56 to 3:11
+- **One countdown:** If you prefer a single timer, start it at 2:20 when Round 1 begins. It reaches 0:00 as Mr Kettle whistles.
+
 ## Scene 1: The foam wall (0:00 to 0:12)
 
 *We meet a tired mum. The world hands her an excuse, and she breaks it with her fist.*
@@ -85,7 +92,7 @@
 
 ## Scene 3: Bisi + Kettle (0:30 to 0:51)
 
-*She meets her kettle, the backdrop opens into her kitchen, and she invites us to join in.*
+*She meets her kettle, tells us from her kitchen to join in, and his steam whisks us to the purple workout stage.*
 
 ### 3A · Bisi + Kettle (0:30, 6s)
 
@@ -104,7 +111,7 @@
 - **Setting:** Title stage: Bisi + Kettle
 - **Action:** The coral backdrop folds open like a giant pop-up book. Behind it her real kitchen unfolds: cupboards, window, fridge. The sunburst becomes the sunrise in the window. Mr Kettle's pedestal turns into the kitchen counter under him, and Bisi hops down onto the kitchen floor.
 - **Sound:** Big paper-fold whoosh, birds, sunshine chord
-- **Note:** Best as a first-and-last-frame clip. The end frame is your finished frame 3C, so the kitchen she lands in is the one she exercises in.
+- **Note:** Best as a first-and-last-frame clip. The end frame is your finished frame 3C.
 
 ### 3C · You as well! (0:40, 7s)
 
@@ -115,24 +122,25 @@
 - **On screen:** Exercise with me!
 - **Sound:** Upbeat track kicks in, kettle switch click
 
-### 3D · Kettle Clock is ON (0:47, 4s)
+### 3D · Purple steam: Kettle Clock is ON (0:47, 4s)
 
 - **Characters:** Mr Kettle
 - **Setting:** Kitchen counter close-up
-- **Action:** His eyebrows drop, his moustache stiffens and he gives the order. The belly window lights up teal and the bubbles start to climb.
+- **Action:** His eyebrows drop, his moustache stiffens and he gives the order. The belly window lights up and the bubbles start to climb. Then he puffs out one huge cloud of glittering purple steam that rolls towards the lens until the whole frame is purple.
 - **Mr Kettle:** "Kettle Clock is ON. Begin, madam."
 - **On screen:** KETTLE CLOCK: ON
-- **Sound:** Ding, low bubbling starts
+- **Sound:** Ding, big steam whoosh, low bubbling starts
+- **Note:** This is the transition. Cut on the fully purple frame, then fade up on 4A, so the steam seems to clear and she is on the purple stage.
 
 ## Scene 4: The Kettle Clock workout (0:51 to 3:11)
 
-*Three real rounds people can follow. Round 1 is Bisi, Round 2 is the children, Round 3 is the fight with the sofa.*
+*Three real rounds on the purple stage, clean enough to follow along. Round 1 is Bisi, Round 2 is the children, Round 3 is the fight with the sofa.*
 
 ### 4A · Round 1: the first squat (0:51, 8s)
 
 - **Workout:** Round 1, squat 1
 - **Characters:** Bisi
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** She lowers slowly into one careful squat, showing each step: feet planted, hips back, knees in line with her toes, heels flat, chest proud. She pauses at the bottom, then pushes up to standing with a grin.
 - **Bisi:** "Round one! Feet hip-width. Bottom back, like there's a chair. Knees follow your toes. And up!"
 - **Mr Kettle:** "One."
@@ -143,7 +151,7 @@
 
 - **Workout:** Round 1, squats 2–4
 - **Characters:** Bisi, Mr Kettle
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** She does three slow, even squats at about three seconds each while introducing herself. Heels flat, knees over toes, chest up, standing fully tall each time. Mr Kettle nods on every rep.
 - **Bisi:** "Hi, I'm Bisi! Working mum of two. Full-time job, part-time referee, and full-time finder of lost shoes."
 - **On screen:** Bisi, working mum · counter 2, 3, 4 · Tired? Half squats count.
@@ -154,7 +162,7 @@
 
 - **Workout:** Round 1, squats 5–7
 - **Characters:** Bisi
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** She squats three times at an even pace while chatting to us. Each time she rises she looks at the cold tea with more disappointment.
 - **Bisi:** "My socks never match. My tea is always cold. An hour at the gym? I can't finish a cup of tea in an hour!"
 - **Mr Kettle:** "Five."
@@ -165,7 +173,7 @@
 
 - **Workout:** Round 1, squats 8–10
 - **Characters:** Bisi
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** She keeps squatting to the beat and tells us her secret plan. On "steal" she glances left and right like a thief. On the last rep she pops up tall with both arms high.
 - **Bisi:** "So I made a deal with myself. If I can't find an hour, I'll steal minutes. And... ten!"
 - **Mr Kettle:** "Ten."
@@ -176,7 +184,7 @@
 
 - **Workout:** Round 1, calf raises 1–5
 - **Characters:** Bisi
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** She rises smoothly onto her toes and lowers her heels slowly, again and again in an even rhythm, both hands resting on the counter.
 - **Bisi:** "Now hold the counter. Up on your tiptoes... and slowly down. Ten of these."
 - **On screen:** CALF RAISES · counter 1 to 5
@@ -186,8 +194,8 @@
 
 - **Workout:** Round 1, calf raises 6–10
 - **Characters:** Bisi
-- **Setting:** The kitchen, main view
-- **Action:** She wobbles dramatically but keeps both hands on the counter. Her tiny golden spirit waves goodbye and floats towards the window with its suitcase. She looks up, grabs it by the ankle and stuffs it back in.
+- **Setting:** The purple workout stage
+- **Action:** She wobbles dramatically but keeps both hands on the counter. Her tiny golden spirit waves goodbye and floats up and away with its suitcase. She looks up, grabs it by the ankle and stuffs it back in.
 - **Bisi:** "Ooh. My body is here, but my spirit has gone to Lagos."
 - **On screen:** counter 6 to 10
 - **Sound:** Wobbly violin, tiny ghostly highlife trumpet
@@ -196,7 +204,7 @@
 
 - **Workout:** Round 2, squats 1–3
 - **Characters:** Bisi, Tobi
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** Tobi waddles in and plants himself beside her. Bisi squats properly. He copies her with his bottom stuck out much too far, half a beat late, and is delighted with himself.
 - **Tobi:** "Me too! Me too!"
 - **Bisi:** "Round two! And look who's joining. This is Tobi. He's three."
@@ -207,7 +215,7 @@
 
 - **Workout:** Round 2, squats 4–6
 - **Characters:** Bisi, Tobi
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** Tobi squats four times for every one of hers, faster and faster, tail thumping the floor. Little gold sparks pop off his hood. Bisi keeps her own slow, steady squat and raises her eyebrows at us.
 - **Bisi:** "He has the energy of a small power station."
 - **Tobi:** "Mummy! Again!"
@@ -219,7 +227,7 @@
 
 - **Workout:** Round 2, squats 7–8
 - **Characters:** Bisi, Ada
-- **Setting:** Kitchen doorway
+- **Setting:** The purple workout stage
 - **Action:** Without looking up from her phone Ada delivers her line. Behind her Bisi sinks out of view in a squat and rises again, beaming. Ada rolls her eyes with her whole head.
 - **Bisi:** "That's Ada. Eleven. She thinks I'm embarrassing."
 - **Ada:** "Because you are, Mum."
@@ -230,7 +238,7 @@
 
 - **Workout:** Round 2, squats 9–10
 - **Characters:** Bisi, Tobi
-- **Setting:** Kitchen doorway
+- **Setting:** The purple workout stage
 - **Action:** Tobi sprints behind Bisi from left to right, waving the shoe. She lowers into her squat, calmly picks up a second small shoe from the floor, looks at it, looks at us, and stands up with a shrug. The two shoes do not match.
 - **Bisi:** "Two children. Four shoes. On a good day, we can find three."
 - **Mr Kettle:** "Ten."
@@ -241,7 +249,7 @@
 
 - **Workout:** Round 2, calf raises 1–5
 - **Characters:** Bisi, Tobi
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** Bisi rises and lowers slowly on her toes. Tobi tries to do the same but simply jumps on the spot, landing with a proud thump each time.
 - **Bisi:** "Calf raises! Up... and down. Tobi, that's just jumping. Carry on."
 - **On screen:** CALF RAISES · counter 1 to 5
@@ -251,7 +259,7 @@
 
 - **Workout:** Round 2, calf raises 6–10
 - **Characters:** Mr Kettle
-- **Setting:** Kitchen counter close-up
+- **Setting:** The purple workout stage
 - **Action:** The bubbles climb and jostle. His lid rattles and he holds it down with dignity. He gives his line with a wobble in his moustache.
 - **Mr Kettle:** "Bubbling nicely, madam. One more round."
 - **On screen:** counter 6 to 10
@@ -262,8 +270,8 @@
 
 - **Workout:** Round 3, squats 1–3
 - **Characters:** Bisi, Sofa Voice
-- **Setting:** Kitchen doorway
-- **Action:** Sofa Voice drifts up behind Bisi's ear and whispers. The gold light around her cools to grey. She keeps squatting but gets slower, and her eyelids grow heavy.
+- **Setting:** The purple workout stage
+- **Action:** Sofa Voice drifts up behind Bisi's ear and whispers. The bright purple around her fades to dull grey. She keeps squatting but gets slower, and her eyelids grow heavy.
 - **Sofa Voice:** "Bisiii... that's enough now... come and sit..."
 - **On screen:** ROUND 3 · counter 1, 2, 3
 - **Sound:** Music goes underwater, sleepy sigh
@@ -272,7 +280,7 @@
 
 - **Workout:** Round 3, squats 4–5
 - **Characters:** Bisi, Sofa Voice
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** She pushes up slowly with the cloud on her head, legs shaking a little, and points up at it with one thumb. The cloud yawns and gets comfortable.
 - **Bisi:** "You see this one? This is Sofa Voice. Every tired parent has one."
 - **Mr Kettle:** "Five."
@@ -283,7 +291,7 @@
 
 - **Workout:** Round 3, squats 6–8
 - **Characters:** Bisi, Sofa Voice
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** She speaks quietly and honestly to us while still moving gently up and down. Gold light creeps back across her face and the grey around the cloud begins to thin.
 - **Bisi:** "And yes, I am tired. But most days, moving a little gives me some energy back."
 - **On screen:** counter 6, 7, 8
@@ -294,8 +302,8 @@
 
 - **Workout:** Round 3, squats 9–10
 - **Characters:** Bisi, Sofa Voice
-- **Setting:** The kitchen, main view
-- **Action:** She cracks the tea towel once. The gust folds Sofa Voice in half and blows it tumbling back through the doorway, sulking. Colour floods back into the kitchen and her headwrap springs up.
+- **Setting:** The purple workout stage
+- **Action:** She cracks the tea towel once. The gust folds Sofa Voice in half and blows it tumbling off the edge of the stage, sulking. Bright purple floods back over everything and her headwrap springs up.
 - **Bisi:** "Ah ahn. Not today, Sofa. Not today!"
 - **Mr Kettle:** "Ten!"
 - **On screen:** NOT TODAY, SOFA · counter 9, 10
@@ -305,8 +313,8 @@
 
 - **Workout:** Round 3, calf raises 1–7
 - **Characters:** Bisi, Tobi, Ada
-- **Setting:** The kitchen, main view
-- **Action:** Bisi and Tobi rise and lower on their toes together, Tobi stretching his arms up to be taller. By the doorway Ada never looks up from her phone, but her heels are going up and down in time. Bisi notices and hides a smile.
+- **Setting:** The purple workout stage
+- **Action:** Bisi and Tobi rise and lower on their toes together, Tobi stretching his arms up to be taller. Over by the block Ada never looks up from her phone, but her heels are going up and down in time. Bisi notices and hides a smile.
 - **Bisi:** "Last ten! Everybody up! Keep going, keep going..."
 - **On screen:** CALF RAISES · counter 1 to 7
 - **Sound:** Claps on the beat, whistle building underneath
@@ -315,7 +323,7 @@
 
 - **Workout:** Round 3, calf raises 8–10
 - **Characters:** Bisi, Mr Kettle
-- **Setting:** Kitchen counter close-up
+- **Setting:** The purple workout stage
 - **Action:** His lid pops and he whistles, sending a tall column of steam straight up where it bursts into gold confetti. Bisi drops her heels, throws both arms up and laughs, out of breath.
 - **Bisi:** "Three, two, one!"
 - **Mr Kettle:** "Time, madam. Well done."
@@ -330,7 +338,7 @@
 ### 5A · Quick check (3:11, 6s)
 
 - **Characters:** Bisi
-- **Setting:** The kitchen, main view
+- **Setting:** The purple workout stage
 - **Action:** She leans right into the lens as if checking on us, looks down at where our knees would be, then beckons us to follow her.
 - **Bisi:** "Quick check. What were your knees doing just now? Let me show you my old mistake."
 - **On screen:** Did your knees do this?
@@ -384,7 +392,7 @@
 - **Action:** She strokes Tobi's hood as she talks. The camera drifts past them to the calendar, whose top page starts to lift by itself.
 - **Bisi:** "So what happens if you steal these minutes every day? Here's what happened to me."
 - **Sound:** Soft version of the track
-- **Note:** Put DAY 1, WEEK 1 and WEEK 4 on the calendar in CapCut, with a page-flip each time.
+- **Note:** This brings us back to the kitchen. Cut from 5E with another puff of purple steam. Put DAY 1, WEEK 1 and WEEK 4 on the calendar in CapCut, with a page-flip each time.
 
 ### 6B · Day 1: baby giraffe (3:57, 9s)
 

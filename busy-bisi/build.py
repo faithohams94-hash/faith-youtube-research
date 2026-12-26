@@ -34,6 +34,7 @@ for s, h in shots:
 m = [f"# Busy Bisi: Opening Film Script\n\n**{f.TITLE}**\n\n6:00 · 16:9 · 9 scenes · {len(shots)} shots\n\n## Please check first\n"]
 m += [f"- **{a}** {b}" for a, b in f.DECISIONS]
 m += ["\n### Fast cut\n"] + [f"- {a}: {b}" for a, b in f.FASTCUT]
+m += ["\n### Your workout timer (top right corner)\n"] + [f"- **{a}:** {b}" for a, b in f.TIMER]
 for s in f.SCENES:
     m.append(f"\n## Scene {s['n']}: {s['title']} ({clock(s['start'])} to {clock(s['end'])})\n\n*{s['why']}*")
     for h in s["shots"]:
@@ -69,7 +70,7 @@ D = dict(chars=[dict(k=k, name=c["name"], role=c["role"]) for k, c in f.CHARS.it
  sets=[dict(id=l["id"], name=l["name"], scenes=l["scenes"], use=l["use"], p=l["p"]+" No people or characters.\n\n"+f.IMG_STYLE) for l in f.SETTINGS],
  scenes=[dict(n=s["n"], t=s["title"], why=s["why"], a=s["start"], b=s["end"], shots=[dict(id=h["id"], t=h["t"], d=h["d"], a=h["start"], cast=h["cast"], loc=loc(h)["name"], refs=refs(h),
    voice=h["voice"], screen=h["screen"], sound=h["sound"], act=h["act"], note=h.get("note",""), rep=(h["rnd"]+", "+h["reps"].lower()) if h.get("rnd") else "", img=f.img_prompt(h), vid=f.vid_prompt(h)) for h in s["shots"]]) for s in f.SCENES],
- voices=[[w, ls] for w, ls in voices.items()], dec=f.DECISIONS, fast=f.FASTCUT, steps=f.STEPS, thumb=f.THUMB, desc=desc)
+ voices=[[w, ls] for w, ls in voices.items()], dec=f.DECISIONS, fast=f.FASTCUT, timer=f.TIMER, steps=f.STEPS, thumb=f.THUMB, desc=desc)
 page = (H/"page.html").read_text().replace("/*DATA*/null", json.dumps(D, ensure_ascii=False).replace("</", "<\\/"))
 (H/"index.html").write_text(page)
 
@@ -95,6 +96,7 @@ toc = [("check","Check first"),("steps","How to make it"),("cast","Characters"),
 k.append("<div class=toc>" + "".join(f"<a href='#{i}'>{e(t)}</a>" for i, t in toc) + "</div>")
 k.append("<h2 id=check>Check first</h2>" + "".join(f"<article><h3>{e(a)}</h3><p>{e(x)}</p></article>" for a, x in f.DECISIONS))
 k.append("<article><h3>The fast cut: she shouts at 0:04</h3>" + "".join(f"<p><b>{e(a)}</b> {e(x)}</p>" for a, x in f.FASTCUT) + "</article>")
+k.append("<article><h3>Your workout timer (top right corner)</h3>" + "".join(f"<p><b>{e(a)}</b> {e(x)}</p>" for a, x in f.TIMER) + "</article>")
 k.append("<h2 id=steps>How to make it</h2><ol>" + "".join(f"<li><b>{e(a)}.</b> {e(x)}</li>" for a, x in f.STEPS) + "</ol>")
 k.append("<h2 id=cast class=n>Characters</h2>" + "".join(f"<article><h3><b>{c['id']}</b> {e(c['name'])}</h3><p class=m>Attach: {e(c['attach'])}</p>{pr('Image prompt', c['p'])}</article>" for c in D["sheets"]))
 k.append("<h2 id=sets class=n>Settings</h2>" + "".join(f"<article><h3><b>{c['id']}</b> {e(c['name'])}</h3><p class=m>Used in scenes {c['scenes']}. {e(c['use'])}</p>{pr('Image prompt', c['p'])}</article>" for c in D["sets"]))

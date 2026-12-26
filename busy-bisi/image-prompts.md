@@ -108,7 +108,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### L3 · The kitchen, main view
 
-Used in scenes 3, 4, 5, 6, 8, 9. The home of the film. Make this one perfect first; L4, L5 and L10 are built from it.
+Used in scenes 3, 6, 8, 9. The home of the film. Make this one perfect first; L4, L5 and L10 are built from it.
 
 ```
 An empty family kitchen in a London terraced house, early morning. Teal shaker cupboards, warm wooden worktops, cream tiles, terracotta floor. A sturdy wooden counter runs across the back at hip height, with a large open area of floor in front of it where a person can exercise. On the counter, far right and well back from the edge, is an empty round marigold mat where a kettle belongs. A window over the sink on the left pours in golden sunrise light. A coral fridge covered in children's drawings stands on the right beside a doorway to a dim living room. A blank wall calendar hangs between window and fridge. School bags, lunchboxes and one lost shoe sit on the floor at the edges. Camera: wide, eye level, straight on, 28mm lens, floor visible so feet can always be seen. Mood: warm, busy, loved. No people or characters.
@@ -118,7 +118,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### L4 · Kitchen counter close-up
 
-Used in scenes 3, 4, 7. Mr Kettle's stage and the Fruit Bowl. Attach L3 so it matches.
+Used in scenes 3, 7. Mr Kettle's stage and the Fruit Bowl. Attach L3 so it matches.
 
 ```
 Using the attached kitchen exactly, a close view along the warm wooden kitchen worktop. An empty round marigold mat sits centre frame like a tiny stage, lit by a golden sunbeam from the left. Behind it, cream tiles and hanging mugs fall softly out of focus. A teal mug with the hand-painted words MAMA FUEL stands to the left. Camera: counter height, 50mm lens, very shallow focus. Mood: a small theatre before the star walks on. No people or characters.
@@ -128,7 +128,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### L5 · Kitchen doorway
 
-Used in scenes 4, 9. Where Ada leans, Tobi runs past and Sofa Voice creeps in. Attach L3.
+Used in scenes 9. Where Ada leans, Tobi runs past and Sofa Voice creeps in. Attach L3.
 
 ```
 Using the attached kitchen exactly, the view from the kitchen counter towards the open doorway. The kitchen side is warm and golden, with the coral fridge on the right. Through the doorway is a dim blue-grey living room with a huge soft grey sofa sagging invitingly, cushions dented, blanket half on the floor. The line between gold light and grey light falls exactly at the door frame. Camera: medium wide, 35mm lens. Mood: cosy temptation. No people or characters.
@@ -148,10 +148,10 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### L7 · Form studio, split in two
 
-Used in scenes 5. Stop on the left, Do This on the right.
+Used in scenes 5. Stop on the left, Do This on the right. Attach L11 so the purple matches.
 
 ```
-An empty stylised studio split exactly down the middle by a clean vertical line. The left half is a dusty red room with dim, slightly crooked lighting and a scuffed floor. The right half is a bright teal and mint room with clean sunny light and a polished floor. Both halves have the same simple wooden counter at the back and the same round floor mat in the centre, seen from the same angle. Camera: straight on, eye level, 35mm lens, full floor visible. Mood: clear, graphic, easy to read at a glance. No people or characters.
+An empty stylised studio split exactly down the middle by a clean vertical line. The left half is a dusty red room with dim, slightly crooked lighting and a scuffed floor. The right half is the bright violet purple of the attached workout stage, with clean light and a polished floor. Both halves have the same simple wooden counter at the back and the same round floor mat in the centre, seen from the same angle. Camera: straight on, eye level, 35mm lens, full floor visible. Mood: clear, graphic, easy to read at a glance. No people or characters.
 
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
@@ -182,6 +182,16 @@ Used in scenes 9. The final dance. Attach L3 so people recognise the kitchen.
 
 ```
 The attached kitchen magically transformed into a concert stage, same layout and same camera. Cupboards glow from inside in coral, teal and marigold, saucepan lids hang above like stage lights, the terracotta floor has become a glowing chequered dance floor, steam rolls along the ground like stage smoke, and odd socks hang overhead like carnival bunting. The window shows a huge golden sunrise. A clear dance area fills the left two thirds; the right third stays calm and uncluttered. Camera: wide, slightly low, 24mm lens. Mood: pure joy. No people or characters.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+```
+
+### L11 · The purple workout stage
+
+Used in scenes 4, 5. Where the whole workout happens. Make this one early, straight after the kitchen.
+
+```
+An empty, stylised 3D workout stage in rich violet purple. A seamless purple backdrop curves smoothly into a purple floor, slightly lighter in the centre like a soft spotlight, deeper purple at the edges. One sturdy waist-high wooden counter block stands at the back left, safe to hold for balance. A small round teal pedestal with a marigold mat stands at the back right, well away from it, where a kettle belongs. Large clear floor in the middle for exercising. A few soft lilac bubbles float in the air. The top right corner is plain purple and completely empty. Camera: wide, eye level, straight on, 28mm lens, whole floor visible so feet can always be seen. Mood: energetic, clean, playful, nothing to distract from the exercise. No people or characters.
 
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
@@ -328,9 +338,9 @@ Setting: use the attached setting picture (The kitchen, main view) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 3D · Kettle Clock is ON
+### 3D · Purple steam: Kettle Clock is ON
 
-Characters: Mr Kettle. Attach: Start with L4 (Kitchen counter close-up), then C4
+Characters: Mr Kettle. Attach: Start with L4 (Kitchen counter close-up), then C4, L11
 
 ```
 Heroic close-up of Mr Kettle on his round marigold mat, chin up like a drill sergeant, sunbeam catching his silver side, a few bubbles rising in his teal belly window.
@@ -344,268 +354,304 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### 4A · Round 1: the first squat
 
-Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
+Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 
 ```
-Three-quarter full-body shot of Bisi standing tall on the kitchen floor, about to squat: feet hip-width, arms forward for balance, the counter within easy reach beside her. Both feet and knees are fully visible.
+Three-quarter full-body shot of Bisi standing tall in the centre of the purple stage, about to squat: feet hip-width, arms forward for balance, the wooden counter block within easy reach beside her. Both feet and knees are fully visible.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4B · Hi, I'm Bisi
 
-Characters: Bisi, Mr Kettle. Attach: Start with L3 (The kitchen, main view), then C1, C4
+Characters: Bisi, Mr Kettle. Attach: Start with L11 (The purple workout stage), then C1, C4
 
 ```
-Wide full-body front view of Bisi standing on the kitchen floor, feet hip-width, facing us, smiling. Mr Kettle watches from the back right of the counter. Lots of floor visible.
+Wide full-body front view of Bisi standing in the centre of the purple stage, feet hip-width, facing us, smiling. Mr Kettle watches from his round pedestal at the back right. Lots of floor visible.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4C · Cold tea, odd socks
 
-Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
+Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 
 ```
-Side-on full-body view of Bisi halfway down a squat with excellent form, talking to us over her shoulder. In front of her at the counter edge sits her teal MAMA FUEL mug with an ice-cold skin on the tea. Her striped and spotty socks are clearly visible.
+Side-on full-body view of Bisi halfway down a squat with excellent form, talking to us over her shoulder. Beside her on the wooden counter block sits her teal MAMA FUEL mug with an ice-cold skin on the tea. Her striped and spotty socks are clearly visible.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4D · The deal
 
-Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
+Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 
 ```
-Medium front shot of Bisi from the knees up, rising out of a squat towards camera with a mischievous look, sunrise behind her making a warm rim of light.
+Medium front shot of Bisi from the knees up, rising out of a squat towards camera with a mischievous look, a violet spotlight behind her making a bright rim of light.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4E · Tiptoes
 
-Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
+Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 
 ```
-Low three-quarter view from behind the counter side. Bisi holds the counter with both hands, rising on her tiptoes, heels high, body tall and straight. Her trainers and odd socks are large in the foreground.
+Low three-quarter view. Bisi holds the wooden counter block with both hands, rising on her tiptoes, heels high, body tall and straight. Her trainers and odd socks are large in the foreground.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4F · Spirit in Lagos
 
-Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
+Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 
 ```
 Medium shot of Bisi holding the counter, knees wobbling, eyes crossed. A small see-through golden spirit version of her, wearing sunglasses and pulling a tiny suitcase, floats up out of the top of her headwrap.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap droops to one side.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4G · Round 2: Tobi arrives
 
-Characters: Bisi, Tobi. Attach: Start with L3 (The kitchen, main view), then C1, C6
+Characters: Bisi, Tobi. Attach: Start with L11 (The purple workout stage), then C1, C6
 
 ```
-Wide full-body front view. Bisi is standing ready on the left. Tobi waddles into the space on the right, arms up, dinosaur tail swinging. Both have plenty of clear floor, far from the counter.
+Wide full-body front view. Bisi is standing ready on the left. Tobi waddles into the space on the right, arms up, dinosaur tail swinging. Both have plenty of open purple floor around them, well away from Mr Kettle.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4H · Small power station
 
-Characters: Bisi, Tobi. Attach: Start with L3 (The kitchen, main view), then C1, C6
+Characters: Bisi, Tobi. Attach: Start with L11 (The purple workout stage), then C1, C6
 
 ```
 Medium-wide shot at toddler height. Tobi bounces in a squat in the foreground with tiny cartoon sparks of energy around his dinosaur spikes. Bisi squats behind him, amused and slightly afraid of him.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4I · Ada is not impressed
 
-Characters: Bisi, Ada. Attach: Start with L5 (Kitchen doorway), then C1, C7
+Characters: Bisi, Ada. Attach: Start with L11 (The purple workout stage), then C1, C7
 
 ```
-Ada leans in the kitchen doorway in the foreground right, looking at her phone, one eyebrow raised. Behind her, softly out of focus, Bisi is squatting cheerfully in golden light.
+Ada leans on the wooden counter block in the foreground left, looking at her phone, one eyebrow raised. Behind her, softly out of focus, Bisi is squatting cheerfully under the violet spotlight.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand.
 
-Setting: use the attached setting picture (Kitchen doorway) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4J · Three shoes
 
-Characters: Bisi, Tobi. Attach: Start with L5 (Kitchen doorway), then C1, C6
+Characters: Bisi, Tobi. Attach: Start with L11 (The purple workout stage), then C1, C6
 
 ```
-Bisi squats in the kitchen facing us, perfectly calm, with the open doorway behind her. Tobi is running in from the left behind her, blurred with speed, waving one small school shoe high above his head like treasure.
+Bisi squats in the centre of the purple stage facing us, perfectly calm. Tobi is running in from the left behind her, blurred with speed, waving one small school shoe high above his head like treasure.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
-Setting: use the attached setting picture (Kitchen doorway) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4K · Family tiptoes
 
-Characters: Bisi, Tobi. Attach: Start with L3 (The kitchen, main view), then C1, C6
+Characters: Bisi, Tobi. Attach: Start with L11 (The purple workout stage), then C1, C6
 
 ```
 Side view of Bisi holding the counter on tiptoes, tall and strong. Beside her on open floor, Tobi is mid-jump with both feet off the ground, cheeks puffed with effort.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4L · Bubbling nicely
 
-Characters: Mr Kettle. Attach: Start with L4 (Kitchen counter close-up), then C4
+Characters: Mr Kettle. Attach: Start with L11 (The purple workout stage), then C4
 
 ```
-Close-up of Mr Kettle on his mat, belly window two thirds full of glowing bubbles, cheeks flushed, a thin curl of steam rising straight up.
+Close-up of Mr Kettle on his round pedestal against the purple backdrop, belly window two thirds full of glowing bubbles, cheeks flushed, a thin curl of steam rising straight up.
 
 Characters: Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
-Setting: use the attached setting picture (Kitchen counter close-up) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4M · Round 3: the sofa calls
 
-Characters: Bisi, Sofa Voice. Attach: Start with L5 (Kitchen doorway), then C1, C5
+Characters: Bisi, Sofa Voice. Attach: Start with L11 (The purple workout stage), then C1, C5
 
 ```
-Bisi squats in the golden kitchen in the foreground. Behind her, grey mist pours in from the dim living room through the doorway, and Sofa Voice floats out of it with arms stretched towards her.
+Bisi squats on the bright purple stage in the foreground. Behind her, grey mist rolls in from the dark edge of the stage, and Sofa Voice floats out of it with arms stretched towards her.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap sits half up, with a hopeful wobble. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
-Setting: use the attached setting picture (Kitchen doorway) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4N · Every tired parent has one
 
-Characters: Bisi, Sofa Voice. Attach: Start with L3 (The kitchen, main view), then C1, C5
+Characters: Bisi, Sofa Voice. Attach: Start with L11 (The purple workout stage), then C1, C5
 
 ```
 Medium shot of Bisi in a half squat with Sofa Voice sitting on top of her head like a huge heavy hat, squashing her headwrap flat. She looks at us from underneath with a completely straight face.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap has completely collapsed and flops over one eye. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4O · Yes, I am tired
 
-Characters: Bisi, Sofa Voice. Attach: Start with L3 (The kitchen, main view), then C1, C5
+Characters: Bisi, Sofa Voice. Attach: Start with L11 (The purple workout stage), then C1, C5
 
 ```
-Close-up of Bisi's face, honest and tender, eyes shining, a little out of breath. Sofa Voice hovers softly out of focus at her shoulder, listening. Warm light is beginning to return on one side of her face.
+Close-up of Bisi's face, honest and tender, eyes shining, a little out of breath. Sofa Voice hovers softly out of focus at her shoulder, listening. Bright violet and gold light is beginning to return on one side of her face.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap droops to one side. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4P · Not today, Sofa
 
-Characters: Bisi, Sofa Voice. Attach: Start with L3 (The kitchen, main view), then C1, C5
+Characters: Bisi, Sofa Voice. Attach: Start with L11 (The purple workout stage), then C1, C5
 
 ```
 Action shot. Bisi rises out of a squat, spinning a striped tea towel over her head like a champion. Sofa Voice is bending sideways in the wind it makes, eyes wide.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Sofa Voice, a small grey droopy cloud with half-shut sleepy eyes, a pouty mouth and wispy trailing arms, made of cushion stuffing and mist.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4Q · Everybody up
 
-Characters: Bisi, Tobi, Ada. Attach: Start with L3 (The kitchen, main view), then C1, C6, C7
+Characters: Bisi, Tobi, Ada. Attach: Start with L11 (The purple workout stage), then C1, C6, C7
 
 ```
-Wide full-body shot. Bisi holds the counter on her tiptoes in the centre. Tobi is on tiptoes on her right with clear floor around him, concentrating very hard. Ada leans by the doorway on the left, eyes on her phone, and her heels are secretly lifted too.
+Wide full-body shot. Bisi holds the counter on her tiptoes in the centre. Tobi is on tiptoes on her right with clear floor around him, concentrating very hard. Ada leans on the wooden counter block on the left, eyes on her phone, and her heels are secretly lifted too.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Tobi, a round-cheeked three-year-old British-Nigerian boy with short curly hair, in green dinosaur pyjamas with a hood of soft spikes and a stubby tail. Ada, a tall slim eleven-year-old British-Nigerian girl with long box braids, one raised eyebrow, an oversized lilac hoodie, school trousers and a phone in her hand.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 4R · The whistle
 
-Characters: Bisi, Mr Kettle. Attach: Start with L4 (Kitchen counter close-up), then C1, C4
+Characters: Bisi, Mr Kettle. Attach: Start with L11 (The purple workout stage), then C1, C4
 
 ```
-Mr Kettle close in the foreground, belly window completely full of glowing bubbles, straining with joy, steam starting to shoot straight up. Behind him, a safe distance back, Bisi is on her tiptoes counting down.
+Mr Kettle on his pedestal close in the foreground, purple backdrop behind him, belly window completely full of glowing bubbles, straining with joy, steam starting to shoot straight up. Behind him, a safe distance back, Bisi is on her tiptoes counting down.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall. Mr Kettle, a chubby polished-silver electric kettle with two kind eyes, heavy eyebrows, a grand curled dark moustache under his short spout, and a teal glass window in his belly that shows the water level.
 
-Setting: use the attached setting picture (Kitchen counter close-up) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Leave the top right corner of the picture plain and empty for a timer, and the top left corner plain for a rep counter. Keep faces, hands and feet out of both.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 5A · Quick check
 
-Characters: Bisi. Attach: Start with L3 (The kitchen, main view), then C1
+Characters: Bisi. Attach: Start with L11 (The purple workout stage), then C1
 
 ```
 Medium close-up of Bisi leaning towards the camera, one finger up, one eyebrow raised, catching her breath with a towel round her neck.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
 
-Setting: use the attached setting picture (The kitchen, main view) for the room, layout, colours and light.
+Setting: use the attached setting picture (The purple workout stage) for the room, layout, colours and light.
 
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
 ### 5B · STOP
@@ -613,7 +659,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L7 (Form studio, split in two), then C1
 
 ```
-Split-screen studio. On the red left half, Bisi squats badly: knees collapsing inwards towards each other, heels lifted, back rounded, arms flailing. The right teal half is empty. Full body and feet visible.
+Split-screen studio. On the red left half, Bisi squats badly: knees collapsing inwards towards each other, heels lifted, back rounded, arms flailing. The right purple half is empty. Full body and feet visible.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap droops to one side.
 
@@ -627,7 +673,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L7 (Form studio, split in two), then C1
 
 ```
-Split-screen studio. On the bright teal right half, Bisi holds a strong squat at a slight three-quarter angle: heels flat, hips back, knees in line with toes, chest lifted, arms forward. The red left half is empty and dim. Full body and feet visible.
+Split-screen studio. On the bright purple right half, Bisi holds a strong squat at a slight three-quarter angle: heels flat, hips back, knees in line with toes, chest lifted, arms forward. The red left half is empty and dim. Full body and feet visible.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
 
@@ -641,7 +687,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L7 (Form studio, split in two), then C1
 
 ```
-Bright teal studio, full frame. Side view of Bisi in a strong squat. A soft warm orange glow shines through her leggings along the thighs and hips like gentle lantern light, showing which muscles are working. Tasteful, clear and educational.
+Bright purple stage, full frame. Side view of Bisi in a strong squat. A soft warm orange glow shines through her leggings along the thighs and hips like gentle lantern light, showing which muscles are working. Tasteful, clear and educational.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
 
@@ -655,7 +701,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 Characters: Bisi. Attach: Start with L7 (Form studio, split in two), then C1
 
 ```
-Bright teal studio, full frame. Front three-quarter view of Bisi doing a small shallow squat with one hand resting on the wooden counter, relaxed and smiling kindly.
+Bright purple stage, full frame. Front three-quarter view of Bisi doing a small shallow squat with one hand resting on the wooden counter, relaxed and smiling kindly.
 
 Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with deep brown skin, round cheeks, big brown eyes and a soft, strong, curvy build, wearing a marigold T-shirt, teal leggings, one striped sock and one spotty sock pulled up so both show, and white trainers with coral laces; her coral headwrap stands nearly tall.
 
