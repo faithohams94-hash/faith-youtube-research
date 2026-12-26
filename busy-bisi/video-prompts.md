@@ -44,19 +44,19 @@ Keep: Bisi's face, headwrap, T-shirt and the bedroom stay exactly as in the refe
 
 Note: This is the trailer moment. Generate 5 seconds, make five or six takes, and cut to the best 2, starting just before the hand moves.
 
-## 2A · Out of bed: Oya, Mama, Move! (4s in the edit)
+## 2A · She turns to leave the bed: Oya, Mama, Move! (4s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Low angle beside the bed, 24mm, hanging almost still with her in mid-air, then one violent whip pan to the right.
-Scene: @Image1 is the first frame. She hangs in mid-air in extreme slow motion, duvet rippling behind her, foam puffs drifting past, her face completely serious. She growls her line like an order. On the word "Move" time snaps back to full speed, she drops towards her slippers, and the camera whips hard to the right, the whole room smearing into fast horizontal blur, and stops dead on the honey-oak wardrobe.
+Camera: Eye level beside the bed, 35mm, still for a beat, then one violent whip pan to the right.
+Scene: @Image1 is the first frame. She finishes the turn fast: duvet flying off, both feet landing in her slippers, hand pushing off the mattress. She looks hard to the right, completely serious, and growls her line like an order. The moment she starts to rise off the bed, the camera whips hard to the right ahead of her, the whole room smearing into fast horizontal blur, and stops dead on the honey-oak wardrobe.
 Dialogue: Bisi says: "Oya, Mama, Move!"
 Keep: Bisi's face, pyjamas, headwrap and socks and the bedroom stay exactly as in the reference images. Natural hands and feet. Her face stays serious. One continuous shot, no text, no extra characters.
 ```
 
-Note: The joke is how serious she is, so no smile. Cut to 2B in the middle of the blur and it will feel like one move. She lands in the slippers, which is why she is wearing them at the wardrobe.
+Note: The joke is how serious she is, so no smile. Cut to 2B in the middle of the blur and it will feel like one move. We never need to see her walk to the wardrobe.
 
 ## 2B · The wardrobe explodes (5s in the edit)
 
