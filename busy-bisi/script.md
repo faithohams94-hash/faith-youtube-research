@@ -28,13 +28,14 @@
 
 *We meet a tired mum. The world hands her an excuse, and she breaks it with her fist.*
 
-### 1A · One eye opens (0:00, 8s)
+### 1A · Ping ping! She wakes up (0:00, 8s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** Her eyelid flickers, then one eye opens and finds the camera. She sighs so deeply the pillow edge lifts. She murmurs her line, lips barely moving, and her eyes slide towards the bedroom door on the word "sofa".
+- **Action:** The alarm clock rattles and pings behind her. Her heavy eyelids flutter, shut again, then drag open one after the other. Her eyes are crossed and unfocused, then slowly drift apart and find the camera. She groans, and without looking slaps a hand backwards onto the clock, which stops. She sighs into the pillow and murmurs her line, barely moving her lips, eyes sliding towards the door on the word "sofa".
 - **Bisi:** "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
-- **Sound:** Bedroom hush, one bird, a far-off sleepy "Bisiii..."
+- **Sound:** Alarm: ping ping! ping ping! A groan, a hand slaps the clock, silence, one bird, a far-off sleepy "Bisiii..."
+- **Note:** The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her.
 
 ### 1B · The words land (0:08, 2s)
 

@@ -2,17 +2,19 @@
 
 Upload the start frame first so it becomes @Image1.
 
-## 1A · One eye opens (8s in the edit)
+## 1A · Ping ping! She wakes up (8s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Extreme close-up, 85mm, very slow push-in, tiny handheld breathing.
-Scene: @Image1 is the first frame. Her eyelid flickers, then one eye opens and finds the camera. She sighs so deeply the pillow edge lifts. She murmurs her line, lips barely moving, and her eyes slide towards the bedroom door on the word "sofa".
+Camera: Close-up at pillow height, 65mm, almost still, very slow push-in.
+Scene: @Image1 is the first frame. The alarm clock rattles and pings behind her. Her heavy eyelids flutter, shut again, then drag open one after the other. Her eyes are crossed and unfocused, then slowly drift apart and find the camera. She groans, and without looking slaps a hand backwards onto the clock, which stops. She sighs into the pillow and murmurs her line, barely moving her lips, eyes sliding towards the door on the word "sofa".
 Dialogue: Bisi says: "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
 Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
 ```
+
+Note: The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her.
 
 ## 1B · The words land (2s in the edit)
 
