@@ -1,12 +1,12 @@
 ## The short answer
 
-**Getting monetized with 8 videos is possible, but you need one or two hits, not eight good videos.** I checked six small channels from your list. For five of them, the views on their first 8 videos would be enough to qualify. But I also found new channels that got a hit and still have about 200 subscribers.
+**Monetizing with 8 videos is possible, but rare.** I checked 647 channels in this niche. Of 118 new channels whose first 8 long videos I could see, about 9 (8%) probably got enough views for 4,000 hours and now have 1,000 subscribers. Most of them needed more than 8 videos to get there.
 
-- **Subscribers are your real wall, not watch hours.** One 15-minute video with about 46,000 views gives you 4,000 hours. Getting 1,000 subscribers took your competitors between 91,000 and 255,000 views.
-- **The rule changes on February 1, 2027.** New channels will need 8,000 watch hours instead of 4,000. You still need 1,000 subscribers.
-- **Do not rush bad videos to beat that date.** By the time you have 1,000 subscribers, you will probably have around 8,000 hours or more anyway.
-- **Copying a viral title does not work by itself.** Many small channels copied "Which Rich Country Goes Bankrupt First?" and most of the copies I found have under 1,000 views.
-- **What works for small channels:** one powerful person or one country in trouble, a story people are talking about this week, and a money question nobody has answered.
+- **You need one or two hits.** The middle new channel got only about 1,250 views in total from its first 8 videos.
+- **Subscribers are the wall.** New channels that reached 1,000 subscribers typically needed about 119,000 to 327,000 views for them.
+- **Focus helps.** New channels that kept returning to one subject passed 1,000 subscribers 23% of the time. Scattered channels did it 6% of the time.
+- **Do not plan 8 fixed videos.** Test three different topics, then make the next five about the one that wins.
+- **The rule changes on February 1, 2027.** New channels will need 8,000 watch hours instead of 4,000. Do not rush bad videos to beat that date.
 
 ## The rules you must pass
 
@@ -121,7 +121,7 @@ I collected 1,700 videos from your 14 channels. For this table I left out the th
 
 | Title type | Videos | How many doubled |
 |---|---|---|
-| "If every country... who...?" | 5 | 100% (tiny sample) |
+| "If every country... who...?" | 5 | 100% (tiny sample, and it did not hold for small channels, see below) |
 | "Who..." | 7 | 43% (tiny sample) |
 | Rich, poor, wealth or money in the title | 66 | 36% |
 | "Why..." | 317 | 28% |
@@ -147,10 +147,85 @@ I collected 1,700 videos from your 14 channels. For this table I left out the th
 
 **This is the most important table for you.** A brand new channel can get 60K to 85K views in your niche right now. But Strata and Priced In Power cover too many unrelated topics, so there is little reason to subscribe. Catallax, which has a clear personality, got four times more subscribers from a similar hit.
 
+## What works across the whole niche
+
+I searched 77 economics topics and checked 1,914 channels. 647 were really in this niche, in English, with videos of normal length. I compared 11,534 of their videos. **298 of the channels were created in the last six months.** This sample includes the failures.
+
+### The honest starting point
+
+| New channels | Result |
+|---|---|
+| Middle channel | 12 subscribers after 24 videos |
+| Reached 1,000 subscribers | 32 of 298 (11%) |
+| Reached 1,000 with 8 videos or fewer | **0 of 47** |
+| Reached 1,000 with 9 to 15 videos | 2 of 55 |
+| Had a video with 100,000 views | 21 of 298 |
+
+The closest example to your goal is The Finance Note: 1,920 subscribers from 10 videos. One video, "How Private Equity Actually Makes Money", brought 226K of its 230K views.
+
+### Topics that beat a small channel's normal views
+
+A "hit" here means at least five times the channel's own normal views, and at least 3,000 views. 1.0 is average. These are channels under 50,000 subscribers.
+
+| Topic or title | Hit rate against average | How sure |
+|---|---|---|
+| "Which country... first?" | 1.9 | Fairly sure, only 36 videos |
+| Indonesia | 1.9 | Sure |
+| Collapse, crash, crisis, bankrupt | 1.6 | Sure |
+| India | 1.5 | Sure |
+| Gold and silver | 1.3 | Sure |
+| China | 1.3 | Sure |
+| "Just" or "now" (something happened) | 1.2 | Sure |
+| Poland, Germany | 1.7 to 1.8 | Promising, not certain |
+| UK, France | 1.4 to 1.5 | Promising, not certain |
+| AI bubble and Nvidia | 0.8 | Crowded. Average at best |
+| Housing, taxing the rich | 0.7 | Probably weak |
+| Population and pensions | 0.4 | **Weak** |
+
+**Indonesia is the standout.** 43 small channels tried it and 9 of them got a video over 50,000 views. For Cuba it was 1 of 20. For taxing the rich and for Hormuz it was zero.
+
+### Titles
+
+- **Name what happened and to whom.** "Germany Bet Everything on Three Things. All Three Blew Up." got 189K for a channel with 1,220 subscribers.
+- **Compare two neighbours.** "Why Did Malaysia Get Rich But the Philippines Didn't?" got 234K for a channel with 711 subscribers. But many copies fail, so choose a pair people argue about.
+- **Promise understanding.** "Once You Understand Economics, You Can't Be Fooled Again" got 916K. A similar title got 273K for PENNY.
+- **Do not copy "If every country... who?"** It worked for big channels. 16 small channels tried it and the best got 8,300 views. My first report was too positive about it.
+- **"Why", "How" and "Who" alone do not help.** All three are slightly below average. The story matters more than the first word.
+
+### Length
+
+- Videos of 4 to 8 minutes do worst, with a hit rate of 0.6.
+- 12 to 16 minutes does best for small channels, at 1.15. From 16 to 30 minutes is also fine.
+- **Your target is 13 to 17 minutes.**
+
+### Thumbnails
+
+I put the best thumbnails of 20 new successful channels beside 20 that got under 200 views.
+
+- **The winners** usually have one face or one map, and two to four words with a question or tension: WHO DID IT?, HE QUIT., THE DAY AFTER?, IT'S STARTING.
+- **The losers** more often look like posters: icons, lists, small text, or a lesson such as "Every Term Explained".
+- **But many losers look just as professional.** A good thumbnail cannot save a topic nobody is looking for.
+
+### What successful new channels do differently
+
+| | Over 1,000 subscribers | Under 100 subscribers |
+|---|---|---|
+| Videos on their main subject | 38% | 27% |
+| Middle video length | 13 minutes | 11 minutes |
+| Videos per week | 7 | 4.6 |
+
+More videos means more chances. Channels posting five or more a week succeeded 21% of the time. Those posting about two a week succeeded 1 time in 43. With only 8 videos you give up that advantage, so your topic choice, research and thumbnails must be much better than theirs.
+
+### What YouTube itself says
+
+YouTube's Help pages say its system looks at three things: do people choose the video, do they keep watching, and did they enjoy it (likes and surveys). It favours no format or length. It also names three things outside your control: interest in the topic, competition and season.
+
+**So the order is: topic first, then title and thumbnail, then script.**
+
 ## How to turn views into subscribers
 
 1. **Make one promise.** For example: "Every country has a bill. We find out who pays it." All 8 videos must fit it.
-2. **Ask at the right moment.** Not at the start. Ask once, right after your biggest reveal, and give a reason: "Next I am doing the same for Argentina. Subscribe so you see who pays there."
+2. **Ask at the right moment.** Not at the start. Ask once, right after your biggest reveal, and give a reason: "Next I am doing the same for Britain. Subscribe so you see who pays there."
 3. **Link every video to the next one.** End with a new question that another video of yours answers, and put it on the end screen.
 4. **Pin a real question.** The Money Timeline does this on its hits: "Should Nvidia swallow its pride and bring Jensen Huang back?"
 5. **Reply to comments for the first 24 hours,** and use the best objection as your next idea.
@@ -158,66 +233,49 @@ I collected 1,700 videos from your 14 channels. For this table I left out the th
 
 ## Your 8-video plan
 
+**I changed this plan after the bigger study.** I removed pensions, taxing the rich and Hormuz, because small channels almost never win with them. Cuba is now only for breaking news, and Argentina is a backup.
+
 Channel promise: **"Who really pays?"** Every video follows the money in one country or crisis until we find who wins and who gets the bill.
 
-The dates assume you start now. Slip a date before you publish a weak video. The titles are my ideas from the evidence, not guaranteed hits. News changes quickly, so check every fact again on the day you record.
+### Step 1: three tests
 
-### Video 1: Who Gets Rich If Cuba Falls? (Jan 2)
-
-- **Thumbnail:** map of Cuba in red with one hand-drawn arrow from Florida. Text: **WHO WINS?**
-- **Why:** it is the hottest story now. Sometimes Unpopular got 215K, The Marrow 91K, and The Float, with 2.5K subscribers, got 323K in 2 days. They mostly cover the military side. The money side is open.
-- **Chapters:** the country that is running out of power; what Cuba still owns; the old American property claims; who is already waiting; what ordinary Cubans get; the verdict.
-- **Check:** GDP fall of about 12%, new US sanctions of Dec 18, and whether military action has started. If it has, change the opening.
-
-### Video 2: Who Broke Indonesia's Economy? (Jan 6)
+**Video 1: Who Broke Indonesia's Economy? (about Jan 2)**
 
 - **Thumbnail:** President Prabowo, one large real photo, falling red line. Text: **2 YEARS.**
-- **Why:** The Invisible Hand got 2.5M, and tiny channels got 77K and 24K. This is the most open topic I found.
+- **Why:** 9 of 43 small channels passed 50K with this topic. TSCS got 1.4M.
+- **Warning:** TSCS already uses "WHO DID THIS?" on its thumbnail, so do not use those words. Your new angle is the ordinary family that pays.
 - **Chapters:** the miracle; suspect 1, the spending; suspect 2, the central bank; suspect 3, foreign investors; the verdict; who pays.
-- **Check:** the rupiah record low, how far the stock market fell, and the credit outlook. Present it as evidence, not as an accusation of a crime.
+- **Check:** the rupiah low, the stock market fall and the credit outlook.
 
-### Video 3: Which Poor Country Goes Bankrupt First? (Jan 10)
+**Video 2: Britain Got Poorer. Who Got Rich? (about Jan 7)**
+
+- **Thumbnail:** red map of Britain with one arrow leaving it. Text: **WHERE DID IT GO?**
+- **Why:** 7 of 100 small channels passed 50K with UK videos. "Why Britain's Decline Is Making Ireland Rich" got 259K.
+- **Chapters:** the pay slip that stopped growing; what Britain sold; who bought it; where the money went; the best argument against you; who pays.
+- **Check:** real wages from the ONS, and who owns the water, energy and rail companies.
+
+**Video 3: Which Poor Country Goes Bankrupt First? (about Jan 12)**
 
 - **Thumbnail:** dark world map, five countries in red, one circled. Text: **ONE IS CLOSE.**
-- **Why:** it joins a 9.9M idea (OBF) and a 974K idea (Versed, "Which Poor Country Gets Rich First?"). My searches found no strong video with this exact question.
-- **Chapters:** three rules for going broke; test five countries; remove them one by one; the answer at about 75%; what happens to the people; who lends next.
-- **Check:** the IMF and World Bank debt distress list. In September 2026 it had 10 countries in distress and 22 at high risk.
+- **Why:** "Which... first?" is one of the two best patterns in the study. Finance Stack got 434K with the European version. I found no strong video on poor countries.
+- **Chapters:** three tests of your own; five countries; remove them one by one; the answer at about 75%; what happens to the people.
+- **Check:** the IMF and World Bank debt distress list.
 
-### Video 4: Milei Beat Inflation. So Why Is Argentina Shrinking? (Jan 14)
+### Step 2: follow the winner with videos 4 to 8
 
-- **Thumbnail:** Milei in black and white. Text: **IT WORKED?**
-- **Why:** TLDR got 1.7M and 1.1M, The Marrow 73K, and Catallax, a new channel, got 85K by adding the missing half of the story.
-- **Chapters:** the victory; the price of the victory; who gained; who lost a job; the best argument for Milei; the best argument against; what decides the 2027 election.
-- **Check:** monthly inflation, unemployment and GDP from INDEC. The sources I found disagree on the growth forecast.
+Wait about 5 to 7 days after video 3. Compare the three on views, how long people stayed, and **subscribers gained**. Then stay with the winner.
 
-### Video 5: If Every Country Is Getting Old... Who Pays the Pensions? (Jan 18)
+| If this wins | Make these next |
+|---|---|
+| Indonesia | Philippines crisis; why Malaysia got richer than its neighbours; what Singapore gains; Vietnam's bill; an Indonesia update |
+| Britain | France's debt bill; how Germany's bets failed; why Poland is catching up; why Norway saved and Britain spent; a Britain follow-up |
+| Bankrupt countries | Which European country is first; who lends to broke countries; the country that went bankrupt most often; who gets paid first; an update |
 
-- **Thumbnail:** one young worker carrying a crowd of older people. Text: **YOU DO.**
-- **Why:** this title style doubled every time in my sample. The FT got 422K on pensions in 10 days, and Fraser got 213K on population collapse. No big channel has used this exact question.
-- **Chapters:** the promise; how pensions really work; the country that breaks first; the country that fixed it; the three choices left; what it means at your age.
-- **Check:** use OECD and UN population numbers. Explain only. Give no retirement advice.
+**Video 8** always answers the best comment on your biggest video.
 
-### Video 6: Who Got Rich When Hormuz Closed? (Jan 22)
+**If all three fail,** with under 5,000 views each, change the topics and thumbnails before you make video 4. Do not continue the same way.
 
-- **Thumbnail:** oil tanker in a narrow red strait. Text: **SOMEONE WON.**
-- **Why:** Rise Of Nations got 128K with almost this title two months ago, so demand is real. Change the angle: follow one barrel of oil and show who takes money at each step.
-- **Chapters:** one barrel before the crisis; the same barrel after; the sellers; the shippers; the countries that lost; your fuel price.
-- **Check:** whether the strait is open now, US gas export revenue, and Suez Canal income. My sources conflict here.
-
-### Video 7: If Everyone Taxes the Rich... Where Do They Go? (Jan 26)
-
-- **Thumbnail:** private jet leaving a map, dotted lines to three countries. Text: **THEY LEFT.** Use a question mark if your evidence does not prove it.
-- **Why:** The Invisible Hand got 417K, and Ben got 212K on China's rich.
-- **Chapters:** the promise; what happened in three countries; where the money moved; who actually left; what worked; the verdict.
-- **Check:** migration figures for millionaires are often sold by companies with an interest. Say so in the video.
-
-### Video 8: your winner's sequel (Jan 30)
-
-- Look at your first 7 videos. Take the one with the most views and answer its best comment.
-- OBF did this and got 1.1M. Make it a new story, not a copy.
-- If a huge economic story breaks this week, cover that instead.
-
-**Backup idea:** Saudi Arabia. It gave The Money Timeline 899K, but many channels are copying it now. Use it only with a new angle, such as who holds the debt.
+**Breaking news exception:** if military action in Cuba really starts, "Who Gets Rich If Cuba Falls?" becomes strong for a few days. The Float got 331K on Cuba with 2,540 subscribers.
 
 ## How the winning scripts are written
 
@@ -288,15 +346,12 @@ Aim for 2,300 to 2,600 words, which is about 15 minutes.
 
 | Video | Structure |
 |---|---|
-| 1. Cuba | Investigation: who is waiting to own it |
-| 2. Indonesia | Investigation with three suspects |
-| 3. Poor country | Elimination, with your own three rules |
-| 4. Argentina | Trap: every fix for one problem worsens another |
-| 5. Pensions | Trap: only three choices, and each one hurts |
-| 6. Hormuz | Follow one barrel of oil |
-| 7. Taxing the rich | Elimination: test three countries |
+| 1. Indonesia | Investigation with three suspects |
+| 2. Britain | Investigation: follow what was sold |
+| 3. Poor country | Elimination, with your own three tests |
+| 4 to 8 | Change the structure each time, and use Trap at least once |
 
-**Example opening for Video 2**
+**Example opening for Video 1**
 
 > A father promises his children a free lunch. Every child, every day. It is a kind promise. Then someone asks to see the family bank account. Indonesia made that promise to millions of children. Now its currency has hit a record low, and investors are running. The easy answer is that the lunch was too expensive. That is partly true. But lunch alone does not break an economy. There are three suspects, and the one everybody blames may not be the one who did the most damage.
 
@@ -323,11 +378,16 @@ Check the free meals numbers and every other fact before you record. A copy-and-
 | People stay, but few impressions | The topic has low demand | Choose a hotter topic |
 | Many views, few subscribers | The channel promise is not clear | Improve your subscribe line and end screen |
 
-**Checkpoint after video 4.** If nothing has passed 5,000 views, stop and change the topics and thumbnails before you make video 5. Do not simply finish the plan.
+**Checkpoint after video 3.** If nothing has passed 5,000 views, stop and change the topics and thumbnails before you make video 4. Do not simply finish the plan.
 
 ## Limits of this research
 
-- I chose from channels that already succeeded. Most new channels do not. In a search of recent videos on these topics, 223 of 342 had under 1,000 views.
+- The 8 channels were chosen from channels that already succeeded. The wider study includes failures, but only channels that YouTube search showed me, so completely invisible channels are missing.
+- For the wider study I read each channel's 30 newest videos. Subscriber counts are today's, not the count on the day of video 8. The 4,000-hour estimate assumes people watch 35%.
+- "Created" is the date the channel was opened. Some may have been renamed or bought, so success rates for truly new channels could be lower.
+- I tested about 50 patterns at once, so one or two may look strong by luck. Trust the ones marked "Sure" most.
+- Focus and posting often go together with success. That does not prove they cause it.
+- I judged the thumbnails by eye, from 40 examples.
 - I cannot see private numbers such as watch time, clicks or income. My hours assume people watch 35% of a video. If yours is 25%, you need about 64,000 views for 4,000 hours.
 - Subscribers per view uses each channel's total views, including Shorts.
 - Views are as of December 27, 2026 and keep growing, so I cannot say the exact day a channel qualified.
@@ -337,6 +397,7 @@ Check the free meals numbers and every other fact before you record. A copy-and-
 ## Sources
 
 - YouTube Help: [2027 changes](https://support.google.com/youtube/answer/12843009), [requirements](https://support.google.com/youtube/answer/72851), [early access level](https://support.google.com/youtube/answer/13429240), [monetization policies](https://support.google.com/youtube/answer/1311392), [AI disclosure](https://support.google.com/youtube/answer/14328491), [advertiser guidelines](https://support.google.com/youtube/answer/6162278)
+- How YouTube recommends: [recommendation system](https://support.google.com/youtube/answer/16089387), [discovery tips](https://support.google.com/youtube/answer/11914225)
 - Cuba: [Al Jazeera](https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know). Indonesia: [CFR](https://www.cfr.org/articles/prabowo-tightens-his-grip-as-indonesias-economy-collapses). Argentina: [France 24](https://www.france24.com/en/live-news/20261216-as-milei-eyes-2027-elections-argentina-s-economy-sputters)
-- Debt risk (background only, take the country list from the IMF and World Bank directly): [Clash Report](https://clashreport.com/world/articles/hidden-casualties-of-hormuz-developing-economies-and-the-2027-debt-shock-20rgl6qf5fj). Hormuz: [Geopolitical Monitor](https://www.geopoliticalmonitor.com/some-win-some-lose-all-sing-the-blues-global-impacts-of-hormuz-closure/)
+- Debt risk (background only, take the country list from the IMF and World Bank directly): [Clash Report](https://clashreport.com/world/articles/hidden-casualties-of-hormuz-developing-economies-and-the-2027-debt-shock-20rgl6qf5fj).
 - Channel and video numbers: public YouTube pages, collected December 27, 2026
