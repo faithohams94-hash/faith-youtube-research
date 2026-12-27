@@ -219,32 +219,90 @@ The dates assume you start now. Slip a date before you publish a weak video. The
 
 **Backup idea:** Saudi Arabia. It gave The Money Timeline 899K, but many channels are copying it now. Use it only with a new angle, such as who holds the debt.
 
-## The script plan
+## How the winning scripts are written
 
-Aim for about 2,300 words, which is around 15 minutes. YouTube blocked me from reading full transcripts, so this comes from chapters, descriptions, replay graphs and comments.
+This part uses the three full transcripts you sent: The Money Timeline on MBS (899K views), The Marrow on Putin (424K) and OBF on bankrupt countries (9.9M).
+
+| | Money Timeline, MBS | The Marrow, Putin | OBF, bankruptcy |
+|---|---|---|---|
+| Structure | Investigation | Trap | Elimination |
+| Words | About 2,260 | About 3,170 | About 3,020 |
+| Words per minute | 144, with news clips | 173 | 172 |
+| Middle sentence length | 9 words | 14 words | 10 words |
+| Numbers per minute | 5.9 | 2.2 | 6.7 |
+| When you get the answer | 86% | At 1:25 | 76% |
+
+### Three structures you can use
+
+- **Investigation (MBS).** The country becomes a petrol station and the prince is the owner's son. This picture carries the whole script: the till, the paycheck, the two roads, the locked doors. It ends with a list of who got paid.
+- **Trap (Putin).** It tells you the answer almost immediately: there is no safe way for him to leave. You stay to see the proof. It tests four ways out and closes each one.
+- **Elimination (OBF).** Three rules: who do you owe, which currency, and how fast can you change? The obvious suspect, Japan, is cleared first. Italy and France are left for the final.
+
+**Use a different structure from video to video.** It keeps viewers interested, and it protects you from the "template" rule.
+
+### Seven things all three do
+
+1. **They start inside something.** A petrol station, a TV interview, a list of suspects. None of them says hello first.
+2. **They respect the obvious answer, then beat it.** The Marrow says the usual reasons are not wrong, "but it isn't what he was describing that day."
+3. **They promise something strange and pay it later.** At 1:25 the MBS script mentions $16 billion "for building nothing" and explains it at 6:36. OBF hides which country Japan is selling, then reveals it is France more than seven minutes later.
+4. **They explain hard words immediately.** "A bond is basically an IOU." Then they move on.
+5. **They make numbers human.** Debt of 1.6% of the economy becomes owing $1,600 on a $100,000 salary.
+6. **They argue against themselves.** MBS has "two fair objections". OBF ends by saying how he could be wrong. The Marrow calls its forecast "a prediction, not a certainty".
+7. **The ending changes the beginning.** "The petrol station was never the problem. The owner being embarrassed by it was."
+
+### What people replay most
+
+I matched the replay graph with the words at that moment:
+
+- **OBF, around 11:15:** Italy against France on the third rule. People replay the final contest.
+- **Putin, 7:53:** 28 rulers since 1613, 23 died in office or were killed, and only 5 got out alive.
+- **MBS, 8:54:** the till is already empty, and then the roads close. Two problems meet.
+
+**Lesson:** build one contest, one shocking count and one moment where two problems crash together.
+
+### Where you can beat them
+
+- **Ask for the subscriber.** The MBS and OBF scripts never ask. The Marrow asks once, at the very end, when many people have left. My advice is to ask earlier, after your biggest reveal.
+- **Use fewer names.** The Putin script introduces many Russian names between 2:24 and 5:59. Keep it to two new names in each chapter.
+- **Link to a related video.** The Marrow jumps from Putin to Jensen Huang at the end. Your next video should continue the same question.
+- **Show ordinary people.** All three stay mostly with leaders and governments. "Who really pays?" gives you a human story that they mostly leave out.
+
+## Your script plan
+
+Aim for 2,300 to 2,600 words, which is about 15 minutes.
 
 | Time | What to do |
 |---|---|
-| 0:00 to 0:15 | One surprising fact that proves the title. No greeting, no channel name |
-| 0:15 to 0:40 | The contradiction. Why the obvious answer is wrong |
-| 0:40 to 1:10 | The promise: "Three suspects. One verdict." Then start |
-| 1:10 to 3:00 | The minimum background, told through one object or person |
-| 3:00 to 11:00 | Four to six chapters. Each ends with a new question |
-| About 8:00 | Your biggest reveal so far, then your one subscribe line |
-| 11:00 to 13:00 | The verdict, then the best argument against you |
-| 13:00 to 14:30 | Who pays, and what it means for a normal person |
-| Last 20 seconds | A new question that leads to your next video |
+| 0:00 to 0:30 | Start inside a picture, a quote or a strange fact |
+| 0:30 to 1:00 | The obvious answer, and what it misses |
+| 1:00 to 1:20 | The main question, what is coming, and one strange detail |
+| 1:20 to 3:00 | Only the background people need |
+| 3:00 to 11:00 | Five to seven chapters. The last line of each opens the next |
+| Around 9:00 to 11:00 | Your biggest reveal, then your one subscribe line |
+| 11:00 to 12:30 | The verdict |
+| 12:30 to 13:30 | The best argument against you, and your answer |
+| 13:30 to 14:40 | Who pays, and what it means for a normal person |
+| Last 20 seconds | Return to the opening picture, ask one question, lead to the next video |
+
+### Which structure for which video
+
+| Video | Structure |
+|---|---|
+| 1. Cuba | Investigation: who is waiting to own it |
+| 2. Indonesia | Investigation with three suspects |
+| 3. Poor country | Elimination, with your own three rules |
+| 4. Argentina | Trap: every fix for one problem worsens another |
+| 5. Pensions | Trap: only three choices, and each one hurts |
+| 6. Hormuz | Follow one barrel of oil |
+| 7. Taxing the rich | Elimination: test three countries |
 
 **Example opening for Video 2**
 
-> In two years, one of Asia's success stories became one of its biggest worries. The money is leaving. The currency hit a record low. And the president blames people who are praying for it to collapse. There are three suspects. One made the promise. One was supposed to stop it. And one ran first. By the end, you will know which one broke Indonesia, and who is going to pay for it.
+> A father promises his children a free lunch. Every child, every day. It is a kind promise. Then someone asks to see the family bank account. Indonesia made that promise to millions of children. Now its currency has hit a record low, and investors are running. The easy answer is that the lunch was too expensive. That is partly true. But lunch alone does not break an economy. There are three suspects, and the one everybody blames may not be the one who did the most damage.
 
-**Rules for every script**
+Check the free meals numbers and every other fact before you record. A copy-and-paste prompt for writing full scripts in this style is saved in your project as `global-economics/SCRIPT-PROMPT.md`.
 
-- One idea in each sentence.
-- Turn every big number into something human: per person, per day, or compared with something known.
-- Say "our view" before opinions, and "we do not know" when you do not know.
-- Put every source in the description.
+**Learn the method, but never copy their lines.** Do not reuse the petrol station or the "three rules" wording. Copying makes you look like a clone, and it is a risk when YouTube reviews your channel.
 
 ## Thumbnail and title checklist
 
@@ -274,6 +332,7 @@ Aim for about 2,300 words, which is around 15 minutes. YouTube blocked me from r
 - Subscribers per view uses each channel's total views, including Shorts.
 - Views are as of December 27, 2026 and keep growing, so I cannot say the exact day a channel qualified.
 - The title results show a pattern, not proof of cause.
+- The script study uses only three transcripts, and all three are hits. I did not compare them with scripts that failed.
 
 ## Sources
 
