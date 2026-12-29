@@ -77,11 +77,11 @@
 - **Sound:** Song drops to just the drum, brass knob click, long old wooden creak, soft flump of fabric
 - **Note:** Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes.
 
-### 2C · At the wardrobe: the yellow shirt flies (0:19, 4s)
+### 2C · Behind the door: the yellow shirt flies (0:19, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** Bisi bobs her head to the beat, beaded locs swinging. She dips her left arm for a small wind-up, then tosses the yellow T-shirt back over her shoulder without looking, her shoulders and hips turning naturally with the throw. The shirt opens out, turns once in the gold light and flops towards the camera until it covers the whole lens in yellow. Her right hand stays on the brass knob.
+- **Action:** Bisi's shoulders bounce to the beat behind the door. Her raised arm dips for a small wind-up, the elbow bending softly, then swings up and tosses the yellow T-shirt in one smooth movement, her body rocking back with the throw. The shirt opens out, turns once in the gold light and flops towards the camera until it covers the whole lens in yellow. Her other hand stays on the brass knob.
 - **Sound:** Song kicks back in, one big fabric whoosh, a sparkle as the shirt spins
 - **Note:** Cut to 2D while the yellow shirt covers the lens. In the next shot she is already wearing it with her leggings.
 
