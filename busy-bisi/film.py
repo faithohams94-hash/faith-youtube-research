@@ -444,6 +444,7 @@ TOTAL = _t
 PURPLE = "Rich violet purple background, with coral, teal and marigold only on the characters and props so they pop."
 
 def img_prompt(h):
+    if h["img"].startswith("STRICT EDIT"): return h["img"] + "\n\n16:9 landscape."
     p = [h["img"]]
     who = []
     for c in h["cast"]:

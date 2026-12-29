@@ -290,11 +290,7 @@ CHANGE ONLY THESE THREE THINGS:
 
 FINAL CHECK: exactly two arms and two hands, no extra fingers, no face, no other clothes in the air, no text. Everything else matches Picture 1.
 
-Characters: Bisi, with the same body, skin colour, teal sleep T-shirt, starry marigold pyjama bottoms, odd socks and fluffy pink slippers as in Picture 1. Her head stays hidden behind the door.
-
-Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
-
-Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+16:9 landscape.
 ```
 
 ### 2D · The spin change
