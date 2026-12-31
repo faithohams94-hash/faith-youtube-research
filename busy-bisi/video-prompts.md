@@ -71,18 +71,18 @@ Keep: Only one hand and forearm are ever visible, with five natural fingers. Her
 
 Note: Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes.
 
-## 2C · Behind the door: the yellow shirt flies (4s in the edit)
+## 2C · Behind the door: shirt, then trousers (4s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
 Camera: Locked medium-wide view, 35mm, very slight push-in.
-Scene: @Image1 is the first frame. Bisi's shoulders bounce to the beat behind the door. Her raised arm dips for a small wind-up, the elbow bending softly, then swings up and tosses the yellow T-shirt in one smooth movement, her body rocking back with the throw. The shirt opens out, turns once in the gold light and flops towards the camera until it covers the whole lens in yellow. Her other hand stays on the brass knob.
-Keep: Her body stays behind the door in the same position, and the door stays still and always hides her head. The hand on the brass knob never lets go. Only the raised arm throws, and only the yellow T-shirt. Exactly two arms, both the same length and thickness, with smooth natural hands that never change shape. The wardrobe, pyjamas and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.
+Scene: @Image1 is the first frame. On the first beat, Bisi's right hand flicks the yellow T-shirt swiftly back over her right shoulder, wrist snapping back, and it flies away to the left and drops onto the bed. Her right arm comes down and reaches into the wardrobe behind the door. On the second beat, her left arm lifts, the elbow folds, the wrist bends back, and she flicks the blue-green leggings over her left shoulder in the same way. The leggings twirl through the gold light towards the camera until they cover the whole lens. Her body rocks naturally from side to side with each throw.
+Keep: The door stays still and always hides her face. She throws one piece at a time: right hand first with the yellow T-shirt, then left hand with the blue-green leggings. Each throw goes backwards over her shoulder, elbow folded, wrist bent back. Exactly two arms, the same length and thickness, with natural hands that never change shape. She stays in her pyjamas. The wardrobe and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.
 ```
 
-Note: Cut to 2D while the yellow shirt covers the lens. In the next shot she is already wearing it with her leggings.
+Note: If the video tool throws both at once, make two short clips. For the second picture, edit the finished first one: Bisi has already thrown the yellow T-shirt and it lies on the bed. Her right arm is lowered and reaches behind the door. Her left arm is now raised and folded, wrist bent back over her left shoulder, holding the blue-green leggings, about to throw them. Keep everything else the same. Cut to 2D while the leggings cover the lens, where she is wearing both.
 
 ## 2D · The spin change (4s in the edit)
 

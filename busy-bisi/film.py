@@ -142,29 +142,30 @@ SCENES = [
    cam="Extreme close shot at knob height, 60mm, still at first, then a slow push past the hand towards the clothes",
    act="The hand grips the brass knob, tightens, and pulls the door wide open with one strong tug. The spotty sock swings. Golden light spills out across the fingers and dust floats up. The packed old clothes bulge forward, a sleeve flops out, and one old T-shirt slides off the shelf and falls. The hand lets go of the knob and plunges in among the clothes.",
    note="Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes."),
-  dict(d=4, t="Behind the door: the yellow shirt flies", cast="B", fit="pjslip", wrap=3, loc="L1", attach="1. The picture of Bisi behind the open door, stepping back on the rug. 2. The picture of Bisi from behind, for her arms and hands only",
-   who="Bisi, with the same body, skin colour, teal sleep T-shirt, starry marigold pyjama bottoms, odd socks and fluffy pink slippers as in Picture 1. Her head stays hidden behind the door.",
-   keep="Her body stays behind the door in the same position, and the door stays still and always hides her head. The hand on the brass knob never lets go. Only the raised arm throws, and only the yellow T-shirt. Exactly two arms, both the same length and thickness, with smooth natural hands that never change shape. The wardrobe, pyjamas and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.",
-   voice=[], screen="", sound="Song kicks back in, one big fabric whoosh, a sparkle as the shirt spins",
-   img="""STRICT EDIT. Follow only these instructions. Do not add, remove, move, restyle or improve anything that is not listed here.
+  dict(d=4, t="Behind the door: shirt, then trousers", cast="B", fit="pjslip", wrap=3, loc="L1", attach="1. The picture of Bisi behind the open door, stepping back on the rug. 2. The picture of Bisi from behind, for her natural arms, back and headwrap",
+   who="Bisi, as in Picture 1.",
+   keep="The door stays still and always hides her face. She throws one piece at a time: right hand first with the yellow T-shirt, then left hand with the blue-green leggings. Each throw goes backwards over her shoulder, elbow folded, wrist bent back. Exactly two arms, the same length and thickness, with natural hands that never change shape. She stays in her pyjamas. The wardrobe and room stay exactly as in the reference image. One continuous shot, no text, no extra characters.",
+   voice=[], screen="", sound="Song kicks back in, a fabric whoosh on each throw, one on each beat",
+   img="""STRICT EDIT of Picture 1. Family-friendly 3D animated film. Change only Bisi's pose and the clothes in her hands. Keep everything else the same.
 
-PICTURE 1 (Bisi behind the open wardrobe door) is the base. The finished image must be Picture 1 with only the changes below.
-PICTURE 2 (Bisi from behind) is a guide for her arms and hands only. Do not copy its camera angle, headwrap, back view, room or wardrobe.
+PICTURE 1 is the base image. PICTURE 2 shows how Bisi's back, shoulders, arms, hands and headwrap should look. Use it for natural anatomy only, not for its camera angle or background.
 
-KEEP EXACTLY AS IN PICTURE 1: the camera angle and framing, the open door hiding her head, the closed wardrobe beside it, her body position and lean, her wide step, her pyjamas, socks and slippers, the rug, bed, lamp, clock, drawings, window, curtains, laundry basket, colours and light.
+DO NOT CHANGE: the honey-oak wardrobe, the open door, its brass knob and hanging spotty sock, the closed wood beside it, the bed, rug, lamp, clock, drawings, window, curtains, laundry basket, lighting, colours, camera angle and framing. No shelves and no clothes are visible inside the wardrobe.
 
-CHANGE ONLY THESE THREE THINGS:
+THE MOMENT: Bisi is in a hurry, looking into the wardrobe and throwing clothes backwards over her shoulders, one hand after the other. This picture is the start of the first throw. Her right hand is about to throw the T-shirt. Her left hand is waiting with the trousers.
 
-1. THE THROWING ARM, on the left of the picture. Redraw it like the raised arm in Picture 2. The upper arm goes out from her shoulder to the left, the elbow has a clear soft bend, the forearm goes up, and the wrist folds over gently. The hand is a relaxed, rounded fist at the height of the top of the window, with smooth fingers. The arm joins her shoulder naturally under the teal sleeve.
+HER POSITION: she stands on the rug beside the open door, facing the wardrobe, turned away from us so we see her back at a three-quarter angle. Her head leans in behind the door, so the door completely hides her face. The back of her coral and teal headwrap and a few beaded locs show past the edge of the door, joined naturally to her neck and shoulders. Both of her shoulders are clear of the door. Same teal pyjama top, starry marigold bottoms, odd socks and pink slippers, with one foot stepping back.
 
-2. THE KNOB ARM, on the right of the picture. Redraw it like the lower arm in Picture 2. It comes down from her other shoulder with a gentle bend at the elbow, and the hand holds the brass knob in a soft, natural grip, with the spotty sock hanging below. Both arms are the same length and thickness, with clear space between them.
+RIGHT ARM, throwing now: raised and folded. Her elbow is bent sharply and points up and forward, towards the wardrobe. Her hand is just above and behind her right shoulder, with the wrist bent back and the palm facing the ceiling, the way a person tosses something over their shoulder without looking. Her fingers hold the collar of the plain yellow T-shirt, which streams out behind her towards the left of the picture.
 
-3. THE CLOTHES. The raised hand holds only the plain yellow T-shirt, pinched at one shoulder and hanging down in soft natural folds, exactly like the T-shirt in Picture 2. Remove the blue-green leggings and the blurry speed lines.
+LEFT ARM, waiting its turn: lowered and relaxed at her left side, elbow slightly bent, a little away from her body. Her hand holds the blue-green leggings by the waistband, and both legs of the leggings hang straight down.
 
-FINAL CHECK: exactly two arms and two hands, no extra fingers, no face, no other clothes in the air, no text. Everything else matches Picture 1.""",
+The two arms are clearly separate, with empty space between them. Each hand holds one piece of clothing only. No hand is on the doorknob.
+
+QUALITY: believable human proportions, both arms equal in length and thickness and joined naturally at the shoulders, two hands with four fingers and a thumb each, soft natural fabric folds. No speed lines, no extra limbs, no floating clothes, no text.""",
    cam="Locked medium-wide view, 35mm, very slight push-in",
-   act="Bisi's shoulders bounce to the beat behind the door. Her raised arm dips for a small wind-up, the elbow bending softly, then swings up and tosses the yellow T-shirt in one smooth movement, her body rocking back with the throw. The shirt opens out, turns once in the gold light and flops towards the camera until it covers the whole lens in yellow. Her other hand stays on the brass knob.",
-   note="Cut to 2D while the yellow shirt covers the lens. In the next shot she is already wearing it with her leggings."),
+   act="On the first beat, Bisi's right hand flicks the yellow T-shirt swiftly back over her right shoulder, wrist snapping back, and it flies away to the left and drops onto the bed. Her right arm comes down and reaches into the wardrobe behind the door. On the second beat, her left arm lifts, the elbow folds, the wrist bends back, and she flicks the blue-green leggings over her left shoulder in the same way. The leggings twirl through the gold light towards the camera until they cover the whole lens. Her body rocks naturally from side to side with each throw.",
+   note="If the video tool throws both at once, make two short clips. For the second picture, edit the finished first one: Bisi has already thrown the yellow T-shirt and it lies on the bed. Her right arm is lowered and reaches behind the door. Her left arm is now raised and folded, wrist bent back over her left shoulder, holding the blue-green leggings, about to throw them. Keep everything else the same. Cut to 2D while the leggings cover the lens, where she is wearing both."),
   dict(d=4, t="The spin change", cast="B", fit="gymslip", wrap=3, loc="L1", refs="C1",
    voice=[], screen="", sound="Spin whoosh, two sock snaps on the beat",
    img="Full-length shot of Bisi mid-spin on the round coral rug, fully dressed in her exercise clothes. A swirl of gold sparkles spirals around her. Her arms are out and one foot is lifted, showing a spotty sock and a fluffy pink slipper.",

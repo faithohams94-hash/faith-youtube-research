@@ -77,13 +77,13 @@
 - **Sound:** Song drops to just the drum, brass knob click, long old wooden creak, soft flump of fabric
 - **Note:** Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes.
 
-### 2C · Behind the door: the yellow shirt flies (0:19, 4s)
+### 2C · Behind the door: shirt, then trousers (0:19, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** Bisi's shoulders bounce to the beat behind the door. Her raised arm dips for a small wind-up, the elbow bending softly, then swings up and tosses the yellow T-shirt in one smooth movement, her body rocking back with the throw. The shirt opens out, turns once in the gold light and flops towards the camera until it covers the whole lens in yellow. Her other hand stays on the brass knob.
-- **Sound:** Song kicks back in, one big fabric whoosh, a sparkle as the shirt spins
-- **Note:** Cut to 2D while the yellow shirt covers the lens. In the next shot she is already wearing it with her leggings.
+- **Action:** On the first beat, Bisi's right hand flicks the yellow T-shirt swiftly back over her right shoulder, wrist snapping back, and it flies away to the left and drops onto the bed. Her right arm comes down and reaches into the wardrobe behind the door. On the second beat, her left arm lifts, the elbow folds, the wrist bends back, and she flicks the blue-green leggings over her left shoulder in the same way. The leggings twirl through the gold light towards the camera until they cover the whole lens. Her body rocks naturally from side to side with each throw.
+- **Sound:** Song kicks back in, a fabric whoosh on each throw, one on each beat
+- **Note:** If the video tool throws both at once, make two short clips. For the second picture, edit the finished first one: Bisi has already thrown the yellow T-shirt and it lies on the bed. Her right arm is lowered and reaches behind the door. Her left arm is now raised and folded, wrist bent back over her left shoulder, holding the blue-green leggings, about to throw them. Keep everything else the same. Cut to 2D while the leggings cover the lens, where she is wearing both.
 
 ### 2D · The spin change (0:23, 4s)
 

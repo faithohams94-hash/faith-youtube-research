@@ -268,27 +268,28 @@ Setting: use the attached setting picture (The wardrobe) for the room, layout, c
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised shapes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 2C · Behind the door: the yellow shirt flies
+### 2C · Behind the door: shirt, then trousers
 
-Characters: Bisi. Attach: 1. The picture of Bisi behind the open door, stepping back on the rug. 2. The picture of Bisi from behind, for her arms and hands only
+Characters: Bisi. Attach: 1. The picture of Bisi behind the open door, stepping back on the rug. 2. The picture of Bisi from behind, for her natural arms, back and headwrap
 
 ```
-STRICT EDIT. Follow only these instructions. Do not add, remove, move, restyle or improve anything that is not listed here.
+STRICT EDIT of Picture 1. Family-friendly 3D animated film. Change only Bisi's pose and the clothes in her hands. Keep everything else the same.
 
-PICTURE 1 (Bisi behind the open wardrobe door) is the base. The finished image must be Picture 1 with only the changes below.
-PICTURE 2 (Bisi from behind) is a guide for her arms and hands only. Do not copy its camera angle, headwrap, back view, room or wardrobe.
+PICTURE 1 is the base image. PICTURE 2 shows how Bisi's back, shoulders, arms, hands and headwrap should look. Use it for natural anatomy only, not for its camera angle or background.
 
-KEEP EXACTLY AS IN PICTURE 1: the camera angle and framing, the open door hiding her head, the closed wardrobe beside it, her body position and lean, her wide step, her pyjamas, socks and slippers, the rug, bed, lamp, clock, drawings, window, curtains, laundry basket, colours and light.
+DO NOT CHANGE: the honey-oak wardrobe, the open door, its brass knob and hanging spotty sock, the closed wood beside it, the bed, rug, lamp, clock, drawings, window, curtains, laundry basket, lighting, colours, camera angle and framing. No shelves and no clothes are visible inside the wardrobe.
 
-CHANGE ONLY THESE THREE THINGS:
+THE MOMENT: Bisi is in a hurry, looking into the wardrobe and throwing clothes backwards over her shoulders, one hand after the other. This picture is the start of the first throw. Her right hand is about to throw the T-shirt. Her left hand is waiting with the trousers.
 
-1. THE THROWING ARM, on the left of the picture. Redraw it like the raised arm in Picture 2. The upper arm goes out from her shoulder to the left, the elbow has a clear soft bend, the forearm goes up, and the wrist folds over gently. The hand is a relaxed, rounded fist at the height of the top of the window, with smooth fingers. The arm joins her shoulder naturally under the teal sleeve.
+HER POSITION: she stands on the rug beside the open door, facing the wardrobe, turned away from us so we see her back at a three-quarter angle. Her head leans in behind the door, so the door completely hides her face. The back of her coral and teal headwrap and a few beaded locs show past the edge of the door, joined naturally to her neck and shoulders. Both of her shoulders are clear of the door. Same teal pyjama top, starry marigold bottoms, odd socks and pink slippers, with one foot stepping back.
 
-2. THE KNOB ARM, on the right of the picture. Redraw it like the lower arm in Picture 2. It comes down from her other shoulder with a gentle bend at the elbow, and the hand holds the brass knob in a soft, natural grip, with the spotty sock hanging below. Both arms are the same length and thickness, with clear space between them.
+RIGHT ARM, throwing now: raised and folded. Her elbow is bent sharply and points up and forward, towards the wardrobe. Her hand is just above and behind her right shoulder, with the wrist bent back and the palm facing the ceiling, the way a person tosses something over their shoulder without looking. Her fingers hold the collar of the plain yellow T-shirt, which streams out behind her towards the left of the picture.
 
-3. THE CLOTHES. The raised hand holds only the plain yellow T-shirt, pinched at one shoulder and hanging down in soft natural folds, exactly like the T-shirt in Picture 2. Remove the blue-green leggings and the blurry speed lines.
+LEFT ARM, waiting its turn: lowered and relaxed at her left side, elbow slightly bent, a little away from her body. Her hand holds the blue-green leggings by the waistband, and both legs of the leggings hang straight down.
 
-FINAL CHECK: exactly two arms and two hands, no extra fingers, no face, no other clothes in the air, no text. Everything else matches Picture 1.
+The two arms are clearly separate, with empty space between them. Each hand holds one piece of clothing only. No hand is on the doorknob.
+
+QUALITY: believable human proportions, both arms equal in length and thickness and joined naturally at the shoulders, two hands with four fingers and a thumb each, soft natural fabric folds. No speed lines, no extra limbs, no floating clothes, no text.
 
 16:9 landscape.
 ```
