@@ -198,23 +198,37 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ## Start frames
 
-### 1A · Ping ping! She wakes up
+### 1A · Ping ping! The alarm wakes her
 
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2
 
 ```
-Close-up of Bisi caught in the exact moment of waking up, halfway between lying down and sitting up in bed. Her back is arched and lifting off the mattress, her shoulders and head have just come up off the pillow, and the pillow behind her still holds the dent of her head. Both arms are stretching up into the air on either side of her face, elbows bent, sleepy hands half open as if she is grabbing hold of the air to pull herself up. The marigold duvet is sliding down from her chest. The camera is very close to her face, which is large in the centre of the frame and leaning towards us, with her raised forearms and hands framing it at the left and right edges. Her face is scrunched in a huge waking-up stretch: eyelids heavy and puffy, one eye squeezed shut, the other just cracking open, glassy and unfocused, with a little sleep crust in the corner. Eyebrows pushed up, mouth open in a big yawn, pillow creases on her cheek. She looks exhausted, half asleep, funny and lovable. Behind her, blurred, a round coral twin-bell alarm clock shakes on the bedside table. One thin gold sunbeam crosses her face and catches her fingertips; the rest is soft blue dawn. Camera: close to her face, just above the duvet and slightly low, 28mm lens, her face razor sharp, the bed and room softly out of focus.
+Close shot of Bisi fast asleep on her back in bed, seen from the front and slightly above. Her head is sunk into a big marigold pillow, eyes closed, mouth hanging open, a tiny drop of drool at the corner. The marigold duvet is pulled up to her chest. Behind her on the right, slightly out of focus, the warm bedside lamp glows over a red twin-bell alarm clock showing 6:45 on the wooden bedside table. Warm, cosy light. No motion lines around the clock. Camera: close, 40mm lens, her face sharp.
 
-Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral and teal headwrap has slipped sideways and collapsed messily over her forehead, and both eyes are visible.
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral and teal headwrap has slipped sideways, and both eyes are visible.
 
 Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
 
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 1B · The words land
+### 1B · The sofa is calling my name
 
 Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1A
+
+```
+Extreme close-up of Bisi flopped down on her marigold duvet, her cheek almost resting on it, head tilted. Heavy eyelids, red tired half-crossed eyes with a little sleep crust in the corners, pillow crease on her cheek, mouth hanging open at the start of a yawn, a small drop of drool. Behind her, soft and blurred, the warm lamp and the red twin-bell alarm clock. No motion lines around the clock. Camera: very close, 50mm lens, her face sharp.
+
+Characters: Bisi, matching the attached Bisi picture exactly (the picture wins over any words here): a warm British-Nigerian mum in her late thirties with rich deep brown skin, round cheeks, big round dark brown eyes, thick dark eyebrows, a wide bright smile, a soft, strong, curvy build, a big coral headwrap with teal swirls tied in a large bow at the front, and short dark locs with gold and teal beads peeking out behind, wearing an oversized teal sleep T-shirt slipping off one shoulder; her coral and teal headwrap has slipped sideways, and both eyes are visible.
+
+Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room, layout, colours and light.
+
+Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
+```
+
+### 1C · The words land
+
+Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1B
 
 ```
 Close shot from directly in front of Bisi, who is sitting up in bed facing the camera. Big, puffy, pure white letters made of soft cloud foam, like thick sky clouds mixed with shaving foam, float in the air between her and the camera, right in front of her chest and chin. They are stacked in three centred lines that read exactly: "I DON'T EVEN" / "HAVE TIME" / "TO WORK OUT". The letters are chunky, rounded and fluffy, with soft pale blue shadows in their folds and little wisps of foam drifting off the edges, and every letter is complete and easy to read. They fill the lower two thirds of the frame. Above them, in the top third, Bisi's face peeks over the words, close and large: tired puffy eyes looking down at the letters, eyebrows raised, deeply unimpressed. A tiny blob of white foam sits on the tip of her nose. The bedroom behind her is dark, blue and softly blurred so the white letters stand out brightly. One warm gold sunbeam glows along the edges of the foam. Camera: close shot, straight on at her eye level, 40mm lens, the letters and her eyes both sharp.
@@ -226,9 +240,9 @@ Setting: use the attached setting picture (Bisi's bedroom, 6:45am) for the room,
 Style: a finished frame from a high-end 3D animated family feature film. Appealing stylised proportions, big expressive eyes, soft light glowing through skin, touchable fabric, wood and enamel textures, rich global illumination, shallow depth of field. It looks handcrafted by an animation team: natural poses with real weight, small imperfections, matte skin and worn fabric, soft believable light. Never plastic, waxy, glossy or over-sharpened. Palette of coral, teal and marigold with warm navy shadows. 16:9 landscape. No captions, logos, watermark or extra text.
 ```
 
-### 1C · The slap: "WHO?!"
+### 1D · The slap: "WHO?!"
 
-Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1B
+Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1C
 
 ```
 Close shot from directly in front of Bisi, sitting up in bed, a split second before she slaps the words away. The same big, puffy white cloud foam letters float in front of her chest, still whole, in three centred lines that read exactly: "I DON'T EVEN" / "HAVE TIME" / "TO WORK OUT". Bisi has raised one arm high beside her head, elbow bent and pulled back, palm open and fingers spread, wound up like she is about to swat an annoying fly. Her open hand is large and clear in the upper right of the frame. Her shoulders are twisted with the wind-up and she leans forward over the letters. Her face is close and fully visible above the words: eyebrows crashed down, eyes suddenly wide awake and locked on the letters, nostrils flared, lips pressed tight, offended and very funny. The letters nearest her hand are already bending away and squashing together, as if they are scared of her, with little wisps of foam blowing off. The bedroom behind is soft, blue and blurred, and a warm gold sunbeam lights her raised hand. Camera: close shot, straight on at her eye level, 35mm lens, her face, her hand and the letters all sharp.
@@ -242,7 +256,7 @@ Style: a finished frame from a high-end 3D animated family feature film. Appeali
 
 ### 2A · She turns to leave the bed: Oya, Mama, Move!
 
-Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1C
+Characters: Bisi. Attach: Start with L1 (Bisi's bedroom, 6:45am), then C2 and your finished frame 1D
 
 ```
 Medium close shot of Bisi in the middle of turning to get out of bed, caught at the exact moment before she stands up. She is still sitting on the edge of the mattress. Her body is twisting quickly towards the right side of the frame: her head and shoulders have already turned, and her hips and legs are following. Her legs are swinging over the side of the bed, one striped-sock foot just about to touch the floor, the spotty-sock foot still coming off the mattress. One hand pushes down hard on the mattress to lift herself, and the other is throwing the marigold duvet off behind her. She leans forward, weight already shifting onto her front foot, about to rise. Her face is turned three-quarters to the right, large and clear: completely serious and focused, eyebrows low, eyes locked on something off to the right, jaw set, mouth firmly closed, like someone with urgent business. She is not smiling. Her fluffy pink slippers wait on the floor right beneath her feet. The last white puffs of cloud foam drift in the air behind her. Strong gold sunrise light comes from the right and catches her face; the rest of the room is soft blue. Camera: at her eye level beside the bed, 35mm lens, Bisi on the left half of the frame from her head to her feet, with clear space on the right where she is looking, her face sharp, slight motion blur on the duvet and her swinging legs.

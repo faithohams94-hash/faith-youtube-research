@@ -2,21 +2,34 @@
 
 Upload the start frame first so it becomes @Image1.
 
-## 1A · Ping ping! She wakes up (8s in the edit)
+## 1A · Ping ping! The alarm wakes her (5s in the edit)
 
 Characters: Bisi
 
 ```
 Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
-Camera: Very close to her face, 28mm, drifting back slightly as she rises towards us, then settling into an extreme close-up.
-Scene: @Image1 is the first frame. The alarm pings behind her. Her back keeps lifting off the bed as she stretches both arms up, fingers opening and closing on the air as if pulling herself up on an invisible rope. She yawns hugely, wobbles, and flops forward into a slumped sitting position with her face right in front of the lens. Her arms drop. Her eyes open one after the other, unfocused and slightly crossed, then slowly find the camera. She slaps a hand backwards onto the clock and it stops. She sighs and murmurs her line, eyes sliding towards the door on the word "sofa".
-Dialogue: Bisi says: "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
-Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in the reference images. One continuous shot. Hands and feet stay natural. No captions, no new text, no extra characters.
+Camera: Starts on her face from the front, then glides smoothly round to her side as she rises, with the clock still visible behind her.
+Scene: @Image1 is the first frame. 0 to 1 second: she sleeps, chest rising and falling, one soft snore, the clock still. 1 to 3 seconds: the red alarm clock in the background rings, rattling and hopping from side to side, without the camera zooming in on it. Her eyebrows twitch, her mouth snaps shut and her eyes open slowly, heavy and confused. 3 to 5 seconds: she groans and lifts her head and shoulders, pushing up on her elbows as the duvet slides down, while the camera glides round to her side. The video ends while she is only halfway up, still rising.
+Keep: Her face, headwrap, beaded locs, T-shirt and the bedroom stay exactly as in the reference image. One continuous shot, no text, no extra characters.
 ```
 
-Note: The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her. She ends the shot sitting up, which leads straight into 1B.
+Note: Cut while she is still moving up. 1B then starts with her flopped back down on the duvet, which is the joke: she nearly made it.
 
-## 1B · The words land (3s in the edit)
+## 1B · The sofa is calling my name (7s in the edit)
+
+Characters: Bisi
+
+```
+Style: High-end 3D animated family feature film, expressive character animation with clear anticipation, squash and stretch and follow-through, rich cinematic lighting, coral, teal and marigold palette.
+Camera: Locked extreme close-up with a very slow push-in.
+Scene: @Image1 is the first frame. 0 to 1.5 seconds: her mouth stretches into one huge slow yawn, eyes squeezing shut, nose scrunching. 1.5 to 2.5 seconds: the yawn melts into her first sentence. 2.5 to 4.5 seconds: she says the children are sleeping, eyelids drooping. 4.5 to 6.5 seconds: she says the sofa is calling her name, eyes sliding dreamily to one side. 6.5 to 7 seconds: a tiny lazy smile, eyelids sinking.
+Dialogue: Bisi says: "Oh, I'm tired. The children are still sleeping, and the sofa is calling my name."
+Keep: Her face, headwrap, beaded locs, T-shirt and the bedroom stay exactly as in the reference image. One continuous shot, no text, no extra characters.
+```
+
+Note: The smile at the end is where the sofa wins. Cut from there to the foam words in 1C.
+
+## 1C · The words land (3s in the edit)
 
 Characters: Bisi
 
@@ -30,7 +43,7 @@ Keep: Bisi's face, headwrap and T-shirt and the bedroom stay exactly as in the r
 
 Note: Generate 5 seconds and keep the best 3. If the letters go wobbly, hold the still picture and add three quick puffs in CapCut.
 
-## 1C · The slap: "WHO?!" (2s in the edit)
+## 1D · The slap: "WHO?!" (2s in the edit)
 
 Characters: Bisi
 
@@ -84,7 +97,7 @@ Keep: The door stays still and always hides her face. She throws one piece at a 
 
 Note: If the video tool throws both at once, make two short clips. For the second picture, edit the finished first one: Bisi has already thrown the yellow T-shirt and it lies on the bed. Her right arm is lowered and reaches behind the door. Her left arm is now raised and folded, wrist bent back over her left shoulder, holding the blue-green leggings, about to throw them. Keep everything else the same. Cut to 2D while the leggings cover the lens, where she is wearing both.
 
-## 2D · The spin change (4s in the edit)
+## 2D · The spin change (3s in the edit)
 
 Characters: Bisi
 
@@ -110,7 +123,7 @@ Keep: Only the shoes transform. The bedroom, clothes and socks stay exactly as i
 
 Note: Best as a first-and-last-frame clip. The end frame is the same bedroom shot with trainers on.
 
-## 3A · Bisi + Kettle (6s in the edit)
+## 3A · Bisi + Kettle (4s in the edit)
 
 Characters: Bisi, Mr Kettle
 
@@ -124,7 +137,7 @@ Keep: Keep faces, outfits, headwrap, proportions and room layout exactly as in t
 
 Note: Add the + and = signs and the words in CapCut so they stay sharp.
 
-## 3B · The backdrop becomes the kitchen (4s in the edit)
+## 3B · The backdrop becomes the kitchen (3s in the edit)
 
 Characters: Bisi, Mr Kettle
 

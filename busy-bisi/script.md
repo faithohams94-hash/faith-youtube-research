@@ -2,7 +2,7 @@
 
 **I Have No Time to Exercise... So I Use the Kettle (Meet Busy Bisi)**
 
-6:00 · 16:9 · 9 scenes · 53 shots
+6:00 · 16:9 · 9 scenes · 54 shots
 
 ## Please check first
 
@@ -11,9 +11,9 @@
 
 ### Fast cut
 
-- 0:00 to 0:03: 1A, line said quickly: "Kids are sleeping. And the sofa is calling my name."
-- 0:03 to 0:03.6: 1B, foam words slam in
-- 0:03.6 to 0:04: 1C, the punch, with no "WHO?!"
+- 0:00 to 0:03: 1B, line said quickly: "Kids are sleeping. And the sofa is calling my name."
+- 0:03 to 0:03.6: 1C, foam words slam in
+- 0:03.6 to 0:04: 1D, the punch, with no "WHO?!"
 - 0:04: 2A, "Oya, Mama, Move!" and straight on
 
 ### Your workout timer (top right corner)
@@ -23,20 +23,28 @@
 - **2:26 to 3:11:** Round 3, 45 seconds: squats 2:26 to 2:56, calf raises 2:56 to 3:11
 - **One countdown:** If you prefer a single timer, start it at 2:20 when Round 1 begins. It reaches 0:00 as Mr Kettle whistles.
 
-## Scene 1: The foam wall (0:00 to 0:13)
+## Scene 1: The foam wall (0:00 to 0:17)
 
 *We meet a tired mum. The world hands her an excuse, and she breaks it with her fist.*
 
-### 1A · Ping ping! She wakes up (0:00, 8s)
+### 1A · Ping ping! The alarm wakes her (0:00, 5s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
-- **Action:** The alarm pings behind her. Her back keeps lifting off the bed as she stretches both arms up, fingers opening and closing on the air as if pulling herself up on an invisible rope. She yawns hugely, wobbles, and flops forward into a slumped sitting position with her face right in front of the lens. Her arms drop. Her eyes open one after the other, unfocused and slightly crossed, then slowly find the camera. She slaps a hand backwards onto the clock and it stops. She sighs and murmurs her line, eyes sliding towards the door on the word "sofa".
-- **Bisi:** "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
-- **Sound:** Alarm: ping ping! ping ping! A groan, a hand slaps the clock, silence, one bird, a far-off sleepy "Bisiii..."
-- **Note:** The ping is a sound you add in CapCut. Start it half a second before the picture appears, over black, so the audience wakes up with her. She ends the shot sitting up, which leads straight into 1B.
+- **Action:** 0 to 1 second: she sleeps, chest rising and falling, one soft snore, the clock still. 1 to 3 seconds: the red alarm clock in the background rings, rattling and hopping from side to side, without the camera zooming in on it. Her eyebrows twitch, her mouth snaps shut and her eyes open slowly, heavy and confused. 3 to 5 seconds: she groans and lifts her head and shoulders, pushing up on her elbows as the duvet slides down, while the camera glides round to her side. The video ends while she is only halfway up, still rising.
+- **Sound:** One soft snore, then a loud old-fashioned alarm bell, bed creak, tired groan
+- **Note:** Cut while she is still moving up. 1B then starts with her flopped back down on the duvet, which is the joke: she nearly made it.
 
-### 1B · The words land (0:08, 3s)
+### 1B · The sofa is calling my name (0:05, 7s)
+
+- **Characters:** Bisi
+- **Setting:** Bisi's bedroom, 6:45am
+- **Action:** 0 to 1.5 seconds: her mouth stretches into one huge slow yawn, eyes squeezing shut, nose scrunching. 1.5 to 2.5 seconds: the yawn melts into her first sentence. 2.5 to 4.5 seconds: she says the children are sleeping, eyelids drooping. 4.5 to 6.5 seconds: she says the sofa is calling her name, eyes sliding dreamily to one side. 6.5 to 7 seconds: a tiny lazy smile, eyelids sinking.
+- **Bisi:** "Oh, I'm tired. The children are still sleeping, and the sofa is calling my name."
+- **Sound:** Huge yawn, quiet sleepy room. The alarm has stopped
+- **Note:** The smile at the end is where the sofa wins. Cut from there to the foam words in 1C.
+
+### 1C · The words land (0:12, 3s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
@@ -46,7 +54,7 @@
 - **Sound:** Three soft airy puffs, one for each line, then silence
 - **Note:** Generate 5 seconds and keep the best 3. If the letters go wobbly, hold the still picture and add three quick puffs in CapCut.
 
-### 1C · The slap: "WHO?!" (0:11, 2s)
+### 1D · The slap: "WHO?!" (0:15, 2s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
@@ -55,11 +63,11 @@
 - **Sound:** Quick whoosh, big soft foam POOF, tiny pattering blobs
 - **Note:** This is the trailer moment. Generate 5 seconds, make five or six takes, and cut to the best 2, starting just before the hand moves.
 
-## Scene 2: Oya, Mama, Move! (0:13 to 0:30)
+## Scene 2: Oya, Mama, Move! (0:17 to 0:33)
 
 *The excuse is gone, so the whole room wakes up with her. By the end she is dressed and in her trainers.*
 
-### 2A · She turns to leave the bed: Oya, Mama, Move! (0:13, 3s)
+### 2A · She turns to leave the bed: Oya, Mama, Move! (0:17, 3s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
@@ -69,7 +77,7 @@
 - **Sound:** Duvet whoosh, mattress creak, jingle hits on "Oya", sharp whip whoosh as the camera snaps right
 - **Note:** The joke is how serious she is, so no smile. Cut to 2B in the middle of the blur and it will feel like one move. We never need to see her walk to the wardrobe.
 
-### 2B · Her hand opens the wardrobe (0:16, 3s)
+### 2B · Her hand opens the wardrobe (0:20, 3s)
 
 - **Characters:** Bisi
 - **Setting:** The wardrobe
@@ -77,7 +85,7 @@
 - **Sound:** Song drops to just the drum, brass knob click, long old wooden creak, soft flump of fabric
 - **Note:** Cut in from the whip pan at the end of 2A, and cut out as the hand plunges in, straight to 2C where she pulls out her gym clothes.
 
-### 2C · Behind the door: shirt, then trousers (0:19, 4s)
+### 2C · Behind the door: shirt, then trousers (0:23, 4s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
@@ -85,7 +93,7 @@
 - **Sound:** Song kicks back in, a fabric whoosh on each throw, one on each beat
 - **Note:** If the video tool throws both at once, make two short clips. For the second picture, edit the finished first one: Bisi has already thrown the yellow T-shirt and it lies on the bed. Her right arm is lowered and reaches behind the door. Her left arm is now raised and folded, wrist bent back over her left shoulder, holding the blue-green leggings, about to throw them. Keep everything else the same. Cut to 2D while the leggings cover the lens, where she is wearing both.
 
-### 2D · The spin change (0:23, 4s)
+### 2D · The spin change (0:27, 3s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
@@ -93,7 +101,7 @@
 - **Sound:** Spin whoosh, two sock snaps on the beat
 - **Note:** She is already dressed at the start. The change happens while the clothes cover the lens at the end of 2C, so nobody is ever undressed on screen.
 
-### 2E · The Slipper Switch (0:27, 3s)
+### 2E · The Slipper Switch (0:30, 3s)
 
 - **Characters:** Bisi
 - **Setting:** Bisi's bedroom, 6:45am
@@ -101,11 +109,11 @@
 - **Sound:** Foot stamp, sparkle whoosh, two trainer squeaks
 - **Note:** Best as a first-and-last-frame clip. The end frame is the same bedroom shot with trainers on.
 
-## Scene 3: Bisi + Kettle (0:30 to 0:51)
+## Scene 3: Bisi + Kettle (0:33 to 0:51)
 
 *She meets her kettle, tells us from her kitchen to join in, and his steam whisks us to the purple workout stage.*
 
-### 3A · Bisi + Kettle (0:30, 6s)
+### 3A · Bisi + Kettle (0:33, 4s)
 
 - **Characters:** Bisi, Mr Kettle
 - **Setting:** Title stage: Bisi + Kettle
@@ -116,7 +124,7 @@
 - **Sound:** Ding on the plus sign, ding on the equals, little cup clink
 - **Note:** Add the + and = signs and the words in CapCut so they stay sharp.
 
-### 3B · The backdrop becomes the kitchen (0:36, 4s)
+### 3B · The backdrop becomes the kitchen (0:37, 3s)
 
 - **Characters:** Bisi, Mr Kettle
 - **Setting:** Title stage: Bisi + Kettle
@@ -572,9 +580,9 @@
 
 ### Bisi
 
-- [ ] 1A: "Oh... I'm tired. The children are still sleeping... and the sofa is calling my name."
-- [ ] 1B: "I don't even have time to work out!"
-- [ ] 1C: "WHO?!"
+- [ ] 1B: "Oh, I'm tired. The children are still sleeping, and the sofa is calling my name."
+- [ ] 1C: "I don't even have time to work out!"
+- [ ] 1D: "WHO?!"
 - [ ] 2A: "Oya, Mama, Move!"
 - [ ] 3A: "Not a kettlebell... my KETTLE."
 - [ ] 3C: "I'm going to exercise with the kettle. And you as well! When he whistles, we're done."
@@ -655,8 +663,8 @@ In this video: the kettle squat, how to do it properly, a 3-round follow-along w
 No diets. No guilt. Just stolen minutes.
 
 0:00 The foam wall
-0:13 Oya, Mama, Move!
-0:30 Bisi + Kettle
+0:17 Oya, Mama, Move!
+0:33 Bisi + Kettle
 0:51 The Kettle Clock workout
 3:11 Did your knees do this?
 3:51 Day 1, Week 1, Week 4
