@@ -1,0 +1,20 @@
+{
+ "scenes": "the-suitcase/build/scenes.json",
+ "out": "the-suitcase/player.html",
+ "title": "The Suitcase",
+ "kicker": "A Lagos drama · Story by Mary",
+ "h1": "The Suitcase",
+ "key": "suit_",
+ "cast": {
+  "AMARA": ["#ff8fb3","f",1.08],
+  "DARA": ["#78d8c4","f",0.95],
+  "KELECHI": ["#f4c35a","m",0.8],
+  "SIMONE": ["#b9b2ff","f",1.0],
+  "MUMMY": ["#ffb08a","f",0.85],
+  "AUNTY NGOZI": ["#a9e07c","f",1.15],
+  "AIRLINE WORKER": ["#9cc7e0","m",1.0],
+  "PASTOR": ["#c8c3d6","m",0.7],
+  "KELECHI'S UNCLE": ["#d2a982","m",0.65]
+ },
+ "read_directions": true
+}

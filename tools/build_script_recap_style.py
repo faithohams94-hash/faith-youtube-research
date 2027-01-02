@@ -54,7 +54,13 @@ for sc in scenes:
         k = it['k']
         if k == 'act':
             t = it['t']
-            if t.startswith('POST-ACTION'):
+            if t.startswith('CONTEXT'):
+                h.append('<div class="box ctx"><span class="lab">CONTEXT FOR THE EDITOR</span>' + inline(re.sub(r'^CONTEXT\s*[—-]\s*', '', t)) + '</div>')
+            elif t.startswith('MEMORY'):
+                m2 = re.match(r'^(MEMORY[^—]*?)\s*[—-]\s*(.*)$', t)
+                lab, rest = (m2.group(1), m2.group(2)) if m2 else ('MEMORY', t)
+                h.append('<div class="box mem"><span class="lab">' + E(lab.upper()) + '</span>' + inline(rest) + '</div>')
+            elif t.startswith('POST-ACTION'):
                 h.append('<div class="box post"><span class="lab">POST-ACTION</span>' + inline(re.sub(r'^POST-ACTION\s*[—-]\s*', '', t)) + '</div>')
             elif t.startswith('TRANSITION'):
                 h.append('<div class="box trans"><span class="lab">TRANSITION · NEXT SCENE</span>' + inline(re.sub(r'^TRANSITION\s*→\s*', '', t)) + '</div>')
@@ -137,6 +143,10 @@ p.ln{margin-bottom:.8mm}
 .os .chip{display:inline-block;background:#fff;border:1px solid #e2d6b0;border-radius:1mm;padding:.4mm 1.8mm;margin:.6mm 1.5mm .6mm 0;font-size:7.8pt;font-weight:700;color:#1c1f1e}
 .box{border-radius:2mm;padding:2.6mm 3.6mm;margin:2mm 0 3.4mm;font-size:9.6pt;page-break-inside:avoid}
 .box .lab{display:block;font-family:'DejaVu Sans',sans-serif;font-size:6.6pt;font-weight:800;letter-spacing:.2em;margin-bottom:1mm}
+.box.ctx{background:#fff7dc;border:1px solid #e8c766;font-style:normal;font-size:9.2pt}
+.box.ctx .lab{color:#a07a1c}
+.box.mem{background:#f3f0fa;border-left:3px solid #8a7cc2;font-style:italic;color:#3a3550}
+.box.mem .lab{color:#6a5aa8;font-style:normal}
 .box.post{border:1.2px solid #e0b13a;background:#fffdf5}
 .box.post .lab{color:#a07a1c}
 .box.trans{background:#0f1513;color:#f3efe6;font-style:italic}
@@ -151,7 +161,7 @@ p.li{margin:0 0 1.4mm;font-size:9.2pt}
 """
 doc = f"""<!doctype html><html><head><meta charset="utf-8"><title>{E(title)}</title><style>{css}</style></head><body>
 <div class="card"><div class="k">{E(kicker)}</div><h1>{E(title)}</h1><div class="sub">{E(sub)}</div></div>
-<div class="how"><b>How to read this script:</b> <b>NAME:</b> lines are the dialogue (the only part the voices read). Italic paragraphs are what the camera sees. The small <b>↳</b> notes under each line give lip-sync and body language for that shot. Gold <b>ON SCREEN</b> boxes are text to show; they are not read aloud. <b>Post-action</b> boxes show what happens after each conversation; dark <b>Transition</b> boxes lead into the next scene. Timestamps are estimated running times.</div>
+<div class="how"><b>How to read this script:</b> <b>NAME:</b> lines are the dialogue (the only part the voices read). Italic paragraphs are what the camera sees. The small <b>↳</b> notes under each line give lip-sync and body language for that shot. Gold <b>ON SCREEN</b> boxes are text to show; they are not read aloud. Cream <b>Context</b> boxes explain each scene for the editor. Lilac <b>Memory</b> boxes are short visual memories. <b>Post-action</b> boxes show what happens after each conversation; dark <b>Transition</b> boxes lead into the next scene. Timestamps are estimated running times.</div>
 <h3 class="ct">SCENES</h3><ul class="toc">{''.join(toc)}</ul>
 {''.join(body)}
 {chars_html}
